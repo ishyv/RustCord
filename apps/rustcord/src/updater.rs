@@ -65,6 +65,15 @@ use std::time::{Duration, Instant};
 
 use crate::team_message::Mailbox;
 
+/// Internal signed-build number used to order releases and check updates.
+/// Hotfix tags may carry a fourth numeric part (for example 0.4.63.2) while
+/// Cargo.toml keeps strict three-part SemVer. This is deliberately separate
+/// from the user-facing RustCord client version and hyv-share's own version.
+pub const RELEASE_VERSION: &str = match option_env!("RUSTCORD_RELEASE_VERSION") {
+    Some(v) => v,
+    None => env!("CARGO_PKG_VERSION"),
+};
+
 /// The latest published (not draft, not pre-release) release.
 const LATEST: &str = "https://api.github.com/repos/ishyv/RustCord/releases/latest";
 /// The newest published releases, betas included (for "Get beta updates").
@@ -185,7 +194,7 @@ impl Updater {
             return None;
         }
         let first = if pretend.is_some() { Duration::from_secs(5) } else { FIRST_CHECK };
-        let version = pretend.unwrap_or_else(|| option_env!("RUSTCORD_RELEASE_VERSION").unwrap_or(env!("CARGO_PKG_VERSION")).to_string());
+        let version = pretend.unwrap_or_else(|| RELEASE_VERSION.to_string());
         let (check_now, wake) = std::sync::mpsc::channel();
         let enabled = switched_on(install.is_some());
         let mut updater = Self {
@@ -1351,6 +1360,13 @@ mod tests {
         assert!(!super::is_release_page("https://github.com/ishyv/RustCord/releases/tag/v1/../../../evil"));
         assert!(!super::is_release_page("https://github.com/ishyv/RustCord/releases/tag/v1.0?x=https://evil"));
         assert!(!super::is_release_page("https://github.com/someone/RustCord/releases/tag/v0.4.50"));
+    }
+
+    #[test]
+    fn runtime_version_prefers_the_release_override() {
+        let expected = option_env!("RUSTCORD_RELEASE_VERSION").unwrap_or(env!("CARGO_PKG_VERSION"));
+        assert_eq!(super::RELEASE_VERSION, expected);
+        assert!(!super::RELEASE_VERSION.is_empty());
     }
 
     #[test]

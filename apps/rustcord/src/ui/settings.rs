@@ -1260,7 +1260,11 @@ impl RustCord {
                 ui.add_space(12.0);
                 ui.horizontal(|ui| {
                     ui.add_space(12.0);
-                    ui.label(RichText::new(concat!("RustCord ", env!("CARGO_PKG_VERSION"))).size(12.0).color(t.text_muted));
+                    ui.label(
+                        RichText::new(format!("RustCord {} · hyv-share {}", env!("CARGO_PKG_VERSION"), crate::crocshare::VERSION))
+                            .size(12.0)
+                            .color(t.text_muted),
+                    );
                 });
                 ui.add_space(16.0);
             });
@@ -4947,7 +4951,15 @@ impl RustCord {
             ui.vertical(|ui| {
                 ui.add_space(10.0);
                 ui.label(RichText::new("RustCord").font(bold_font(24.0)).color(t.header_primary));
-                ui.label(RichText::new(crate::i18n::trf("Version {version}", &[("version", &env!("CARGO_PKG_VERSION"))])).size(14.0).color(t.text_muted));
+                ui.label(
+                    RichText::new(format!(
+                        "{} · hyv-share {}",
+                        crate::i18n::trf("Version {version}", &[("version", &env!("CARGO_PKG_VERSION"))]),
+                        crate::crocshare::VERSION
+                    ))
+                    .size(14.0)
+                    .color(t.text_muted),
+                );
             });
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 ui.spacing_mut().item_spacing.x = 8.0;

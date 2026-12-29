@@ -98,7 +98,6 @@ pub enum UiAction {
     CrocRevoke(u64),
     CrocAcceptDownload(String),
     CrocDeclineDownload(String),
-    CrocSetAutoDownload { dm_id: u64, enabled: bool },
     /// Hide the Translate plugin's translation of a message.
     DismissTranslation(Id),
     VisibleText(Id, Vec<Id>),
@@ -2818,9 +2817,6 @@ impl RustCord {
             }
             UiAction::CrocDeclineDownload(tx_id) => {
                 self.crocshare.decline_download(&tx_id);
-            }
-            UiAction::CrocSetAutoDownload { dm_id, enabled } => {
-                self.crocshare.set_auto_download(dm_id, enabled);
             }
             UiAction::CrocCancelQueued(dm_id) => self.crocshare.cancel_queued_for_dm(dm_id),
             UiAction::CrocReveal(path) => crate::crocshare::CrocShareState::reveal_file(&path),
