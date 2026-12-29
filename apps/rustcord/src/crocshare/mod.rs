@@ -234,6 +234,7 @@ impl CrocShareState {
                 endpoint_id: peer_ep.clone(),
                 paired_at_unix: now,
                 revoked: false,
+                auto_download: false,
             },
         );
         if let Some(ctl) = &mut self.ctl {
@@ -248,6 +249,123 @@ impl CrocShareState {
             inv.used = true;
         }
         self.persist();
+    }
+
+    /// Changes the receiver's per-pair download consent setting. Turning it on
+    /// also accepts offers already waiting in this chat; turning it off only
+    /// affects future offers and never interrupts an approved download.
+    pub fn set_auto_download(&mut self, dm_id: u64, enabled: bool) -> bool {
+        let Some(peer) = self.store.paired.get_mut(&dm_id).filter(|p| !p.revoked) else {
+            return false;
+        };
+        let changed = peer.auto_download != enabled;
+        peer.auto_download = enabled;
+        if changed {
+            self.persist();
+        }
+        if enabled {
+            let waiting: Vec<String> = self
+                .store
+                .jobs
+                .iter()
+                .filter(|j| j.dm_id == dm_id && j.direction == JobDirection::Receive && j.status == JobStatus::AwaitingAcceptance && !j.download_approved)
+                .map(|j| j.tx_id.clone())
+                .collect();
+            for tx_id in waiting {
+                self.accept_download(&tx_id);
+            }
+        }
+        true
+    }
+
+    /// Receiver explicitly accepts an offered file. The sender is asked for a
+    /// fresh croc attempt (existing `resume` control), so the offer secret does
+    /// not need to be persisted while the user decides.
+    pub fn accept_download(&mut self, tx_id: &str) -> bool {
+        let Some((dm_id, attempt_id, message_id, file_name, file_size, sha256)) = self
+            .store
+            .jobs
+            .iter()
+            .find(|j| j.tx_id == tx_id && j.direction == JobDirection::Receive && j.status == JobStatus::AwaitingAcceptance && !j.download_approved)
+            .map(|j| (j.dm_id, j.attempt_id, j.message_id, j.file_name.clone(), j.file_size, j.sha256.clone()))
+        else {
+            return false;
+        };
+        let Some(peer) = self.store.active_peer(dm_id).cloned() else {
+            return false;
+        };
+        if let Some(j) = self.store.jobs.iter_mut().find(|j| j.tx_id == tx_id) {
+            j.download_approved = true;
+            j.last_error = None;
+            j.bps = 0;
+            j.attempt_started_unix = now_unix();
+            j.next_retry_unix = 0;
+        }
+        self.persist();
+        self.ensure_ctl();
+        if let Some(ctl) = &mut self.ctl {
+            ctl.send(
+                &format!("resume-{tx_id}"),
+                &peer.endpoint_id,
+                &ControlMsg {
+                    v: 1,
+                    kind: "resume".into(),
+                    transfer_id: tx_id.to_string(),
+                    attempt_id,
+                    dm_id: Some(dm_id.to_string()),
+                    message_id: message_id.map(|m| m.to_string()),
+                    file_name: Some(file_name),
+                    file_size: Some(file_size),
+                    sha256,
+                    croc_code: None,
+                    sent_ms: now_ms(),
+                },
+            );
+        }
+        true
+    }
+
+    /// Receiver refuses an offered file before any payload transfer starts.
+    pub fn decline_download(&mut self, tx_id: &str) -> bool {
+        let Some((dm_id, attempt_id, message_id, file_name, file_size, sha256)) = self
+            .store
+            .jobs
+            .iter()
+            .find(|j| j.tx_id == tx_id && j.direction == JobDirection::Receive && j.status == JobStatus::AwaitingAcceptance && !j.download_approved)
+            .map(|j| (j.dm_id, j.attempt_id, j.message_id, j.file_name.clone(), j.file_size, j.sha256.clone()))
+        else {
+            return false;
+        };
+        let peer = self.store.active_peer(dm_id).cloned();
+        if let Some(j) = self.store.jobs.iter_mut().find(|j| j.tx_id == tx_id) {
+            j.status = JobStatus::Declined;
+            j.bps = 0;
+            j.last_error = None;
+            j.next_retry_unix = 0;
+        }
+        self.persist();
+        if let Some(ctl) = &mut self.ctl {
+            if let Some(peer) = peer {
+                ctl.send(
+                    &format!("cancel-{tx_id}"),
+                    &peer.endpoint_id,
+                    &ControlMsg {
+                        v: 1,
+                        kind: "cancel".into(),
+                        transfer_id: tx_id.to_string(),
+                        attempt_id,
+                        dm_id: Some(dm_id.to_string()),
+                        message_id: message_id.map(|m| m.to_string()),
+                        file_name: Some(file_name),
+                        file_size: Some(file_size),
+                        sha256,
+                        croc_code: None,
+                        sent_ms: now_ms(),
+                    },
+                );
+            }
+        }
+        true
     }
 
     /// Binds a confirmed Discord message ID to any CrocShare job that was sent
@@ -350,7 +468,7 @@ impl CrocShareState {
                 }
                 self.store.paired.insert(
                     dm_id,
-                    PairedPeer { dm_id, peer_user_id, endpoint_id: peer_ep.clone(), paired_at_unix: now, revoked: false },
+                    PairedPeer { dm_id, peer_user_id, endpoint_id: peer_ep.clone(), paired_at_unix: now, revoked: false, auto_download: false },
                 );
                 if let Some(ctl) = &mut self.ctl {
                     ctl.allow(&peer_ep);
@@ -423,6 +541,7 @@ impl CrocShareState {
             attempt_started_unix: now_unix(),
             retry_count: 0,
             next_retry_unix: 0,
+            download_approved: true,
         };
         self.store.jobs.push(job);
         self.persist();
@@ -860,6 +979,7 @@ impl CrocShareState {
                     && !self.workers.contains_key(&j.tx_id)
                     && now >= j.next_retry_unix
                     && self.store.active_peer(j.dm_id).is_some()
+                    && (j.direction == JobDirection::Send || j.download_approved)
             })
             .map(|j| {
                 (
@@ -947,16 +1067,26 @@ impl CrocShareState {
                 let file_name = msg.file_name.unwrap_or_else(|| "file".into());
                 let file_size = msg.file_size.unwrap_or(0);
                 let message_id = msg.message_id.and_then(|s| s.parse::<u64>().ok());
+                let approved;
                 if let Some(existing) = self.store.jobs.iter_mut().find(|j| j.tx_id == msg.transfer_id) {
-                    if existing.status.is_terminal() {
+                    if existing.status.is_terminal() || existing.direction != JobDirection::Receive {
                         return;
                     }
                     if message_id.is_some() && existing.message_id.is_none() {
                         existing.message_id = message_id;
                     }
                     existing.attempt_id = msg.attempt_id;
-                    existing.status = JobStatus::Queued;
+                    existing.download_approved |= peer.auto_download;
+                    existing.last_error = None;
+                    existing.bps = 0;
+                    existing.status = if existing.download_approved {
+                        JobStatus::Queued
+                    } else {
+                        JobStatus::AwaitingAcceptance
+                    };
+                    approved = existing.download_approved;
                 } else {
+                    approved = peer.auto_download;
                     self.store.jobs.push(TransferJob {
                         tx_id: msg.transfer_id.clone(),
                         dm_id: peer.dm_id,
@@ -964,7 +1094,7 @@ impl CrocShareState {
                         message_id,
                         pending_nonce: None,
                         direction: JobDirection::Receive,
-                        file_name,
+                        file_name: file_name.clone(),
                         file_size,
                         source_path: None,
                         source_mtime_secs: None,
@@ -973,16 +1103,44 @@ impl CrocShareState {
                         attempt_id: msg.attempt_id,
                         bytes_done: 0,
                         bps: 0,
-                        status: JobStatus::Queued,
+                        status: if approved { JobStatus::Queued } else { JobStatus::AwaitingAcceptance },
                         last_error: None,
                         created_unix: now_unix(),
                         attempt_started_unix: now_unix(),
                         retry_count: 0,
                         next_retry_unix: 0,
+                        download_approved: approved,
                     });
                 }
                 self.persist();
-                self.launch_receive_worker(&msg.transfer_id, &secret, file_size, msg.sha256.as_deref());
+                if approved {
+                    self.launch_receive_worker(&msg.transfer_id, &secret, file_size, msg.sha256.as_deref());
+                } else {
+                    self.ensure_ctl();
+                    if let Some(ctl) = &mut self.ctl {
+                        // Older senders ignore this optional hint. Accepting
+                        // later sends their existing `resume` control, which
+                        // cancels any waiting sender attempt and issues a fresh
+                        // one-time code.
+                        ctl.send(
+                            &format!("pending-{}", msg.transfer_id),
+                            &peer.endpoint_id,
+                            &ControlMsg {
+                                v: 1,
+                                kind: "pending".into(),
+                                transfer_id: msg.transfer_id.clone(),
+                                attempt_id: msg.attempt_id,
+                                dm_id: Some(peer.dm_id.to_string()),
+                                message_id: message_id.map(|m| m.to_string()),
+                                file_name: Some(file_name),
+                                file_size: Some(file_size),
+                                sha256: msg.sha256.clone(),
+                                croc_code: None,
+                                sent_ms: now_ms(),
+                            },
+                        );
+                    }
+                }
             }
             "resume" => {
                 // Receiver asked for a fresh croc attempt secret; serve it if we still hold the Send job.
@@ -1020,10 +1178,34 @@ impl CrocShareState {
                     }
                 }
             }
+            "pending" => {
+                // The receiver's Auto-download is off. Stop our waiting croc
+                // process until they accept; acceptance sends `resume`.
+                let waiting = self.store.jobs.iter().any(|j| {
+                    j.tx_id == msg.transfer_id
+                        && j.dm_id == peer.dm_id
+                        && j.direction == JobDirection::Send
+                        && matches!(j.status, JobStatus::ConnectingPeer | JobStatus::WaitingPeer)
+                });
+                if !waiting {
+                    return;
+                }
+                if let Some(mut h) = self.workers.remove(&msg.transfer_id) {
+                    h.cancel();
+                }
+                self.pending_secrets.remove(&msg.transfer_id);
+                if let Some(j) = self.store.jobs.iter_mut().find(|j| j.tx_id == msg.transfer_id) {
+                    j.status = JobStatus::AwaitingAcceptance;
+                    j.bps = 0;
+                    j.last_error = None;
+                }
+                self.persist();
+            }
             "cancel" => {
                 if let Some(mut h) = self.workers.remove(&msg.transfer_id) {
                     h.cancel();
                 }
+                self.pending_secrets.remove(&msg.transfer_id);
                 self.store.cancel_job(&msg.transfer_id);
                 self.persist();
             }
@@ -1148,6 +1330,7 @@ mod tests {
             attempt_started_unix: 0,
             retry_count: 0,
             next_retry_unix: 0,
+            download_approved: true,
         });
         alice.on_confirmed_nonce(42, "nonce-wrong", 5000);
         assert_eq!(alice.store.jobs[0].message_id, None);
@@ -1179,6 +1362,7 @@ mod tests {
             attempt_started_unix: 0,
             retry_count: 0,
             next_retry_unix: 0,
+            download_approved: true,
         });
         bob.handle_control_msg(
             &alice_ep,
@@ -1281,6 +1465,7 @@ mod tests {
                 endpoint_id: protocol::endpoint_id_from_secret_bytes(&[0x22; 32]),
                 paired_at_unix: now_unix(),
                 revoked: false,
+                auto_download: false,
             },
         );
         let sample = dir_a.join("archive.zip");
@@ -1308,6 +1493,7 @@ mod tests {
             attempt_started_unix: now_unix(),
             retry_count: 0,
             next_retry_unix: 0,
+            download_approved: true,
         });
         alice.pending_secrets.insert("tx-stage".into(), "cs-stage-secret".into());
 
@@ -1372,6 +1558,168 @@ mod tests {
         assert_eq!(alice.store.jobs[0].bps, 0);
         assert_eq!(alice.store.jobs[0].last_error.as_deref(), Some("Friend offline"));
         assert!(alice.store.jobs[0].next_retry_unix > now_unix());
+
+        let _ = std::fs::remove_dir_all(&dir_a);
+    }
+
+    #[test]
+    fn receive_consent_requires_accept_or_the_per_pair_auto_download_toggle() {
+        let (dir_b, mut bob) = temp_state("bob-consent", BOB_KEY);
+        let alice_ep = protocol::endpoint_id_from_secret_bytes(&[0x11; 32]);
+        bob.store.paired.insert(
+            42,
+            PairedPeer {
+                dm_id: 42,
+                peer_user_id: 100,
+                endpoint_id: alice_ep.clone(),
+                paired_at_unix: now_unix(),
+                revoked: false,
+                auto_download: false,
+            },
+        );
+        bob.persist();
+        let offer = |tx: &str, kind: &str, attempt: u32| ControlMsg {
+            v: 1,
+            kind: kind.into(),
+            transfer_id: tx.into(),
+            attempt_id: attempt,
+            dm_id: Some("42".into()),
+            message_id: Some("9010".into()),
+            file_name: Some("movie.mkv".into()),
+            file_size: Some(12_345_678),
+            sha256: Some("abc123".into()),
+            croc_code: Some("cs-one-time".into()),
+            sent_ms: now_ms(),
+        };
+
+        // Default: a new offer waits with no receiver worker and no approval.
+        bob.handle_control_msg(&alice_ep, offer("tx-yes", "offer", 1));
+        assert_eq!(bob.store.jobs.len(), 1);
+        assert_eq!(bob.store.jobs[0].status, JobStatus::AwaitingAcceptance);
+        assert!(!bob.store.jobs[0].download_approved);
+        // A repeated attempt keeps the same pending job.
+        bob.handle_control_msg(&alice_ep, offer("tx-yes", "attempt", 2));
+        assert_eq!(bob.store.jobs.len(), 1);
+        assert_eq!(bob.store.jobs[0].attempt_id, 2);
+        assert_eq!(bob.store.jobs[0].status, JobStatus::AwaitingAcceptance);
+        assert!(!bob.store.jobs[0].download_approved);
+
+        // Accept marks intent, then the sender's fresh attempt starts the download.
+        assert!(bob.accept_download("tx-yes"));
+        assert!(bob.store.jobs[0].download_approved);
+        assert_eq!(bob.store.jobs[0].status, JobStatus::AwaitingAcceptance);
+        assert!(!bob.accept_download("tx-yes"));
+        bob.handle_control_msg(&alice_ep, offer("tx-yes", "attempt", 3));
+        assert_eq!(bob.store.jobs[0].attempt_id, 3);
+        assert_eq!(bob.store.jobs[0].status, JobStatus::Queued);
+        assert!(bob.store.jobs[0].download_approved);
+
+        // Deny is terminal locally and cannot later be accepted.
+        bob.handle_control_msg(&alice_ep, offer("tx-no", "offer", 1));
+        assert!(bob.decline_download("tx-no"));
+        let denied = bob.store.jobs.iter().find(|j| j.tx_id == "tx-no").unwrap();
+        assert_eq!(denied.status, JobStatus::Declined);
+        assert!(denied.status.is_terminal());
+        assert!(!bob.accept_download("tx-no"));
+
+        // Auto-download ON starts future offers immediately, without consent buttons.
+        assert!(bob.set_auto_download(42, true));
+        bob.handle_control_msg(&alice_ep, offer("tx-auto", "offer", 1));
+        let automatic = bob.store.jobs.iter().find(|j| j.tx_id == "tx-auto").unwrap();
+        assert!(automatic.download_approved);
+        assert_eq!(automatic.status, JobStatus::Queued);
+
+        // Turning it OFF only affects future offers.
+        assert!(bob.set_auto_download(42, false));
+        bob.handle_control_msg(&alice_ep, offer("tx-ask-again", "offer", 1));
+        assert_eq!(bob.store.jobs.iter().find(|j| j.tx_id == "tx-ask-again").unwrap().status, JobStatus::AwaitingAcceptance);
+        // Turning it back ON accepts offers already waiting in this chat.
+        assert!(bob.set_auto_download(42, true));
+        let accepted_by_toggle = bob.store.jobs.iter().find(|j| j.tx_id == "tx-ask-again").unwrap();
+        assert!(accepted_by_toggle.download_approved);
+        assert_eq!(accepted_by_toggle.status, JobStatus::AwaitingAcceptance);
+
+        let _ = std::fs::remove_dir_all(&dir_b);
+    }
+
+    #[test]
+    fn sender_parks_its_worker_while_the_receiver_decides() {
+        let (dir_a, mut alice) = temp_state("alice-pending", ALICE_KEY);
+        let bob_ep = protocol::endpoint_id_from_secret_bytes(&[0x22; 32]);
+        alice.store.paired.insert(
+            42,
+            PairedPeer {
+                dm_id: 42,
+                peer_user_id: 200,
+                endpoint_id: bob_ep.clone(),
+                paired_at_unix: now_unix(),
+                revoked: false,
+                auto_download: false,
+            },
+        );
+        alice.store.jobs.push(TransferJob {
+            tx_id: "tx-wait".into(),
+            dm_id: 42,
+            peer_user_id: 200,
+            message_id: Some(9010),
+            pending_nonce: None,
+            direction: JobDirection::Send,
+            file_name: "movie.mkv".into(),
+            file_size: 12_345_678,
+            source_path: None,
+            source_mtime_secs: None,
+            final_path: None,
+            sha256: None,
+            attempt_id: 1,
+            bytes_done: 0,
+            bps: 0,
+            status: JobStatus::WaitingPeer,
+            last_error: None,
+            created_unix: now_unix(),
+            attempt_started_unix: now_unix(),
+            retry_count: 0,
+            next_retry_unix: 0,
+            download_approved: true,
+        });
+        alice.pending_secrets.insert("tx-wait".into(), "cs-one-time".into());
+        alice.handle_control_msg(
+            &bob_ep,
+            ControlMsg {
+                v: 1,
+                kind: "pending".into(),
+                transfer_id: "tx-wait".into(),
+                attempt_id: 1,
+                dm_id: Some("42".into()),
+                message_id: Some("9010".into()),
+                file_name: None,
+                file_size: None,
+                sha256: None,
+                croc_code: None,
+                sent_ms: now_ms(),
+            },
+        );
+        assert_eq!(alice.store.jobs[0].status, JobStatus::AwaitingAcceptance);
+        assert!(!alice.pending_secrets.contains_key("tx-wait"));
+        assert!(alice.workers.is_empty());
+        // A duplicate/late pending hint cannot undo an approved or active attempt.
+        alice.store.jobs[0].status = JobStatus::Active;
+        alice.handle_control_msg(
+            &bob_ep,
+            ControlMsg {
+                v: 1,
+                kind: "pending".into(),
+                transfer_id: "tx-wait".into(),
+                attempt_id: 1,
+                dm_id: Some("42".into()),
+                message_id: None,
+                file_name: None,
+                file_size: None,
+                sha256: None,
+                croc_code: None,
+                sent_ms: now_ms(),
+            },
+        );
+        assert_eq!(alice.store.jobs[0].status, JobStatus::Active);
 
         let _ = std::fs::remove_dir_all(&dir_a);
     }

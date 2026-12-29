@@ -12,6 +12,10 @@ pub struct PairedPeer {
     pub endpoint_id: String,
     pub paired_at_unix: i64,
     pub revoked: bool,
+    /// When off (the default for new and existing pairs), each incoming file
+    /// waits for the receiver to accept or deny it before any download starts.
+    #[serde(default)]
+    pub auto_download: bool,
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
@@ -38,17 +42,22 @@ pub enum JobStatus {
     ConnectingPeer,
     WaitingPeer,
     Queued,
+    /// Waiting for the receiver to accept the file. On the receiver,
+    /// `download_approved` distinguishes an unanswered offer from an accepted
+    /// one that is waiting for the sender's fresh transfer attempt.
+    AwaitingAcceptance,
     Active,
     Paused,
     Completed,
     Cancelled,
+    Declined,
     Revoked,
     Error,
 }
 
 impl JobStatus {
     pub fn is_terminal(self) -> bool {
-        matches!(self, Self::Completed | Self::Cancelled | Self::Revoked)
+        matches!(self, Self::Completed | Self::Cancelled | Self::Declined | Self::Revoked)
     }
 
     pub fn is_resumable(self) -> bool {
@@ -70,14 +79,23 @@ impl JobStatus {
             Self::ConnectingPeer => "Connecting to friend…",
             Self::WaitingPeer => "Waiting for friend to join…",
             Self::Queued => "Queued",
+            Self::AwaitingAcceptance => "Waiting for approval",
             Self::Active => "Transferring",
             Self::Paused => "Reconnecting",
             Self::Completed => "Saved locally",
             Self::Cancelled => "Cancelled",
+            Self::Declined => "Declined",
             Self::Revoked => "Stopped (unpaired)",
             Self::Error => "Retrying",
         }
     }
+}
+
+/// Jobs persisted before download consent existed were already approved for
+/// automatic download; keep them resumable after upgrading. New jobs set this
+/// explicitly from the pair's `auto_download` choice or the receiver's Accept.
+fn default_true() -> bool {
+    true
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
@@ -111,6 +129,10 @@ pub struct TransferJob {
     pub retry_count: u32,
     #[serde(default)]
     pub next_retry_unix: i64,
+    /// Whether this download may start. Senders always set it; receivers set
+    /// it from the per-pair auto-download toggle or an explicit Accept.
+    #[serde(default = "default_true")]
+    pub download_approved: bool,
 }
 
 impl TransferJob {
@@ -185,7 +207,12 @@ impl CrocShareStore {
     pub fn prepare_restart_recovery(&mut self, now_unix: i64) {
         let paired = &self.paired;
         for j in &mut self.jobs {
-            if j.status.is_resumable() {
+            // A sender waiting for the receiver's decision has no live worker
+            // after a restart, so make it eligible for a fresh offer. An
+            // unanswered receiver offer must stay unanswered until the user
+            // clicks Accept (or enables Auto-download).
+            let interrupted_sender_offer = j.status == JobStatus::AwaitingAcceptance && j.direction == JobDirection::Send;
+            if j.status.is_resumable() || interrupted_sender_offer {
                 if paired.get(&j.dm_id).is_none_or(|p| p.revoked) {
                     j.status = JobStatus::Revoked;
                     j.bps = 0;
@@ -232,7 +259,10 @@ impl CrocShareStore {
     }
 
     pub fn file_only_jobs_for_dm(&self, dm_id: u64) -> Vec<&TransferJob> {
-        self.jobs.iter().filter(|j| j.dm_id == dm_id && j.message_id.is_none()).collect()
+        // Terminal legacy jobs without a confirmed message ID stay out of the
+        // pinned footer. New file-only sends always bind to their own Discord
+        // placeholder message and render at that point in the timeline.
+        self.jobs.iter().filter(|j| j.dm_id == dm_id && j.message_id.is_none() && !j.status.is_terminal()).collect()
     }
 
     pub fn incoming_invite_for_dm(&self, dm_id: u64, message_id: u64) -> Option<&PendingInvite> {
@@ -347,6 +377,7 @@ mod tests {
             attempt_started_unix: 0,
             retry_count: 0,
             next_retry_unix: 0,
+            download_approved: true,
         }
     }
 
@@ -364,10 +395,13 @@ mod tests {
                 endpoint_id: "3429135c2e8835f3818e8904e141b38c702a8e574c8126704b96920d8c01a3b3".into(),
                 paired_at_unix: 100,
                 revoked: false,
+                auto_download: true,
             },
         );
         s.jobs.push(sample_job("tx-1", 42, JobDirection::Receive, Some(555), JobStatus::Active));
         s.jobs.push(sample_job("tx-cancelled", 42, JobDirection::Receive, None, JobStatus::Cancelled));
+        s.jobs.push(sample_job("tx-legacy-complete", 42, JobDirection::Receive, None, JobStatus::Completed));
+        s.jobs.push(sample_job("tx-pending-footer", 42, JobDirection::Receive, None, JobStatus::AwaitingAcceptance));
         s.save(&path).unwrap();
 
         let mut loaded = CrocShareStore::load(&path);
@@ -375,8 +409,15 @@ mod tests {
         loaded.prepare_restart_recovery(200);
         assert_eq!(loaded.jobs[0].status, JobStatus::Paused);
         assert_eq!(loaded.jobs[0].next_retry_unix, 203);
+        assert!(loaded.active_peer(42).unwrap().auto_download);
         // Cancelled job stays Cancelled after restart.
         assert_eq!(loaded.jobs[1].status, JobStatus::Cancelled);
+        // Completed jobs from before message anchoring don't remain pinned to
+        // the footer forever. Still-pending items without a message ID do.
+        let footer: Vec<&str> = loaded.file_only_jobs_for_dm(42).into_iter().map(|j| j.tx_id.as_str()).collect();
+        assert!(!footer.contains(&"tx-legacy-complete"));
+        assert!(!footer.contains(&"tx-cancelled"));
+        assert!(footer.contains(&"tx-pending-footer"));
 
         // Strict message-ID association: different message ID returns empty.
         assert_eq!(loaded.jobs_for_message(42, 555).len(), 1);
@@ -387,6 +428,47 @@ mod tests {
         assert_eq!(loaded.jobs[0].status, JobStatus::Revoked);
         assert!(!loaded.jobs[0].status.is_resumable());
         let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn consent_defaults_are_backward_compatible_and_restart_safe() {
+        // Pairs saved by older builds ask before downloading from now on.
+        let old_peer: PairedPeer = serde_json::from_str(
+            r#"{"dm_id":42,"peer_user_id":77,"endpoint_id":"3429135c2e8835f3818e8904e141b38c702a8e574c8126704b96920d8c01a3b3","paired_at_unix":100,"revoked":false}"#,
+        )
+        .unwrap();
+        assert!(!old_peer.auto_download);
+
+        // An in-flight job saved before consent existed stays resumable.
+        let mut old_job = serde_json::to_value(sample_job("tx-old", 42, JobDirection::Receive, Some(555), JobStatus::Paused)).unwrap();
+        old_job.as_object_mut().unwrap().remove("download_approved");
+        let old_job: TransferJob = serde_json::from_value(old_job).unwrap();
+        assert!(old_job.download_approved);
+
+        let mut store = CrocShareStore::default();
+        store.paired.insert(
+            42,
+            PairedPeer {
+                dm_id: 42,
+                peer_user_id: 77,
+                endpoint_id: old_peer.endpoint_id,
+                paired_at_unix: 100,
+                revoked: false,
+                auto_download: false,
+            },
+        );
+        let mut pending = sample_job("tx-ask", 42, JobDirection::Receive, Some(556), JobStatus::AwaitingAcceptance);
+        pending.download_approved = false;
+        pending.bytes_done = 0;
+        store.jobs.push(pending);
+        store.jobs.push(sample_job("tx-offer", 42, JobDirection::Send, Some(557), JobStatus::AwaitingAcceptance));
+        store.prepare_restart_recovery(200);
+        // The receiver's unanswered offer stays unanswered: no auto-resume.
+        assert_eq!(store.jobs[0].status, JobStatus::AwaitingAcceptance);
+        assert_eq!(store.jobs[0].next_retry_unix, 0);
+        // The sender re-offers so the pending Accept can still be served.
+        assert_eq!(store.jobs[1].status, JobStatus::Paused);
+        assert_eq!(store.jobs[1].next_retry_unix, 203);
     }
 
     #[test]

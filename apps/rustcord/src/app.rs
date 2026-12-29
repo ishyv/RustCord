@@ -5178,7 +5178,7 @@ let friend = crate::diagnostics::dev_var("RUSTCORD_DEV_CAPTCHA_FRIEND").is_ok();
 
     /// [`send_prepared`](Self::send_prepared), or with `voice` a voice message: no text,
     /// Discord's voice message flag, and the one upload (the recording) described.
-    pub fn send_prepared_with(&mut self, channel: Id, content: String, uploads: Option<Vec<discord::model::Upload>>, used: Option<Vec<String>>, voice: Option<discord::model::VoiceMessageMeta>) {
+    pub fn send_prepared_with(&mut self, channel: Id, mut content: String, uploads: Option<Vec<discord::model::Upload>>, used: Option<Vec<String>>, voice: Option<discord::model::VoiceMessageMeta>) {
         let nonce = new_nonce();
         // CrocShare: intercept oversized disk/memory files in 1-on-1 DMs (ordinary attachments & text keep Discord's path).
         if uploads.is_none()
@@ -5206,7 +5206,8 @@ let friend = crate::diagnostics::dev_var("RUSTCORD_DEV_CAPTCHA_FRIEND").is_ok();
                     if !remaining.is_empty() {
                         self.uploads.insert(channel, remaining);
                     }
-                    let pending_nonce = has_caption.then(|| nonce.to_string());
+                    let pending_nonce = Some(nonce.to_string());
+                    let mut started_file_only_transfer = false;
                     for (name, size, data) in big {
                         let resolved = match data {
                             discord::model::UploadData::Disk(path) => Some(path),
@@ -5217,13 +5218,22 @@ let friend = crate::diagnostics::dev_var("RUSTCORD_DEV_CAPTCHA_FRIEND").is_ok();
                             discord::model::UploadData::Temporary(_) => None,
                         };
                         if let Some(path) = resolved {
-                            self.crocshare.start_send(channel.0, pending_nonce.clone(), path, name, size);
+                            if self.crocshare.start_send(channel.0, pending_nonce.clone(), path, name, size).is_some() {
+                                started_file_only_transfer = true;
+                            }
                         }
                     }
-                    // File-only sends create no Discord placeholder; accompanying text still uses Discord.
+                    // Every transfer is anchored to a real Discord message by
+                    // its nonce, so its card stays in timeline order. File-only
+                    // sends post an invisible placeholder that hyv-share renders
+                    // as the transfer card; the body is never shown.
                     if !has_caption {
-                        self.ctx.request_repaint();
-                        return;
+                        if started_file_only_transfer {
+                            content = crate::crocshare::protocol::FILE_PLACEHOLDER.to_string();
+                        } else {
+                            self.ctx.request_repaint();
+                            return;
+                        }
                     }
                 } else if let Some(list) = self.uploads.get(&channel) {
                     let mut pending_files = Vec::new();

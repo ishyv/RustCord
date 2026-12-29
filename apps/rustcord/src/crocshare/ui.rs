@@ -30,6 +30,9 @@ pub enum CrocUiEvent {
     OpenFolder,
     SendInvite { dm_id: u64, peer_user_id: u64 },
     RevokeDm(u64),
+    AcceptDownload(String),
+    DeclineDownload(String),
+    SetAutoDownload { dm_id: u64, enabled: bool },
 }
 
 fn file_ext_badge(name: &str) -> String {
@@ -343,6 +346,31 @@ pub fn draw_dm_header_control(
                         };
                         ui.label(RichText::new(summary).font(regular_font(12.0)).color(t.text_muted));
                         ui.add_space(10.0);
+                        let auto_download = cs.store.active_peer(dm_id).is_some_and(|p| p.auto_download);
+                        if pill_button(
+                            ui,
+                            if auto_download { "Auto-download: ON" } else { "Auto-download: OFF" },
+                            if auto_download { EMERALD_SOFT } else { t.bg_tertiary },
+                            if auto_download { EMERALD_BRIGHT } else { t.header_primary },
+                            auto_download.then(|| Stroke::new(1.0_f32, EMERALD.gamma_multiply(0.55))),
+                            212.0,
+                            30.0,
+                        )
+                        .clicked()
+                        {
+                            ev = Some(CrocUiEvent::SetAutoDownload { dm_id, enabled: !auto_download });
+                        }
+                        ui.add_space(4.0);
+                        ui.label(
+                            RichText::new(if auto_download {
+                                "New files from this friend download automatically."
+                            } else {
+                                "Ask me before downloading each file."
+                            })
+                            .font(regular_font(11.0))
+                            .color(t.text_muted),
+                        );
+                        ui.add_space(10.0);
                         if pill_button(ui, "Open Download Folder", t.bg_tertiary, t.header_primary, None, 212.0, 30.0).clicked() {
                             ev = Some(CrocUiEvent::OpenFolder);
                             close = true;
@@ -500,6 +528,7 @@ pub fn draw_attachment_tile(ui: &mut Ui, t: &Theme, job: &TransferJob) -> Option
     let done = job.status == JobStatus::Completed;
     let is_send = job.direction == JobDirection::Send;
     let is_paused = job.status == JobStatus::Paused || job.status == JobStatus::Error;
+    let awaiting_consent = !is_send && job.status == JobStatus::AwaitingAcceptance && !job.download_approved;
     let local_path = if is_send {
         job.source_path.as_ref().or(job.final_path.as_ref()).cloned()
     } else {
@@ -511,6 +540,8 @@ pub fn draw_attachment_tile(ui: &mut Ui, t: &Theme, job: &TransferJob) -> Option
     } else if job.status.is_terminal() {
         (t.border_subtle, t.bg_tertiary, t.text_muted, TileGlyph::Stopped, t.border_subtle)
     } else if is_paused {
+        (AMBER, AMBER_SOFT, AMBER, TileGlyph::Clock, AMBER)
+    } else if job.status == JobStatus::AwaitingAcceptance {
         (AMBER, AMBER_SOFT, AMBER, TileGlyph::Clock, AMBER)
     } else if is_send {
         (t.accent, ACCENT_SOFT, t.accent, TileGlyph::Upload, t.accent)
@@ -571,6 +602,15 @@ pub fn draw_attachment_tile(ui: &mut Ui, t: &Theme, job: &TransferJob) -> Option
                     format!("{size_txt} · {}", if is_send { "Sent" } else { "Saved locally" })
                 } else if sender_verifying {
                     format!("{size_txt} · 99% · Verifying on friend's PC…")
+                } else if job.status == JobStatus::AwaitingAcceptance {
+                    let detail = if is_send {
+                        "Waiting for friend to accept…"
+                    } else if job.download_approved {
+                        "Accepted — waiting for friend…"
+                    } else {
+                        "Incoming file · Accept to download"
+                    };
+                    format!("{size_txt} · {detail}")
                 } else if job.status == JobStatus::Active && job.bytes_done > 0 {
                     let mut pct = if job.file_size > 0 {
                         (job.bytes_done.saturating_mul(100) / job.file_size).min(100)
@@ -600,7 +640,7 @@ pub fn draw_attachment_tile(ui: &mut Ui, t: &Theme, job: &TransferJob) -> Option
             });
         });
 
-        if !done && !job.status.is_terminal() {
+        if !done && !job.status.is_terminal() && job.status != JobStatus::AwaitingAcceptance {
             let sender_verifying = is_send
                 && !done
                 && job.file_size > 0
@@ -630,10 +670,28 @@ pub fn draw_attachment_tile(ui: &mut Ui, t: &Theme, job: &TransferJob) -> Option
 
         // Action row: immediately accessible for senders (already on disk) and for completed receivers.
         let show_file_btns = can_access_file && local_path.is_some();
-        let show_cancel = !done && !job.status.is_terminal();
-        if show_file_btns || show_cancel {
+        let show_cancel = !done && !job.status.is_terminal() && !awaiting_consent;
+        if show_file_btns || show_cancel || awaiting_consent {
             ui.add_space(8.0);
             ui.horizontal(|ui| {
+                if awaiting_consent {
+                    if pill_button(ui, "Accept", EMERALD, Color32::WHITE, None, 86.0, 30.0).clicked() {
+                        ev = Some(CrocUiEvent::AcceptDownload(job.tx_id.clone()));
+                    }
+                    if pill_button(
+                        ui,
+                        "Deny",
+                        Color32::from_rgba_premultiplied(0x4a, 0x1a, 0x1c, 0xc0),
+                        Color32::from_rgb(0xff, 0x9b, 0x9b),
+                        Some(Stroke::new(1.0_f32, t.danger.gamma_multiply(0.4))),
+                        76.0,
+                        30.0,
+                    )
+                    .clicked()
+                    {
+                        ev = Some(CrocUiEvent::DeclineDownload(job.tx_id.clone()));
+                    }
+                }
                 if show_file_btns {
                     if let Some(p) = &local_path {
                         let act_lbl = if is_media_ext(p) { "Play" } else { "Open" };
@@ -670,9 +728,10 @@ pub fn draw_attachment_tile(ui: &mut Ui, t: &Theme, job: &TransferJob) -> Option
     ev
 }
 
-/// Renders ONLY active queued-after-pair items and file-only transfers (no
-/// permanent "paired · Unpair" clutter at the bottom of the chat timeline —
-/// pairing management lives in the DM top header bar!).
+/// Renders only temporary items that have no timeline message yet: files
+/// waiting for pairing, or legacy in-flight jobs without a confirmed ID.
+/// Completed transfers stay at their own message; pairing management lives in
+/// the DM top header bar.
 pub fn draw_dm_footer(
     ui: &mut Ui,
     t: &Theme,

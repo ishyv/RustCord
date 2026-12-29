@@ -182,6 +182,15 @@ impl RustCord {
                 crate::crocshare::ui::CrocUiEvent::RevealFile(p) => crate::crocshare::CrocShareState::reveal_file(&p),
                 crate::crocshare::ui::CrocUiEvent::OpenFile(p) => crate::crocshare::CrocShareState::open_verified_file(&p),
                 crate::crocshare::ui::CrocUiEvent::RevokeDm(dm) => self.crocshare.revoke_dm(dm),
+                crate::crocshare::ui::CrocUiEvent::AcceptDownload(id) => {
+                    self.crocshare.accept_download(&id);
+                }
+                crate::crocshare::ui::CrocUiEvent::DeclineDownload(id) => {
+                    self.crocshare.decline_download(&id);
+                }
+                crate::crocshare::ui::CrocUiEvent::SetAutoDownload { dm_id, enabled } => {
+                    self.crocshare.set_auto_download(dm_id, enabled);
+                }
                 crate::crocshare::ui::CrocUiEvent::AcceptInvite(_)
                 | crate::crocshare::ui::CrocUiEvent::DenyInvite(_)
                 | crate::crocshare::ui::CrocUiEvent::SendInvite { .. } => {}

@@ -11,6 +11,10 @@ use std::path::Path;
 pub const INVITE_PREFIX: &str = "[crocshare:invite:v1]";
 pub const ACCEPT_PREFIX: &str = "[crocshare:accept:v1]";
 pub const INVITE_TTL_SECS: i64 = 5 * 60;
+/// Invisible Discord message body used to anchor a file-only transfer to its
+/// real message ID and timeline position. hyv-share renders the transfer card
+/// in place of the body; Discord itself accepts the zero-width space.
+pub const FILE_PLACEHOLDER: &str = "\u{200b}";
 
 /// Confirmed metadata from a Discord message envelope (never parsed from text).
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -88,7 +92,7 @@ pub fn is_valid_endpoint_id(s: &str) -> bool {
 }
 
 pub fn is_crocshare_envelope(content: &str) -> bool {
-    parse_invite(content).is_some() || parse_accept(content).is_some()
+    content == FILE_PLACEHOLDER || parse_invite(content).is_some() || parse_accept(content).is_some()
 }
 
 pub fn format_invite(p: &InvitePayload) -> String {
@@ -244,5 +248,15 @@ mod tests {
         assert!(validate_accept(&good_acc_env, &acc_text, 99, 222, "wrong", 1001, ALICE_ID, now + 240, now).is_none());
         assert!(validate_accept(&good_acc_env, &acc_text, 99, 222, "inv-1", 1001, BOB_ID, now + 240, now).is_none()); // same key
         assert!(validate_accept(&good_acc_env, &acc_text, 99, 222, "inv-1", 1001, ALICE_ID, now + 240, now + 240).is_none()); // expired
+    }
+
+    #[test]
+    fn file_only_placeholder_is_an_invisible_crocshare_envelope_not_a_control_message() {
+        assert_eq!(FILE_PLACEHOLDER, "\u{200b}");
+        assert!(is_crocshare_envelope(FILE_PLACEHOLDER));
+        assert!(!FILE_PLACEHOLDER.trim().is_empty());
+        assert!(parse_invite(FILE_PLACEHOLDER).is_none());
+        assert!(parse_accept(FILE_PLACEHOLDER).is_none());
+        assert!(!is_crocshare_envelope(""));
     }
 }

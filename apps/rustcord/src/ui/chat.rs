@@ -96,6 +96,9 @@ pub enum UiAction {
     CrocReveal(std::path::PathBuf),
     CrocOpen(std::path::PathBuf),
     CrocRevoke(u64),
+    CrocAcceptDownload(String),
+    CrocDeclineDownload(String),
+    CrocSetAutoDownload { dm_id: u64, enabled: bool },
     /// Hide the Translate plugin's translation of a message.
     DismissTranslation(Id),
     VisibleText(Id, Vec<Id>),
@@ -2384,6 +2387,9 @@ impl RustCord {
                                                 self.send_beside_box(Id(dm_id), text);
                                             }
                                         }
+                                        crate::crocshare::ui::CrocUiEvent::SetAutoDownload { dm_id, enabled } => {
+                                            self.crocshare.set_auto_download(dm_id, enabled);
+                                        }
                                         _ => {}
                                     }
                                 }
@@ -2807,6 +2813,15 @@ impl RustCord {
             }
             UiAction::CrocDeny(invite_id) => self.crocshare.deny_incoming_invite(&invite_id),
             UiAction::CrocCancel(tx_id) => self.crocshare.cancel_job(&tx_id),
+            UiAction::CrocAcceptDownload(tx_id) => {
+                self.crocshare.accept_download(&tx_id);
+            }
+            UiAction::CrocDeclineDownload(tx_id) => {
+                self.crocshare.decline_download(&tx_id);
+            }
+            UiAction::CrocSetAutoDownload { dm_id, enabled } => {
+                self.crocshare.set_auto_download(dm_id, enabled);
+            }
             UiAction::CrocCancelQueued(dm_id) => self.crocshare.cancel_queued_for_dm(dm_id),
             UiAction::CrocReveal(path) => crate::crocshare::CrocShareState::reveal_file(&path),
             UiAction::CrocOpen(path) => crate::crocshare::CrocShareState::open_verified_file(&path),
@@ -4048,6 +4063,9 @@ impl RustCord {
                             crate::crocshare::ui::CrocUiEvent::OpenFolder => self.crocshare.open_managed_folder(),
                             crate::crocshare::ui::CrocUiEvent::SendInvite { .. } => {}
                             crate::crocshare::ui::CrocUiEvent::RevokeDm(dm) => actions.push(UiAction::CrocRevoke(dm)),
+                            crate::crocshare::ui::CrocUiEvent::AcceptDownload(id) => actions.push(UiAction::CrocAcceptDownload(id)),
+                            crate::crocshare::ui::CrocUiEvent::DeclineDownload(id) => actions.push(UiAction::CrocDeclineDownload(id)),
+                            crate::crocshare::ui::CrocUiEvent::SetAutoDownload { .. } => {}
                         }
                     }
                 }
@@ -6308,6 +6326,9 @@ impl RustCord {
                         crate::crocshare::ui::CrocUiEvent::OpenFolder => self.crocshare.open_managed_folder(),
                         crate::crocshare::ui::CrocUiEvent::SendInvite { .. } => {}
                         crate::crocshare::ui::CrocUiEvent::RevokeDm(dm) => actions.push(UiAction::CrocRevoke(dm)),
+                        crate::crocshare::ui::CrocUiEvent::AcceptDownload(id) => actions.push(UiAction::CrocAcceptDownload(id)),
+                        crate::crocshare::ui::CrocUiEvent::DeclineDownload(id) => actions.push(UiAction::CrocDeclineDownload(id)),
+                        crate::crocshare::ui::CrocUiEvent::SetAutoDownload { .. } => {}
                     }
                 }
             } else if !m.content.is_empty() && (fake.as_ref().is_some_and(|f| f.text.is_some()) || !link_only_media(m) || self.rencord.enabled(rencord::plugins::image_link::ID).is_some()) {
@@ -6418,6 +6439,9 @@ impl RustCord {
                 crate::crocshare::ui::CrocUiEvent::OpenFolder => self.crocshare.open_managed_folder(),
                 crate::crocshare::ui::CrocUiEvent::SendInvite { .. } => {}
                 crate::crocshare::ui::CrocUiEvent::RevokeDm(dm) => actions.push(UiAction::CrocRevoke(dm)),
+                crate::crocshare::ui::CrocUiEvent::AcceptDownload(id) => actions.push(UiAction::CrocAcceptDownload(id)),
+                crate::crocshare::ui::CrocUiEvent::DeclineDownload(id) => actions.push(UiAction::CrocDeclineDownload(id)),
+                crate::crocshare::ui::CrocUiEvent::SetAutoDownload { .. } => {}
             };
             for job in self.crocshare.store.jobs_for_message(m.channel_id.0, m.id.0) {
                 if let Some(ev) = crate::crocshare::ui::draw_attachment_tile(ui, t, job) {
