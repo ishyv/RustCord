@@ -1,0 +1,37 @@
+# Secret audit over every reachable commit, run before release workflows publish.
+# The policy extends gitleaks' built-in rules and documents the only public
+# values allowed through: hCaptcha test site keys and upstream's published
+# Ed25519 team-message verification key. Values are redacted from output.
+name: Secret audit
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gitleaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Install gitleaks
+        run: |
+          set -euo pipefail
+          version=8.30.1
+          curl --fail --silent --show-error --location --retry 5 \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${version}/gitleaks_${version}_linux_x64.tar.gz" \
+            | tar -xz -C "$RUNNER_TEMP" gitleaks
+          sudo install "$RUNNER_TEMP/gitleaks" /usr/local/bin/gitleaks
+          gitleaks version
+
+      - name: Scan full reachable history
+        run: gitleaks git --config .gitleaks.toml --redact=100 --no-banner --exit-code 1 .

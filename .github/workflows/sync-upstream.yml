@@ -1,0 +1,126 @@
+# Checks VRonGitHub/RustCord's newest stable release once a day (or on demand).
+# A new upstream tag is merged into ishyv/RustCord's main. A clean merge is
+# pushed with its tag and starts the signed Windows release workflow. A
+# conflicted merge never touches main: it is captured on a draft PR branch for
+# a human to resolve.
+name: Sync upstream releases
+
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      UPSTREAM: VRonGitHub/RustCord
+    steps:
+      - name: Check out main with full history
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Find and merge a new upstream release
+        shell: bash
+        run: |
+          set -euo pipefail
+          TAG="$(gh api "repos/$UPSTREAM/releases/latest" --jq .tag_name)"
+          if [[ ! "$TAG" =~ ^v[0-9A-Za-z._-]+$ ]]; then
+            echo "::error::Unexpected upstream release tag: $TAG"
+            exit 1
+          fi
+          echo "Upstream latest release: $TAG"
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "ishyv/RustCord already has release $TAG; nothing to sync."
+            exit 0
+          fi
+
+          BRANCH="upstream-sync/$TAG"
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')" ]; then
+            echo "A sync pull request for $TAG is already open; leaving it for review."
+            exit 0
+          fi
+          if git ls-remote --exit-code --heads origin "refs/heads/$BRANCH" >/dev/null 2>&1; then
+            echo "The sync branch $BRANCH already exists; leaving it for review."
+            exit 0
+          fi
+
+          BASE_MAIN="$(git rev-parse HEAD)"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch --no-tags "https://github.com/$UPSTREAM.git" "refs/tags/$TAG"
+          echo "Merging $TAG ($(git rev-parse --short FETCH_HEAD)) into $(git rev-parse --short HEAD)"
+
+          set +e
+          git merge --no-edit FETCH_HEAD
+          MERGE_STATUS=$?
+          set -e
+          if [ "$MERGE_STATUS" -eq 0 ]; then
+            # GITHUB_TOKEN can't push changes under .github/workflows. Keep this
+            # fork's release and sync workflows instead of upstream's versions,
+            # then fold that choice into the merge commit before pushing.
+            git rm -r -q --ignore-unmatch --force .github/workflows
+            git checkout "$BASE_MAIN" -- .github/workflows
+            git commit --amend --no-edit
+            if [ -n "$(git diff --name-only "$BASE_MAIN" HEAD -- .github/workflows)" ]; then
+              echo "::error::The fork's workflow files were not preserved in the merge commit."
+              exit 1
+            fi
+            # The upstream tag names upstream's commit. Publish our merged commit
+            # under the release tag so the signed build contains hyv-share.
+            git tag "$TAG" HEAD
+            echo "Clean merge. Pushing main and $TAG, then starting the signed release workflow."
+            git push origin HEAD:main "refs/tags/$TAG"
+            # Pushes authenticated with the workflow's GITHUB_TOKEN don't start
+            # other workflows, so explicitly dispatch the tag's release build.
+            gh workflow run windows.yml --ref "$TAG"
+            echo "Upstream $TAG merged cleanly; release workflow dispatched for $TAG."
+            exit 0
+          fi
+
+          CONFLICTS="$(git diff --name-only --diff-filter=U)"
+          if [ -z "$CONFLICTS" ]; then
+            echo "::error::git merge failed without reporting conflicted files."
+            git merge --abort || true
+            exit 1
+          fi
+          {
+            echo "Automatic sync of upstream \`$TAG\` into \`main\` hit merge conflicts."
+            echo
+            echo "**Do not merge this draft until the conflicts are resolved.** This branch records the conflicted merge so the resolution can happen in a pull request without breaking \`main\`."
+            echo
+            echo "Conflicting files:"
+            while IFS= read -r file; do
+              [ -n "$file" ] && echo "- \`$file\`"
+            done <<< "$CONFLICTS"
+            echo
+            echo "After resolving and testing, merge this PR. The release build runs for tag pushes to \`main\`'s history; publish \`$TAG\` after the merged release is verified."
+          } > "$RUNNER_TEMP/sync-pr-body.md"
+
+          git checkout -b "$BRANCH"
+          # GITHUB_TOKEN cannot update workflow files; keep the fork's versions
+          # so this conflicted snapshot can be pushed for a human to resolve.
+          git rm -r -q --ignore-unmatch --force .github/workflows
+          git checkout "$BASE_MAIN" -- .github/workflows
+          git add -A
+          # This branch deliberately records conflict markers for a human to
+          # resolve; don't spend CI runs building it in the meantime.
+          git commit -m "WIP: sync upstream $TAG with unresolved conflicts [skip ci]"
+          git push origin "$BRANCH"
+          gh pr create --draft --base main --head "$BRANCH" --title "Upstream sync $TAG: resolve conflicts" --body-file "$RUNNER_TEMP/sync-pr-body.md"
+          echo "Conflicts recorded on draft PR branch $BRANCH; main is unchanged."

@@ -1,0 +1,217 @@
+# Builds, smoke-tests, signs, and publishes the x64 Windows installer for
+# ishyv/RustCord. Every tag v* is a release: the Ed25519 update key is imported
+# from the repository secret into a DPAPI-sealed file on the ephemeral runner,
+# used to sign the installer, and removed again. The key is never printed.
+name: Windows x64 signed release
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: windows-2025
+    env:
+      RUSTCORD_RELEASE_VERSION: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || '' }}
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: sidecars/crocshare-worker/go.mod
+          cache-dependency-path: sidecars/crocshare-worker/go.sum
+
+      - name: Install NASM
+        # BoringSSL builds its assembly with NASM; LLVM's libclang is on the image.
+        run: |
+          choco install nasm --no-progress -y
+          "C:\Program Files\NASM" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust builds
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: |
+            . -> target
+            sidecars/iroh-pilot -> target
+
+      - name: Check lockfiles are current
+        shell: pwsh
+        run: |
+          cargo fetch --locked
+          if ($LASTEXITCODE -ne 0) { throw 'Cargo.lock is not current' }
+          cargo metadata --locked --format-version 1 --manifest-path sidecars/iroh-pilot/Cargo.toml | Out-Null
+          if ($LASTEXITCODE -ne 0) { throw 'sidecars/iroh-pilot/Cargo.lock is not current' }
+
+      - name: Resolve release version
+        shell: pwsh
+        run: |
+          $ver = $env:RUSTCORD_RELEASE_VERSION
+          if ([string]::IsNullOrWhiteSpace($ver)) {
+            $line = Select-String -Path Cargo.toml -Pattern '^version\s*=\s*"([^"]+)"' | Select-Object -First 1
+            if (-not $line) { throw "Couldn't read the workspace version from Cargo.toml" }
+            $ver = $line.Matches[0].Groups[1].Value
+          }
+          $ver = $ver.TrimStart('v')
+          if ($ver -notmatch '^\d+\.\d+\.\d+(\.\d+)?(-[0-9A-Za-z.-]+)?$') { throw "Unsupported release version: $ver" }
+          "RUSTCORD_RELEASE_VERSION=$ver" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          "RUSTCORD_VERSION=$ver" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          "Building RustCord $ver"
+
+      - name: Build installer from vendored sidecar sources
+        shell: cmd
+        run: build-installer.cmd
+
+      - name: Check unsigned build assets
+        shell: pwsh
+        run: |
+          $exe = "dist\RustCordSetup-$env:RUSTCORD_VERSION.exe"
+          foreach ($file in $exe, "$exe.sha256") {
+            if (-not (Test-Path $file)) { throw "Missing built asset: $file" }
+          }
+          $expected = (Get-Content "$exe.sha256" -Raw).Trim().Split(' ')[0]
+          $actual = (Get-FileHash -Algorithm SHA256 $exe).Hash.ToLowerInvariant()
+          if ($expected -ne $actual) { throw "SHA-256 file doesn't match $exe" }
+          "Built $exe ($actual)"
+
+      - name: Import ephemeral update signing key
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        env:
+          RUSTCORD_UPDATE_SECRET_HEX: ${{ secrets.RUSTCORD_UPDATE_SECRET_HEX }}
+          # Only created on tag builds, after the unsigned installer has been built.
+          RUSTCORD_UPDATE_KEY: ${{ runner.temp }}\update-key
+        run: |
+          if ([string]::IsNullOrWhiteSpace($env:RUSTCORD_UPDATE_SECRET_HEX)) {
+            throw 'Repository secret RUSTCORD_UPDATE_SECRET_HEX is not configured'
+          }
+          Remove-Item -Force $env:RUSTCORD_UPDATE_KEY -ErrorAction SilentlyContinue
+          $env:RUSTCORD_UPDATE_SECRET_HEX | & .\target\release\rustcord-sign.exe import
+          if ($LASTEXITCODE -ne 0) { throw "rustcord-sign import failed ($LASTEXITCODE)" }
+          Remove-Item Env:RUSTCORD_UPDATE_SECRET_HEX
+
+      - name: Sign installer and write latest.json
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        env:
+          RUSTCORD_UPDATE_KEY: ${{ runner.temp }}\update-key
+        run: |
+          $sign = ".\target\release\rustcord-sign.exe"
+          $public = (& $sign public).Trim()
+          if ($LASTEXITCODE -ne 0) { throw 'rustcord-sign public failed' }
+          if ($public -ne 'fd780d99826091c3a45168714bb5937456f5d1864925ff102269fe75453e66cd') {
+            throw 'Imported update key does not match the public key built into RustCord'
+          }
+          $exe = "dist\RustCordSetup-$env:RUSTCORD_VERSION.exe"
+          & $sign sign $exe $env:RUSTCORD_VERSION
+          if ($LASTEXITCODE -ne 0) { throw "rustcord-sign sign failed ($LASTEXITCODE)" }
+          $json = '{"stable":"' + $env:RUSTCORD_VERSION + '"}' + "`n"
+          [IO.File]::WriteAllText((Join-Path $PWD 'dist\latest.json'), $json, [Text.UTF8Encoding]::new($false))
+          $sig = (Get-Content "$exe.sig" -Raw).Trim()
+          if ($sig -notmatch '^[0-9a-f]{128}$') { throw 'Signature is not a 64-byte Ed25519 signature' }
+          "Signed $exe as RustCord $env:RUSTCORD_VERSION"
+
+      - name: Remove ephemeral signing key
+        if: always()
+        shell: pwsh
+        run: Remove-Item -Force "$env:RUNNER_TEMP\update-key" -ErrorAction SilentlyContinue
+
+      - name: Install and remove silently, checking every bundled file
+        shell: pwsh
+        run: |
+          $ver = $env:RUSTCORD_VERSION
+          $setup = Get-Item "dist\RustCordSetup-$ver.exe"
+          $dir = Join-Path $env:RUNNER_TEMP 'RustCord'
+          $key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\RustCord'
+          $bundled = @(
+            'rustcord.exe',
+            'rustcord-uninstall.exe',
+            'crocshare-worker.exe',
+            'crocshare-ctl.exe',
+            'THIRD_PARTY_NOTICES.md',
+            'LICENSE'
+          )
+          function Wait-Exit($process, $what) {
+            $null = $process.Handle
+            if (-not $process.WaitForExit(180000)) { $process.Kill(); throw "$what was still running after 3 minutes" }
+            if ($process.ExitCode -ne 0) { throw "$what failed (exit code $($process.ExitCode))" }
+          }
+          Wait-Exit (Start-Process $setup.FullName -ArgumentList '/S', '--dir', "`"$dir`"", '--no-desktop', '--no-auto-update', '--no-launch' -PassThru) 'The silent install'
+          foreach ($file in $bundled) {
+            $path = Join-Path $dir $file
+            if (-not (Test-Path $path -PathType Leaf)) { throw "The silent install didn't put $file in $dir" }
+            if ((Get-Item $path).Length -le 0) { throw "The silent install left $file empty" }
+          }
+          if (-not ((Get-Content (Join-Path $dir 'LICENSE') -Raw).Contains('Required Notice: Copyright (c) 2026 VRonGitHub'))) {
+            throw 'The installed LICENSE lost its Required Notice'
+          }
+          $entry = Get-ItemProperty $key
+          if ($entry.DisplayName -ne 'RustCord') { throw "Installed apps lists '$($entry.DisplayName)', not RustCord" }
+          if ($entry.DisplayVersion -ne $ver) { throw "Installed apps lists version '$($entry.DisplayVersion)', not $ver" }
+          if ($entry.URLInfoAbout -ne 'https://github.com/ishyv/RustCord') { throw "Installed apps lists '$($entry.URLInfoAbout)'" }
+          "Installed $ver with all $($bundled.Count) bundled files"
+          Wait-Exit (Start-Process (Join-Path $dir 'rustcord-uninstall.exe') -ArgumentList '/S' -PassThru) 'The silent uninstall'
+          # The uninstaller hands over to a copy of itself in %TEMP%, which finishes a moment later.
+          for ($i = 0; $i -lt 120; $i++) {
+            $left = @($bundled | Where-Object { Test-Path (Join-Path $dir $_) })
+            if ($left.Count -eq 0 -and -not (Test-Path $key)) { break }
+            Start-Sleep -Milliseconds 500
+          }
+          foreach ($file in $bundled) {
+            if (Test-Path (Join-Path $dir $file)) { throw "The silent uninstall left $file in $dir" }
+          }
+          if (Test-Path $key) { throw 'The silent uninstall left the Installed apps entry' }
+          'Removed again; all bundled files and the Installed apps entry are gone'
+
+      - name: Keep signed release assets
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: actions/upload-artifact@v7
+        with:
+          name: rustcord-windows-x64-release
+          path: |
+            dist/RustCordSetup-*.exe
+            dist/RustCordSetup-*.exe.sha256
+            dist/RustCordSetup-*.exe.sig
+            dist/latest.json
+          if-no-files-found: error
+
+  release:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: rustcord-windows-x64-release
+          path: dist
+
+      - name: Publish signed release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --verify-tag --title "RustCord $TAG" --notes "Signed Windows x64 installer with built-in hyv-share. Verify the Ed25519 signature with RustCord's built-in update key."
+          fi
+          gh release upload "$TAG" dist/RustCordSetup-* dist/latest.json --clobber
+          gh release view "$TAG" --json tagName,isDraft,assets --jq '{tag: .tagName, draft: .isDraft, assets: [.assets[].name]}'

@@ -1,0 +1,20 @@
+# Secret-audit policy for ishyv/RustCord.
+# Extend gitleaks' built-in rules, with narrowly documented allowlists for
+# values that are public by design and already shipped in upstream RustCord.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "hCaptcha site keys are public widget identifiers; these are upstream test fixtures, not credentials."
+regexTarget = "match"
+regexes = [
+  '''^captcha_sitekey":"[0-9a-f-]{36}''',
+  '''^sitekey: "[0-9a-f-]{36}"''',
+]
+
+[[allowlists]]
+description = "Published Ed25519 public verification keys for upstream RustCord team messages (never signing keys)."
+paths = [
+  '''^website/lib/team-message\.js$''',
+  '''^website/lib/team-message\.test\.mjs$''',
+]
