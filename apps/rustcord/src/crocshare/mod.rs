@@ -21,7 +21,7 @@ pub const CTL_EXE: &str = "crocshare-ctl.exe";
 pub const WORKER_EXE: &str = "crocshare-worker.exe";
 /// hyv-share feature version, independent of RustCord's upstream client
 /// version and of the internal signed-build number used by the updater.
-pub const VERSION: &str = "1.3.3";
+pub const VERSION: &str = "1.3.4";
 
 fn now_unix() -> i64 {
     SystemTime::now().duration_since(UNIX_EPOCH).unwrap_or_default().as_secs() as i64
@@ -90,8 +90,8 @@ pub struct CrocShareState {
     pub cached_usage_bytes: u64,
     pub status_line: String,
     /// Local-only players for completed transfer cards (never persisted).
-    pub audio_preview: std::sync::Arc<std::sync::Mutex<crate::audio::AudioPlayer>>,
-    pub video_preview: preview::SharedVideoPreview,
+    pub audio_previews: preview::SharedAudioPreviews,
+    pub video_previews: preview::SharedVideoPreviews,
 }
 
 impl CrocShareState {
@@ -163,10 +163,12 @@ impl CrocShareState {
     /// Pumps the completed-media video preview once per app frame, exactly like
     /// RustCord's native attachment player (not only while the card repaints).
     pub fn pump_video_preview(&mut self, ctx: &eframe::egui::Context) {
-        if let Ok(mut shared) = self.video_preview.lock() {
-            let preview::LocalVideoPreview { player, audio, .. } = &mut *shared;
-            if let Some(p) = player.as_mut() {
-                let _ = p.pump(ctx, audio);
+        if let Ok(mut players) = self.video_previews.lock() {
+            for preview in players.values_mut() {
+                let preview::LocalVideoPreview { player, audio, .. } = preview;
+                if let Some(p) = player.as_mut() {
+                    let _ = p.pump(ctx, audio);
+                }
             }
         }
     }

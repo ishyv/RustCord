@@ -85,8 +85,9 @@ pub fn code_preview(path: &Path) -> Option<CodePreview> {
     value
 }
 
-/// One native streaming video at a time. Only created after a click on a
-/// completed, verified video card; dropping the state stops its decoder/audio.
+/// One native streaming video belonging to one transfer/message (`tx_id`).
+/// Duplicate messages for the same file each get their own instance here, so
+/// playing one card never changes another card's poster or controls.
 #[derive(Default)]
 pub struct LocalVideoPreview {
     pub path: Option<PathBuf>,
@@ -120,7 +121,9 @@ impl LocalVideoPreview {
     }
 }
 
-pub type SharedVideoPreview = Arc<Mutex<LocalVideoPreview>>;
+pub type SharedVideoPreviews = Arc<Mutex<HashMap<String, LocalVideoPreview>>>;
+/// One independent audio player per completed audio card (`tx_id`).
+pub type SharedAudioPreviews = Arc<Mutex<HashMap<String, AudioPlayer>>>;
 
 #[cfg(test)]
 mod tests {

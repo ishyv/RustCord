@@ -4,7 +4,7 @@
 //! unpaired modal, sidebar transfer popup, and live settings status panel.
 
 use crate::crocshare::store::{human_size, JobDirection, JobStatus, PendingInvite, TransferJob};
-use crate::crocshare::preview::{LocalVideoPreview, PreviewKind, SharedVideoPreview};
+use crate::crocshare::preview::{LocalVideoPreview, PreviewKind, SharedAudioPreviews, SharedVideoPreviews};
 use crate::crocshare::{CrocShareState, QueuedAfterPair};
 use crate::style::{bold_font, Theme};
 use eframe::egui::{self, Align2, Color32, CursorIcon, FontId, Rect, RichText, Rounding, Sense, Stroke, TextureHandle, Ui, pos2, vec2};
@@ -278,13 +278,15 @@ fn media_text_action(ui: &mut Ui, label: &str, t: &Theme) -> bool {
 fn draw_native_audio(
     ui: &mut Ui,
     t: &Theme,
+    tx_id: &str,
     path: &Path,
     file_name: &str,
-    audio: &std::sync::Arc<std::sync::Mutex<crate::audio::AudioPlayer>>,
+    audio: &SharedAudioPreviews,
 ) -> Option<CrocUiEvent> {
-    let Ok(mut player) = audio.lock() else { return None };
+    let Ok(mut players) = audio.lock() else { return None };
+    let player = players.entry(tx_id.to_string()).or_default();
     let mut ev = None;
-    let url = format!("hyv-local:{}", path.display());
+    let url = format!("hyv-local:{tx_id}");
     let state = player.state(&url);
     let duration = state.duration.unwrap_or_default().as_secs_f32();
     let position = state.position.as_secs_f32().min(duration.max(0.0));
@@ -386,8 +388,9 @@ fn draw_code_preview(ui: &mut Ui, t: &Theme, path: &Path, tx_id: &str) {
 /// The first completed video prepares a paused poster frame; clicking either
 /// the picture or the play glyph starts it. Transport chrome sits underneath
 /// in neutral dark colours with a single magenta seek progress.
-fn draw_native_video(ui: &mut Ui, t: &Theme, path: &Path, file_name: &str, video: &SharedVideoPreview) -> Option<CrocUiEvent> {
-    let Ok(mut shared) = video.lock() else { return None };
+fn draw_native_video(ui: &mut Ui, t: &Theme, tx_id: &str, path: &Path, file_name: &str, video: &SharedVideoPreviews) -> Option<CrocUiEvent> {
+    let Ok(mut players) = video.lock() else { return None };
+    let shared = players.entry(tx_id.to_string()).or_default();
     let mut ev = None;
     if shared.path.is_none() {
         shared.prepare_paused(ui.ctx(), path);
@@ -831,8 +834,8 @@ pub fn draw_attachment_tile(
     ui: &mut Ui,
     t: &Theme,
     job: &TransferJob,
-    audio: &std::sync::Arc<std::sync::Mutex<crate::audio::AudioPlayer>>,
-    video: &SharedVideoPreview,
+    audio: &SharedAudioPreviews,
+    video: &SharedVideoPreviews,
 ) -> Option<CrocUiEvent> {
     let mut ev = None;
     let done = job.status == JobStatus::Completed;
@@ -854,8 +857,8 @@ pub fn draw_attachment_tile(
                         return draw_native_image(ui, t, path, &job.file_name, tex);
                     }
                 }
-                PreviewKind::Audio => return draw_native_audio(ui, t, path, &job.file_name, audio),
-                PreviewKind::Video => return draw_native_video(ui, t, path, &job.file_name, video),
+                PreviewKind::Audio => return draw_native_audio(ui, t, &job.tx_id, path, &job.file_name, audio),
+                PreviewKind::Video => return draw_native_video(ui, t, &job.tx_id, path, &job.file_name, video),
                 _ => {}
             }
         }
@@ -1072,8 +1075,8 @@ pub fn draw_dm_footer(
     dm_id: u64,
     queued: &[&QueuedAfterPair],
     file_only: &[&TransferJob],
-    audio: &std::sync::Arc<std::sync::Mutex<crate::audio::AudioPlayer>>,
-    video: &SharedVideoPreview,
+    audio: &SharedAudioPreviews,
+    video: &SharedVideoPreviews,
 ) -> Option<CrocUiEvent> {
     if queued.is_empty() && file_only.is_empty() {
         return None;
@@ -1247,7 +1250,7 @@ pub fn draw_settings_status_panel(ui: &mut Ui, t: &Theme, cs: &CrocShareState) -
             ui.add_space(6.0);
         }
         for job in cs.store.jobs.iter().rev().take(8) {
-            if let Some(e) = draw_attachment_tile(ui, t, job, &cs.audio_preview, &cs.video_preview) {
+            if let Some(e) = draw_attachment_tile(ui, t, job, &cs.audio_previews, &cs.video_previews) {
                 ev = Some(e);
             }
             ui.add_space(6.0);

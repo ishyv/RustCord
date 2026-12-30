@@ -940,7 +940,7 @@ impl RustCord {
                             if self.rencord.enabled(rencord::plugins::crocshare::ID).is_some()
                                 && self.crocshare.store.active_peer(ch.0).is_some()
                             {
-                                let r = menu_row(ui, &t, Some(GLYPH_UPLOAD), "Upload a Folder with hyv-share", false, W);
+                                let r = menu_row(ui, &t, Some(GLYPH_UPLOAD), "Upload a Folder", false, W);
                                 other |= r.hovered();
                                 if r.clicked() {
                                     pick = Some(Pick::Folder);
