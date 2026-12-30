@@ -8,6 +8,8 @@ fallback that produced 3 FPS, and the deleted-file re-transfer protocol.
 For future local HTML preview work, read
 [docs/hyv-share-html-preview.md](docs/hyv-share-html-preview.md). That document
 is a design only; HTML preview is not implemented.
+When another agent is asked to implement it, give them
+[docs/hyv-share-html-preview-handoff.md](docs/hyv-share-html-preview-handoff.md).
 
 Build signed releases through `build-installer.cmd` with
 `RUSTCORD_RELEASE_VERSION` set. Do not run ad-hoc `cargo build --release`

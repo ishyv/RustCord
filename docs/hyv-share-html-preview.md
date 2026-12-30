@@ -1,6 +1,8 @@
 # hyv-share HTML preview — design note
 
 Status: proposed, **not implemented**. Written 2026-12-30.
+The self-contained implementation brief for another agent is
+`docs/hyv-share-html-preview-handoff.md`.
 
 ## Goal
 
