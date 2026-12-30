@@ -657,6 +657,11 @@ Still stuck? [Report it](https://github.com/VRonGitHub/RustCord/issues/new?templ
   stickers move only while you point at them); Battery Saver does so while a laptop runs on its
   battery. The Process Viewer shows what RustCord uses of the memory, the processor and the
   graphics card
+<<<<<<< HEAD
+=======
+- RAM Leaderboard (Settings → RAM Leaderboard): who runs RustCord with the least memory, the first
+  three in gold, silver and bronze. You're only on it if you join
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 - Settings backed up to a file, without logins or keys, and restored from it (Settings → System)
 - Safe Mode: hold Shift while RustCord starts (or start it with `--safe-mode`) to leave out
   plugins, themes and see-through windows once, when something isn't working
@@ -844,7 +849,13 @@ hover bar with `hover_bar`), `start` and `stop`. Settings are declared with
   its own connection, so the session token goes straight to RustCord and never to the page.
   RustCord keeps it in Windows Credential Manager, your Linux desktop's keyring or the macOS
   Keychain, and only ever sends it to discord.com.
+<<<<<<< HEAD
 - **No telemetry:** RustCord sends none and doesn't call Discord's tracking endpoints.
+=======
+- **No telemetry:** RustCord sends none and doesn't call Discord's tracking endpoints. The one
+  number it can send, your average memory use for the RAM leaderboard, only goes out if you join
+  that.
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 - **Blending in:** it presents itself to Discord as Discord's own web client, and paces its
   requests like it, because clients that stand out risk being flagged by Discord's anti-spam.
   That includes your PC's language and time zone, which Discord's login page sends anyway: a
@@ -900,6 +911,17 @@ hover bar with `hover_bar`), `start` and `stop`. Settings are declared with
   your user ID, which is what the RustCord badge is made from, and asks about the profiles you
   open in the same form. The registry stores no IDs, but anyone who already knows an ID can ask
   whether that person uses RustCord and when they were last seen.
+<<<<<<< HEAD
+=======
+- rustcord.app, for the RAM leaderboard (Settings → RAM Leaderboard), **only when you open that
+  page**, which reads the list, and **only if you join it** beyond that. Joining authorises
+  RustCord's Discord application (scope `identify`, nothing more), so your name and picture come
+  from Discord. RustCord then sends its average memory use at most every six hours, with a random
+  secret and nothing else. The site keeps your user ID, name, picture's hash, system, average and
+  when it came, and shows everybody all but the time. **Leave** deletes it at once. What comes
+  back is checked in RustCord before it's shown: names are plain text, pictures only load from
+  Discord's own server, and nothing in it is a link ([how that works](apps/rustcord/src/ram_board.rs)).
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 - GitHub (api.github.com and its release downloads), for automatic updates: an installed
   RustCord (from the Windows installer, Linux's `install.sh`, or in Applications on a Mac) asks
   for the latest release (with Get beta updates on, the list of releases, betas included) a
@@ -971,7 +993,11 @@ rustcord-uninstall.exe /S [--delete-data]
 | `crates/rencord` | Plugin API, built-in plugins and the theme translator |
 | `crates/nowplaying`, `crates/nowplaying-mac-helper` | What plays in other apps, for the SoundCloud status; the helper is what reads it on macOS |
 | `crates/egui-d3d11` | Draws the windows with Direct3D 11 on Windows (Linux and macOS draw them with OpenGL) |
+<<<<<<< HEAD
 | `crates/vendor` | egui with its window loop, renderer and text engine, patched so text looks as it does in Chrome and a frame that changes nothing isn't drawn, and cpal (microphone and speakers) with fixes for virtual microphones and unplugged devices |
+=======
+| `crates/vendor` | egui with its window loop, renderer and text engine, patched so text looks as it does in Chrome and a frame that changes nothing isn't drawn, and cpal (microphone and speakers) with fixes for virtual microphones and unplugged devices, and PulseAudio on Linux |
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 | `server` | The optional registry behind the RustCord badge (a Cloudflare Worker) |
 | `website` | [rustcord.app](https://rustcord.app), which deploys itself with every release |
 

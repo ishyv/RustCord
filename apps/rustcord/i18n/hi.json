@@ -306,6 +306,10 @@
   "Account Info": "अकाउंट की जानकारी",
   "Account Standing": "अकाउंट की स्थिति",
   "Account Status": "अकाउंट स्टेटस",
+<<<<<<< HEAD
+=======
+  "Account safety.": "अकाउंट की सुरक्षा.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "एक्टिव",
   "Active Now": "अभी एक्टिव करें",
   "Active Threads": "एक्टिव थ्रेड्स",
@@ -424,6 +428,10 @@
   "Affected conversations": "असर वाली बातचीत",
   "Afrikaans": "अफ़्रीकी",
   "After": "बाद में",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "नेटवर्क की दिक्कत के बाद आपकी चैट और आपकी कॉल अपने-आप वापस आ जाती हैं.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "एज ग्रुप",
   "Age-Restricted Channel": "उम्र-प्रतिबंधित चैनल",
   "Agree to rules": "नियमों से सहमत हैं",
@@ -540,6 +548,10 @@
   "Also the bell in the message box.": "मैसेज बॉक्स की घंटी भी यही करती है.",
   "Alternative formatting": "दूसरा फ़ॉर्मेट",
   "Always": "हमेशा",
+<<<<<<< HEAD
+=======
+  "Always Open": "माइक हमेशा खुला",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "इस चैनल का हमेशा अनुवाद करें",
   "Always animate": "हमेशा एनिमेट करें",
   "Always on": "हमेशा चालू",
@@ -574,6 +586,10 @@
   "Anonymise by default": "डिफ़ॉल्ट रूप से गुमनाम करें",
   "Anonymise file name: off": "फ़ाइल का नाम गुमनाम करें: बंद",
   "Anonymise file name: on": "फ़ाइल का नाम गुमनाम करें: चालू",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "इस अकाउंट वाले किसी दूसरे PC ने आपकी जगह ले ली, या एक महीने बाद आपकी एंट्री एक्स्पायर हो गई. लिस्ट में आने के लिए दोबारा जॉइन करें.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "कोई और इमोजी",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "किसी दूसरे प्रोग्राम ने आपका माइक्रोफ़ोन अकेले अपने लिए ले रखा है. वह प्रोग्राम बंद करें, या दूसरा इनपुट डिवाइस चुनें.",
   "Answer a few questions to join {guildName}": "{guildName} को जॉइन करने के लिए कुछ सवालों का जवाब दें",
@@ -901,7 +917,11 @@
   "Change Nameplate": "नेमप्लेट बदलें",
   "Change Nickname": "निकनेम बदलें",
   "Change Server Icon": "सर्वर आइकन बदलें",
+<<<<<<< HEAD
   "Change Stream": "स्ट्रीम बदलें",
+=======
+  "Change Windows": "विंडो बदलें",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "ग्रुप का नाम और आइकन बदलें",
   "Change language": "लैंग्वेज बदलें",
   "Change nickname on this server.": "इस सर्वर पर निकनेम बदलें.",
@@ -911,6 +931,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "रंगों का सैचुरेशन बदलें, हाई-कंट्रास्ट मोड चालू करें, और भी बहुत कुछ",
   "Change sound": "साउंड बदलें",
   "Change the topic": "टॉपिक बदलें",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "आप जो स्ट्रीम कर रहे हैं, उसे बदलें.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "अपने ऐप की थीम बदलें",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "अपने माइक्रोफ़ोन की आवाज़ बदलें. वॉयस और वीडियो में माइक टेस्ट से सुनें.",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "पूरे RustCord का रूप और अनुभव बदलता है। आपकी रंग थीम वैसी ही रहती है।",
@@ -1278,8 +1302,15 @@
   "Couldn't find that message (it may have been deleted).": "वह मैसेज नहीं मिला (शायद डिलीट हो गया हो).",
   "Couldn't finish linking that account: {e}": "उस अकाउंट की लिंकिंग पूरी नहीं कर पाए: {e}",
   "Couldn't generate the template": "टेम्पलेट जनरेट नहीं कर पाए",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "वॉयस जॉइन नहीं कर पाए: {why}",
   "Couldn't leave the group: {e}": "ग्रुप छोड़ नहीं पाए: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "लीडरबोर्ड जॉइन नहीं कर पाए: {error}",
+  "Couldn't join voice: {why}": "वॉयस जॉइन नहीं कर पाए: {why}",
+  "Couldn't leave the group: {e}": "ग्रुप छोड़ नहीं पाए: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "लीडरबोर्ड छोड़ नहीं पाए. बाद में दोबारा कोशिश करें.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "सर्वर छोड़ नहीं पाए: {e}",
   "Couldn't load commands: {error}": "कमांड लोड नहीं कर पाए: {error}",
   "Couldn't load messages: {error}": "मैसेज लोड नहीं कर पाए: {error}",
@@ -1292,6 +1323,10 @@
   "Couldn't load the first message in this thread.": "इस थ्रेड का पहला मैसेज लोड नहीं हो सका.",
   "Couldn't load the full profile: {error}": "पूरी प्रोफ़ाइल लोड नहीं कर पाए: {error}",
   "Couldn't load the language ({e})": "लैंग्वेज लोड नहीं कर पाए ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "लीडरबोर्ड लोड नहीं कर पाए.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "मेम्बर लोड नहीं हो सके: {error}",
   "Couldn't load the members: {e}": "मेम्बर्स लोड नहीं कर पाए: {e}",
   "Couldn't load the posts: {e}": "पोस्ट लोड नहीं कर पाए: {e}",
@@ -1530,6 +1565,10 @@
   "Default Keybinds": "डिफ़ॉल्ट कीबाइंड्स",
   "Default Permissions": "डिफ़ॉल्ट परमिशन्श",
   "Default Themes": "डिफ़ॉल्ट थीम",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "डिफ़ॉल्ट यूज़र वॉल्यूम",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "डिफ़ॉल्ट रंग (ग्रेडिएंट नहीं)",
   "Default notifications to only @mentions": "डिफ़ॉल्ट नोटिफ़िकेशन सिर्फ़ @मेंशन पर रखें",
   "Default server settings": "डिफ़ॉल्ट सर्वर सेटिंग",
@@ -1623,6 +1662,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord ने जॉइन का जवाब नहीं दिया (परमिशन नहीं है, या चैनल भरा है?)",
   "Discord didn't apply the Boost: {e}": "Discord ने बूस्ट लागू नहीं किया: {e}",
   "Discord didn't assign a voice server": "Discord ने वॉयस सर्वर असाइन नहीं किया",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord ने आपके अकाउंट की पुष्टि नहीं की",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord ने वह वॉच टाइम नहीं गिना: {e}",
   "Discord didn't disable {title}: {e}": "Discord ने {title} बंद नहीं किया: {e}",
   "Discord didn't enable {title}: {e}": "Discord ने {title} चालू नहीं किया: {e}",
@@ -1881,6 +1924,10 @@
   "Every other {weekday}": "हर दूसरे {weekday} को",
   "Every role is here already. Type to find members.": "सभी रोल पहले से यहाँ हैं. मेम्बर्स ढूँढने के लिए टाइप करें.",
   "Every weekday (Monday to Friday)": "हफ़्ते के हर दिन (सोमवार से शुक्रवार)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "इसके बाद यह पेज खोलने वाले हर किसी को ये चीज़ें दिखेंगी:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "सभी",
   "Everyone welcome {who}!": "हर किसी का स्वागत है {who}!",
   "Everything in Basic, plus": "Basic का सब कुछ, साथ में",
@@ -2067,6 +2114,10 @@
   "From a specific user": "किसी खास यूज़र से",
   "From gaming, to music, to learning, there's a place for you.": "गेमिंग और म्यूज़िक से लेकर कुछ और सीखने तक यहां आपके लिए कुछ न कुछ है.",
   "From {u}": "{u} से",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "फ़्रीज़ हुई और धुंधली स्ट्रीम.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "फुलस्क्रीन",
   "GIF": "GIF",
   "GOOD EVENING,": "गुड इवनिंग,",
@@ -2289,6 +2340,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "आपके कंप्यूटर से कितनी देर दूर रहने के बाद नोटिफ़िकेशन आपके फ़ोन पर जाने लगें.",
   "How loud it speaks, in percent.": "यह कितनी तेज़ बोले, प्रतिशत में.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "मैसेज साउंड, इनकमिंग रिंग और कॉल साउंड कितने तेज़ बजते हैं। कॉल में आवाज़ों का वॉल्यूम अलग रहता है।",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "कॉल में लोगों की आवाज़ कितनी तेज़ रहे, जब तक आप उनका अपना यूज़र वॉल्यूम न बदलें.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "आपके माइक से भेजी गई साउंड कितनी तेज़ हों, प्रतिशत में. साउंड का अपना वॉल्यूम और आपका साउंडबोर्ड वॉल्यूम भी लागू होते हैं.",
   "How loud the application's audio sent through your mic is, in percent.": "आपके माइक से भेजी जाने वाली ऐप की ऑडियो कितनी तेज़ हो, प्रतिशत में.",
   "How many are in the party. Only shown when Playing; set both party fields.": "पार्टी में कितने लोग हैं. सिर्फ़ खेलते समय दिखता है; पार्टी के दोनों फ़ील्ड भरें.",
@@ -2337,6 +2392,10 @@
   "If you want to join in the future, you’ll have to apply again.": "अगर आप भविष्य में फिर से जॉइन करना चाहते हैं तो आपको फिर से फिर से अप्लाई करना होगा.",
   "Ignore": "इग्नोर करें",
   "Ignore & Block": "इग्नोर करें और ब्लॉक करें",
+<<<<<<< HEAD
+=======
+  "Ignore a call.": "कॉल को इग्नोर करें.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "बॉट इग्नोर करें",
   "Ignore my messages": "मेरे मैसेज इग्नोर करें",
   "Ignore yourself": "खुद को इग्नोर करें",
@@ -2448,6 +2507,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "यह किसी को ब्लॉक या अनब्लॉक करने के ठीक बाद हुआ, और हो सकता है कि Discord ने अकाउंट सस्पेंड कर दिया हो.",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "यह सर्वर जॉइन करने की कोशिश के ठीक बाद हुआ, और हो सकता है कि Discord ने अकाउंट सस्पेंड कर दिया हो.",
   "It may take a few minutes for the DNS record to propagate.": "DNS रिकॉर्ड को जारी होने में कुछ मिनट लग सकते हैं.",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "इससे आपकी तरफ़ रिंग बजना बंद हो जाता है, और कॉल करने वाले को नहीं बताया जाता.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "यह इंस्टॉल हो गया है और RustCord के अगली बार शुरू होने पर चालू होगा। अभी इस्तेमाल करने के लिए रीस्टार्ट करें।",
   "It's quiet for now...": "यह अभी के लिए शांत है...",
   "It's too late to request a review": "रिव्यू की रिक्वेस्ट करने के लिए अब बहुत देर हो चुकी है",
@@ -2477,9 +2540,17 @@
   "Join a Server": "सर्वर जॉइन करें",
   "Join a voice channel to stream.": "स्ट्रीम करने के लिए किसी वॉयस चैनल में जॉइन करें.",
   "Join a voice channel to use the soundboard.": "साउंडबोर्ड इस्तेमाल करने के लिए किसी वॉयस चैनल में जॉइन करें.",
+<<<<<<< HEAD
   "Join group DMs for you": "अपने लिए ग्रुप DM में जॉइन करें",
   "Join method not available": "उपलब्ध न होने वाले मेथड को जॉइन करें",
   "Join servers for you": "अपने लिए सर्वर को जॉइन करें",
+=======
+  "Join and Leave Volume": "जॉइन करने और छोड़ने का वॉल्यूम",
+  "Join group DMs for you": "अपने लिए ग्रुप DM में जॉइन करें",
+  "Join method not available": "उपलब्ध न होने वाले मेथड को जॉइन करें",
+  "Join servers for you": "अपने लिए सर्वर को जॉइन करें",
+  "Join the RAM Leaderboard?": "RAM लीडरबोर्ड जॉइन करना है?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "RustCord कम्युनिटी से जुड़ें",
   "Join the speakers in {stageChannelHook}": "{stageChannelHook} में स्पीकर्स के साथ जुड़ें",
   "Join the voice channel to watch.": "देखने के लिए वॉयस चैनल में जॉइन करें.",
@@ -2576,6 +2647,10 @@
   "Leave Server": "सर्वर छोड़ दें",
   "Leave Thread": "थ्रेड छोड़ें",
   "Leave calls when alone": "अकेले होने पर कॉल छोड़ें",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "RAM लीडरबोर्ड छोड़ना है?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "स्टेज छोड़ें",
   "Leave the names in servers alone.": "सर्वर के नामों को वैसा ही छोड़ें.",
   "Leave voice?": "वॉयस चैनल छोड़ना है?",
@@ -2598,6 +2673,10 @@
   "Levels": "लेवल",
   "Light": "लाइट",
   "Light skin tone": "लाइट स्किन टोन",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "पहले से हल्की स्क्रीन शेयरिंग.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "हल्कापन",
   "Like": "लाइक करें",
   "Likes": "लाइक",
@@ -2671,6 +2750,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "हर सर्वर के कंट्रोल ढूँढ रहे हैं? सर्वर का मेन्यू खोलें और प्राइवेसी सेटिंग चुनें.",
   "Looking for text…": "टेक्स्ट ढूँढा जा रहा है…",
   "Looks like you already claimed this gift.": "लगता है कि आपने यह गिफ्ट पहले ही क्लेम कर लिया है.",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "कनेक्शन टूटना.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "Lottie स्टिकर FakeNitro लिंक के रूप में नहीं भेजे जा सकते.",
   "Low": "कम",
   "Luminary": "ल्यूमिनरी",
@@ -2761,6 +2844,10 @@
   "Maximum video height": "वीडियो की अधिकतम ऊँचाई",
   "May contain sensitive content": "इसमें संवेदनशील कॉन्टेंट हो सकता है",
   "Measuring ping…": "पिंग नापी जा रही है…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "मेमरी का इस्तेमाल मापा जा रहा है",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "नापा जा रहा है…",
   "Media": "मीडिया",
   "Media, Files and Links": "मीडिया, फ़ाइलें और लिंक",
@@ -2928,6 +3015,10 @@
   "Mute Server": "सर्वर म्यूट करें",
   "Mute Soundboard": "साउंडबोर्ड म्यूट करें",
   "Mute Thread": "थ्रेड म्यूट करें",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "म्यूट और आवाज़ बंद करने का वॉल्यूम",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "म्यूट करने की अवधि",
   "Mute stream audio": "स्ट्रीम ऑडियो को म्यूट करें",
   "Mute {name}": "{name} को म्यूट करें",
@@ -3125,8 +3216,16 @@
   "No unused Boosts": "कोई बिना इस्तेमाल का बूस्ट नहीं",
   "No widgets on screen": "स्क्रीन पर कोई widget नहीं हैं",
   "No, just disconnect quietly": "नहीं, बस चुपचाप डिस्कनेक्ट करें",
+<<<<<<< HEAD
   "Noice!": "बढ़िया!",
   "Noise Suppression": "नॉइज़ सप्रेस करना",
+=======
+  "Nobody yet": "अभी कोई नहीं",
+  "Noice!": "बढ़िया!",
+  "Noise Suppression": "नॉइज़ सप्रेस करना",
+  "Noise Suppression off": "नॉइज़ सप्रेस करना बंद",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "नॉइज़ सप्रेस करना बंद कर दिया गया, इसलिए कोई प्रोफ़ाइल नहीं चुनी गई है. आपका माइक्रोफ़ोन अब भी सिर्फ़ इनपुट सेन्सिटिविटी के स्तर से ऊपर भेजा जाता है.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "कोई नहीं",
   "None of your servers has a tag yet.": "आपके किसी सर्वर में अभी तक टैग नहीं है.",
   "Normal": "सामान्य",
@@ -3212,6 +3311,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "कुछ PC पर Windows एक्सक्लूसिव फ़ुलस्क्रीन वाले गेम को कैप्चर नहीं कर पाता और आपकी स्ट्रीम फ़्रीज़ हो जाती है। तब RustCord स्ट्रीम के दौरान गेम की विंडो को एक पिक्सेल ऊँचा कर देता है, ताकि Windows उसे कैप्चर कर सके। इससे गेम की परफ़ॉर्मेंस थोड़ी कम हो सकती है।",
   "On the desktop app": "डेस्कटॉप ऐप पर",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "डेस्कटॉप क्लाइंट पर, स्टीकर होवर या फ़ोकस से एनिमेट होंगे. मोबाइल क्लाइंट पर, स्टीकर लॉन्ग-प्रेस से एनिमेट होंगे.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "ये नोटिफ़िकेशन वॉल्यूम के साथ मिलकर लागू होते हैं. स्ट्रीम का शुरू और बंद होना जॉइन करने और छोड़ने में गिना जाता है, और पुश टू टॉक म्यूट और आवाज़ बंद करने में.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "आपके बंद करने तक चालू.",
   "On until {time}.": "{time} तक चालू.",
   "Once moderators begin moderating, you can moderate the moderation here.": "मॉडरेटर द्वारा मॉडरेट करना शुरू करने के बाद, आप यहां मॉडरेशन मॉडरेट कर सकते हैं.",
@@ -3592,6 +3695,11 @@
   "Quiet text": "हल्का टेक्स्ट",
   "Quit RustCord": "RustCordछोड़ें",
   "Quote": "क्वोट",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "RAM लीडरबोर्ड",
+  "RAM Leaderboard.": "RAM लीडरबोर्ड.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "सिर्फ़ वह RAM जो RustCord इस्तेमाल कर रहा है. यह वही आँकड़ा है जो {monitor} दिखाता है.",
   "RARE": "दुर्लभ",
   "REGEX PATTERNS": "REGEX पैटर्न",
@@ -3864,6 +3972,10 @@
   "Right-click to copy its text": "इसका टेक्स्ट कॉपी करने के लिए राइट-क्लिक करें",
   "Right-click to copy the address.": "पता कॉपी करने के लिए राइट-क्लिक करें.",
   "Ring": "रिंग",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "रिंग वॉल्यूम",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "चमकदार रिंग",
   "Ripple": "रिपल",
   "Robot": "रोबोट",
@@ -3905,6 +4017,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "आप 5 मिनट तक अकेले थे, इसलिए RustCord ने कॉल छोड़ दी.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord हर 5 मिनट में नए वर्शन ढूँढता है और नया वर्शन आने पर ऊपर हरा बटन दिखाता है। कुछ भी डाउनलोड नहीं होता।",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord को अभी स्क्रीन रिकॉर्ड करने की अनुमति नहीं है: सिस्टम सेटिंग → गोपनीयता और सुरक्षा → स्क्रीन रिकॉर्डिंग में अनुमति दें, फिर RustCord को रीस्टार्ट करें",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "जब तक आप जॉइन नहीं करते, RustCord इसके लिए न कुछ मापता है और न कुछ भेजता है.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord अब Discord को अपनी रिक्वेस्ट वैसे ही लिखता है जैसे कोई ब्राउज़र लिखता है.",
   "RustCord sends while it hears you speak.": "जब RustCord आपको बोलते हुए सुनता है, तब वह आवाज़ भेजता है।",
   "RustCord sends while you speak, above the Input Sensitivity level.": "जब आप इनपुट सेन्सिटिविटी के स्तर से ऊपर बोलते हैं, तब RustCord आवाज़ भेजता है।",
@@ -3927,6 +4043,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "RustCord के बिल्ट-इन कीबोर्ड शॉर्टकट. {keys} इन्हें कहीं भी दिखाता है.",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "RustCord का बिल्ट-इन मॉड सिस्टम. \"Vencord पोर्ट\" टैग वाले प्लगइन उसी नाम के Vencord प्लगइन की तरह काम करते हैं.",
   "RustCord's language": "RustCord की भाषा",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "Discord को जाने वाली RustCord की रिक्वेस्ट अब ब्राउज़र की रिक्वेस्ट से और भी ज़्यादा मिलती-जुलती हैं.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "सेफ़्टी नोटिफ़िकेशन चैनल",
   "SERVER NAME": "सर्वर का नाम",
   "SERVER WIDGET": "सर्वर विजेट",
@@ -4108,6 +4228,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "माइक्रोफ़ोन तभी भेजें जब शॉर्टकट दबाया हुआ हो (वॉयस और वीडियो → इनपुट मोड).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "फ्रेंड रिक्वेस्ट एक-एक करके भेजी जा रही हैं, ताकि Discord आपके अकाउंट को फ़्लैग न करे.",
   "Sends an alert with the flagged message to a channel.": "फ़्लैग किए गए मैसेज के साथ चैनल में अलर्ट भेजता है.",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "इनपुट सेन्सिटिविटी चाहे जो भी हो, आपका माइक्रोफ़ोन जो कुछ पकड़ता है वह सब भेजता है.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "संवेदनशील कॉन्टेंट के फ़िल्टर",
   "Sent": "भेज दिया",
   "Sent a sticker: {stickerName}": "एक स्टीकर भेजा गया: {stickerName}",
@@ -4196,6 +4320,10 @@
   "Setting: {name}": "सेटिंग: {name}",
   "Settings": "सेटिंग",
   "Settings saved to the file.": "सेटिंग फ़ाइल में सेव हो गईं.",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "सेटिंग में दिखता है कि RustCord को सबसे कम मेमरी में कौन चलाता है. जॉइन किए बिना कोई भी लिस्ट में नहीं आता.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "कई लोग टाइप कर रहे हैं...",
   "Sexual Content": "सेक्सुअल कॉन्टेंट",
   "Shake": "शेक",
@@ -4221,6 +4349,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "स्क्रीन शेयर करने के लिए macOS 12.3 या उससे नया चाहिए",
   "Sharing their screen": "उनकी स्क्रीन को आप शेयर कर रहे हैं",
   "Sharing your activity (click to stop)": "आपकी एक्टिविटी शेयर हो रही है (रोकने के लिए क्लिक करें)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "स्क्रीन शेयर करने में अब पहले की तुलना में करीब आधा प्रोसेसर टाइम लगता है.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "शॉप",
   "Shop All": "सभी खरीदें",
   "Shop All {name}": "सभी {name} खरीदें",
@@ -4545,6 +4677,10 @@
   "Stop posting updates from {name} in {server}?": "{server} में {name} के अपडेट पोस्ट करना बंद करें?",
   "Stopped watching: {reason}": "देखना बंद हुआ: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "मैसेज को भेजे जाने से रोकता है. मेम्बर्स को चैनल में एक नोटिस दिखता है.",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "इस डिवाइस पर रिंग बंद करता है. कॉल करने वाले को नहीं बताया जाता.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "स्टॉपवॉच (1:02:03)",
   "Strawberry Lemonade": "स्ट्रॉबेरी लेमनेड",
   "Stream Attenuation": "स्ट्रीम अटेन्यूएशन",
@@ -4616,6 +4752,10 @@
   "Switch accounts, sign in, sign out, go wild.": "अकाउंट स्विच करें, साइन इन, साइन आउट, गो वॉइल्ड.",
   "Switch channel": "चैनल बदलें",
   "Switch failed, sorry :(": "स्विच करना विफल हुआ, माफ़ करें :(",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "लाइव रहते हुए किसी दूसरी विंडो या स्क्रीन पर स्विच करें. स्ट्रीम चलती रहती है.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "साइलेंट टाइपिंग चालू और बंद करता है.",
   "Switching to a server that's in a closed folder opens that folder.": "बंद फोल्डर के सर्वर पर जाने पर वह फोल्डर खुल जाता है.",
   "Symbols": "चिह्न",
@@ -4691,6 +4831,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": {"plural": "n", "one": "एक और बड़े दिलवाले की वजह से अब आपके पास {n} साल के लिए बेहतर चैट पर्क्स का एक्सेस है.", "other": "एक और बड़े दिलवाले की वजह से अब आपके पास {n} सालों के लिए बेहतर चैट पर्क्स का एक्सेस है."},
   "Thanks!": "धन्यवाद!",
   "That account needs to log in again.": "उस अकाउंट को दोबारा लॉग इन करना होगा.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "इससे उन्हें और Discord को यह भी पता चलता है कि आप RustCord इस्तेमाल करते हैं.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "वह कोड मान्य नहीं है. उसे जाँचकर दोबारा कोशिश करें.",
   "That code wasn't accepted.": "वह कोड स्वीकार नहीं किया गया.",
   "That file has no pinned DMs from Vencord.": "उस फ़ाइल में Vencord का कोई पिन किया गया DM नहीं है.",
@@ -4703,6 +4847,10 @@
   "That time has already passed.": "वह समय पहले ही बीत चुका है.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "\"होलोग्राफ़िक\" रोल स्टाइल के लिए कोई रंग चुनना ज़रूरी नहीं है।",
   "The Direct Messages button at the top of the server list closes every open folder.": "सर्वर लिस्ट के ऊपर वाला डायरेक्ट मैसेज बटन सभी खुले फोल्डर बंद कर देता है.",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "DoNotTrack प्लगइन चालू है, इसलिए RustCord आपका औसत नहीं भेजता.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "GIF पिकर ट्रेंडिंग पेज की जगह आपके पसंदीदा GIF पर खुलता है.",
   "The GIFs in it stay in your favourites.": "इसके GIF आपके फ़ेवरेट में बने रहते हैं.",
   "The Gifting Badge": "गिफ़्टिंग बैज",
@@ -4710,6 +4858,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "बैज पैक को अनलॉक करने के लिए सर्वर टैग पर्क की ज़रूरत होती है.",
   "The Stage will end immediately.": "स्टेज तुरंत बंद हो जाएगा.",
   "The application did not respond.": "ऐप ने जवाब नहीं दिया.",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "पिछले कुछ घंटों का औसत, जब RustCord की विंडो खुली थी. इसे प्रोसेस व्यूअर की मेमरी की तरह गिना जाता है. हर सिस्टम मेमरी को अलग तरीके से गिनता है, इसलिए हर एक की अपनी लिस्ट है.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "आपके ListenBrainz API का बेस URL.",
   "The base url of your ListenBrainz instance.": "आपके ListenBrainz इंस्टेंस का बेस URL.",
   "The bugs won. Press Enter to try again.": "बग जीत गए. फिर से कोशिश करने के लिए Enter दबाएँ.",
@@ -4811,6 +4963,10 @@
   "These shortcuts work in any app.": "ये शॉर्टकट हर ऐप में काम करते हैं।",
   "These shortcuts work when focused on a message.": "ये शोर्टकट मैसेज पर फोकस होने पर काम करते हैं.",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "पासवर्ड बदलने पर सस्पेंशन आम तौर पर खत्म हो जाता है, लेकिन इसकी कोई गारंटी नहीं है. ऐसा अकाउंट इस्तेमाल न करें जिसे आप खोना नहीं चाहते.",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "ये कुछ ही सेकंड में अपने-आप ठीक हो जाती हैं, तब भी जब कोई फ़ोन से स्ट्रीम कर रहा हो.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "उन्होंने Spotify सुनना बंद कर दिया.",
   "Thick": "मोटी",
   "Thickness": "मोटाई",
@@ -5524,6 +5680,10 @@
   "Which names a message's author shows.": "मैसेज के लेखक के कौन से नाम दिखें.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "स्ट्रीमर मोड चालू होने पर, चैट में हर इनवाइट लिंक का कोड बिंदुओं के रूप में दिखता है.",
   "While a game is open": "जब कोई गेम खुला हो",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "RustCord को सबसे कम मेमरी में कौन चलाता है. इसमें सिर्फ़ वे लोग हैं जो इसे जॉइन करते हैं.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "आपके कॉल पर कौन बात कर रहा है",
   "Whoops...": "ओह...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "इमोजी किसकी तस्वीरों से बनाए जाएँ, सिर्फ़ आपके लिए: बाकी सब को अपने वाले दिखते हैं. Windows, Microsoft वाले इस्तेमाल करता है, Mac और iPhone, Apple वाले, और Android व ज़्यादातर Linux डेस्कटॉप, Google वाले.",
@@ -5540,6 +5700,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows तस्वीरों में आपकी कोई भी भाषा नहीं पढ़ सकता. Windows की भाषा सेटिंग में किसी एक भाषा में \"ऑप्टिकल कैरेक्टर रिकग्निशन\" जोड़ें.",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows, RustCord को आपका माइक्रोफ़ोन इस्तेमाल नहीं करने दे रहा. Windows की प्राइवेसी सेटिंग में “डेस्कटॉप ऐप्स को आपके माइक्रोफ़ोन तक पहुँचने दें” चालू करें.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows इस विंडो को शेयर नहीं करने देता. इसके बजाय अपनी पूरी स्क्रीन शेयर करें.",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Windows का स्क्रीन कैप्चर जवाब नहीं दे रहा. अपना PC रीस्टार्ट करें और दोबारा कोशिश करें.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Windows का स्क्रीन कैप्चर जवाब नहीं दे रहा. इसके बजाय अपनी पूरी स्क्रीन शेयर करें, या अपना PC रीस्टार्ट करें.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "जीतने वाला जवाब • {pct}%",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "अपने क्रम के साथ, \"ऊपर ले जाएं\" और \"नीचे ले जाएं\" डायरेक्ट मैसेज के राइट-क्लिक मेन्यू में होते हैं.",
   "Withdraw": "वापस लें",
@@ -5643,7 +5808,13 @@
   "You have to re-join the community before you can use polls again.": "पोल का इस्तेमाल करने से पहले आपको कम्युनिटी दुबारा जॉइन करनी होगी.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "आपके पास {n} बिना इस्तेमाल का बूस्ट है. {name} को बूस्ट करने में इनमें से एक लगेगा.",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "आपके पास {n} बिना इस्तेमाल के बूस्ट हैं. {name} को बूस्ट करने में इनमें से एक लगेगा.",
+<<<<<<< HEAD
   "You joined voice on another device.": "आपने दूसरे डिवाइस पर वॉयस जॉइन किया.",
+=======
+  "You joined the RAM Leaderboard.": "आपने RAM लीडरबोर्ड जॉइन किया.",
+  "You joined voice on another device.": "आपने दूसरे डिवाइस पर वॉयस जॉइन किया.",
+  "You left the RAM Leaderboard.": "आपने RAM लीडरबोर्ड छोड़ दिया.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "आपने सब निपटा दिया!",
   "You may lose access to some parts of Discord if you break the rules again.": "दुबारा नियम तोड़ने पर आप Discord के कुछ हिस्सों का ऐक्सेस खो सकते हैं.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "250 ms या उससे ज़्यादा पर आपको ऑडियो में देरी महसूस हो सकती है. अगर यह ठीक न हो, तो डिस्कनेक्ट करके दोबारा जॉइन करें.",
@@ -5712,6 +5883,11 @@
   "You're in demo mode: codes aren't checked.": "आप डेमो मोड में हैं: कोड की जाँच नहीं होती.",
   "You're in demo mode: nothing is sent to Discord.": "आप डेमो मोड में हैं: Discord को कुछ नहीं भेजा जाता.",
   "You're muted. Unmute to play sounds through your mic.": "आप म्यूट हैं. माइक से साउंड चलाने के लिए अनम्यूट करें.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "आप लीडरबोर्ड पर नहीं हैं",
+  "You're on the list within a few minutes.": "आप कुछ ही मिनटों में लिस्ट में आ जाएंगे.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "आपको सर्वर पर म्यूट किया गया है, इसलिए साउंड आपके माइक से नहीं चल सकतीं.",
   "You've already adopted this server's tag": "आपने पहले ही इस सर्वर का टैग अपना लिया है",
   "You've been gifted a game. Accept the gift to add it to your library.": "आपको एक गेम गिफ्ट किया गया है. यह गिफ्ट एक्सेप्ट करके इसे अपनी लाइब्रेरी में जोड़ें.",
@@ -5740,6 +5916,10 @@
   "Your Activity": "आपकी एक्टिविटी",
   "Your Boosts — {n}": "आपके बूस्ट — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "आपका कस्टम इनवाइट लिंक तुरंत काम करना बंद कर देगा, लेकिन URL रिलीज़ होने से पहले 30 दिनों तक आपके लिए रिज़र्व रहेगा.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "आपका Discord नाम और प्रोफ़ाइल तस्वीर",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "आपकी Discord थीम",
   "Your Favourites stay saved, even if you toggle this off.": "आपके पसंदीदा सेव रहते हैं, भले ही आप इसे बंद कर दें.",
   "Your Members Play": "आपके मेंबर्स खेलते हैं",
@@ -5767,6 +5947,11 @@
   "Your application to join the server is awaiting review.": "सर्वर जॉइन करने की आपकी एप्लीकेशन रिव्यू के लिए बाकी है.",
   "Your application to join {guildName} has been denied.": "सर्वर {guildName} को जॉइन करने की आपकी एप्लीकेशन को मना कर दिया गया है.",
   "Your application to join {guildName} is awaiting review!": "{guildName} को जॉइन करने के लिए आपकी एप्लीकेशन रिव्यू के लिए बाकी है!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "आपका औसत मेमरी इस्तेमाल, और यह कि आप {system} पर हैं",
+  "Your average: {mb}": "आपका औसत: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "जैसे-जैसे आप गिफ़्ट करते हैं, आपका बैज आगे बढ़ता है. लेकिन अगर गिफ़्ट रिफ़ंड हो जाए या धोखाधड़ी पकड़ी जाए, तो ये लागू नहीं होता.",
   "Your badges": "आपके बैज",
   "Your camera is on in the call.": "कॉल में आपका कैमरा चालू है.",
@@ -5798,6 +5983,11 @@
   "Your message is too long...": "आपका मैसेज बहुत लंबा है...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "आपके मैसेज भेजे जाने से पहले ट्रांसलेट होते हैं: Enter दबाने पर ट्रांसलेशन मैसेज बॉक्स में आ जाता है, और दोबारा Enter दबाने पर वह भेज दिया जाता है. इसे चालू या बंद करने के लिए ट्रांसलेट बटन पर राइट-क्लिक या Shift+क्लिक करें.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "आपका माइक्रोफ़ोन सिर्फ़ तब भेजा जाता है जब आप शॉर्टकट दबाए रखते हैं, किसी भी ऐप में।",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "आपका माइक्रोफ़ोन खुला रहता है: वह जो कुछ पकड़ता है, सब भेजा जाता है.",
+  "Your name, picture and average are deleted from rustcord.app.": "आपका नाम, तस्वीर और औसत rustcord.app से हटा दिए जाते हैं.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "इस सर्वर पर आपका निकनेम नहीं बदला जा सका.",
   "Your nickname on this server has been changed to {nickname}.": "इस सर्वर पर आपका निकनेम बदलकर {nickname} कर दिया गया है.",
   "Your nickname on this server has been reset.": "इस सर्वर पर आपका निकनेम रीसेट किया गया है.",
@@ -5818,6 +6008,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "आपके सर्वर {guildName} ने [{description}] के लिए Discord के नियम तोड़े हैं.",
   "Your status stays as it is while you're invisible.": "इनविजिबल रहने पर आपका स्टेटस वैसा ही रहता है.",
   "Your stream ended: {reason}": "आपकी स्ट्रीम खत्म हो गई: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "आपकी स्ट्रीम में आवाज़ नहीं है: RustCord इस PC पर बजने वाली आवाज़ रिकॉर्ड नहीं कर पाया. PC को रीस्टार्ट करने से मदद मिल सकती है.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "आपकी स्ट्रीम रुक गई: {reason}",
   "Your system didn't accept the change.": "आपके सिस्टम ने बदलाव स्वीकार नहीं किया.",
   "Your theme decides this itself.": "आपकी थीम यह खुद तय करती है।",
@@ -5966,6 +6160,10 @@
   "remove the timeout": "टाइमआउट हटाएँ",
   "rocks are really old": "पत्थर कुछ ज़्यादा ही पुराने हैं",
   "role": "रोल",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app यह जानकारी, आपकी यूज़र ID और आपका पिछला औसत आने का समय सेव रखता है. इसके अलावा कुछ नहीं भेजा जाता, और लीडरबोर्ड छोड़ने पर यह सब हटा दिया जाता है.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "सेव करें",
   "set up Family Centre": "फ़ैमिली सेंटर सेट करें",
   "skip this question": "यह सवाल छोड़ें",
@@ -5985,6 +6183,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "इस चैनल में एंड-टू-एंड एन्क्रिप्शन नहीं चल रहा (इसमें कोई, अक्सर कोई बॉट, इसे सपोर्ट नहीं करता). RustCord सिर्फ़ एन्क्रिप्टेड कॉल में जॉइन होता है.",
   "this conversation": "यह बातचीत",
   "this server": "इस सर्वर",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "यह स्ट्रीम एंड-टू-एंड एन्क्रिप्टेड नहीं है, और RustCord सिर्फ़ एन्क्रिप्टेड स्ट्रीम से जुड़ता है.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "यह यूज़र",
   "threads": "थ्रेड्स",
   "time them out": "उन्हें टाइमआउट करें",
@@ -5999,6 +6201,10 @@
   "voice channel": "वॉयस चैनल",
   "woah how did you get that": "वाह, ये कैसे मिला",
   "wow, this looks so cool": "वाह ये बढ़िया है",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "आपका Discord अकाउंट 30 दिन से कम पुराना है",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "आपका दोस्त",
   "your phone number is changed": "आपका फ़ोन नंबर बदल गया है",
   "your profile frame is changed": "आपका प्रोफ़ाइल फ़्रेम बदल गया है",
@@ -6161,6 +6367,10 @@
   "{n} more friends, groups or servers are gone.": {"plural": "n", "one": "{n} और दोस्त, ग्रुप या सर्वर चला गया.", "other": "{n} और दोस्त, ग्रुप या सर्वर चले गए."},
   "{n} non-video participant hidden": "वीडियो न चलाने वाला {n} प्रतिभागी छिपा है",
   "{n} non-video participants hidden": "वीडियो न चलाने वाले {n} प्रतिभागी छिपे हैं",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{all} में से {n} मिनट. गिनती तभी होती है जब RustCord की विंडो खुली हो.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n} ऑनलाइन",
   "{n} people are in voice": "{n} लोग वॉयस में हैं",
   "{n} people are interested": {"plural": "n", "one": "{n} व्यक्ति जुड़ना चाहते हैं", "other": "{n} लोग जुड़ना चाहते हैं"},
@@ -6194,6 +6404,10 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}/{maxPartySize} सुन रहे हैं",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} प्ले कर रहे हैं",
   "{percent}% complete": "{percent}% पूरा",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "{system} पर {people} में से {place}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/महीना",
   "{price}/month billed annually": "सालाना बिलिंग के आधार पर {price}/महीना",
   "{provider} player": "{provider} प्लेयर",

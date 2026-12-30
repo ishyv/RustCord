@@ -306,6 +306,10 @@
   "Account Info": "계정 정보",
   "Account Standing": "계정 상태",
   "Account Status": "계정 상태",
+<<<<<<< HEAD
+=======
+  "Account safety.": "계정 안전.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "활성화",
   "Active Now": "현재 활동 중",
   "Active Threads": "활성 스레드",
@@ -424,6 +428,10 @@
   "Affected conversations": "적용할 대화",
   "Afrikaans": "아프리칸스어",
   "After": "이후",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "네트워크 문제가 생긴 뒤에도 채팅과 통화가 자동으로 다시 연결돼요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "연령대",
   "Age-Restricted Channel": "연령 제한 채널",
   "Agree to rules": "규칙에 동의해요",
@@ -540,6 +548,10 @@
   "Also the bell in the message box.": "메시지 입력창의 종 아이콘으로도 바꿀 수 있어요.",
   "Alternative formatting": "다른 표시 형식",
   "Always": "항상",
+<<<<<<< HEAD
+=======
+  "Always Open": "마이크 항상 켜기",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "이 채널 항상 번역",
   "Always animate": "항상 움직임",
   "Always on": "항상 켜짐",
@@ -574,6 +586,10 @@
   "Anonymise by default": "기본으로 익명화",
   "Anonymise file name: off": "파일 이름 익명화: 꺼짐",
   "Anonymise file name: on": "파일 이름 익명화: 켜짐",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "이 계정을 쓰는 다른 PC가 내 자리를 대신했거나, 한 달이 지나 만료됐어요. 목록에 오르려면 다시 참가하세요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "다른 이모지",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "다른 프로그램이 마이크를 독점하고 있어요. 해당 프로그램을 닫거나 다른 녹음 장치를 선택하세요.",
   "Answer a few questions to join {guildName}": "{guildName}에 가입하려면 몇 가지 질문에 대답하세요",
@@ -901,7 +917,11 @@
   "Change Nameplate": "이름표 변경",
   "Change Nickname": "별명 변경하기",
   "Change Server Icon": "서버 아이콘 변경",
+<<<<<<< HEAD
   "Change Stream": "방송 변경",
+=======
+  "Change Windows": "창 변경",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "그룹 이름 및 아이콘을 변경해요",
   "Change language": "언어 변경",
   "Change nickname on this server.": "이 서버에서의 별명을 변경해요.",
@@ -911,6 +931,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "색상 채도 변경, 고대비 모드 활성화 및 기타 설정",
   "Change sound": "사운드 변경하기",
   "Change the topic": "주제 변경하기",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "방송할 화면 바꾸기.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "앱 테마를 변경해요",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "마이크 소리를 바꿔요. 음성 및 비디오의 마이크 테스트로 들어 보세요.",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "RustCord 전체의 모양과 느낌을 바꿉니다. 색상 테마는 그대로 유지됩니다.",
@@ -1278,8 +1302,15 @@
   "Couldn't find that message (it may have been deleted).": "해당 메시지를 찾을 수 없었어요(삭제되었을 수 있어요).",
   "Couldn't finish linking that account: {e}": "해당 계정 연결을 완료할 수 없었어요: {e}",
   "Couldn't generate the template": "템플릿을 생성할 수 없었어요",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "음성 채널에 참가할 수 없었어요: {why}",
   "Couldn't leave the group: {e}": "그룹에서 나갈 수 없었어요: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "순위표에 참가할 수 없었어요: {error}",
+  "Couldn't join voice: {why}": "음성 채널에 참가할 수 없었어요: {why}",
+  "Couldn't leave the group: {e}": "그룹에서 나갈 수 없었어요: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "순위표에서 나갈 수 없었어요. 나중에 다시 시도해 주세요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "서버에서 나갈 수 없었어요: {e}",
   "Couldn't load commands: {error}": "명령어를 불러올 수 없었어요: {error}",
   "Couldn't load messages: {error}": "메시지를 불러올 수 없었어요: {error}",
@@ -1292,6 +1323,10 @@
   "Couldn't load the first message in this thread.": "이 스레드의 첫 메시지를 불러올 수 없었어요.",
   "Couldn't load the full profile: {error}": "전체 프로필을 불러올 수 없었어요: {error}",
   "Couldn't load the language ({e})": "언어를 불러올 수 없었어요({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "순위표를 불러올 수 없었어요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "멤버를 불러올 수 없어요: {error}",
   "Couldn't load the members: {e}": "멤버를 불러올 수 없었어요: {e}",
   "Couldn't load the posts: {e}": "게시물을 불러올 수 없었어요: {e}",
@@ -1530,6 +1565,10 @@
   "Default Keybinds": "기본 단축키",
   "Default Permissions": "기본 권한",
   "Default Themes": "기본 테마",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "기본 사용자 음량",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "기본 색상(그라데이션 없음)",
   "Default notifications to only @mentions": "기본 알림을 @멘션만으로 설정",
   "Default server settings": "기본 서버 설정",
@@ -1623,6 +1662,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord가 참가에 응답하지 않았어요(권한이 없거나 채널이 가득 찼을 수 있어요)",
   "Discord didn't apply the Boost: {e}": "Discord가 부스트를 적용하지 않았어요: {e}",
   "Discord didn't assign a voice server": "Discord가 음성 서버를 지정하지 않았어요",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord가 계정을 확인해 주지 않았어요",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord가 해당 시청 시간을 반영하지 않았어요: {e}",
   "Discord didn't disable {title}: {e}": "Discord가 {title}을(를) 비활성화하지 않았어요: {e}",
   "Discord didn't enable {title}: {e}": "Discord가 {title}을(를) 활성화하지 않았어요: {e}",
@@ -1880,6 +1923,10 @@
   "Every other {weekday}": "격주 {weekday}",
   "Every role is here already. Type to find members.": "모든 역할이 이미 여기 있어요. 입력해서 멤버를 찾아보세요.",
   "Every weekday (Monday to Friday)": "매주 평일(월요일부터 금요일까지)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "참가하면 이 페이지를 여는 모든 사람에게 다음 정보가 표시돼요:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "누구나",
   "Everyone welcome {who}!": "모두 {who} 님을 환영합시다!",
   "Everything in Basic, plus": "Basic의 모든 것과 함께",
@@ -2066,6 +2113,10 @@
   "From a specific user": "특정 사용자 전송",
   "From gaming, to music, to learning, there's a place for you.": "게임, 음악, 학습까지. 원하는 걸 찾아보세요.",
   "From {u}": "출처: {u}",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "멈추거나 흐릿한 방송.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "전체 화면",
   "GIF": "GIF",
   "GIFs": "GIF",
@@ -2289,6 +2340,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "휴대폰이 대신 알림을 받기 전까지 컴퓨터에서 떨어져 있어야 하는 시간이에요.",
   "How loud it speaks, in percent.": "말소리 크기(%)예요.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "메시지 소리, 수신음, 통화 소리의 음량이에요. 통화 중 목소리 음량은 그대로 유지돼요.",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "통화 중인 사람들의 음량이에요. 각 사람의 사용자 음량을 따로 바꾸기 전까지 적용돼요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "마이크로 보내는 사운드의 음량(퍼센트)이에요. 사운드 자체 음량과 사운드보드 음량도 적용돼요.",
   "How loud the application's audio sent through your mic is, in percent.": "마이크로 보내는 애플리케이션 오디오의 크기(퍼센트)예요.",
   "How many are in the party. Only shown when Playing; set both party fields.": "파티에 있는 인원이에요. 플레이 중일 때만 표시돼요. 파티 항목 두 개를 모두 설정하세요.",
@@ -2335,8 +2390,14 @@
   "If you need a copy of your personal data from your account's entire history, you can get it here.": "계정의 전체 기록에서 개인 데이터 사본이 필요하면 여기서 받을 수 있어요.",
   "If you want to claim this gift for yourself, go right ahead. We won't judge :)": "자신에게 선물하고 싶으시다면 그렇게 하세요. 뭐라고 안 할게요 :)",
   "If you want to join in the future, you’ll have to apply again.": "지원서는 나중에 다시 가입할 때 다시 제출해야 해요.",
+<<<<<<< HEAD
   "Ignore": "거절",
   "Ignore & Block": "무시 및 차단",
+=======
+  "Ignore": "무시하기",
+  "Ignore & Block": "무시 및 차단",
+  "Ignore a call.": "통화 무시하기.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "봇 무시",
   "Ignore my messages": "내 메시지 무시",
   "Ignore yourself": "나 자신 무시",
@@ -2448,6 +2509,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "누군가를 차단하거나 차단 해제한 직후에 일어난 일이라 Discord가 계정을 정지했을 수 있어요.",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "서버에 참가하려고 한 직후에 일어난 일이라 Discord가 계정을 정지했을 수 있어요.",
   "It may take a few minutes for the DNS record to propagate.": "DNS 기록이 전달되는 데 몇 분이 소요될 수 있어요.",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "내 쪽 벨소리만 멈추고, 전화를 건 사람에게는 알리지 않아요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "설치되었으며 다음에 RustCord를 시작할 때 적용됩니다. 지금 사용하려면 다시 시작하세요.",
   "It's quiet for now...": "지금은 조용하네요...",
   "It's too late to request a review": "검토를 요청하기에는 너무 늦었습니다",
@@ -2477,9 +2542,17 @@
   "Join a Server": "서버 참가하기",
   "Join a voice channel to stream.": "스트림하려면 음성 채널에 참가하세요.",
   "Join a voice channel to use the soundboard.": "사운드보드를 사용하려면 음성 채널에 참가하세요.",
+<<<<<<< HEAD
   "Join group DMs for you": "그룹 메시지 자동 참가하기",
   "Join method not available": "참가 방식 이용 불가",
   "Join servers for you": "나 대신 서버에 참가하기",
+=======
+  "Join and Leave Volume": "참가 및 퇴장 음량",
+  "Join group DMs for you": "그룹 메시지 자동 참가하기",
+  "Join method not available": "참가 방식 이용 불가",
+  "Join servers for you": "나 대신 서버에 참가하기",
+  "Join the RAM Leaderboard?": "RAM 순위표에 참가할까요?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "RustCord 커뮤니티 참가하기",
   "Join the speakers in {stageChannelHook}": "{stageChannelHook}에서 발언자와 함께하기",
   "Join the voice channel to watch.": "시청하려면 음성 채널에 참가하세요.",
@@ -2576,6 +2649,10 @@
   "Leave Server": "서버 나가기",
   "Leave Thread": "스레드 나가기",
   "Leave calls when alone": "혼자 남으면 통화 나가기",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "RAM 순위표에서 나갈까요?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "스테이지 나가기",
   "Leave the names in servers alone.": "서버의 이름은 그대로 둬요.",
   "Leave voice?": "음성 채널에서 나가실 건가요?",
@@ -2598,6 +2675,10 @@
   "Levels": "레벨",
   "Light": "밝은 테마",
   "Light skin tone": "밝은 피부색",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "더 가벼워진 화면 공유.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "밝기",
   "Like": "좋아요",
   "Likes": "좋아요",
@@ -2671,6 +2752,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "서버별 설정을 찾고 있나요? 서버 메뉴를 열고 개인정보 보호 설정을 선택하세요.",
   "Looking for text…": "텍스트를 찾는 중…",
   "Looks like you already claimed this gift.": "이미 이 선물을 받은 것 같아요.",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "끊긴 연결.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "Lottie 스티커는 FakeNitro 링크로 보낼 수 없어요.",
   "Low": "낮음",
   "Luminary": "루미너리",
@@ -2761,6 +2846,10 @@
   "Maximum video height": "최대 영상 높이",
   "May contain sensitive content": "민감한 콘텐츠가 포함되어 있을 수 있어요",
   "Measuring ping…": "핑 측정하는 중…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "메모리 사용량 측정 중",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "측정하는 중…",
   "Media": "미디어",
   "Media, Files and Links": "미디어, 파일, 링크",
@@ -2928,6 +3017,10 @@
   "Mute Server": "서버 알림 끄기",
   "Mute Soundboard": "사운드보드 음소거",
   "Mute Thread": "스레드 알림 끄기",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "음소거 및 헤드셋 음소거 음량",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "알림 끄기 지속 시간",
   "Mute stream audio": "방송 오디오 음소거",
   "Mute {name}": "{name} 알림 끄기",
@@ -3125,8 +3218,16 @@
   "No unused Boosts": "사용하지 않은 부스트 없음",
   "No widgets on screen": "화면에 위젯 없음",
   "No, just disconnect quietly": "아니요, 조용히 연결만 끊을게요",
+<<<<<<< HEAD
   "Noice!": "좋아요!",
   "Noise Suppression": "잡음 제거",
+=======
+  "Nobody yet": "아직 아무도 없어요",
+  "Noice!": "좋아요!",
+  "Noise Suppression": "잡음 제거",
+  "Noise Suppression off": "잡음 제거 꺼짐",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "잡음 제거가 꺼져서 선택된 프로필이 없어요. 마이크 소리는 여전히 입력 감도 수준보다 클 때만 전송돼요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "없음",
   "None of your servers has a tag yet.": "태그가 있는 서버가 아직 없어요.",
   "Normal": "보통",
@@ -3213,6 +3314,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "일부 PC에서는 Windows가 독점 전체 화면 게임을 캡처하지 못해 방송이 멈춥니다. 그러면 RustCord가 방송하는 동안 게임 창을 1픽셀 더 높게 만들어 Windows가 캡처할 수 있게 합니다. 게임 성능이 조금 떨어질 수 있습니다.",
   "On the desktop app": "데스크톱 앱 사용 중",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "PC에서는 스티커 위에 마우스를 올리거나 확대하면 움직이고, 모바일에서는 길게 누르면 움직여요.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "알림 음량에 더해 적용돼요. 방송 시작과 중지는 '참가 및 퇴장', 눌러서 말하기는 '음소거 및 헤드셋 음소거'에 포함돼요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "끌 때까지 켜져 있어요.",
   "On until {time}.": "{time}까지 켜져 있어요.",
   "Once moderators begin moderating, you can moderate the moderation here.": "운영자가 운영을 시작하면 이곳에서 관리 내역을 관리할 수 있어요.",
@@ -3593,6 +3698,11 @@
   "Quiet text": "흐린 글자",
   "Quit RustCord": "RustCord 종료",
   "Quote": "인용",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "RAM 순위표",
+  "RAM Leaderboard.": "RAM 순위표.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "RustCord만 사용하는 RAM이에요. {monitor}에 표시되는 값이에요.",
   "RARE": "희귀",
   "REGEX PATTERNS": "정규식 패턴",
@@ -3865,6 +3975,10 @@
   "Right-click to copy its text": "마우스 오른쪽 버튼으로 클릭해 텍스트 복사",
   "Right-click to copy the address.": "마우스 오른쪽 버튼으로 클릭해 주소를 복사하세요.",
   "Ring": "고리",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "벨소리 음량",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "빛나는 고리",
   "Ripple": "리플",
   "Robot": "로봇",
@@ -3906,6 +4020,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "5분 동안 혼자여서 RustCord가 통화에서 나갔어요.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord는 5분마다 새 버전을 확인하고, 새 버전이 나오면 위쪽에 초록색 버튼을 표시합니다. 아무것도 다운로드되지 않습니다.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord가 아직 화면을 녹화할 수 없어요. 시스템 설정 → 개인정보 보호 및 보안 → 화면 기록에서 허용한 다음 RustCord를 다시 시작하세요",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "참가하기 전까지 RustCord는 이 순위표를 위해 아무것도 측정하거나 보내지 않아요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "이제 RustCord가 브라우저와 같은 방식으로 Discord에 요청을 보내요.",
   "RustCord sends while it hears you speak.": "말하는 소리가 들리는 동안 RustCord가 소리를 전송합니다.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "입력 감도 수준보다 크게 말하는 동안 RustCord가 소리를 전송합니다.",
@@ -3928,6 +4046,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "RustCord의 기본 제공 키보드 단축키예요. {keys}을(를) 누르면 어디서든 볼 수 있어요.",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "RustCord의 기본 제공 모드 시스템이에요. 'Vencord 포트' 태그가 붙은 플러그인은 이름이 같은 Vencord 플러그인처럼 작동해요.",
   "RustCord's language": "RustCord 언어",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "RustCord가 Discord에 보내는 요청이 이제 브라우저의 요청에 더욱 가까워졌어요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "보안 알림 채널",
   "SERVER NAME": "서버 이름",
   "SERVER WIDGET": "서버 위젯",
@@ -4109,6 +4231,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "단축키를 누르고 있는 동안에만 마이크를 보내요(음성 및 영상 → 입력 모드).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Discord가 계정을 신고하지 않도록 친구 요청을 한 번에 하나씩 보내요.",
   "Sends an alert with the flagged message to a channel.": "신고된 메시지가 담긴 알림을 채널로 보내요.",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "입력 감도와 상관없이 마이크에 들어오는 모든 소리를 보내요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "민감한 콘텐츠 필터",
   "Sent": "전송됨",
   "Sent a sticker: {stickerName}": "{stickerName} 스티커를 보냈어요",
@@ -4197,6 +4323,10 @@
   "Setting: {name}": "설정: {name}",
   "Settings": "설정",
   "Settings saved to the file.": "설정을 파일에 저장했어요.",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "설정에서 누구의 RustCord가 메모리를 가장 적게 쓰는지 볼 수 있어요. 직접 참가하지 않으면 목록에 오르지 않아요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "여러 사람이 입력하고 있어요...",
   "Sexual Content": "선정적 콘텐츠",
   "Shake": "셰이크",
@@ -4222,6 +4352,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "화면을 공유하려면 macOS 12.3 이상이 필요해요",
   "Sharing their screen": "화면 공유 중",
   "Sharing your activity (click to stop)": "활동 공유 중(클릭하면 중지)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "화면 공유에 쓰이는 프로세서 시간이 이전의 절반 정도로 줄었어요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "상점",
   "Shop All": "모두 쇼핑하기",
   "Shop All {name}": "모든 {name} 쇼핑하기",
@@ -4546,6 +4680,10 @@
   "Stop posting updates from {name} in {server}?": "{server}에서 {name}의 업데이트 게시를 중지할까요?",
   "Stopped watching: {reason}": "시청 중지됨: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "메시지 전송을 막아요. 멤버에게는 채널에 알림이 표시돼요.",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "이 기기에서 벨소리를 멈춰요. 전화를 건 사람에게는 알리지 않아요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "스톱워치(1:02:03)",
   "Strawberry Lemonade": "딸기 레모네이드",
   "Stream Attenuation": "방송 음량 감소",
@@ -4617,6 +4755,10 @@
   "Switch accounts, sign in, sign out, go wild.": "계정을 전환하고, 로그인하고, 로그아웃하고, 마음껏 즐겨 보세요.",
   "Switch channel": "채널 전환",
   "Switch failed, sorry :(": "죄송해요, 바뀌지 않았어요 ㅠㅠ",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "방송 중에 다른 창이나 화면으로 전환할 수 있어요. 방송은 끊기지 않아요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "조용히 입력을 켜고 꺼요.",
   "Switching to a server that's in a closed folder opens that folder.": "닫힌 폴더 안의 서버로 전환하면 그 폴더를 열어요.",
   "Symbols": "기호",
@@ -4692,6 +4834,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": "마음씨 좋으신 분 덕분에 {n}년 동안 향상된 채팅 특전을 이용할 수 있어요.",
   "Thanks!": "고마워요!",
   "That account needs to log in again.": "해당 계정은 다시 로그인해야 해요.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "내가 RustCord를 쓴다는 사실도 그 사람들과 Discord에 알려져요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "유효하지 않은 코드예요. 확인하고 다시 시도하세요.",
   "That code wasn't accepted.": "코드가 받아들여지지 않았어요.",
   "That file has no pinned DMs from Vencord.": "이 파일에는 Vencord에서 고정한 DM이 없어요.",
@@ -4704,6 +4850,10 @@
   "That time has already passed.": "이미 지난 시간이에요.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "\"홀로그램\" 역할 스타일은 색상을 선택하지 않아도 돼요.",
   "The Direct Messages button at the top of the server list closes every open folder.": "서버 목록 맨 위의 다이렉트 메시지 버튼을 누르면 열린 폴더를 모두 닫아요.",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "DoNotTrack 플러그인이 켜져 있어 RustCord가 내 평균을 보내지 않아요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "GIF 선택기가 인기 GIF 대신 즐겨찾는 GIF로 열려요.",
   "The GIFs in it stay in your favourites.": "안에 있는 GIF는 즐겨찾기에 남아요.",
   "The Gifting Badge": "선물 배지",
@@ -4711,6 +4861,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "서버 태그 특전은 배지 팩을 잠금 해제하는 데 필요해요.",
   "The Stage will end immediately.": "스테이지 채널이 즉시 끝나요.",
   "The application did not respond.": "애플리케이션이 응답하지 않았어요.",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "RustCord 창이 열려 있던 최근 몇 시간의 평균이에요. 프로세스 뷰어의 '메모리'와 같은 방식으로 계산해요. 운영체제마다 메모리를 계산하는 방식이 달라서 목록도 따로 있어요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "내 ListenBrainz API의 기본 URL이에요.",
   "The base url of your ListenBrainz instance.": "내 ListenBrainz 인스턴스의 기본 URL이에요.",
   "The bugs won. Press Enter to try again.": "버그가 이겼어요. Enter를 눌러 다시 도전하세요.",
@@ -4812,6 +4966,10 @@
   "These shortcuts work in any app.": "이 단축키는 모든 앱에서 작동합니다.",
   "These shortcuts work when focused on a message.": "메시지를 볼 때 사용하는 단축키입니다.",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "정지는 보통 비밀번호를 변경하면 풀리지만 보장되지는 않아요. 잃으면 안 되는 계정은 사용하지 마세요.",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "이제 몇 초 안에 자동으로 복구돼요. 다른 사람이 휴대폰으로 방송할 때도 마찬가지예요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "상대가 Spotify 듣기를 중지했어요.",
   "Thick": "두껍게",
   "Thickness": "두께",
@@ -5526,6 +5684,10 @@
   "Which names a message's author shows.": "메시지 작성자에게 표시할 이름이에요.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "방송 모드가 켜져 있는 동안 채팅의 모든 초대 링크 코드가 점으로 표시돼요.",
   "While a game is open": "게임이 열려 있는 동안",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "누구의 RustCord가 메모리를 가장 적게 쓰는지 보여 줘요. 참가한 사람만 표시돼요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "통화 중 발언자",
   "Whoops...": "어라...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "이모지를 누구의 그림으로 그릴지 정해요. 나에게만 적용되고 다른 사람은 각자의 그림을 봐요. Windows는 Microsoft, Mac과 iPhone은 Apple, Android와 대부분의 Linux 데스크톱은 Google의 그림을 써요.",
@@ -5542,6 +5704,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows가 사진 속 글자를 읽을 수 있는 언어가 없어요. Windows 언어 설정에서 언어 하나에 \"광학 문자 인식\"을 추가해 주세요.",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows에서 RustCord의 마이크 사용을 허용하지 않아요. Windows 개인정보 보호 설정에서 ‘데스크톱 앱이 마이크에 액세스하도록 허용’을 켜세요.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows에서 이 창은 공유할 수 없어요. 대신 전체 화면을 공유하세요.",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Windows 화면 캡처가 응답하지 않아요. PC를 다시 시작한 다음 다시 시도해 주세요.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Windows 화면 캡처가 응답하지 않아요. 대신 전체 화면을 공유하거나 PC를 다시 시작해 주세요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "우승 답변 • {pct}%",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "직접 정한 순서를 쓰면 다이렉트 메시지의 오른쪽 클릭 메뉴에 \"위로 이동\"과 \"아래로 이동\"이 표시돼요.",
   "Withdraw": "철회",
@@ -5645,7 +5812,13 @@
   "You have to re-join the community before you can use polls again.": "투표 기능을 다시 사용하려면 커뮤니티에 다시 가입해야 해요.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "사용하지 않은 부스트가 {n}개 있어요. {name}을(를) 부스트하면 그중 하나를 사용해요.",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "사용하지 않은 부스트가 {n}개 있어요. {name}을(를) 부스트하면 그중 하나를 사용해요.",
+<<<<<<< HEAD
   "You joined voice on another device.": "다른 기기에서 음성 채널에 참가했어요.",
+=======
+  "You joined the RAM Leaderboard.": "RAM 순위표에 참가했어요.",
+  "You joined voice on another device.": "다른 기기에서 음성 채널에 참가했어요.",
+  "You left the RAM Leaderboard.": "RAM 순위표에서 나갔어요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "모두 확인했어요!",
   "You may lose access to some parts of Discord if you break the rules again.": "또다시 규정을 어기면 Discord의 일부 기능에 액세스할 수 없게 돼요.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "250ms 이상에서는 오디오 지연이 느껴질 수 있어요. 나아지지 않으면 연결을 끊고 다시 참가하세요.",
@@ -5714,6 +5887,11 @@
   "You're in demo mode: codes aren't checked.": "데모 모드예요: 코드를 확인하지 않아요.",
   "You're in demo mode: nothing is sent to Discord.": "데모 모드예요: Discord로 아무것도 보내지 않아요.",
   "You're muted. Unmute to play sounds through your mic.": "마이크가 음소거되어 있어요. 마이크로 사운드를 재생하려면 음소거를 해제하세요.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "순위표에 올라 있지 않아요",
+  "You're on the list within a few minutes.": "몇 분 안에 목록에 올라가요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "서버에서 음소거되어 있어서 마이크로 사운드를 재생할 수 없어요.",
   "You've already adopted this server's tag": "이 서버의 태그를 이미 적용했어요",
   "You've been gifted a game. Accept the gift to add it to your library.": "선물로 게임을 받았어요. 선물을 수락하면 라이브러리에 추가할 수 있어요.",
@@ -5742,6 +5920,10 @@
   "Your Activity": "회원님의 활동",
   "Your Boosts — {n}": "내 부스트 — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "사용자 지정 초대 링크는 즉시 사용할 수 없게 되지만, URL은 30일 동안 예약된 상태로 유지되며, 이후에 예약이 해제되어요.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "내 Discord 이름과 프로필 사진",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "내 Discord 테마",
   "Your Favourites stay saved, even if you toggle this off.": "이 기능을 꺼도 즐겨찾기는 계속 저장돼요.",
   "Your Members Play": "추천 게임",
@@ -5769,6 +5951,11 @@
   "Your application to join the server is awaiting review.": "회원님의 서버 가입 지원서가 검토를 기다리고 있어요.",
   "Your application to join {guildName} has been denied.": "회원님의 {guildName} 가입 지원서가 거절되었어요.",
   "Your application to join {guildName} is awaiting review!": "회원님의 {guildName} 가입 지원서가 검토를 기다리고 있어요!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "내 평균 메모리 사용량과 사용 중인 운영체제({system})",
+  "Your average: {mb}": "내 평균: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "선물을 보낼 때마다 배지도 진화해요. 선물이 환불되거나 부정행위가 감지된 경우는 예외입니다.",
   "Your badges": "내 배지",
   "Your camera is on in the call.": "통화에서 카메라가 켜져 있어요.",
@@ -5800,6 +5987,11 @@
   "Your message is too long...": "메시지가 너무 길어요...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "메시지는 전송되기 전에 번역돼요: Enter를 누르면 번역이 메시지 입력란에 들어가고, 한 번 더 누르면 전송돼요. 번역 버튼을 마우스 오른쪽 버튼으로 클릭하거나 Shift+클릭하면 이 기능을 켜고 끌 수 있어요.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "마이크는 어떤 앱에서든 단축키를 누르고 있는 동안에만 전송됩니다.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "마이크가 항상 켜져 있어요: 들어오는 모든 소리가 전송돼요.",
+  "Your name, picture and average are deleted from rustcord.app.": "내 이름, 사진, 평균이 rustcord.app에서 삭제돼요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "이 서버에서는 별명을 변경할 수 없어요.",
   "Your nickname on this server has been changed to {nickname}.": "이 서버에서 사용하는 별명을 {nickname}(으)로 변경했어요.",
   "Your nickname on this server has been reset.": "이 서버에서 사용하는 별명이 재설정됐어요.",
@@ -5820,6 +6012,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "회원님의 {guildName} 서버는 [{description}]에 대한 Discord 규정을 위반했어요.",
   "Your status stays as it is while you're invisible.": "오프라인 표시 상태일 때는 상태가 바뀌지 않아요.",
   "Your stream ended: {reason}": "스트림이 종료되었어요: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "내 스트림에 소리가 없어요: RustCord가 이 PC에서 재생되는 소리를 녹음할 수 없었어요. PC를 다시 시작하면 해결될 수도 있어요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "스트림이 중지되었어요: {reason}",
   "Your system didn't accept the change.": "시스템에서 변경 사항을 받아들이지 않았어요.",
   "Your theme decides this itself.": "이 설정은 사용 중인 테마가 정해요.",
@@ -5968,6 +6164,10 @@
   "remove the timeout": "타임아웃 해제",
   "rocks are really old": "록은 너무 오래됐죠",
   "role": "역할",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app에는 이 정보와 함께 내 사용자 ID와 마지막 평균을 받은 시각이 저장돼요. 그 밖에는 아무것도 전송되지 않고, 나가면 모두 삭제돼요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "저장",
   "set up Family Centre": "Family Center 설정",
   "skip this question": "이 질문 건너뛰기",
@@ -5987,6 +6187,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "이 채널은 종단 간 암호화를 실행하지 않아요(채널의 누군가, 대개 봇이 이를 지원하지 않아요). RustCord는 암호화된 통화에만 참가해요.",
   "this conversation": "이 대화",
   "this server": "이 서버",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "이 스트림은 종단 간 암호화되지 않았는데, RustCord는 암호화된 스트림에만 참가해요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "이 사용자",
   "threads": "스레드",
   "time them out": "타임아웃",
@@ -6001,6 +6205,10 @@
   "voice channel": "음성 채널",
   "woah how did you get that": "와, 그건 어떻게 얻은 거예요?",
   "wow, this looks so cool": "우와, 정말 멋지네요",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "Discord 계정을 만든 지 30일이 지나지 않았어요",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "친구",
   "your phone number is changed": "전화번호가 변경됨",
   "your profile frame is changed": "프로필 프레임이 변경됨",
@@ -6166,6 +6374,10 @@
   "{n} more friends, groups or servers are gone.": "친구, 그룹 또는 서버 {n}개가 더 사라졌어요.",
   "{n} non-video participant hidden": "영상이 없는 참가자 {n}명 숨김",
   "{n} non-video participants hidden": "영상이 없는 참가자 {n}명 숨김",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{all}분 중 {n}분. RustCord 창이 열려 있는 동안만 측정해요.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n}명 온라인",
   "{n} people are in voice": "{n}명이 음성 채널에 있어요",
   "{n} people are interested": "{n}명이 관심이 있어요",
@@ -6200,6 +6412,10 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}명/{maxPartySize}명이 듣는 중",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} 플레이 중",
   "{percent}% complete": "{percent}% 완료",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "{system} 사용자 {people}명 중 {place}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/월",
   "{price}/month billed annually": "{price}/월(연간 결제 기준)",
   "{provider} player": "{provider} 플레이어",

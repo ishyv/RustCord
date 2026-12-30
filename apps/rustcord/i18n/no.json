@@ -304,6 +304,10 @@
   "Account Info": "Kontoinfo",
   "Account Standing": "Kontostatus",
   "Account Status": "Kontostatus",
+<<<<<<< HEAD
+=======
+  "Account safety.": "Kontosikkerhet.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "Aktiv",
   "Active Now": "Aktive nå",
   "Active Threads": "Aktive tråder",
@@ -421,6 +425,10 @@
   "Affected conversations": "Berørte samtaler",
   "Afrikaans": "afrikaans",
   "After": "Etter",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "Etter et nettverksproblem kommer både chattene og samtalen tilbake av seg selv.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "Aldersgruppe",
   "Age-Restricted Channel": "Kanal med aldersgrense",
   "Agree to rules": "Godta reglene",
@@ -537,6 +545,10 @@
   "Also the bell in the message box.": "Også bjellen i meldingsboksen.",
   "Alternative formatting": "Alternativ formatering",
   "Always": "Alltid",
+<<<<<<< HEAD
+=======
+  "Always Open": "Alltid åpen",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "Oversett alltid denne kanalen",
   "Always animate": "Alltid animasjon",
   "Always on": "Alltid på",
@@ -571,6 +583,10 @@
   "Anonymise by default": "Anonymiser som standard",
   "Anonymise file name: off": "Anonymt filnavn: av",
   "Anonymise file name: on": "Anonymt filnavn: på",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "En annen PC med denne kontoen har tatt plassen din, eller så utløp den etter en måned. Meld deg på igjen for å komme på listen.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "En annen emoji",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "Et annet program har mikrofonen din for seg selv. Lukk det programmet, eller velg en annen inndataenhet.",
   "Answer a few questions to join {guildName}": "Svar på noen spørsmål for å bli med i {guildName}",
@@ -894,7 +910,11 @@
   "Change Nameplate": "Endre navneskilt",
   "Change Nickname": "Endre kallenavn",
   "Change Server Icon": "Bytt serverikon",
+<<<<<<< HEAD
   "Change Stream": "Bytt strøm",
+=======
+  "Change Windows": "Bytt vindu",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "Endre gruppenavn og ikon",
   "Change language": "Bytt språk",
   "Change nickname on this server.": "Endre kallenavn på denne serveren.",
@@ -904,6 +924,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "Endre fargemetning, slå på høykontrastmodus og annet",
   "Change sound": "Bytt lyd",
   "Change the topic": "Endre emnet",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "Bytt hva du strømmer.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "Endre apptema",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "Endre lyden på mikrofonen. Lytt med Test av mikrofon under Tale og video.",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "Endrer utseendet og følelsen i hele RustCord. Fargetemaet ditt forblir som det er.",
@@ -1271,8 +1295,15 @@
   "Couldn't find that message (it may have been deleted).": "Kunne ikke finne den meldingen (den kan ha blitt slettet).",
   "Couldn't finish linking that account: {e}": "Kunne ikke fullføre koblingen av den kontoen: {e}",
   "Couldn't generate the template": "Kunne ikke opprette malen",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "Kunne ikke bli med i tale: {why}",
   "Couldn't leave the group: {e}": "Kunne ikke forlate gruppen: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "Kunne ikke melde deg på topplisten: {error}",
+  "Couldn't join voice: {why}": "Kunne ikke bli med i tale: {why}",
+  "Couldn't leave the group: {e}": "Kunne ikke forlate gruppen: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "Kunne ikke forlate topplisten. Prøv igjen senere.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "Kunne ikke forlate serveren: {e}",
   "Couldn't load commands: {error}": "Kunne ikke laste kommandoer: {error}",
   "Couldn't load messages: {error}": "Kunne ikke laste meldinger: {error}",
@@ -1285,6 +1316,10 @@
   "Couldn't load the first message in this thread.": "Den første meldingen i denne tråden kunne ikke lastes inn.",
   "Couldn't load the full profile: {error}": "Kunne ikke laste hele profilen: {error}",
   "Couldn't load the language ({e})": "Kunne ikke laste inn språket ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "Kunne ikke laste topplisten.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "Kunne ikke laste inn medlemmene: {error}",
   "Couldn't load the members: {e}": "Kunne ikke laste medlemmene: {e}",
   "Couldn't load the posts: {e}": "Kunne ikke laste innleggene: {e}",
@@ -1523,6 +1558,10 @@
   "Default Keybinds": "Standard hurtigtaster",
   "Default Permissions": "Standardtillatelser",
   "Default Themes": "Standardtemaer",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "Standardverdi for brukervolum",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "Standardfarger (ingen gradient)",
   "Default notifications to only @mentions": "Sett standardvarsler til kun @-nevninger",
   "Default server settings": "Standard serverinnstillinger",
@@ -1616,6 +1655,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord svarte ikke på forespørselen om å bli med (ingen tillatelse, eller er kanalen full?)",
   "Discord didn't apply the Boost: {e}": "Discord brukte ikke boosten: {e}",
   "Discord didn't assign a voice server": "Discord tildelte ikke en taleserver",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord bekreftet ikke kontoen din",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord telte ikke den seertiden: {e}",
   "Discord didn't disable {title}: {e}": "Discord deaktiverte ikke {title}: {e}",
   "Discord didn't enable {title}: {e}": "Discord aktiverte ikke {title}: {e}",
@@ -1873,6 +1916,10 @@
   "Every other {weekday}": "Annenhver {weekday}",
   "Every role is here already. Type to find members.": "Alle roller er allerede her. Skriv for å finne medlemmer.",
   "Every weekday (Monday to Friday)": "Hver ukedag (mandag til fredag)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "Alle som åpner denne siden, kan deretter se:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "Alle",
   "Everyone welcome {who}!": "Si hei til {who}!",
   "Everything in Basic, plus": "Alt i Basic, pluss",
@@ -2058,6 +2105,10 @@
   "From a specific user": "Fra en bestemt bruker",
   "From gaming, to music, to learning, there's a place for you.": "Fra spill til musikk til kunnskapsformidling – det finnes et sted for deg.",
   "From {u}": "Fra {u}",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "Frosne og uskarpe strømmer.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "Fullskjerm",
   "GIF": "GIF",
   "GIFs": "GIF-er",
@@ -2278,6 +2329,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "Hvor lenge du må være borte fra datamaskinen før telefonen får varslene i stedet.",
   "How loud it speaks, in percent.": "Hvor høyt den snakker, i prosent.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Hvor høyt meldingslyder, innkommende samtaler og samtalelyder spilles. Stemmer i samtaler beholder sitt eget lydnivå.",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "Hvor høyt du hører folk i samtaler inntil du endrer deres eget brukervolum.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "Hvor høyt lyder sendt gjennom mikrofonen din spilles, i prosent. Lydens eget volum og ditt lydnivå for lydkatalog gjelder også.",
   "How loud the application's audio sent through your mic is, in percent.": "Hvor høyt programlyden som sendes gjennom mikrofonen din, er, i prosent.",
   "How many are in the party. Only shown when Playing; set both party fields.": "Hvor mange som er i gruppen. Vises bare når du spiller; fyll ut begge gruppefeltene.",
@@ -2326,6 +2381,10 @@
   "If you want to join in the future, you’ll have to apply again.": "Hvis du vil bli med i fremtiden, må du søke igjen.",
   "Ignore": "Ignorer",
   "Ignore & Block": "Ignorer og blokker",
+<<<<<<< HEAD
+=======
+  "Ignore a call.": "Ignorer et anrop.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "Ignorer boter",
   "Ignore my messages": "Ignorer meldingene mine",
   "Ignore yourself": "Ignorer deg selv",
@@ -2437,6 +2496,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "Det skjedde rett etter at du blokkerte noen eller opphevet en blokkering, og Discord kan ha suspendert kontoen.",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "Det skjedde rett etter at du prøvde å bli med i en server, og Discord kan ha suspendert kontoen.",
   "It may take a few minutes for the DNS record to propagate.": "Det kan ta noen minutter før DNS-oppføringen er fylt ut.",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "Det slutter å ringe hos deg, og den som ringer, får ikke vite det.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "Den er installert og starter neste gang RustCord starter. Start på nytt for å bruke den nå.",
   "It's quiet for now...": "Foreløpig er det stille ...",
   "It's too late to request a review": "Det er for sent å be om en gjennomgang",
@@ -2467,9 +2530,17 @@
   "Join a Server": "Koble til en server",
   "Join a voice channel to stream.": "Bli med i en talekanal for å strømme.",
   "Join a voice channel to use the soundboard.": "Bli med i en talekanal for å bruke lydkatalogen.",
+<<<<<<< HEAD
   "Join group DMs for you": "Bli med i direkte gruppemeldinger for deg",
   "Join method not available": "Metoden for å bli med er ikke tilgjengelig",
   "Join servers for you": "Bli med i servere for deg",
+=======
+  "Join and Leave Volume": "Lydnivå for tilkobling og frakobling",
+  "Join group DMs for you": "Bli med i direkte gruppemeldinger for deg",
+  "Join method not available": "Metoden for å bli med er ikke tilgjengelig",
+  "Join servers for you": "Bli med i servere for deg",
+  "Join the RAM Leaderboard?": "Vil du melde deg på RAM-topplisten?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "Bli med i RustCord-fellesskapet",
   "Join the speakers in {stageChannelHook}": "Bli med foredragsholderne i {stageChannelHook}",
   "Join the voice channel to watch.": "Bli med i talekanalen for å se på.",
@@ -2566,6 +2637,10 @@
   "Leave Server": "Forlat serveren",
   "Leave Thread": "Forlat tråd",
   "Leave calls when alone": "Forlat samtaler når du er alene",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "Vil du forlate RAM-topplisten?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "Forlat scenen",
   "Leave the names in servers alone.": "La navnene på servere være.",
   "Leave voice?": "Forlate talechat?",
@@ -2588,6 +2663,10 @@
   "Levels": "Nivåer",
   "Light": "Lys",
   "Light skin tone": "Lys hudtone",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "Mindre krevende skjermdeling.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "Lyshet",
   "Like": "Lik",
   "Limit reached! Release to Cancel": "Grense nådd! Slipp opp for å avbryte",
@@ -2660,6 +2739,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "Leter du etter kontroller per server? Åpne servermenyen og velg Personverninnstillinger.",
   "Looking for text…": "Leter etter tekst…",
   "Looks like you already claimed this gift.": "Ser ut til at du allerede har hentet denne gaven.",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "Brutte tilkoblinger.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "Lottie-klistremerker kan ikke sendes som FakeNitro-lenker.",
   "Low": "Lav",
   "Luminary": "Lysgiver",
@@ -2749,6 +2832,10 @@
   "Maximum video height": "Maksimal videohøyde",
   "May contain sensitive content": "Kan inneholde støtende materiale",
   "Measuring ping…": "Måler ping…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "Måler minnebruken din",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "Måler…",
   "Media": "Media",
   "Media, Files and Links": "Medier, filer og lenker",
@@ -2915,6 +3002,10 @@
   "Mute Server": "Demp server",
   "Mute Soundboard": "Demp lydpanelet",
   "Mute Thread": "Demp tråd",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "Lydnivå for Demp og Slå av lyd",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "Varighet for demping",
   "Mute stream audio": "Demp lyd fra strøm",
   "Mute {name}": "Demp {name}",
@@ -3112,8 +3203,16 @@
   "No unused Boosts": "Ingen ubrukte boosts",
   "No widgets on screen": "Ingen moduler på skjermen",
   "No, just disconnect quietly": "Nei, bare koble fra stille",
+<<<<<<< HEAD
   "Noice!": "Støy!",
   "Noise Suppression": "Støydemping",
+=======
+  "Nobody yet": "Ingen ennå",
+  "Noice!": "Støy!",
+  "Noise Suppression": "Støydemping",
+  "Noise Suppression off": "Støydemping slått av",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "Støydemping ble slått av, så ingen profil er valgt. Mikrofonen din sender fortsatt bare lyd over nivået for inngangsfølsomhet.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "Ingen",
   "None of your servers has a tag yet.": "Ingen av serverne dine har en tagg ennå.",
   "Norwegian": "Norsk",
@@ -3198,6 +3297,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "På noen PC-er kan ikke Windows ta opp et spill i eksklusiv fullskjerm, og strømmen din fryser. RustCord gjør da spillets vindu én piksel høyere mens du strømmer det, slik at Windows kan ta det opp. Dette kan koste spillet litt ytelse.",
   "On the desktop app": "I skrivebordsappen",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "På skrivebordsappen animeres klistremerkene når du holder musepekeren over dem eller fokuserer på dem. På mobilappen animeres klistremerkene når du trykker lenge på dem.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "Kommer i tillegg til Lydnivå for varsler. Strømmer som starter og stopper, regnes som tilkobling og frakobling, og Trykk og Snakk som Demp og Slå av lyd.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "På til du slår den av.",
   "On until {time}.": "På til {time}.",
   "Once moderators begin moderating, you can moderate the moderation here.": "Når moderatorer begynner å moderere, kan du moderere moderasjonen her.",
@@ -3576,6 +3679,11 @@
   "Quiet text": "Dempet tekst",
   "Quit RustCord": "Lukk RustCord",
   "Quote": "Sitat",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "RAM-topplisten",
+  "RAM Leaderboard.": "RAM-topplisten.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "Bare RAM som RustCord bruker. Dette er tallet {monitor} viser.",
   "RARE": "Sjeldent",
   "REGEX PATTERNS": "REGEX-MØNSTRE",
@@ -3848,6 +3956,10 @@
   "Right-click to copy its text": "Høyreklikk for å kopiere teksten",
   "Right-click to copy the address.": "Høyreklikk for å kopiere adressen.",
   "Ring": "Ring",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "Lydnivå for ringetone",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "Ring med glød",
   "Ripple": "Krusning",
   "Robot": "Robot",
@@ -3889,6 +4001,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "RustCord forlot samtalen fordi du hadde vært alene i 5 minutter.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord ser etter nye versjoner hvert 5. minutt og viser den grønne knappen øverst når en er ute. Ingenting lastes ned.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord har ikke lov til å ta opp skjermen ennå: tillat det i Systeminnstillinger → Personvern og sikkerhet → Skjermopptak, og start RustCord på nytt",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "RustCord måler og sender ingenting til dette før du melder deg på.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord skriver nå forespørslene sine til Discord slik en nettleser gjør.",
   "RustCord sends while it hears you speak.": "RustCord sender mens den hører deg snakke.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "RustCord sender mens du snakker, over nivået for inngangsfølsomhet.",
@@ -3911,6 +4027,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "RustCords innebygde hurtigtaster. {keys} viser dem hvor som helst.",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "RustCords innebygde modsystem. Programtillegg merket «Vencord-port» fungerer som Vencord-tillegget med samme navn.",
   "RustCord's language": "Språket til RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "Forespørslene fra RustCord til Discord ligner nå enda mer på dem en nettleser sender.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "Kanal for sikkerhetsvarsler",
   "SERVER NAME": "Servernavn",
   "SERVER WIDGET": "Servermodul",
@@ -4091,6 +4211,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "Send mikrofonen din bare mens hurtigtasten holdes inne (Tale og video → Inndatamodus).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Sender venneforespørsler én og én, slik at Discord ikke flagger kontoen din.",
   "Sends an alert with the flagged message to a channel.": "Sender et varsel med den flaggede meldingen til en kanal.",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "Sender alt mikrofonen din fanger opp, uansett inngangsfølsomhet.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "Filter for sensitivt innhold",
   "Sent": "Sendt",
   "Sent a sticker: {stickerName}": "Sendte et klistremerke: {stickerName}",
@@ -4177,6 +4301,10 @@
   "Setting: {name}": "Innstilling: {name}",
   "Settings": "Innstillinger",
   "Settings saved to the file.": "Innstillingene er lagret i filen.",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "Under Innstillinger ser du hvem som kjører RustCord med minst minne. Ingen kommer på listen uten selv å melde seg på.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "Flere personer skriver …",
   "Sexual Content": "Seksuelt innhold",
   "Shake": "Risting",
@@ -4202,6 +4330,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "Skjermdeling krever macOS 12.3 eller nyere",
   "Sharing their screen": "Deling av skjermen deres",
   "Sharing your activity (click to stop)": "Deler aktiviteten din (klikk for å stoppe)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "Skjermdeling bruker nå bare omtrent halvparten så mye prosessortid som før.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "Butikk",
   "Shop All": "Kjøp fra alle",
   "Shop All {name}": "Sjekk alt fra {name}",
@@ -4525,6 +4657,10 @@
   "Stop posting updates from {name} in {server}?": "Slutte å legge ut oppdateringer fra {name} i {server}?",
   "Stopped watching: {reason}": "Sluttet å se på: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "Hindrer at meldingen sendes. Medlemmer ser en melding i kanalen.",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "Stopper ringingen på denne enheten. Den som ringer, får ikke vite det.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "Stoppeklokke (1:02:03)",
   "Strawberry Lemonade": "Jordbærlimonade",
   "Stream Attenuation": "Strømdemping",
@@ -4595,6 +4731,10 @@
   "Switch accounts, sign in, sign out, go wild.": "Bytt mellom kontoer, logg på, logg av, slå deg løs.",
   "Switch channel": "Bytt kanal",
   "Switch failed, sorry :(": "Byttet mislyktes. Beklager :(",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "Bytt til et annet vindu eller en annen skjerm mens du er live. Strømmen fortsetter uten avbrudd.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "Slår stille skriving av og på.",
   "Switching to a server that's in a closed folder opens that folder.": "Bytter du til en server i en lukket mappe, åpnes mappen.",
   "Symbols": "Symboler",
@@ -4669,6 +4809,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": "Takket være et annet sjenerøst menneske, har du nå tilgang til forbedrede chatfordeler i {n} år.",
   "Thanks!": "Takk!",
   "That account needs to log in again.": "Den kontoen må logge inn på nytt.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "Dermed ser de, og Discord, også at du bruker RustCord.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "Den koden er ikke gyldig. Sjekk den og prøv igjen.",
   "That code wasn't accepted.": "Den koden ble ikke godtatt.",
   "That file has no pinned DMs from Vencord.": "Filen har ingen festede direktemeldinger fra Vencord.",
@@ -4681,6 +4825,10 @@
   "That time has already passed.": "Det tidspunktet har allerede passert.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "Rollestilen \"Holografisk\" krever ikke at du velger noen farger.",
   "The Direct Messages button at the top of the server list closes every open folder.": "Knappen Direktemeldinger øverst i serverlisten lukker alle åpne mapper.",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "Programtillegget DoNotTrack er på, så RustCord sender ikke gjennomsnittet ditt.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "GIF-velgeren åpner på favoritt-GIF-ene dine i stedet for trendsiden.",
   "The GIFs in it stay in your favourites.": "GIF-ene i den blir værende i favorittene dine.",
   "The Gifting Badge": "Gavemerket",
@@ -4688,6 +4836,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "Servertaggfordelen kreves for å låse opp merkepakker.",
   "The Stage will end immediately.": "Scenen avsluttes umiddelbart.",
   "The application did not respond.": "Appen svarte ikke.",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "Gjennomsnittet for de siste timene med RustCords vindu åpent, beregnet på samme måte som Minne i Prosessvisning. Systemene beregner minne ulikt, så hvert system har sin egen liste.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "Basis-URL-en til ListenBrainz-API-et ditt.",
   "The base url of your ListenBrainz instance.": "Basis-URL-en til ListenBrainz-instansen din.",
   "The bugs won. Press Enter to try again.": "Bugsene vant. Trykk på Enter for å prøve igjen.",
@@ -4789,6 +4941,10 @@
   "These shortcuts work in any app.": "Disse hurtigtastene fungerer i alle apper.",
   "These shortcuts work when focused on a message.": "Disse snarveiene fungerer når det fokuseres på en melding.",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "Suspenderingen tar vanligvis slutt når passordet er endret, men det er ingen garanti. Ikke bruk en konto du ikke har råd til å miste.",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "De retter seg selv i løpet av få sekunder, også når noen strømmer fra en telefon.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "De sluttet å høre på Spotify.",
   "Thick": "Tykk",
   "Thickness": "Tykkelse",
@@ -5498,6 +5654,10 @@
   "Which names a message's author shows.": "Hvilke navn forfatteren av en melding viser.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "Mens strømmermodus er på, vises koden i hver invitasjonslenke i chatten som prikker.",
   "While a game is open": "Mens et spill er åpent",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "Her ser du hvem som kjører RustCord med minst minne. Bare de som melder seg på, er med.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "Hvem som snakker i samtalen",
   "Whoops...": "Oops …",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "Hvem sine bilder emojier tegnes med, bare for deg: alle andre ser sine egne. Windows bruker Microsofts, Mac og iPhone Apples, og Android og de fleste Linux-skrivebord Googles.",
@@ -5514,6 +5674,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows kan ikke lese noen av språkene dine i bilder. Legg til «Optisk tegngjenkjenning» på et av dem i språkinnstillingene i Windows.",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows lar ikke RustCord bruke mikrofonen din. Slå på «La skrivebordsapper få tilgang til mikrofonen» i personverninnstillingene i Windows.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows lar ikke dette vinduet bli delt. Del hele skjermen i stedet.",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Skjermopptaket i Windows svarer ikke. Start PC-en på nytt, og prøv igjen.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Skjermopptaket i Windows svarer ikke. Del hele skjermen i stedet, eller start PC-en på nytt.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "Vinnersvar • {pct} %",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "Med din egen rekkefølge ligger Flytt opp og Flytt ned i høyreklikkmenyen til en direktemelding.",
   "Withdraw": "Trekk tilbake",
@@ -5617,7 +5782,13 @@
   "You have to re-join the community before you can use polls again.": "Du må bli med i fellesskapet igjen før du kan bruke meningsmålinger.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "Du har {n} ubrukt boost. Å boost {name} bruker én av dem.",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "Du har {n} ubrukte boosts. Å boost {name} bruker én av dem.",
+<<<<<<< HEAD
   "You joined voice on another device.": "Du ble med i tale på en annen enhet.",
+=======
+  "You joined the RAM Leaderboard.": "Du har meldt deg på RAM-topplisten.",
+  "You joined voice on another device.": "Du ble med i tale på en annen enhet.",
+  "You left the RAM Leaderboard.": "Du har forlatt RAM-topplisten.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "Du kom deg gjennom alt!",
   "You may lose access to some parts of Discord if you break the rules again.": "Det kan hende du mister tilgangen til enkelte deler av Discord hvis du bryter reglene igjen.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "Du kan merke forsinket lyd ved 250 ms eller mer. Hvis det ikke stabiliserer seg, kobler du fra og blir med igjen.",
@@ -5686,6 +5857,11 @@
   "You're in demo mode: codes aren't checked.": "Du er i demomodus: koder sjekkes ikke.",
   "You're in demo mode: nothing is sent to Discord.": "Du er i demomodus: ingenting sendes til Discord.",
   "You're muted. Unmute to play sounds through your mic.": "Du er dempet. Opphev dempingen for å spille av lyder gjennom mikrofonen din.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "Du er ikke på topplisten",
+  "You're on the list within a few minutes.": "Du kommer på listen i løpet av noen få minutter.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "Du er dempet på serveren, så lyder kan ikke spilles av gjennom mikrofonen din.",
   "You've already adopted this server's tag": "Du har allerede tatt i bruk denne serverens tagg",
   "You've been gifted a game. Accept the gift to add it to your library.": "Du har fått et spill i gave! Godta gaven for å legge den til i biblioteket ditt.",
@@ -5714,6 +5890,10 @@
   "Your Activity": "Aktiviteten din",
   "Your Boosts — {n}": "Boostene dine — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "Den egendefinerte invitasjonslenken slutter umiddelbart å fungere, men URL-en holdes av for deg i ytterligere 30 dager før den gjøres tilgjengelig for andre.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "Discord-navnet og profilbildet ditt",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "Discord-temaet ditt",
   "Your Favourites stay saved, even if you toggle this off.": "Favorittene dine forblir lagret, selv om du slår dette av.",
   "Your Members Play": "Medlemmene dine spiller",
@@ -5741,6 +5921,11 @@
   "Your application to join the server is awaiting review.": "Din søknad om å bli med i serveren venter på gjennomgang.",
   "Your application to join {guildName} has been denied.": "Din søknad om å bli med i {guildName} ble avslått.",
   "Your application to join {guildName} is awaiting review!": "Din søknad om å bli med i {guildName} venter på godkjenning!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "Den gjennomsnittlige minnebruken din, og at du bruker {system}",
+  "Your average: {mb}": "Gjennomsnittet ditt: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "Merket utvikles etter hvert som du gir gaver. Det er unntak for situasjoner der det gis tilbakebetaling for en gave, eller det oppdages bedrageri.",
   "Your badges": "Merkene dine",
   "Your camera is on in the call.": "Kameraet ditt er på i samtalen.",
@@ -5772,6 +5957,11 @@
   "Your message is too long...": "Meldingen din er for lang...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "Meldingene dine oversettes før de sendes: Enter legger oversettelsen i meldingsfeltet, og Enter igjen sender den. Høyreklikk eller Shift+klikk på oversettelsesknappen for å slå dette av eller på.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "Mikrofonen din sendes bare mens du holder inne snarveien, i alle apper.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "Mikrofonen din forblir åpen: alt den fanger opp, blir sendt.",
+  "Your name, picture and average are deleted from rustcord.app.": "Navnet, bildet og gjennomsnittet ditt slettes fra rustcord.app.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "Kallenavnet ditt kunne ikke endres på denne serveren.",
   "Your nickname on this server has been changed to {nickname}.": "Kallenavnet ditt på denne serveren er byttet til {nickname}.",
   "Your nickname on this server has been reset.": "Kallenavnet ditt på denne serveren er tilbakestilt.",
@@ -5792,6 +5982,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "Serveren din, {guildName}, har brutt Discords regler om [{description}]",
   "Your status stays as it is while you're invisible.": "Statusen din forblir som den er mens du er usynlig.",
   "Your stream ended: {reason}": "Strømmen din ble avsluttet: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "Strømmen din har ingen lyd: RustCord kunne ikke ta opp det denne PC-en spiller av. Det kan hjelpe å starte PC-en på nytt.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "Strømmen din stoppet: {reason}",
   "Your system didn't accept the change.": "Systemet ditt godtok ikke endringen.",
   "Your theme decides this itself.": "Temaet ditt bestemmer dette selv.",
@@ -5940,6 +6134,10 @@
   "remove the timeout": "oppheve timeouten",
   "rocks are really old": "steiner er kjempegamle",
   "role": "Rolle",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app lagrer dette, bruker-ID-en din og når det siste gjennomsnittet ditt kom inn. Ingenting annet sendes, og når du forlater topplisten, slettes alt.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "Lagre",
   "set up Family Centre": "Sett opp familiesenter",
   "skip this question": "hopp over dette spørsmålet",
@@ -5959,6 +6157,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "denne kanalen kjører ikke ende-til-ende-kryptering (noen i den, ofte en bot, støtter det ikke). RustCord blir bare med i krypterte samtaler.",
   "this conversation": "denne samtalen",
   "this server": "denne serveren",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "denne strømmen er ikke ende-til-ende-kryptert, og RustCord kobler seg bare til krypterte strømmer.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "denne brukeren",
   "threads": "Tråder",
   "time them out": "gi dem timeout",
@@ -5973,6 +6175,10 @@
   "voice channel": "Talekanal",
   "woah how did you get that": "wow, hvor fikk du tak i det",
   "wow, this looks so cool": "jøss, dette ser så kult ut",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "Discord-kontoen din er under 30 dager gammel",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "kompisen din",
   "your phone number is changed": "telefonnummeret ditt er endret",
   "your profile frame is changed": "profilrammen din endres",
@@ -6134,6 +6340,10 @@
   "{n} more friends, groups or servers are gone.": {"plural": "n", "one": "{n} venn, gruppe eller server til er borte.", "other": "{n} venner, grupper eller servere til er borte."},
   "{n} non-video participant hidden": "{n} deltaker uten video skjult",
   "{n} non-video participants hidden": "{n} deltakere uten video skjult",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{n} av {all} minutter. Tiden telles mens RustCords vindu er åpent.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n} pålogget",
   "{n} people are in voice": "{n} personer er i tale",
   "{n} people are interested": {"plural": "n", "one": "{n} person er interessert", "other": "{n} personer er interessert"},
@@ -6168,6 +6378,10 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}/{maxPartySize} hører på",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} spiller",
   "{percent}% complete": "{percent} % fullført",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "{place} av {people} på {system}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/måned",
   "{price}/month billed annually": "{price} per måned, faktureres årlig",
   "{provider} player": "{provider}-spiller",

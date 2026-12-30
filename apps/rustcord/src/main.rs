@@ -16,6 +16,10 @@ mod keybinds;
 mod music_rich_presence;
 mod quest_video;
 mod quiet;
+<<<<<<< HEAD
+=======
+mod ram_board;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 mod registry;
 mod release_notes;
 mod rgb;
@@ -41,7 +45,10 @@ mod backend;
 mod better_sessions;
 mod browser_locale;
 mod compress;
+<<<<<<< HEAD
 mod crocshare;
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 mod dates;
 mod decompress;
 mod bad_domains;

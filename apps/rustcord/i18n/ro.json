@@ -304,6 +304,10 @@
   "Account Info": "Informații despre cont",
   "Account Standing": "Reputație cont",
   "Account Status": "Stare cont",
+<<<<<<< HEAD
+=======
+  "Account safety.": "Siguranța contului.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active Now": "Activitate acum",
   "Active Threads": "Fire active",
   "Active account": "Cont activ",
@@ -420,6 +424,10 @@
   "Affected conversations": "Conversații afectate",
   "Afrikaans": "afrikaans",
   "After": "După",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "După o problemă de rețea, conversațiile tale și apelul revin singure.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "Grupa de vârstă",
   "Age-Restricted Channel": "Canal cu restricționare în funcție de vârstă",
   "Agree to rules": "Acceptă regulamentul",
@@ -536,6 +544,10 @@
   "Also the bell in the message box.": "Și clopoțelul din caseta de mesaj.",
   "Alternative formatting": "Formatare alternativă",
   "Always": "Întotdeauna",
+<<<<<<< HEAD
+=======
+  "Always Open": "Microfon mereu deschis",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "Tradu mereu acest canal",
   "Always animate": "Animă întotdeauna",
   "Always on": "Mereu activat",
@@ -570,6 +582,10 @@
   "Anonymise by default": "Anonimizează implicit",
   "Anonymise file name: off": "Nume de fișier anonim: oprit",
   "Anonymise file name: on": "Nume de fișier anonim: pornit",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "Alt PC cu acest cont ți-a luat locul sau participarea ta a expirat după o lună. Alătură-te din nou ca să fii în listă.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "Alt emoji",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "Alt program folosește microfonul în mod exclusiv. Închide programul sau alege alt dispozitiv de intrare.",
   "Answer a few questions to join {guildName}": "Răspunde la câteva întrebări pentru a te alătura la {guildName}",
@@ -894,7 +910,11 @@
   "Change Nameplate": "Schimbă eticheta pentru nume",
   "Change Nickname": "Schimbă porecla",
   "Change Server Icon": "Schimbă pictograma serverului",
+<<<<<<< HEAD
   "Change Stream": "Schimbă streamul",
+=======
+  "Change Windows": "Schimbă fereastra",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "Schimbă numele și pictograma grupului",
   "Change language": "Schimbă limba",
   "Change nickname on this server.": "Schimbă-ți porecla pe acest server.",
@@ -904,6 +924,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "Schimbă saturația culorilor, activează modul cu contrast ridicat și altele",
   "Change sound": "Schimbă sunetul",
   "Change the topic": "Schimbă subiectul",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "Schimbă ce transmiți.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "Schimbă-ți tema din aplicație",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "Schimbă sunetul microfonului. Ascultă-l cu Test microfon din Voce și video.",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "Schimbă aspectul și senzația întregului RustCord. Tema ta de culori rămâne la fel.",
@@ -1270,8 +1294,15 @@
   "Couldn't find that message (it may have been deleted).": "Nu s-a putut găsi acel mesaj (poate a fost șters).",
   "Couldn't finish linking that account: {e}": "Nu s-a putut finaliza conectarea acelui cont: {e}",
   "Couldn't generate the template": "Nu s-a putut genera șablonul",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "Nu s-a putut intra în canalul de voce: {why}",
   "Couldn't leave the group: {e}": "Nu s-a putut părăsi grupul: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "Nu te-ai putut alătura clasamentului: {error}",
+  "Couldn't join voice: {why}": "Nu s-a putut intra în canalul de voce: {why}",
+  "Couldn't leave the group: {e}": "Nu s-a putut părăsi grupul: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "Nu ai putut ieși din clasament. Încearcă din nou mai târziu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "Nu s-a putut părăsi serverul: {e}",
   "Couldn't load commands: {error}": "Nu s-au putut încărca comenzile: {error}",
   "Couldn't load messages: {error}": "Nu s-au putut încărca mesajele: {error}",
@@ -1284,6 +1315,10 @@
   "Couldn't load the first message in this thread.": "Primul mesaj din acest fir nu a putut fi încărcat.",
   "Couldn't load the full profile: {error}": "Nu s-a putut încărca profilul complet: {error}",
   "Couldn't load the language ({e})": "Nu s-a putut încărca limba ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "Nu s-a putut încărca clasamentul.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "Membrii nu au putut fi încărcați: {error}",
   "Couldn't load the members: {e}": "Nu s-au putut încărca membrii: {e}",
   "Couldn't load the posts: {e}": "Nu s-au putut încărca postările: {e}",
@@ -1522,6 +1557,10 @@
   "Default Keybinds": "Scurtături taste implicite",
   "Default Permissions": "Permisiuni implicite",
   "Default Themes": "Teme implicite",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "Volum utilizator implicit",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "Culori implicite (fără gradient)",
   "Default notifications to only @mentions": "Notificări implicite doar pentru @mențiuni",
   "Default server settings": "Setările implicite ale server-ului",
@@ -1615,6 +1654,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord nu a răspuns la alăturare (lipsă permisiune sau canalul e plin?)",
   "Discord didn't apply the Boost: {e}": "Discord nu a aplicat Boostul: {e}",
   "Discord didn't assign a voice server": "Discord nu a atribuit un server de voce",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord nu ți-a confirmat contul",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord nu a numărat acel timp de vizionare: {e}",
   "Discord didn't disable {title}: {e}": "Discord nu a dezactivat {title}: {e}",
   "Discord didn't enable {title}: {e}": "Discord nu a activat {title}: {e}",
@@ -1871,6 +1914,10 @@
   "Every other {weekday}": "O dată la două zile de {weekday}",
   "Every role is here already. Type to find members.": "Toate rolurile sunt deja aici. Scrie pentru a găsi membri.",
   "Every weekday (Monday to Friday)": "În fiecare zi lucrătoare (de luni până vineri)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "Apoi, oricine deschide această pagină vede:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "Toată lumea",
   "Everyone welcome {who}!": "Să-i urăm cu toții bun venit lui {who}!",
   "Everything in Basic, plus": "Tot ce include Basic, plus",
@@ -2053,6 +2100,10 @@
   "From a specific user": "De la un anumit utilizator",
   "From gaming, to music, to learning, there's a place for you.": "Avem locul perfect pentru tine, indiferent dacă te interesează jocurile, muzica sau studiile.",
   "From {u}": "De la {u}",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "Stream-uri înghețate și neclare.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "Ecran complet",
   "GIF": "GIF",
   "GIFs": "GIF-uri",
@@ -2272,6 +2323,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "Cât timp trebuie să fii departe de computer înainte ca notificările să ajungă pe telefon.",
   "How loud it speaks, in percent.": "Cât de tare vorbește, în procente.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Cât de tare se aud sunetele mesajelor, apelurile primite și sunetele din apeluri. Vocile din apeluri își păstrează propriul volum.",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "Cât de tare se aud ceilalți în apeluri până le schimbi individual „Volum utilizator”.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "Cât de tare sună sunetele trimise prin microfonul tău, în procente. Se aplică și volumul propriu al sunetului și Volumul Soundboard.",
   "How loud the application's audio sent through your mic is, in percent.": "Cât de tare se aude sunetul aplicației trimis prin microfon, în procente.",
   "How many are in the party. Only shown when Playing; set both party fields.": "Câți sunt în grup. Afișat doar la Joacă; completează ambele câmpuri ale grupului.",
@@ -2320,6 +2375,10 @@
   "If you want to join in the future, you’ll have to apply again.": "Va trebui să trimiți din nou o cerere, dacă vrei să te alături în viitor.",
   "Ignore": "Ignoră",
   "Ignore & Block": "Ignoră și blochează",
+<<<<<<< HEAD
+=======
+  "Ignore a call.": "Ignoră un apel.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "Ignoră boții",
   "Ignore my messages": "Ignoră mesajele mele",
   "Ignore yourself": "Ignoră-te pe tine",
@@ -2430,6 +2489,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "S-a întâmplat imediat după ce ai blocat sau deblocat pe cineva, iar Discord e posibil să fi suspendat contul.",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "S-a întâmplat imediat după ce ai încercat să intri pe un server, iar Discord e posibil să fi suspendat contul.",
   "It may take a few minutes for the DNS record to propagate.": "Este posibil ca propagarea înregistrării DNS să dureze câteva minute.",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "Oprește soneria la tine, iar apelantul nu este anunțat.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "E instalată și pornește data viitoare când pornește RustCord. Repornește pentru a o folosi acum.",
   "It's quiet for now...": "Deocamdată e liniște...",
   "It's too late to request a review": "E prea târziu pentru a solicita o reanalizare",
@@ -2459,9 +2522,17 @@
   "Join a Server": "Alătură-te unui server",
   "Join a voice channel to stream.": "Intră într-un canal de voce pentru a transmite.",
   "Join a voice channel to use the soundboard.": "Intră într-un canal de voce pentru a folosi soundboardul.",
+<<<<<<< HEAD
   "Join group DMs for you": "Să se alăture grupurilor de mesaje directe pentru tine",
   "Join method not available": "Această metodă de alăturare nu este disponibilă",
   "Join servers for you": "Să se alăture serverelor pentru tine",
+=======
+  "Join and Leave Volume": "Volum la alăturare și plecare",
+  "Join group DMs for you": "Să se alăture grupurilor de mesaje directe pentru tine",
+  "Join method not available": "Această metodă de alăturare nu este disponibilă",
+  "Join servers for you": "Să se alăture serverelor pentru tine",
+  "Join the RAM Leaderboard?": "Te alături clasamentului RAM?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "Alătură-te comunității RustCord",
   "Join the speakers in {stageChannelHook}": "Alătură-te vorbitorilor din {stageChannelHook}",
   "Join the voice channel to watch.": "Intră în canalul de voce pentru a viziona.",
@@ -2558,6 +2629,10 @@
   "Leave Server": "Părăsește server-ul",
   "Leave Thread": "Părăsește firul",
   "Leave calls when alone": "Ieși din apelurile goale",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "Ieși din clasamentul RAM?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "Părăsește podiumul",
   "Leave the names in servers alone.": "Lasă neschimbate numele de pe servere.",
   "Leave voice?": "Ieși din canalul de voce?",
@@ -2580,6 +2655,10 @@
   "Levels": "Niveluri",
   "Light": "Luminoasă",
   "Light skin tone": "Skin de nuanță deschisă",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "Partajare mai eficientă a ecranului.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "Luminozitatea culorilor",
   "Like": "Îmi place",
   "Likes": "Aprecieri",
@@ -2653,6 +2732,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "Cauți controale per server? Deschide meniul serverului și alege Setări de confidențialitate.",
   "Looking for text…": "Se caută text…",
   "Looks like you already claimed this gift.": "Se pare că ai revendicat deja acest cadou.",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "Conexiuni pierdute.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "Stickerele Lottie nu pot fi trimise ca linkuri FakeNitro.",
   "Low": "Scăzut",
   "Luminary": "Luminar",
@@ -2743,6 +2826,10 @@
   "Maximum video height": "Înălțime video maximă",
   "May contain sensitive content": "Poate include conținut sensibil",
   "Measuring ping…": "Se măsoară ping-ul…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "Se măsoară memoria folosită",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "Se măsoară…",
   "Media": "Fișiere media",
   "Media, Files and Links": "Media, fișiere și linkuri",
@@ -2908,6 +2995,10 @@
   "Mute Server": "Amuțește serverul",
   "Mute Soundboard": "Dezactivează sunetul panoului de sunete",
   "Mute Thread": "Amuțește firul",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "Volum la amuțire și dezactivare a sunetului",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "Durată amuțire",
   "Mute stream audio": "Oprește sunetul din stream",
   "Mute {name}": "Amuțește pe {name}",
@@ -3105,8 +3196,16 @@
   "No unused Boosts": "Niciun Boost neutilizat",
   "No widgets on screen": "Nu există widgeturi pe ecran",
   "No, just disconnect quietly": "Nu, doar deconectează-mă discret",
+<<<<<<< HEAD
   "Noice!": "Mișto!",
   "Noise Suppression": "Suprimarea zgomotului",
+=======
+  "Nobody yet": "Încă nimeni",
+  "Noice!": "Mișto!",
+  "Noise Suppression": "Suprimarea zgomotului",
+  "Noise Suppression off": "Suprimarea zgomotului dezactivată",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "Suprimarea zgomotului a fost dezactivată, așa că nu este ales niciun profil. Microfonul tău este trimis în continuare doar peste nivelul Sensibilității de intrare.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "Niciunul",
   "None of your servers has a tag yet.": "Niciunul dintre serverele tale nu are încă un tag.",
   "Norwegian": "Norvegiană",
@@ -3191,6 +3290,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "Pe unele PC-uri, Windows nu poate captura un joc în modul exclusiv pe tot ecranul, iar stream-ul tău îngheață. RustCord face atunci fereastra jocului cu un pixel mai înaltă cât timp îl transmiți, ca Windows să-l poată captura. Asta poate costa jocul puțină performanță.",
   "On the desktop app": "În aplicația de desktop",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "Pe clientul desktop, stickerele se vor anima atunci când le focalizezi sau ții cursorul deasupra lor. Pe clienții mobili, stickerele se vor anima la apăsarea lungă.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "Se aplică pe lângă Volumul notificărilor. Pornirea și oprirea stream-urilor contează ca alăturare și plecare, iar Push to Talk ca amuțire și dezactivare a sunetului.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "Activ până îl oprești.",
   "On until {time}.": "Activ până la {time}.",
   "Once moderators begin moderating, you can moderate the moderation here.": "Odată ce moderatorii încep moderarea, poți să moderezi moderarea aici.",
@@ -3567,6 +3670,11 @@
   "Quiet text": "Text discret",
   "Quit RustCord": "Închide RustCord",
   "Quote": "Citează",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "Clasament RAM",
+  "RAM Leaderboard.": "Clasament RAM.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "Doar RAM-ul folosit de RustCord. Aceasta este valoarea afișată de {monitor}.",
   "RARE": "Rară",
   "REGEX PATTERNS": "MODELE REGEX",
@@ -3839,6 +3947,10 @@
   "Right-click to copy its text": "Clic dreapta pentru a-i copia textul",
   "Right-click to copy the address.": "Dă clic dreapta pentru a copia adresa.",
   "Ring": "Inel",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "Volumul soneriei",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "Inel cu strălucire",
   "Ripple": "Undă",
   "Robot": "Robot",
@@ -3880,6 +3992,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "RustCord a ieșit din apel pentru că ai rămas fără nimeni altcineva timp de 5 minute.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord caută versiuni noi la fiecare 5 minute și arată butonul verde în partea de sus când apare una. Nu se descarcă nimic.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord nu poate înregistra încă ecranul: permite-i din Configurări sistem → Intimitate și securitate → Înregistrare ecran, apoi repornește RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "RustCord nu măsoară și nu trimite nimic pentru asta până nu te alături.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord își scrie acum cererile către Discord așa cum o face un browser.",
   "RustCord sends while it hears you speak.": "RustCord transmite cât timp te aude vorbind.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "RustCord transmite cât timp vorbești, peste nivelul Sensibilității de intrare.",
@@ -3902,6 +4018,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "Comenzile rapide încorporate ale RustCord. {keys} le afișează oriunde.",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "Sistemul de moduri încorporat al RustCord. Plugin-urile marcate „Port Vencord” funcționează ca plugin-ul Vencord cu același nume.",
   "RustCord's language": "Limba RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "Cererile RustCord către Discord seamănă acum și mai mult cu cele ale unui browser.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "Canal notificări de siguranță",
   "SERVER NAME": "Numele server-ului",
   "SERVER WIDGET": "Widget-ul server-ului",
@@ -4083,6 +4203,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "Trimite microfonul doar cât timp este ținută apăsată comanda rapidă (Voce și video → Mod de intrare).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Cererile de prietenie se trimit pe rând, ca Discord să nu îți marcheze contul.",
   "Sends an alert with the flagged message to a channel.": "Trimite o alertă cu mesajul marcat într-un canal.",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "Trimite tot ce captează microfonul tău, indiferent de Sensibilitatea de intrare.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "Filtre de conținut sensibil",
   "Sent": "Trimis",
   "Sent a sticker: {stickerName}": "A trimis un sticker: {stickerName}",
@@ -4170,6 +4294,10 @@
   "Setting: {name}": "Setare: {name}",
   "Settings": "Setări",
   "Settings saved to the file.": "Setările au fost salvate în fișier.",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "În Setări vezi cine rulează RustCord cu cea mai puțină memorie. Nimeni nu apare în listă fără să se alăture.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "Mai multe persoane scriu...",
   "Sexual Content": "Conținut sexual",
   "Shake": "Tremur",
@@ -4195,6 +4323,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "Partajarea ecranului necesită macOS 12.3 sau mai nou",
   "Sharing their screen": "Partajează ecranul",
   "Sharing your activity (click to stop)": "Îți partajezi activitatea (clic ca să oprești)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "Partajarea ecranului consumă cam jumătate din timpul de procesor de dinainte.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "Magazin",
   "Shop All": "Descoperă produse din toate categoriile",
   "Shop All {name}": "Descoperă toate produsele din {name}",
@@ -4518,6 +4650,10 @@
   "Stop posting updates from {name} in {server}?": "Încetezi să mai postezi actualizările de la {name} în {server}?",
   "Stopped watching: {reason}": "Vizionarea s-a oprit: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "Oprește trimiterea mesajului. Membrii văd o notificare în canal.",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "Oprește soneria pe acest dispozitiv. Apelantul nu este anunțat.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "Cronometru (1:02:03)",
   "Strawberry Lemonade": "Limonadă cu căpșuni",
   "Stream Attenuation": "Atenuare stream",
@@ -4587,6 +4723,10 @@
   "Switch accounts, sign in, sign out, go wild.": "Schimbă conturile, conectează-te, deconectează-te, distrează-te.",
   "Switch channel": "Schimbă canalul",
   "Switch failed, sorry :(": "Ne pare rău, comutarea n-a reușit :(",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "Treci la altă fereastră sau la alt ecran cât timp transmiți în direct. Stream-ul continuă fără întrerupere.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "Pornește și oprește tastarea silențioasă.",
   "Switching to a server that's in a closed folder opens that folder.": "Trecerea la un server dintr-un folder închis deschide acel folder.",
   "Symbols": "Simboluri",
@@ -4661,6 +4801,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": {"plural": "n", "one": "Mulțumită unei alte ființe umane generoase, acum ai acces la un serviciu de chat cu avantaje sporite pentru {n} an.", "other": "Mulțumită unei alte ființe umane generoase, acum ai acces la un serviciu de chat cu avantaje sporite pentru {n} ani."},
   "Thanks!": "Mulțumesc!",
   "That account needs to log in again.": "Acel cont trebuie să se conecteze din nou.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "Așa află și ei, și Discord, că folosești RustCord.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "Codul nu este valid. Verifică-l și încearcă din nou.",
   "That code wasn't accepted.": "Acel cod nu a fost acceptat.",
   "That file has no pinned DMs from Vencord.": "Fișierul nu conține mesaje directe fixate din Vencord.",
@@ -4673,6 +4817,10 @@
   "That time has already passed.": "Acea oră a trecut deja.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "Stilul de rol „Holografic” nu necesită selectarea niciunei culori.",
   "The Direct Messages button at the top of the server list closes every open folder.": "Butonul Mesaje directe din partea de sus a listei de servere închide toate folderele deschise.",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "Plugin-ul DoNotTrack este activat, așa că RustCord nu trimite media ta.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "Selectorul de GIF-uri se deschide la GIF-urile tale favorite în loc de cele în tendințe.",
   "The GIFs in it stay in your favourites.": "GIF-urile din el rămân la favorite.",
   "The Gifting Badge": "Insigna de gifting",
@@ -4680,6 +4828,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "Pentru a debloca pachetele de insigne, este necesar avantajul tagului de server.",
   "The Stage will end immediately.": "Podiumul se va închide imediat.",
   "The application did not respond.": "Aplicația nu a răspuns.",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "Media ultimelor ore cu fereastra RustCord deschisă, calculată la fel ca „Memorie” din Vizualizatorul de procese. Fiecare sistem calculează memoria diferit, așa că fiecare are propria listă.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "URL-ul de bază al API-ului tău ListenBrainz.",
   "The base url of your ListenBrainz instance.": "URL-ul de bază al instanței tale ListenBrainz.",
   "The bugs won. Press Enter to try again.": "Gândacii au câștigat. Apasă Enter pentru a încerca din nou.",
@@ -4781,6 +4933,10 @@
   "These shortcuts work in any app.": "Aceste scurtături funcționează în orice aplicație.",
   "These shortcuts work when focused on a message.": "Aceste comenzi rapide funcționează atunci când vizează un mesaj.",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "De obicei, suspendarea se încheie după schimbarea parolei, dar nu există nicio garanție. Nu folosi un cont pe care nu îți permiți să îl pierzi.",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "Își revin singure în câteva secunde, inclusiv când cineva transmite de pe telefon.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "Au încetat să asculte Spotify.",
   "Thick": "Gros",
   "Thickness": "Grosime",
@@ -5492,6 +5648,10 @@
   "Which names a message's author shows.": "Ce nume afișează autorul unui mesaj.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "Cât timp Modul Streamer este activ, codul fiecărui link de invitație din chat este afișat ca puncte.",
   "While a game is open": "Cât timp e deschis un joc",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "Cine rulează RustCord cu cea mai puțină memorie. Apar doar cei care se alătură.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "Cine vorbește în apelul tău",
   "Whoops...": "Hopa...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "Cu ale cui imagini sunt desenate emoji-urile, doar la tine: toți ceilalți le văd pe ale lor. Windows le folosește pe cele Microsoft, Mac-urile și iPhone-urile pe cele Apple, iar Android și majoritatea computerelor Linux pe cele Google.",
@@ -5508,6 +5668,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows nu poate citi în imagini niciuna dintre limbile tale. Adaugă „Recunoaștere optică a caracterelor” la una dintre ele în setările de limbă Windows.",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows nu permite ca RustCord să-ți folosească microfonul. Activează „Permiteți aplicațiilor desktop să vă acceseze microfonul” în setările de confidențialitate din Windows.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows nu permite partajarea acestei ferestre. Partajează tot ecranul.",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Funcția Windows de capturare a ecranului nu răspunde. Repornește PC-ul și încearcă din nou.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Funcția Windows de capturare a ecranului nu răspunde. Partajează în schimb tot ecranul sau repornește PC-ul.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "Răspunsul câștigător • {pct}%",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "Cu ordinea proprie, Mută în sus și Mută în jos sunt în meniul de clic dreapta al mesajului direct.",
   "Withdraw": "Retrage-te",
@@ -5611,7 +5776,13 @@
   "You have to re-join the community before you can use polls again.": "Trebuie să te realături comunității ca să poți folosi iar sondajele.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": {"plural": "n", "few": "Ai {n} Boosturi neutilizate. Boostarea {name} folosește unul dintre ele.", "one": "Ai {n} Boost neutilizat. Boostarea {name} folosește unul dintre ele.", "other": "Ai {n} de Boosturi neutilizate. Boostarea {name} folosește unul dintre ele."},
   "You have {n} unused Boosts. Boosting {name} uses one of them.": {"plural": "n", "few": "Ai {n} Boosturi neutilizate. Boostarea {name} folosește unul dintre ele.", "one": "Ai {n} Boost neutilizat. Boostarea {name} folosește unul dintre ele.", "other": "Ai {n} de Boosturi neutilizate. Boostarea {name} folosește unul dintre ele."},
+<<<<<<< HEAD
   "You joined voice on another device.": "Te-ai alăturat vocii pe alt dispozitiv.",
+=======
+  "You joined the RAM Leaderboard.": "Te-ai alăturat clasamentului RAM.",
+  "You joined voice on another device.": "Te-ai alăturat vocii pe alt dispozitiv.",
+  "You left the RAM Leaderboard.": "Ai ieșit din clasamentul RAM.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "Ai terminat cu tot!",
   "You may lose access to some parts of Discord if you break the rules again.": "Îți poți pierde accesul la unele secțiuni din Discord dacă încalci regulile din nou.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "Poți observa audio întârziat la 250 ms sau mai mult. Dacă nu se stabilizează, deconectează-te și alătură-te din nou.",
@@ -5680,6 +5851,11 @@
   "You're in demo mode: codes aren't checked.": "Ești în modul demo: codurile nu sunt verificate.",
   "You're in demo mode: nothing is sent to Discord.": "Ești în modul demo: nu se trimite nimic către Discord.",
   "You're muted. Unmute to play sounds through your mic.": "Microfonul tău e oprit. Pornește-l ca să redai sunete prin microfon.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "Nu ești în clasament",
+  "You're on the list within a few minutes.": "Vei fi în listă în câteva minute.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "Microfonul tău e amuțit pe server, așa că sunetele nu se pot reda prin el.",
   "You've already adopted this server's tag": "Ai adoptat deja tagul acestui server",
   "You've been gifted a game. Accept the gift to add it to your library.": "Ți-a fost dăruit un joc. Acceptă cadoul pentru a-l adăuga în biblioteca ta.",
@@ -5708,6 +5884,10 @@
   "Your Activity": "Activitatea ta",
   "Your Boosts — {n}": "Boosturile tale — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "Linkul tău de invitație personalizat va înceta să funcționeze imediat, dar URL-ul îți va fi rezervat timp de încă 30 de zile înainte de a fi eliberat.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "Numele și poza ta de profil de pe Discord",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "Tema ta Discord",
   "Your Favourites stay saved, even if you toggle this off.": "Favoritele tale rămân salvate, chiar dacă dezactivezi asta.",
   "Your Members Play": "Membrii tăi joacă",
@@ -5735,6 +5915,11 @@
   "Your application to join the server is awaiting review.": "Cererea de a te alătura serverului așteaptă să fie analizată.",
   "Your application to join {guildName} has been denied.": "Cererea ta de a te alătura server-ului {guildName} a fost respinsă.",
   "Your application to join {guildName} is awaiting review!": "Cererea ta de a te alătura serverului {guildName} așteaptă să fie analizată!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "Consumul tău mediu de memorie și faptul că folosești {system}",
+  "Your average: {mb}": "Media ta: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "Insigna ta progresează pe măsură ce dăruiești, cu excepția cazurilor în care un cadou este restituit sau se detectează o fraudă.",
   "Your badges": "Insignele tale",
   "Your camera is on in the call.": "Camera ta este pornită în apel.",
@@ -5766,6 +5951,11 @@
   "Your message is too long...": "Mesajul tău este prea lung...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "Mesajele tale sunt traduse înainte de a fi trimise: Enter pune traducerea în caseta de mesaj, iar un nou Enter o trimite. Dă clic dreapta sau Shift+clic pe butonul de traducere pentru a activa sau dezactiva această opțiune.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "Microfonul tău este trimis doar cât ții apăsată scurtătura, în orice aplicație.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "Microfonul tău rămâne deschis: se trimite tot ce captează.",
+  "Your name, picture and average are deleted from rustcord.app.": "Numele, poza și media ta sunt șterse de pe rustcord.app.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "Porecla ta nu a putut fi schimbată pe acest server.",
   "Your nickname on this server has been changed to {nickname}.": "Porecla ta de pe acest server a fost schimbată în {nickname}.",
   "Your nickname on this server has been reset.": "Porecla ta de pe acest server a fost resetată.",
@@ -5786,6 +5976,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "Serverul tău {guildName} a încălcat regulile privind [{description}].",
   "Your status stays as it is while you're invisible.": "Statusul tău rămâne neschimbat cât timp ești invizibil.",
   "Your stream ended: {reason}": "Stream-ul tău s-a încheiat: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "Stream-ul tău nu are sunet: RustCord nu a putut înregistra ce redă acest PC. Repornirea PC-ului ar putea ajuta.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "Stream-ul tău s-a oprit: {reason}",
   "Your system didn't accept the change.": "Sistemul tău nu a acceptat modificarea.",
   "Your theme decides this itself.": "Tema ta decide singură acest lucru.",
@@ -5934,6 +6128,10 @@
   "remove the timeout": "scoate din pauză",
   "rocks are really old": "pietrele sunt străvechi",
   "role": "Rol",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app păstrează aceste date, ID-ul tău de utilizator și momentul în care a sosit ultima ta medie. Nu se trimite nimic altceva, iar dacă ieși, se șterge tot.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "Salvează",
   "set up Family Centre": "Configurează Centrul pentru familii",
   "skip this question": "sări peste această întrebare",
@@ -5953,6 +6151,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "acest canal nu rulează criptare end-to-end (cineva din el, adesea un bot, nu o acceptă). RustCord se alătură doar apelurilor criptate.",
   "this conversation": "această conversație",
   "this server": "acest server",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "acest stream nu este criptat end-to-end, iar RustCord se conectează doar la cele criptate.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "acest utilizator",
   "threads": "Fire",
   "time them out": "pune în pauză",
@@ -5967,6 +6169,10 @@
   "voice channel": "Canal de voce",
   "woah how did you get that": "uau de unde-l ai",
   "wow, this looks so cool": "uau ce mișto arată",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "contul tău Discord are mai puțin de 30 de zile",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "amicul tău",
   "your phone number is changed": "numărul tău de telefon este schimbat",
   "your profile frame is changed": "rama profilului tău este schimbată",
@@ -6127,6 +6333,10 @@
   "{n} more friends, groups or servers are gone.": {"plural": "n", "one": "Încă {n} prieten, grup sau server a dispărut.", "few": "Încă {n} prieteni, grupuri sau servere au dispărut.", "other": "Încă {n} de prieteni, grupuri sau servere au dispărut."},
   "{n} non-video participant hidden": {"plural": "n", "few": "{n} participanți fără video ascunși", "one": "{n} participant fără video ascuns", "other": "{n} de participanți fără video ascunși"},
   "{n} non-video participants hidden": {"plural": "n", "few": "{n} participanți fără video ascunși", "one": "{n} participant fără video ascuns", "other": "{n} de participanți fără video ascunși"},
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "Minute: {n} din {all}. Se numără cât timp fereastra RustCord este deschisă.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n} online",
   "{n} people are in voice": {"plural": "n", "few": "{n} persoane sunt pe voce", "one": "{n} persoană este pe voce", "other": "{n} de persoane sunt pe voce"},
   "{n} people are interested": {"plural": "n", "one": "{n} persoană este interesată", "other": "{n} persoane sunt interesate"},
@@ -6161,6 +6371,10 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}/{maxPartySize} ascultă",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} joacă",
   "{percent}% complete": "{percent}% finalizat",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "Locul {place} din {people} pe {system}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/lună",
   "{price}/month billed annually": "{price}/lună, facturat anual",
   "{provider} player": "Player {provider}",

@@ -305,6 +305,10 @@
   "Account Info": "Tilitiedot",
   "Account Standing": "Tilin asema",
   "Account Status": "Tilin tila",
+<<<<<<< HEAD
+=======
+  "Account safety.": "Tilin turvallisuus.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "Aktiivinen",
   "Active Now": "Aktiivisena nyt",
   "Active Threads": "Aktiiviset ketjut",
@@ -423,6 +427,10 @@
   "Affected conversations": "Koskee keskusteluja",
   "Afrikaans": "afrikaans",
   "After": "Jälkeen",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "Verkko-ongelman jälkeen keskustelusi ja puhelusi palautuvat itsestään.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "Ikäryhmä",
   "Age-Restricted Channel": "Ikärajoitettu kanava",
   "Agree to rules": "Hyväksy säännöt",
@@ -539,6 +547,10 @@
   "Also the bell in the message box.": "Myös viestikentän kello.",
   "Alternative formatting": "Vaihtoehtoinen muotoilu",
   "Always": "Aina",
+<<<<<<< HEAD
+=======
+  "Always Open": "Aina auki",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "Käännä tämä kanava aina",
   "Always animate": "Animoi aina",
   "Always on": "Aina päällä",
@@ -573,6 +585,10 @@
   "Anonymise by default": "Anonymisoi oletuksena",
   "Anonymise file name: off": "Nimetön tiedostonimi: pois",
   "Anonymise file name: on": "Nimetön tiedostonimi: päällä",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "Toinen samaa tiliä käyttävä tietokone vei paikkasi, tai paikkasi vanhentui kuukauden jälkeen. Liity uudelleen, niin pääset taas listalle.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "Toinen emoji",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "Toinen ohjelma on varannut mikrofonisi vain itselleen. Sulje se ohjelma tai valitse toinen syöttölaite.",
   "Answer a few questions to join {guildName}": "Liity palvelimelle {guildName} vastaamalla muutamaan kysymykseen",
@@ -899,7 +915,11 @@
   "Change Nameplate": "Vaihda nimikyltti",
   "Change Nickname": "Muuta nimimerkkiä",
   "Change Server Icon": "Vaihda palvelinkuvake",
+<<<<<<< HEAD
   "Change Stream": "Vaihda striimiä",
+=======
+  "Change Windows": "Vaihda ikkunaa",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "Vaihda ryhmän nimi ja kuvake",
   "Change language": "Vaihda kieli",
   "Change nickname on this server.": "Vaihda nimimerkkisi tällä palvelimella.",
@@ -909,6 +929,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "Muuta värikylläisyyttä, ota korkean kontrastin tila käyttöön ja paljon muuta",
   "Change sound": "Vaihda ääni",
   "Change the topic": "Vaihda aihetta",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "Vaihda, mitä striimaat.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "Vaihda sovelluksesi teema",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "Muuta mikrofonisi ääntä. Kuuntele Mikrofonitestillä kohdassa Ääni ja video.",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "Muuttaa koko RustCordin ulkoasua ja tuntumaa. Väriteemasi pysyy ennallaan.",
@@ -1276,8 +1300,15 @@
   "Couldn't find that message (it may have been deleted).": "Viestiä ei löytynyt (se on voitu poistaa).",
   "Couldn't finish linking that account: {e}": "Tilin yhdistäminen ei onnistunut loppuun: {e}",
   "Couldn't generate the template": "Mallin luominen epäonnistui",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "Puheyhteyteen liittyminen epäonnistui: {why}",
   "Couldn't leave the group: {e}": "Ryhmästä poistuminen epäonnistui: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "Tulostaulukkoon liittyminen epäonnistui: {error}",
+  "Couldn't join voice: {why}": "Puheyhteyteen liittyminen epäonnistui: {why}",
+  "Couldn't leave the group: {e}": "Ryhmästä poistuminen epäonnistui: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "Tulostaulukosta poistuminen epäonnistui. Yritä myöhemmin uudelleen.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "Palvelimelta poistuminen epäonnistui: {e}",
   "Couldn't load commands: {error}": "Komentojen lataaminen epäonnistui: {error}",
   "Couldn't load messages: {error}": "Viestien lataaminen epäonnistui: {error}",
@@ -1290,6 +1321,10 @@
   "Couldn't load the first message in this thread.": "Tämän ketjun ensimmäistä viestiä ei voitu ladata.",
   "Couldn't load the full profile: {error}": "Koko profiilin lataaminen epäonnistui: {error}",
   "Couldn't load the language ({e})": "Kielen avaaminen epäonnistui ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "Tulostaulukon lataaminen epäonnistui.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "Jäseniä ei voitu ladata: {error}",
   "Couldn't load the members: {e}": "Jäsenten lataaminen epäonnistui: {e}",
   "Couldn't load the posts: {e}": "Julkaisujen lataaminen epäonnistui: {e}",
@@ -1528,6 +1563,10 @@
   "Default Keybinds": "Oletusnäppäinkomennot",
   "Default Permissions": "Oletusoikeudet",
   "Default Themes": "Oletusteemat",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "Käyttäjän oletusäänenvoimakkuus",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "Oletusvärit (ei liukuväriä)",
   "Default notifications to only @mentions": "Oletusilmoituksiksi vain @maininnat",
   "Default server settings": "Palvelimen oletusasetukset",
@@ -1621,6 +1660,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord ei vastannut liittymiseen (ei käyttöoikeutta vai onko kanava täynnä?)",
   "Discord didn't apply the Boost: {e}": "Discord ei ottanut nostatusta käyttöön: {e}",
   "Discord didn't assign a voice server": "Discord ei määrittänyt puhepalvelinta",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord ei vahvistanut tiliäsi",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord ei laskenut tuota katseluaikaa: {e}",
   "Discord didn't disable {title}: {e}": "Discord ei poistanut käytöstä kohdetta {title}: {e}",
   "Discord didn't enable {title}: {e}": "Discord ei ottanut käyttöön kohdetta {title}: {e}",
@@ -1879,6 +1922,10 @@
   "Every other {weekday}": "Joka toinen {weekday}",
   "Every role is here already. Type to find members.": "Kaikki roolit ovat jo täällä. Kirjoita etsiäksesi jäseniä.",
   "Every weekday (Monday to Friday)": "Joka arkipäivä (maanantaista perjantaihin)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "Kaikki, jotka avaavat tämän sivun, näkevät silloin:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "Kaikki",
   "Everyone welcome {who}!": "Toivotetaan {who} tervetulleeksi!",
   "Everything in Basic, plus": "Kaikki Basicin edut sekä",
@@ -2065,6 +2112,10 @@
   "From a specific user": "Tietyltä käyttäjältä",
   "From gaming, to music, to learning, there's a place for you.": "Aiheita pelaamisesta musiikkiin, oppimiseen ja kaikkeen muuhun. Löydä oma paikkasi.",
   "From {u}": "Lähettäjä: {u}",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "Jäätyneet ja sumeat striimit.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "Kokoruututila",
   "GIF": "GIF",
   "GIFs": "GIFit",
@@ -2286,6 +2337,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "Kuinka kauan sinun on oltava poissa tietokoneelta, ennen kuin puhelimesi saa ilmoitukset sen sijaan.",
   "How loud it speaks, in percent.": "Kuinka kovaa se puhuu, prosentteina.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Kuinka kovaa viestiäänet, saapuvat puhelut ja puheluäänet soivat. Puheluiden äänet pitävät oman äänenvoimakkuutensa.",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "Kuinka kovaa ihmiset kuuluvat puheluissa, kunnes muutat yksittäisen käyttäjän äänenvoimakkuutta.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "Kuinka kovaa mikrofonisi kautta lähetetyt äänet soivat, prosentteina. Myös äänen oma voimakkuus ja Äänipankin äänenvoimakkuus vaikuttavat.",
   "How loud the application's audio sent through your mic is, in percent.": "Kuinka kovaa mikrofonisi kautta lähetetty sovelluksen ääni kuuluu, prosentteina.",
   "How many are in the party. Only shown when Playing; set both party fields.": "Kuinka monta ryhmässä on. Näkyy vain tyypillä Pelaa; täytä molemmat ryhmäkentät.",
@@ -2332,8 +2387,14 @@
   "If you need a copy of your personal data from your account's entire history, you can get it here.": "Jos tarvitset kopion henkilötiedoistasi tilisi koko historiasta, voit hankkia sen täältä.",
   "If you want to claim this gift for yourself, go right ahead. We won't judge :)": "Jos haluat lunastaa tämän itsellesi, anna mennä! Me emme tuomitse :)",
   "If you want to join in the future, you’ll have to apply again.": "Sinun on lähetettävä hakemus uudelleen, jos haluat liittyä myöhemmin.",
+<<<<<<< HEAD
   "Ignore": "Hylkää",
   "Ignore & Block": "Ohita ja estä",
+=======
+  "Ignore": "Ohita",
+  "Ignore & Block": "Ohita ja estä",
+  "Ignore a call.": "Ohita puhelu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "Ohita botit",
   "Ignore my messages": "Ohita omat viestini",
   "Ignore yourself": "Ohita itsesi",
@@ -2445,6 +2506,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "Se tapahtui heti, kun estit jonkun tai poistit eston, ja Discord on ehkä jäädyttänyt tilin.",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "Se tapahtui heti, kun yritit liittyä palvelimelle, ja Discord on ehkä jäädyttänyt tilin.",
   "It may take a few minutes for the DNS record to propagate.": "DNS-tietueiden levittäminen voi viedä muutaman minuutin.",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "Puhelu lakkaa soimasta sinulla, eikä soittajalle kerrota siitä.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "Se on asennettu ja käynnistyy, kun RustCord käynnistyy seuraavan kerran. Käynnistä uudelleen, niin voit käyttää sitä heti.",
   "It's quiet for now...": "Nyt on hiljaista...",
   "It's too late to request a review": "Myöhäistä pyytää tarkastusta",
@@ -2474,9 +2539,17 @@
   "Join a Server": "Liity palvelimelle",
   "Join a voice channel to stream.": "Liity puhekanavalle striimataksesi.",
   "Join a voice channel to use the soundboard.": "Liity puhekanavalle käyttääksesi äänipankkia.",
+<<<<<<< HEAD
   "Join group DMs for you": "Liittyminen ryhmäkeskusteluihin puolestasi",
   "Join method not available": "Liittymismenetelmä ei käytettävissä",
   "Join servers for you": "Liittyminen palvelimille puolestasi",
+=======
+  "Join and Leave Volume": "Liittymisen ja poistumisen äänenvoimakkuus",
+  "Join group DMs for you": "Liittyminen ryhmäkeskusteluihin puolestasi",
+  "Join method not available": "Liittymismenetelmä ei käytettävissä",
+  "Join servers for you": "Liittyminen palvelimille puolestasi",
+  "Join the RAM Leaderboard?": "Liitytäänkö RAM-tulostaulukkoon?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "Liity RustCordin yhteisöön",
   "Join the speakers in {stageChannelHook}": "Liity puhujien joukkoon kanavalla {stageChannelHook}",
   "Join the voice channel to watch.": "Liity puhekanavalle katsoaksesi.",
@@ -2573,6 +2646,10 @@
   "Leave Server": "Poistu palvelimelta",
   "Leave Thread": "Poistu ketjusta",
   "Leave calls when alone": "Poistu puheluista yksin jäädessä",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "Poistutaanko RAM-tulostaulukosta?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "Poistu esityksestä",
   "Leave the names in servers alone.": "Jätä palvelinten nimet ennalleen.",
   "Leave voice?": "Poistutaanko puhekanavalta?",
@@ -2595,6 +2672,10 @@
   "Levels": "Tasot",
   "Light": "Vaalea",
   "Light skin tone": "Vaalea ihonsävy",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "Kevyempi ruudunjako.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "Vaaleus",
   "Like": "Tykkää",
   "Likes": "Tykkäykset",
@@ -2668,6 +2749,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "Etsitkö palvelinkohtaisia asetuksia? Avaa palvelimen valikko ja valitse Tietosuoja-asetukset.",
   "Looking for text…": "Etsitään tekstiä…",
   "Looks like you already claimed this gift.": "Olet nähtävästi jo lunastanut tämän lahjan.",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "Katkenneet yhteydet.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "Lottie-tarroja ei voi lähettää FakeNitro-linkkeinä.",
   "Low": "Matala",
   "Luminary": "Valopää",
@@ -2757,6 +2842,10 @@
   "Maximum video height": "Videon enimmäiskorkeus",
   "May contain sensitive content": "Saattaa sisältää arkaluonteista sisältöä",
   "Measuring ping…": "Mitataan viivettä…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "Muistinkäyttöäsi mitataan",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "Mitataan…",
   "Media": "Media",
   "Media, Files and Links": "Media, tiedostot ja linkit",
@@ -2923,6 +3012,10 @@
   "Mute Server": "Mykistä palvelin",
   "Mute Soundboard": "Mykistä äänitaulu",
   "Mute Thread": "Mykistä ketju",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "Mykistyksen ja hiljennyksen äänenvoimakkuus",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "Mykistyksen kesto",
   "Mute stream audio": "Mykistä striimin äänet",
   "Mute {name}": "Mykistä {name}",
@@ -3120,8 +3213,16 @@
   "No unused Boosts": "Ei käyttämättömiä nostatuksia",
   "No widgets on screen": "Ei pienoisohjelmia ruudulla",
   "No, just disconnect quietly": "Ei, katkaise yhteys hiljaa",
+<<<<<<< HEAD
   "Noice!": "Siistiä!",
   "Noise Suppression": "Kohinanvaimennus",
+=======
+  "Nobody yet": "Ei vielä ketään",
+  "Noice!": "Siistiä!",
+  "Noise Suppression": "Kohinanvaimennus",
+  "Noise Suppression off": "Kohinanvaimennus pois päältä",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "Kohinanvaimennus poistettiin käytöstä, joten profiilia ei ole valittu. Mikrofonisi ääni lähetetään edelleen vain, kun se ylittää syötön herkkyyden tason.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "Ei mitään",
   "None of your servers has a tag yet.": "Millään palvelimellasi ei ole vielä tunnistetta.",
   "Normal": "Normaali",
@@ -3208,6 +3309,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "Joillakin tietokoneilla Windows ei pysty kaappaamaan peliä yksinomaisessa koko näytön tilassa, ja striimisi jäätyy. Silloin RustCord tekee pelin ikkunasta yhden pikselin korkeamman striimauksen ajaksi, jotta Windows voi kaapata sen. Tämä voi viedä peliltä hieman suorituskykyä.",
   "On the desktop app": "Työpöytäsovelluksessa",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "Tarra-animaatiot näytetään työpöytäsovelluksessa, kun osoitinta pidetään tarran kohdalla tai tarra valitaan. Mobiilisovelluksessa tarra-animaatiot näytetään, kun tarraa painetaan pitkään.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "Vaikuttaa ilmoitusten äänenvoimakkuuden lisäksi. Striimien alkaminen ja päättyminen lasketaan liittymiseksi ja poistumiseksi, radiopuhelintila mykistykseksi ja hiljennykseksi.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "Päällä, kunnes kytket sen pois.",
   "On until {time}.": "Päällä {time} asti.",
   "Once moderators begin moderating, you can moderate the moderation here.": "Kun valvojat aloittavat valvomisen, voit valvoa heidän valvomistaan täällä.",
@@ -3587,6 +3692,11 @@
   "Quiet text": "Himmeä teksti",
   "Quit RustCord": "Lopeta RustCord",
   "Quote": "Lainaa",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "RAM-tulostaulukko",
+  "RAM Leaderboard.": "RAM-tulostaulukko.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "Vain RustCordin käyttämä RAM. Tämän luvun {monitor} näyttää.",
   "RARE": "Harvinainen",
   "REGEX PATTERNS": "REGEX-KUVIOT",
@@ -3859,6 +3969,10 @@
   "Right-click to copy its text": "Kopioi teksti napsauttamalla oikealla",
   "Right-click to copy the address.": "Kopioi osoite napsauttamalla hiiren kakkospainikkeella.",
   "Ring": "Rengas",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "Soittoäänen voimakkuus",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "Hehkuva rengas",
   "Ripple": "Väre",
   "Robot": "Robotti",
@@ -3900,6 +4014,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "RustCord poistui puhelusta, koska olit yksin 5 minuuttia.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord etsii uusia versioita 5 minuutin välein ja näyttää ylhäällä vihreän painikkeen, kun sellainen on julkaistu. Mitään ei ladata.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord ei saa vielä tallentaa näyttöä: salli se kohdassa Järjestelmäasetukset → Tietosuoja ja turvallisuus → Näytön tallennus ja käynnistä RustCord uudelleen",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "RustCord ei mittaa eikä lähetä tätä varten mitään, ennen kuin liityt.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord kirjoittaa nyt pyyntönsä Discordille samalla tavalla kuin selain.",
   "RustCord sends while it hears you speak.": "RustCord lähettää, kun se kuulee sinun puhuvan.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "RustCord lähettää, kun puhut, syötön herkkyyden tason yläpuolella.",
@@ -3922,6 +4040,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "RustCordin sisäänrakennetut pikanäppäimet. {keys} näyttää ne missä tahansa.",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "RustCordin sisäänrakennettu modijärjestelmä. \"Vencord-portti\"-merkityt lisäosat toimivat kuten samannimiset Vencord-lisäosat.",
   "RustCord's language": "RustCordin kieli",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "RustCordin pyynnöt Discordille muistuttavat nyt entistäkin enemmän selaimen pyyntöjä.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "Turvallisuusilmoituskanava",
   "SERVER NAME": "Palvelimen nimi",
   "SERVER WIDGET": "Palvelimen pienoisohjelma",
@@ -4103,6 +4225,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "Lähetä mikrofonisi vain, kun pikanäppäintä pidetään painettuna (Puhe ja video → Syöttötila).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Kaveripyynnöt lähetetään yksi kerrallaan, jotta Discord ei liputa tiliäsi.",
   "Sends an alert with the flagged message to a channel.": "Lähettää kanavalle hälytyksen liputetun viestin kanssa.",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "Lähettää kaiken, minkä mikrofonisi poimii, syötön herkkyydestä riippumatta.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "Arkaluonteisen sisällön suodattimet",
   "Sent": "Lähetetty",
   "Sent a sticker: {stickerName}": "Tarra lähetetty: {stickerName}",
@@ -4191,6 +4317,10 @@
   "Setting: {name}": "Asetus: {name}",
   "Settings": "Asetukset",
   "Settings saved to the file.": "Asetukset tallennettu tiedostoon.",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "Asetuksista näet, kenellä RustCord käyttää vähiten muistia. Listalla ovat vain ne, jotka ovat itse liittyneet.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "Useampi ihminen kirjoittaa...",
   "Sexual Content": "Seksuaalista sisältöä",
   "Shake": "Tärinä",
@@ -4216,6 +4346,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "Näytön jakaminen vaatii macOS 12.3:n tai uudemman",
   "Sharing their screen": "Ruudunjakaminen",
   "Sharing your activity (click to stop)": "Jaat toimintaasi (lopeta napsauttamalla)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "Ruudunjako vie nyt noin puolet aiemmasta suoritinajasta.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "Kauppa",
   "Shop All": "Katso koko kauppa",
   "Shop All {name}": "Katso kaikki luokasta {name}",
@@ -4540,6 +4674,10 @@
   "Stop posting updates from {name} in {server}?": "Lopetetaanko käyttäjän {name} päivitysten julkaiseminen palvelimella {server}?",
   "Stopped watching: {reason}": "Katselu lopetettu: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "Estää viestin lähettämisen. Jäsenet näkevät kanavalla ilmoituksen.",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "Puhelu lakkaa soimasta tällä laitteella. Soittajalle ei kerrota siitä.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "Sekuntikello (1:02:03)",
   "Strawberry Lemonade": "Mansikkalimonadi",
   "Stream Attenuation": "Striimauksen vaimennus",
@@ -4610,6 +4748,10 @@
   "Switch accounts, sign in, sign out, go wild.": "Vaihda tilejä, kirjaudu sisään, kirjaudu ulos ja tee, mitä on tarpeen.",
   "Switch channel": "Vaihda kanavaa",
   "Switch failed, sorry :(": "Vaihto epäonnistui, pahoittelut",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "Vaihda toiseen ikkunaan tai näyttöön kesken striimin. Striimi jatkuu katkeamatta.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "Ottaa hiljaisen kirjoituksen käyttöön ja pois käytöstä.",
   "Switching to a server that's in a closed folder opens that folder.": "Suljetussa kansiossa olevalle palvelimelle siirtyminen avaa kansion.",
   "Symbols": "Symbolit",
@@ -4685,6 +4827,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": {"plural": "n", "one": "Kiitos toisen anteliaan ihmisen sinulla on nyt laajennetut keskusteluedut käytössäsi {n} vuoden.", "other": "Kiitos toisen anteliaan ihmisen sinulla on nyt laajennetut keskusteluedut käytössäsi {n} vuotta."},
   "Thanks!": "Kiitos!",
   "That account needs to log in again.": "Tilin täytyy kirjautua uudelleen.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "Samalla he ja Discord näkevät, että käytät RustCordia.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "Koodi ei kelpaa. Tarkista se ja yritä uudelleen.",
   "That code wasn't accepted.": "Koodia ei hyväksytty.",
   "That file has no pinned DMs from Vencord.": "Tiedostossa ei ole Vencordin kiinnitettyjä yksityisviestejä.",
@@ -4697,6 +4843,10 @@
   "That time has already passed.": "Kyseinen aika on jo mennyt.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "Roolityyli ”Holografinen” ei vaadi värien valitsemista.",
   "The Direct Messages button at the top of the server list closes every open folder.": "Palvelinluettelon yläosan Yksityisviestit-painike sulkee kaikki avoimet kansiot.",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "Lisäosa DoNotTrack on päällä, joten RustCord ei lähetä keskiarvoasi.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "GIF-valitsin avautuu suosikki-GIFeihisi suosittujen sivun sijaan.",
   "The GIFs in it stay in your favourites.": "Sen GIFit pysyvät suosikeissasi.",
   "The Gifting Badge": "Lahjanantomerkki",
@@ -4704,6 +4854,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "Merkkipakkausten edun avaaminen edellyttää, että palvelimen tunnisteen etu on avattu.",
   "The Stage will end immediately.": "Esitys päättyy välittömästi.",
   "The application did not respond.": "Sovellus ei vastannut.",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "Viime tuntien keskiarvo ajalta, jolloin RustCordin ikkuna on ollut auki, laskettuna samoin kuin Muisti Prosessitarkastelussa. Järjestelmät laskevat muistin eri tavoin, joten kullakin on oma listansa.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "ListenBrainz-API:si perus-URL.",
   "The base url of your ListenBrainz instance.": "ListenBrainz-instanssisi perus-URL.",
   "The bugs won. Press Enter to try again.": "Bugit voittivat. Yritä uudelleen painamalla Enter.",
@@ -4805,6 +4959,10 @@
   "These shortcuts work in any app.": "Nämä pikanäppäimet toimivat kaikissa sovelluksissa.",
   "These shortcuts work when focused on a message.": "Nämä pikavalinnat toimivat, kun viesti on valittuna.",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "Jäädytys päättyy yleensä, kun salasana on vaihdettu, mutta takuita ei ole. Älä käytä tiliä, jota sinulla ei ole varaa menettää.",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "Ne palautuvat itsestään muutamassa sekunnissa, myös silloin, kun joku striimaa puhelimella.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "He lopettivat Spotifyn kuuntelun.",
   "Thick": "Paksu",
   "Thickness": "Paksuus",
@@ -5518,6 +5676,10 @@
   "Which names a message's author shows.": "Mitkä nimet viestin kirjoittajasta näytetään.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "Kun Striimaajatila on päällä, jokaisen chatin kutsulinkin koodi näytetään pisteinä.",
   "While a game is open": "Kun peli on auki",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "Täältä näet, kenellä RustCord käyttää vähiten muistia. Mukana ovat vain ne, jotka ovat liittyneet.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "Puhelussa äänessä",
   "Whoops...": "Hupsis...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "Kenen kuvilla emojit piirretään, vain sinulle: muut näkevät omansa. Windows käyttää Microsoftin, Macit ja iPhonet Applen sekä Android ja useimmat Linux-työpöydät Googlen kuvia.",
@@ -5534,6 +5696,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows ei osaa lukea mitään kieltäsi kuvista. Lisää jollekin niistä ”Optinen merkintunnistus” Windowsin kieliasetuksissa.",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows ei anna RustCordin käyttää mikrofoniasi. Ota Windowsin tietosuoja-asetuksista käyttöön ”Salli työpöytäsovellusten käyttää mikrofonia”.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows ei anna jakaa tätä ikkunaa. Jaa sen sijaan koko näyttösi.",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Windowsin näytönkaappaus ei vastaa. Käynnistä tietokoneesi uudelleen ja yritä sitten uudestaan.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Windowsin näytönkaappaus ei vastaa. Jaa sen sijaan koko näyttösi tai käynnistä tietokoneesi uudelleen.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "Voittanut vastaus • {pct} %",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "Omalla järjestyksellä Siirrä ylös ja Siirrä alas ovat yksityisviestin kakkospainikevalikossa.",
   "Withdraw": "Peru",
@@ -5637,7 +5804,13 @@
   "You have to re-join the community before you can use polls again.": "Sinun on liityttävä uudelleen yhteisöön, jotta voit käyttää kyselyjä jälleen.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "Sinulla on {n} käyttämätön nostatus. Palvelimen {name} nostattaminen kuluttaa yhden niistä.",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "Sinulla on {n} käyttämätöntä nostatusta. Palvelimen {name} nostattaminen kuluttaa yhden niistä.",
+<<<<<<< HEAD
   "You joined voice on another device.": "Liityit puhekanavalle toisella laitteella.",
+=======
+  "You joined the RAM Leaderboard.": "Liityit RAM-tulostaulukkoon.",
+  "You joined voice on another device.": "Liityit puhekanavalle toisella laitteella.",
+  "You left the RAM Leaderboard.": "Poistuit RAM-tulostaulukosta.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "Kävit kaiken läpi!",
   "You may lose access to some parts of Discord if you break the rules again.": "Saatat menettää pääsyyn osaan Discordin toiminnoista, jos rikot sääntöjä uudelleen.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "Saatat huomata viivästyneen äänen 250 ms:n tai sitä suuremmalla viiveellä. Jos se ei tasaannu, katkaise yhteys ja liity uudelleen.",
@@ -5706,6 +5879,11 @@
   "You're in demo mode: codes aren't checked.": "Olet demotilassa: koodeja ei tarkisteta.",
   "You're in demo mode: nothing is sent to Discord.": "Olet demotilassa: mitään ei lähetetä Discordiin.",
   "You're muted. Unmute to play sounds through your mic.": "Olet mykistetty. Poista mykistys soittaaksesi ääniä mikrofonisi kautta.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "Et ole tulostaulukossa",
+  "You're on the list within a few minutes.": "Pääset listalle muutaman minuutin kuluessa.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "Sinut on mykistetty palvelimella, joten ääniä ei voi soittaa mikrofonisi kautta.",
   "You've already adopted this server's tag": "Olet jo ottanut tämän palvelimen tunnisteen käyttöön",
   "You've been gifted a game. Accept the gift to add it to your library.": "Olet saanut lahjaksi pelin. Lisää se kirjastoosi hyväksymällä lahja.",
@@ -5734,6 +5912,10 @@
   "Your Activity": "Oma toimintasi",
   "Your Boosts — {n}": "Nostatuksesi — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "Mukautettu kutsulinkkisi lakkaa toimimasta heti, mutta URL-osoite pysyy varattuna sinulle 30 päivän ajan ennen sen vapauttamista.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "Discord-nimesi ja profiilikuvasi",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "Discord-teemasi",
   "Your Favourites stay saved, even if you toggle this off.": "Suosikkisi pysyvät tallessa, vaikka kytkisit tämän pois päältä.",
   "Your Members Play": "Jäsentesi pelaaminen",
@@ -5761,6 +5943,11 @@
   "Your application to join the server is awaiting review.": "Hakemuksesi palvelimelle liittymisestä odottaa tarkistusta.",
   "Your application to join {guildName} has been denied.": "Hakemuksesi palvelimelle {guildName} liittymisestä on hylätty.",
   "Your application to join {guildName} is awaiting review!": "Hakemuksesi palvelimelle {guildName} liittymisestä odottaa tarkistusta!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "Keskimääräisen muistinkäyttösi ja sen, että käytät {system}-järjestelmää",
+  "Your average: {mb}": "Keskiarvosi: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "Merkkisi edistyy aina, kun annat lahjan. Lahjojen maksunpalautukset ja havaitut petokset eivät edistä merkkiä.",
   "Your badges": "Merkkisi",
   "Your camera is on in the call.": "Kamerasi on päällä puhelussa.",
@@ -5792,6 +5979,11 @@
   "Your message is too long...": "Viestisi on liian pitkä...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "Viestisi käännetään ennen lähettämistä: Enter siirtää käännöksen viestikenttään ja toinen Enter lähettää sen. Napsauta käännöspainiketta hiiren kakkospainikkeella tai Shift+napsautuksella, niin voit ottaa tämän käyttöön tai poistaa sen käytöstä.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "Mikrofonisi lähetetään vain, kun pidät pikanäppäintä painettuna, missä tahansa sovelluksessa.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "Mikrofonisi pysyy auki: kaikki, minkä se poimii, lähetetään.",
+  "Your name, picture and average are deleted from rustcord.app.": "Nimesi, kuvasi ja keskiarvosi poistetaan rustcord.app-palvelusta.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "Nimimerkkiäsi ei voitu muuttaa tällä palvelimella.",
   "Your nickname on this server has been changed to {nickname}.": "Uusi nimimerkkisi tällä palvelimella on {nickname}.",
   "Your nickname on this server has been reset.": "Nimimerkkisi tällä palvelimella on palautettu alkuperäiseksi.",
@@ -5812,6 +6004,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "Palvelimesi {guildName} on rikkonut Discordin sääntöjä liittyen aiheeseen [{description}].",
   "Your status stays as it is while you're invisible.": "Tilasi pysyy ennallaan, kun olet näkymätön.",
   "Your stream ended: {reason}": "Striimisi päättyi: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "Striimisi on äänetön: RustCord ei pystynyt tallentamaan tämän tietokoneen toistamaa ääntä. Tietokoneen uudelleenkäynnistys voi auttaa.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "Striimisi pysähtyi: {reason}",
   "Your system didn't accept the change.": "Järjestelmäsi ei hyväksynyt muutosta.",
   "Your theme decides this itself.": "Teemasi päättää tästä itse.",
@@ -5960,6 +6156,10 @@
   "remove the timeout": "poistaa jäähyn",
   "rocks are really old": "kivet ovat todella vanhoja",
   "role": "Rooli",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app säilyttää nämä, käyttäjätunnuksesi ja ajan, jolloin viimeisin keskiarvosi saapui. Mitään muuta ei lähetetä, ja kun poistut, kaikki poistetaan.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "Tallenna",
   "set up Family Centre": "Määritä perhekeskus",
   "skip this question": "ohita tämä kysymys",
@@ -5979,6 +6179,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "tällä kanavalla ei ole käytössä päästä päähän -salausta (joku siinä, usein botti, ei tue sitä). RustCord liittyy vain salattuihin puheluihin.",
   "this conversation": "tämä keskustelu",
   "this server": "tällä palvelimella",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "tämä striimi ei ole päästä päähän salattu, ja RustCord liittyy vain salattuihin striimeihin.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "tämä käyttäjä",
   "threads": "Ketjut",
   "time them out": "asettaa heidät jäähylle",
@@ -5993,6 +6197,10 @@
   "voice channel": "Puhekanava",
   "woah how did you get that": "vau, mistä sait sen?",
   "wow, this looks so cool": "Vau, tämä näyttää siistiltä",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "Discord-tilisi on alle 30 päivää vanha",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "kaverisi",
   "your phone number is changed": "puhelinnumerosi vaihdetaan",
   "your profile frame is changed": "profiilikehyksesi vaihdetaan",
@@ -6156,6 +6364,10 @@
   "{n} more friends, groups or servers are gone.": {"plural": "n", "one": "Vielä {n} kaveri, ryhmä tai palvelin on poissa.", "other": "Vielä {n} kaveria, ryhmää tai palvelinta on poissa."},
   "{n} non-video participant hidden": "{n} ei-videoosallistuja piilotettu",
   "{n} non-video participants hidden": "{n} ei-videoosallistujaa piilotettu",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{n}/{all} minuuttia. Aikaa kertyy, kun RustCordin ikkuna on auki.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n} paikalla",
   "{n} people are in voice": {"plural": "n", "one": "{n} henkilö on puhekanavalla", "other": "{n} henkilöä on puhekanavalla"},
   "{n} people are interested": {"plural": "n", "one": "{n} henkilö on kiinnostunut", "other": "{n} henkilöä on kiinnostunut"},
@@ -6190,6 +6402,10 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}/{maxPartySize} kuuntelee",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} pelaa",
   "{percent}% complete": "{percent} % valmis",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "{place}/{people} {system}-järjestelmässä",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/kk",
   "{price}/month billed annually": "{price} / kk, vuosimaksu",
   "{provider} player": "{provider}-soitin",

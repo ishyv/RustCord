@@ -33,10 +33,13 @@ mod setup {
         file: PathBuf,
         rustcord: archive::Entry,
         uninstaller: archive::Entry,
+<<<<<<< HEAD
         croc_worker: Option<archive::Entry>,
         croc_ctl: Option<archive::Entry>,
         notices: Option<archive::Entry>,
         license: Option<archive::Entry>,
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         /// RustCord's font for this window, when it was packed too.
         fonts: Vec<archive::Entry>,
     }
@@ -46,15 +49,22 @@ mod setup {
             let file = std::env::current_exe().map_err(|e| e.to_string())?;
             let entries = archive::entries(&file).map_err(|e| trf("This installer couldn't read itself ({e}). Download it again.", &[("e", &e.to_string())]))?;
             let find = |name: &str| entries.iter().find(|e| e.name == name).cloned();
+<<<<<<< HEAD
             let croc_worker = find(CROC_WORKER);
             let croc_ctl = find(CROC_CTL);
             let notices = find(NOTICES);
             let license = find(LICENSE_FILE);
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             let (Some(rustcord), Some(uninstaller)) = (find(EXE), find(UNINSTALLER)) else {
                 return Err(tr("This installer has no RustCord inside it. Build it with build-installer.cmd, which packs RustCord and the uninstaller into it.").into());
             };
             let fonts = FONT_FILES.iter().filter_map(|f| find(&format!("fonts/{f}"))).collect();
+<<<<<<< HEAD
             Ok(Self { file, rustcord, uninstaller, croc_worker, croc_ctl, notices, license, fonts })
+=======
+            Ok(Self { file, rustcord, uninstaller, fonts })
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         }
 
         /// The packed fonts' files (none if any is missing or damaged).
@@ -68,12 +78,16 @@ mod setup {
 
         /// The programs' size once installed, in bytes.
         fn size(&self) -> u64 {
+<<<<<<< HEAD
             self.rustcord.size
                 + self.uninstaller.size
                 + self.croc_worker.as_ref().map_or(0, |e| e.size)
                 + self.croc_ctl.as_ref().map_or(0, |e| e.size)
                 + self.notices.as_ref().map_or(0, |e| e.size)
                 + self.license.as_ref().map_or(0, |e| e.size)
+=======
+            self.rustcord.size + self.uninstaller.size
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         }
     }
 
@@ -180,6 +194,7 @@ mod setup {
                 close_running(dir);
             }
             let exe = dir.join(EXE);
+<<<<<<< HEAD
             unpack(&payload.file, &payload.rustcord, &exe, job, (0, 750), true)?;
             if let Some(e) = &payload.croc_worker {
                 unpack(&payload.file, e, &dir.join(CROC_WORKER), job, (750, 870), false)?;
@@ -194,6 +209,10 @@ mod setup {
                 unpack(&payload.file, e, &dir.join(LICENSE_FILE), job, (945, 950), false)?;
             }
             unpack(&payload.file, &payload.uninstaller, &dir.join(UNINSTALLER), job, (955, 980), false)?;
+=======
+            unpack(&payload.file, &payload.rustcord, &exe, job, (0, 950), true)?;
+            unpack(&payload.file, &payload.uninstaller, &dir.join(UNINSTALLER), job, (950, 980), false)?;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 
             let start = start_menu_link().ok_or(Failure::Error(tr("Couldn't find the Start menu folder.").into()))?;
             create_shortcut(&start, &exe).map_err(|e| Failure::Error(trf("Couldn't create the Start menu shortcut: {e}", &[("e", &e.to_string())])))?;
@@ -214,7 +233,11 @@ mod setup {
         if result.is_err() && !updating {
             // A first install that didn't finish leaves nothing behind (the
             // folder itself only if it holds nothing else).
+<<<<<<< HEAD
             for name in [EXE, UNINSTALLER, CROC_WORKER, CROC_CTL, NOTICES, LICENSE_FILE] {
+=======
+            for name in [EXE, UNINSTALLER] {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 let _ = std::fs::remove_file(dir.join(name));
             }
             if let Some(link) = start_menu_link() {

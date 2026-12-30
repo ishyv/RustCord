@@ -13,7 +13,11 @@
 // buffers recycled between capture and encoder; 5 s keyframe interval; statistics.
 // Pacing, keyframe handling, bitrate adaptation and the encoder fallback follow Serein.
 //! Explicitly selected, memory-only screen capture and H.264 encoding for Go Live.
+<<<<<<< HEAD
 use crate::{stats::Counters, video_receive::VideoSink};
+=======
+use crate::{stats::Counters, video_receive::VideoSink, video_send::Limits};
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 #[cfg(any(target_os = "windows", target_os = "macos"))]
 use crate::{stats::Engine, video_receive::Publisher};
 use std::sync::{
@@ -21,6 +25,12 @@ use std::sync::{
     atomic::{AtomicBool, AtomicU32, AtomicU64, Ordering},
 };
 
+<<<<<<< HEAD
+=======
+#[cfg(any(target_os = "windows", target_os = "macos", target_os = "linux"))]
+#[path = "screen/adapt.rs"]
+mod adapt;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 #[cfg(target_os = "linux")]
 #[path = "screen/audio_linux.rs"]
 mod audio_linux;
@@ -42,12 +52,21 @@ mod capture;
 #[cfg(target_os = "macos")]
 #[path = "screen/capture_macos.rs"]
 mod capture;
+<<<<<<< HEAD
 #[cfg(any(test, target_os = "windows", target_os = "macos"))]
+=======
+#[cfg_attr(not(any(test, target_os = "windows", target_os = "macos")), allow(dead_code))]
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 #[path = "screen/convert.rs"]
 mod convert;
 #[cfg(any(target_os = "windows", target_os = "linux"))]
 #[path = "screen/device_sound.rs"]
 mod device_sound;
+<<<<<<< HEAD
+=======
+#[path = "screen/follow_key.rs"]
+mod follow_key;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 #[cfg(target_os = "linux")]
 #[path = "screen/gstreamer_linux.rs"]
 mod gstreamer;
@@ -69,6 +88,12 @@ mod portal;
 #[cfg(target_os = "linux")]
 #[path = "screen/pulse_linux.rs"]
 mod pulse;
+<<<<<<< HEAD
+=======
+#[cfg_attr(not(any(test, target_os = "windows", target_os = "macos")), allow(dead_code))]
+#[path = "screen/rows.rs"]
+mod rows;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 
 /// The desktop's own choice of screen or window, approved before going live (Linux's
 /// screen-sharing portal, macOS' chooser).
@@ -88,8 +113,14 @@ pub(crate) const MAX_ENCODED_BYTES: usize = 2 * 1024 * 1024;
 pub(crate) const PREVIEW_WIDTH: usize = 1280;
 /// Seconds between periodic keyframes. Viewers that lose a picture or join late ask for
 /// one (PLI); the periodic ones only bound recovery if such a request gets lost. Each IDR
+<<<<<<< HEAD
 /// costs many predicted frames' worth of bits, so they are kept rare (Serein used 2 s).
 pub(crate) const KEYFRAME_SECONDS: u32 = 5;
+=======
+/// costs many predicted frames' worth of bits, so they are kept rare (Serein used 2 s,
+/// Discord's own apps send none unasked).
+pub(crate) const KEYFRAME_SECONDS: u32 = 10;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 /// The preview refreshes at most this often, and only while the application reads it.
 #[cfg(any(target_os = "windows", target_os = "macos"))]
 const PREVIEW_INTERVAL: std::time::Duration = std::time::Duration::from_millis(66);
@@ -274,6 +305,7 @@ impl Settings {
             && matches!(self.fps, 5 | 15 | 30 | 60 | 90 | 120)
     }
 
+<<<<<<< HEAD
     /// Discord-like targets. At 30 fps: 2.5 Mbit/s at 480p, 4 at 720p, 7 at 1080p, 10 at
     /// 1440p and 14 at 4K, interpolated by pixel count in between. Closer frames predict
     /// better, so 60 fps needs 1.5x (1080p60 10.5, 1440p60 15), not 2x; 15 fps 0.7x and
@@ -311,6 +343,39 @@ impl Settings {
         u32::try_from(scaled.min(20_000_000)).unwrap_or(20_000_000)
     }
 }
+=======
+    /// The most a stream sends, as in Discord's own apps: 3.5 Mbit/s up to 720p at 30 fps
+    /// and 9 Mbit/s above. A camera's 2.5 Mbit/s at 720p grow with its size and frame rate.
+    pub fn bit_rate(self) -> u32 {
+        let pixels = u64::from(self.width) * u64::from(self.height);
+        if self.share {
+            return if pixels > 1280 * 720 || self.fps > 30 { 9_000_000 } else { 3_500_000 };
+        }
+        let still = if pixels > 1280 * 720 { 4_000_000 } else { 2_500_000 };
+        if self.fps > 30 { still * 3 / 2 } else { still }
+    }
+    pub(crate) fn limits(self) -> Limits {
+        self.limits_for(None)
+    }
+    /// What to send while the largest of the viewers' pictures has `shown` pixels: as in
+    /// Discord's own apps, a smaller one gets by with less, down to 0.02 bits per pixel.
+    pub(crate) fn limits_for(self, shown: Option<f64>) -> Limits {
+        let minimum = if self.share { 250_000 } else { MIN_BIT_RATE };
+        let most = self.bit_rate();
+        let pixels = f64::from(self.width) * f64::from(self.height);
+        let least = (0.02 * pixels * f64::from(self.fps)).min(f64::from(most));
+        let maximum = shown.map_or(most, |shown| (f64::from(most) * (shown / pixels).min(1.0)).max(least) as u32);
+        let maximum = maximum.max(minimum);
+        Limits { minimum, start: (maximum / 2).clamp(minimum, 2_000_000), maximum }
+    }
+}
+/// The frame rate of the quality for text.
+const TEXT_FPS: u32 = 5;
+/// No encoder is asked for less.
+pub(crate) const MIN_BIT_RATE: u32 = 150_000;
+/// While there is no camera, nothing is sent.
+pub(crate) const NO_CAMERA: Limits = Limits { minimum: MIN_BIT_RATE, start: MIN_BIT_RATE, maximum: MIN_BIT_RATE };
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 
 #[cfg_attr(not(any(target_os = "windows", target_os = "macos")), allow(dead_code))] // Windows and macOS capture.
 pub(crate) struct RawFrame {
@@ -366,7 +431,11 @@ impl Picture for RawFrame {
         validate_frame(self).map(|_| ())
     }
     fn preview(&self, width: usize, height: usize, out: &mut [u8]) -> Result<(), &'static str> {
+<<<<<<< HEAD
         downscale_bgra(self, width, height, out)
+=======
+        convert::bgra_to_rgba(self, width, height, out)
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     }
     fn into_memory(self) -> Option<Vec<u8>> {
         Some(self.data)
@@ -590,7 +659,11 @@ pub(crate) fn thumbnail(id: SourceId, max_width: usize) -> Option<(usize, usize,
             .ok()??;
         let (width, height) = preview_size(frame.width as usize, frame.height as usize, max_width);
         let mut rgba = vec![0; width * height * 4];
+<<<<<<< HEAD
         downscale_bgra(&frame, width, height, &mut rgba).ok()?;
+=======
+        convert::bgra_to_rgba(&frame, width, height, &mut rgba).ok()?;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         Some((width, height, rgba))
     }
     #[cfg(target_os = "macos")]
@@ -689,7 +762,11 @@ impl Worker {
         let ready = Arc::new(AtomicBool::new(false));
         let audio_epoch = Arc::new(AtomicU64::new(0));
         let keyframe = Arc::new(AtomicBool::new(true));
+<<<<<<< HEAD
         let bitrate = Arc::new(AtomicU32::new(settings.bit_rate()));
+=======
+        let bitrate = Arc::new(AtomicU32::new(settings.limits().start));
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let failure = Arc::new(std::sync::OnceLock::new());
         let stats = preview.stats.clone();
         stats.set_size(settings.width as usize, settings.height as usize);
@@ -842,6 +919,12 @@ struct Capturing {
     /// Windows: the mouse pointer, which isn't in the pictures yet.
     #[cfg(target_os = "windows")]
     pointer: Option<capture::Pointer>,
+<<<<<<< HEAD
+=======
+    /// Windows: when Windows Graphics Capture opened it, if that is what brings the pictures.
+    #[cfg(target_os = "windows")]
+    graphics: Option<std::time::Instant>,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// macOS: a picture that waits, newer than those in `frames`.
     #[cfg(target_os = "macos")]
     held: capture::Held,
@@ -871,7 +954,11 @@ impl Capturing {
         #[cfg(target_os = "windows")]
         let _ = pick;
         #[cfg(target_os = "windows")]
+<<<<<<< HEAD
         let (mut fullscreen, mut pointer) = (None, None);
+=======
+        let (mut fullscreen, mut pointer, mut graphics) = (None, None, None);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         #[cfg(target_os = "macos")]
         let held: capture::Held = Arc::new(std::sync::Mutex::new(capture::Waiting::new(settings.fps)));
         #[cfg(target_os = "macos")]
@@ -915,12 +1002,20 @@ impl Capturing {
                         stop: stopped.clone(),
                         ready: shared.ready.clone(),
                         audio_epoch: shared.audio_epoch.clone(),
+<<<<<<< HEAD
+=======
+                        no_sound: shared.preview.stats.no_sound.clone(),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                         pending: pending.clone(),
                         cancel: shared.stop.clone(),
                     },
                 )?;
                 fullscreen = capture.take_watch();
                 pointer = capture.take_pointer();
+<<<<<<< HEAD
+=======
+                graphics = capture.by_graphics_capture().then(std::time::Instant::now);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 Box::new(capture)
             }
             #[cfg(target_os = "macos")]
@@ -936,6 +1031,10 @@ impl Capturing {
                         refused: Arc::clone(&refused),
                         ready: shared.ready.clone(),
                         audio_epoch: shared.audio_epoch.clone(),
+<<<<<<< HEAD
+=======
+                        no_sound: shared.preview.stats.no_sound.clone(),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                     },
                 )?;
                 window = capture.take_window();
@@ -951,6 +1050,11 @@ impl Capturing {
             fullscreen,
             #[cfg(target_os = "windows")]
             pointer,
+<<<<<<< HEAD
+=======
+            #[cfg(target_os = "windows")]
+            graphics,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             #[cfg(target_os = "macos")]
             held,
             #[cfg(target_os = "macos")]
@@ -1015,6 +1119,25 @@ impl Capturing {
         stopped
     }
 
+<<<<<<< HEAD
+=======
+    /// Whether Windows opened a capture of a whole screen that brings nothing. A screen has a
+    /// picture at once, so Windows Graphics Capture isn't working: the next start goes without.
+    #[cfg(target_os = "windows")]
+    fn brings_nothing(&self, source: SourceId) -> bool {
+        let screen = matches!(source, SourceId::Display(_));
+        let nothing = screen && self.graphics.is_some_and(|opened| opened.elapsed() >= capture::ANSWER_WAIT);
+        if nothing {
+            capture::no_answer();
+        }
+        nothing
+    }
+    #[cfg(target_os = "macos")]
+    fn brings_nothing(&self, _: SourceId) -> bool {
+        false
+    }
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// Whether there are no pictures to expect now: a game picked from RustCord is minimized
     /// until the switch back to it.
     fn hidden(&self, source: SourceId) -> bool {
@@ -1053,6 +1176,12 @@ struct Resume {
 impl Resume {
     /// How long to look for it, and how often.
     const PATIENCE: std::time::Duration = std::time::Duration::from_secs(6);
+<<<<<<< HEAD
+=======
+    /// How long to look for a game's next window: its launcher comes back some seconds after a match.
+    #[cfg(target_os = "windows")]
+    const PATIENCE_GAME: std::time::Duration = std::time::Duration::from_secs(15);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     const PAUSE: std::time::Duration = std::time::Duration::from_millis(200);
     /// A capture that keeps ending is given up after this many in a minute.
     const MOST: usize = 5;
@@ -1080,6 +1209,17 @@ impl Resume {
         }
     }
 
+<<<<<<< HEAD
+=======
+    fn patience(&self) -> std::time::Duration {
+        #[cfg(target_os = "windows")]
+        if self.follow && self.window.as_ref().is_some_and(capture::Followed::is_game) {
+            return Self::PATIENCE_GAME;
+        }
+        Self::PATIENCE
+    }
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// What to capture now, if it is there.
     fn source(&self, settings: Settings) -> Option<SourceId> {
         match settings.source {
@@ -1109,7 +1249,11 @@ impl Resume {
             return Err(ENDED);
         }
         self.times.push(lost);
+<<<<<<< HEAD
         while lost.elapsed() < Self::PATIENCE {
+=======
+        while lost.elapsed() < self.patience() {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             if over() {
                 return Ok(None);
             }
@@ -1253,6 +1397,11 @@ fn encode_loop(
     let mut capture = Capturing::start(settings, pick.as_ref(), shared, audio.clone())?;
     let mut resume = Resume::new(settings);
     let mut encoding: Option<ScreenEncoder> = None;
+<<<<<<< HEAD
+=======
+    let mut shrink = adapt::Shrink::new(Instant::now());
+    let mut settle = adapt::Settle::default();
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     let mut first_frame_deadline = Some(Instant::now() + Duration::from_secs(15));
     let mut next_frame = Instant::now();
     let mut latest_frame: Option<Shot> = None;
@@ -1265,6 +1414,11 @@ fn encode_loop(
     while !stop.load(Ordering::Acquire) && !send.is_closed() {
         let mut switched = false;
         if let Ok((next, next_pick, reply)) = changes.try_recv() {
+<<<<<<< HEAD
+=======
+            #[cfg(target_os = "windows")]
+            let answered = capture.graphics.is_some();
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             // The old capture ends before the new one starts: Windows 10 duplicates a screen
             // for one capture at a time.
             drop(capture);
@@ -1280,11 +1434,25 @@ fn encode_loop(
                     started
                 }
                 // What was shared before carries on; if even that fails, the share ends.
+<<<<<<< HEAD
                 Err(_) => Capturing::start(settings, pick.as_ref(), shared, audio.clone())?,
             };
             switched = true;
             resume = Resume::new(settings);
         } else if capture.ended() {
+=======
+                Err(_) => {
+                    #[cfg(target_os = "windows")]
+                    if answered {
+                        capture::ask_again();
+                    }
+                    Capturing::start(settings, pick.as_ref(), shared, audio.clone())?
+                }
+            };
+            switched = true;
+            resume = Resume::new(settings);
+        } else if capture.ended() || (first_frame_deadline.is_some() && capture.brings_nothing(settings.source)) {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             if matches!(settings.source, SourceId::Camera(_)) {
                 return Err("The camera stopped; it may have been unplugged");
             }
@@ -1307,10 +1475,16 @@ fn encode_loop(
             // A new size or rate needs a new encoder, which starts with a keyframe; system
             // audio from the old capture is left behind.
             audio_epoch.fetch_add(1, Ordering::AcqRel);
+<<<<<<< HEAD
             preview
                 .stats
                 .set_size(settings.width as usize, settings.height as usize);
             encoding = None;
+=======
+            encoding = None;
+            shrink = adapt::Shrink::new(Instant::now());
+            settle = adapt::Settle::default();
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             keyframe.store(true, Ordering::Release);
             latest_frame = None;
             unsent = false;
@@ -1318,10 +1492,22 @@ fn encode_loop(
             first_frame_deadline = Some(Instant::now() + Duration::from_secs(15));
             next_frame = Instant::now();
         }
+<<<<<<< HEAD
         let wait = if latest_frame.is_some() && (unsent || capture.draws_pointer()) {
             repeat_wait(settings, repeat_due(settings, fresh_at, next_frame), Instant::now())
         } else {
             IDLE_WAIT
+=======
+        let now = Instant::now();
+        let repeat = if unsent || capture.draws_pointer() {
+            Some(repeat_due(settings, fresh_at, next_frame))
+        } else {
+            settle.due(fresh_at, next_frame, now)
+        };
+        let wait = match repeat.filter(|_| latest_frame.is_some()) {
+            Some(due) => repeat_wait(settings, due, now),
+            None => IDLE_WAIT,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         };
         let frame = match capture.next(wait) {
             Ok(frame) => {
@@ -1369,13 +1555,23 @@ fn encode_loop(
             changed = capture.point(&mut latest_frame, false);
         }
         unsent |= changed;
+<<<<<<< HEAD
+=======
+        let again = settle
+            .due(fresh_at, next_frame, now)
+            .is_some_and(|due| now + Duration::from_millis(2) >= due);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let previous = latest_frame.take();
         let encode = retain_screen_frame(
             &mut latest_frame,
             previous,
             frame,
             ready.load(Ordering::Acquire),
+<<<<<<< HEAD
             keyframe.load(Ordering::Acquire) || unsent,
+=======
+            keyframe.load(Ordering::Acquire) || unsent || again,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             &capture.recycle,
         )?;
         if fresh {
@@ -1397,6 +1593,18 @@ fn encode_loop(
             keyframe.store(true, Ordering::Release);
             continue;
         }
+<<<<<<< HEAD
+=======
+        let target = bitrate
+            .load(Ordering::Acquire)
+            .clamp(MIN_BIT_RATE, settings.bit_rate());
+        if shrink.tick(settings, target, now) {
+            // The picture that is there goes out in its new size.
+            encoding = None;
+            keyframe.store(true, Ordering::Release);
+            continue;
+        }
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         if !encode {
             continue;
         }
@@ -1412,11 +1620,19 @@ fn encode_loop(
             }
             continue;
         }
+<<<<<<< HEAD
         let target = bitrate
             .load(Ordering::Acquire)
             .clamp(250_000, settings.bit_rate());
         if encoding.is_none() {
             encoding = Some(ScreenEncoder::new(settings, target)?);
+=======
+        if encoding.is_none() {
+            let sent = shrink.apply(settings);
+            log::info!("video: encoding {}x{} at {} fps", sent.width, sent.height, sent.fps);
+            preview.stats.set_size(sent.width as usize, sent.height as usize);
+            encoding = Some(ScreenEncoder::new(sent, target)?);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         }
         let encoder = encoding.as_mut().expect("secure screen encoder");
         if encoder.set_bitrate(target)? {
@@ -1425,12 +1641,35 @@ fn encode_loop(
         // Retain one current source snapshot, never encoded media, for a viewer's keyframe
         // request on an unchanged desktop.
         let force_keyframe = keyframe.swap(false, Ordering::AcqRel);
+<<<<<<< HEAD
         unsent = false;
         let (data, is_keyframe) = encoder.encode(
             latest_frame.as_ref().expect("latest screen frame"),
             force_keyframe,
         )?;
         preview.stats.set_engine(encoder.engine());
+=======
+        let new = std::mem::take(&mut unsent) || force_keyframe;
+        let encoded = encoder.encode(
+            latest_frame.as_ref().expect("latest screen frame"),
+            force_keyframe,
+        );
+        if encoded.is_err() && shrink.give_up() {
+            // Not every encoder scales the pictures it gets.
+            encoding = None;
+            unsent = true;
+            keyframe.store(true, Ordering::Release);
+            continue;
+        }
+        let (data, is_keyframe) = encoded?;
+        preview.stats.set_engine(encoder.engine());
+        settle.encoded(settings, target, new, data.len(), now);
+        if new {
+            shrink.encoded(data.len());
+        } else {
+            next_frame = next_frame.max(now + adapt::Settle::INTERVAL);
+        }
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         if force_keyframe && (data.is_empty() || !is_keyframe) {
             keyframe.store(true, Ordering::Release);
         }
@@ -1541,6 +1780,7 @@ impl ScreenEncoder {
             self.bitrate = bitrate;
             return Ok(false);
         }
+<<<<<<< HEAD
         if self.hardware.is_none() {
             // OpenH264 exposes no safe runtime bitrate setter, and a restart costs an IDR:
             // follow only large moves so gradual recovery cannot cause a keyframe per second.
@@ -1555,6 +1795,20 @@ impl ScreenEncoder {
             self.hardware = None;
             *self = Self::new(self.settings, bitrate)?;
         }
+=======
+        if self
+            .software
+            .as_mut()
+            .is_some_and(|encoder| set_software_bitrate(encoder, self.bitrate, bitrate))
+        {
+            self.bitrate = bitrate;
+            return Ok(false);
+        }
+        // Reopen encoders that refuse a live rate change at the target rate.
+        // Release scarce hardware sessions before requesting their replacement.
+        self.hardware = None;
+        *self = Self::new(self.settings, bitrate)?;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         Ok(true)
     }
 
@@ -1671,11 +1925,42 @@ fn encode_bgra(
     )
 }
 
+<<<<<<< HEAD
 /// Whether a software encoder should restart for a new transport target.
 pub(crate) fn software_rate_change(current: u32, target: u32) -> bool {
     // Always honor congestion cuts of at least 15%; grow in 25% steps.
     u64::from(target) * 100 <= u64::from(current) * 85
         || u64::from(target) * 100 >= u64::from(current) * 125
+=======
+/// Let a running OpenH264 encoder aim for another rate; the pictures go on without a
+/// keyframe. False if it can't, as before its first picture.
+#[allow(unsafe_code)]
+pub(crate) fn set_software_bitrate(
+    encoder: &mut openh264::encoder::Encoder,
+    current: u32,
+    bitrate: u32,
+) -> bool {
+    use openh264_sys2::{
+        ENCODER_OPTION, ENCODER_OPTION_BITRATE, ENCODER_OPTION_MAX_BITRATE, SBitrateInfo,
+        SPATIAL_LAYER_0,
+    };
+    let mut set = |option: ENCODER_OPTION, rate: u32| {
+        let mut info = SBitrateInfo {
+            iLayer: SPATIAL_LAYER_0,
+            iBitrate: rate as i32,
+        };
+        // SAFETY: the encoder is alive and used by this thread alone, and OpenH264 only reads
+        // the `SBitrateInfo` both options take, during the call.
+        unsafe { encoder.raw_api().set_option(option, (&raw mut info).cast()) == 0 }
+    };
+    // It refuses a rate above its maximum, and a maximum below its rate.
+    let maximum = bitrate / 2 * 3;
+    if bitrate > current {
+        set(ENCODER_OPTION_MAX_BITRATE, maximum) && set(ENCODER_OPTION_BITRATE, bitrate)
+    } else {
+        set(ENCODER_OPTION_BITRATE, bitrate) && set(ENCODER_OPTION_MAX_BITRATE, maximum)
+    }
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 }
 
 #[cfg(test)]
@@ -1707,6 +1992,7 @@ pub(crate) fn encoder(
     use openh264::{
         OpenH264API,
         encoder::{
+<<<<<<< HEAD
             BitRate, Complexity, Encoder, EncoderConfig, FrameRate, IntraFramePeriod,
             RateControlMode, UsageType,
         },
@@ -1717,6 +2003,30 @@ pub(crate) fn encoder(
         ))
         .max_frame_rate(FrameRate::from_hz(settings.fps as f32))
         .usage_type(UsageType::ScreenContentRealTime)
+=======
+            BitRate, Complexity, Encoder, EncoderConfig, FrameRate, IntraFramePeriod, QpRange,
+            RateControlMode, UsageType,
+        },
+    };
+    // Its mode for screens finds text that scrolled, but makes a keyframe of every picture that
+    // changed all over and then sends several times the bitrate asked for, which is no good for
+    // games and videos. So it is for the text quality alone.
+    let text = settings.share && settings.fps == TEXT_FPS;
+    let usage = if text {
+        UsageType::ScreenContentRealTime
+    } else {
+        UsageType::CameraVideoRealTime
+    };
+    let config = EncoderConfig::new()
+        .bitrate(BitRate::from_bps(
+            bitrate.clamp(MIN_BIT_RATE, settings.bit_rate()),
+        ))
+        .max_frame_rate(FrameRate::from_hz(settings.fps as f32))
+        .usage_type(usage)
+        .scene_change_detect(text)
+        // Rather a coarse picture for a moment than one the connection can't carry.
+        .qp(QpRange::new(10, 51))
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         .rate_control_mode(RateControlMode::Bitrate)
         .complexity(Complexity::Low)
         // RustCord: under a tight bitrate (Discord caps streams without Nitro near 4 Mbit/s)
@@ -1800,6 +2110,7 @@ pub(crate) fn preview_size(width: usize, height: usize, max_width: usize) -> (us
     (max_width, ((height * max_width + width / 2) / width).max(1))
 }
 
+<<<<<<< HEAD
 /// Scale a BGRA capture into RGBA (opaque), averaging a 2x2 tap footprint per pixel, in
 /// parallel row bands (a 1280-wide preview of a 1440p capture is ~1M pixels).
 #[cfg_attr(not(any(target_os = "windows", target_os = "macos")), allow(dead_code))] // Windows and macOS capture.
@@ -1844,6 +2155,8 @@ pub(crate) fn downscale_bgra(
     Ok(())
 }
 
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -1938,6 +2251,7 @@ mod tests {
     }
 
     #[test]
+<<<<<<< HEAD
     fn quality_presets_keep_aspect_ratio_even_sizes_and_serein_bitrates() {
         let source = SourceId::Display(7);
         let hd = Settings::new(source, (1920, 1080), quality(720, 30), false).unwrap();
@@ -1951,10 +2265,25 @@ mod tests {
         assert_eq!(
             (qhd.width, qhd.height, qhd.bit_rate()),
             (2560, 1440, 15_000_000)
+=======
+    fn quality_presets_keep_aspect_ratio_even_sizes_and_discord_bitrates() {
+        let source = SourceId::Display(7);
+        let hd = Settings::new(source, (1920, 1080), quality(720, 30), false).unwrap();
+        assert_eq!((hd.width, hd.height, hd.fps), (1280, 720, 30));
+        assert_eq!(hd.bit_rate(), 3_500_000);
+        let full = Settings::new(source, (2560, 1440), quality(1080, 60), true).unwrap();
+        assert_eq!((full.width, full.height, full.fps), (1920, 1080, 60));
+        assert_eq!(full.bit_rate(), 9_000_000);
+        let qhd = Settings::new(source, (2560, 1440), quality(1440, 60), false).unwrap();
+        assert_eq!(
+            (qhd.width, qhd.height, qhd.bit_rate()),
+            (2560, 1440, 9_000_000)
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         );
         let qhd30 = Settings::new(source, (3840, 2160), quality(1440, 30), false).unwrap();
         assert_eq!(
             (qhd30.width, qhd30.height, qhd30.bit_rate()),
+<<<<<<< HEAD
             (2560, 1440, 10_000_000)
         );
         for (size, fps, expected) in [
@@ -1966,13 +2295,27 @@ mod tests {
             ((3840, 2160), 60, 20_000_000),
             ((640, 360), 30, 1_405_152),
             ((320, 180), 30, 1_000_000),
+=======
+            (2560, 1440, 9_000_000)
+        );
+        for (size, fps, expected) in [
+            ((1920, 1080), 30, 9_000_000),
+            ((1280, 720), 60, 9_000_000),
+            ((1280, 720), 15, 3_500_000),
+            ((1920, 1080), 5, 9_000_000),
+            ((3840, 2160), 60, 9_000_000),
+            ((640, 360), 30, 3_500_000),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         ] {
             let settings = Settings::new(source, size, quality(0, fps), false).unwrap();
             assert_eq!(settings.bit_rate(), expected, "{size:?}@{fps}");
         }
+<<<<<<< HEAD
         // Monotonic in size between the anchor points.
         let mid = Settings::new(source, (2240, 1260), quality(0, 30), false).unwrap();
         assert!((7_000_001..10_000_000).contains(&mid.bit_rate()));
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let ultrawide = Settings::new(source, (3440, 1440), quality(720, 15), false).unwrap();
         assert_eq!(
             (ultrawide.width, ultrawide.height, ultrawide.fps),
@@ -2121,7 +2464,11 @@ mod tests {
             data: vec![1, 2, 3, 0, 9, 9, 9, 9, 4, 5, 6, 0, 9, 9, 9, 9],
         };
         let mut out = [0; 8];
+<<<<<<< HEAD
         downscale_bgra(&frame, 1, 2, &mut out).unwrap();
+=======
+        convert::bgra_to_rgba(&frame, 1, 2, &mut out).unwrap();
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         assert_eq!(out, [3, 2, 1, 255, 6, 5, 4, 255]);
         assert_eq!(preview_size(3840, 2160, 640), (640, 360));
         assert_eq!(preview_size(320, 200, 640), (320, 200));
@@ -2134,10 +2481,17 @@ mod tests {
             data: vec![0, 0, 0, 0, 0, 0, 0, 0, 200, 200, 200, 0, 200, 200, 200, 0],
         };
         let mut out = [0; 4];
+<<<<<<< HEAD
         downscale_bgra(&wide, 1, 1, &mut out).unwrap();
         assert_eq!(out, [100, 100, 100, 255]);
         assert!(
             downscale_bgra(
+=======
+        convert::bgra_to_rgba(&wide, 1, 1, &mut out).unwrap();
+        assert_eq!(out, [100, 100, 100, 255]);
+        assert!(
+            convert::bgra_to_rgba(
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 &RawFrame {
                     width: 2,
                     height: 2,
@@ -2152,6 +2506,105 @@ mod tests {
         );
     }
 
+<<<<<<< HEAD
+=======
+    #[derive(Clone, Copy, Debug)]
+    enum Scene {
+        /// Grainy, and everything in it moves sideways this many pixels a picture.
+        Motion(usize),
+        /// Black on white, scrolled this many pixels a picture.
+        Text(usize),
+        /// Like `Motion`, and something else entirely every tenth picture.
+        Cuts,
+    }
+    /// Two seconds of it: the bits of the last one, how many pictures were keyframes, and how
+    /// close the decoded ones are to it (PSNR).
+    fn encode_scene(encoder: &mut openh264::encoder::Encoder, (width, height): (usize, usize), scene: Scene) -> (u32, usize, f64) {
+        use openh264::formats::YUVSource;
+        let mut decoder = openh264::decoder::Decoder::new().unwrap();
+        let (mut bytes, mut keyframes, mut error, mut compared) = (0, 0, 0.0, 0);
+        let mut seed = 1_u32;
+        for index in 0..60 {
+            let mut i420 = vec![128; width * height * 3 / 2];
+            for (at, luma) in i420[..width * height].iter_mut().enumerate() {
+                seed = seed.wrapping_mul(1_664_525).wrapping_add(1_013_904_223);
+                let (x, y) = (at % width, at / width);
+                *luma = match scene {
+                    Scene::Text(speed) => {
+                        let y = y + index * speed;
+                        let letter = (x / 8) as u32 * 7919 + (y / 16) as u32 * 104_729;
+                        let stroke = letter.wrapping_mul(2_654_435_761) >> ((x % 8 / 2 + y % 16 / 3 * 4) % 32) & 1;
+                        if y % 16 < 12 && x % 8 < 6 && stroke == 1 { 20 } else { 235 }
+                    }
+                    Scene::Motion(_) | Scene::Cuts => {
+                        let (speed, scene) = match scene {
+                            Scene::Motion(speed) => (speed, 0.0),
+                            _ => (6, (index / 10) as f64),
+                        };
+                        let (x, y) = ((x + index * speed) as f64, y as f64);
+                        let texture = (x / (9.0 + scene)).sin() * (y / (7.0 + scene)).cos() * 50.0
+                            + (x / 31.0 + y / (23.0 - scene)).sin() * 40.0;
+                        (124.0 + texture + f64::from(seed >> 30)) as u8
+                    }
+                };
+            }
+            let (y, chroma) = i420.split_at(width * height);
+            let (u, v) = chroma.split_at(width * height / 4);
+            let strides = (width, width / 2, width / 2);
+            let picture = openh264::formats::YUVSlices::new((y, u, v), (width, height), strides);
+            let (encoded, keyframe) = encode_yuv(encoder, &picture, index == 0).unwrap();
+            keyframes += usize::from(keyframe);
+            let decoded = decoder.decode(&encoded).unwrap().expect("a picture");
+            if index >= 30 {
+                bytes += encoded.len();
+                for (row, original) in y.chunks(width).enumerate() {
+                    let decoded = &decoded.y()[row * decoded.strides().0..][..width];
+                    for (a, b) in original.iter().zip(decoded) {
+                        error += (f64::from(*a) - f64::from(*b)).powi(2);
+                        compared += 1;
+                    }
+                }
+            }
+        }
+        (bytes as u32 * 8, keyframes, 10.0 * (255.0_f64.powi(2) * f64::from(compared) / error).log10())
+    }
+
+    #[test]
+    fn a_software_encoder_keeps_to_its_bitrate_in_motion_and_keeps_scrolled_text_sharp() {
+        let encode = |fps, scene, bitrate| {
+            let settings =
+                Settings::new(SourceId::Display(1), (480, 272), quality(0, fps), false).unwrap();
+            encode_scene(&mut encoder(settings, bitrate).unwrap(), (480, 272), scene)
+        };
+        for scene in [Scene::Motion(12), Scene::Cuts] {
+            let (bits, keyframes, psnr) = encode(30, scene, 500_000);
+            assert!((400_000..600_000).contains(&bits), "{scene:?}: {bits}");
+            assert!(keyframes == 1 && psnr > 40.0, "{scene:?}: {keyframes}, {psnr} dB");
+        }
+        let (_, keyframes, psnr) = encode(TEXT_FPS, Scene::Text(16), 1_000_000);
+        // (One every ten seconds, which are 50 pictures.)
+        assert!(keyframes == 2 && psnr > 35.0, "{keyframes}, {psnr} dB");
+    }
+
+    #[test]
+    fn a_running_software_encoder_follows_its_bitrate_both_ways() {
+        let settings =
+            Settings::new(SourceId::Display(1), (640, 360), quality(720, 30), false).unwrap();
+        let mut encoder = encoder(settings, 300_000).unwrap();
+        // Before the first picture, it has to be opened again instead.
+        assert!(!set_software_bitrate(&mut encoder, 300_000, 400_000));
+        let (low, ..) = encode_scene(&mut encoder, (480, 272), Scene::Motion(3));
+        assert!(set_software_bitrate(&mut encoder, 300_000, 3_000_000));
+        let (high, ..) = encode_scene(&mut encoder, (480, 272), Scene::Motion(3));
+        assert!(set_software_bitrate(&mut encoder, 3_000_000, 300_000));
+        let (low_again, ..) = encode_scene(&mut encoder, (480, 272), Scene::Motion(3));
+        let rates = format!("{low} {high} {low_again}");
+        assert!((240_000..360_000).contains(&low), "{rates}");
+        assert!((2_000_000..3_500_000).contains(&high), "{rates}");
+        assert!((100_000..360_000).contains(&low_again), "{rates}");
+    }
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     #[test]
     fn synthetic_frame_encodes_a_bounded_keyframe() {
         let settings =
@@ -2181,9 +2634,12 @@ mod tests {
         assert!(keyframe);
         assert!(!encoded.is_empty() && encoded.len() <= MAX_ENCODED_BYTES);
         assert!(crate::video_codec::is_keyframe(&encoded));
+<<<<<<< HEAD
         assert!(software_rate_change(4_000_000, 3_400_000));
         assert!(!software_rate_change(4_000_000, 3_500_000));
         assert!(software_rate_change(4_000_000, 5_000_000));
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     }
 
     #[test]
@@ -2412,6 +2868,105 @@ mod tests {
         }
     }
 
+<<<<<<< HEAD
+=======
+    /// What each part of a share costs the processor (run by hand, with something moving on
+    /// the first screen):
+    /// `cargo test -p voice --lib --release -- --ignored --nocapture what_a_share_costs`
+    #[cfg(target_os = "windows")]
+    #[test]
+    #[ignore]
+    #[allow(unsafe_code)]
+    fn what_a_share_costs() {
+        use std::time::{Duration, Instant};
+        use windows::Win32::{
+            Foundation::{CloseHandle, FILETIME, HLOCAL, LocalFree},
+            System::{Diagnostics::ToolHelp::*, Threading::*},
+        };
+        /// The processor time each of this program's threads has used so far, by its name.
+        fn used() -> std::collections::BTreeMap<(String, u32), Duration> {
+            let mut all = std::collections::BTreeMap::new();
+            // SAFETY: a list of threads, and of this program's a handle each that is closed
+            // again; the system's text is copied before it is given back.
+            unsafe {
+                let threads = CreateToolhelp32Snapshot(TH32CS_SNAPTHREAD, 0).unwrap();
+                let mut entry = THREADENTRY32 { dwSize: size_of::<THREADENTRY32>() as u32, ..Default::default() };
+                let mut more = Thread32First(threads, &mut entry).is_ok();
+                while more {
+                    let mine = entry.th32OwnerProcessID == GetCurrentProcessId();
+                    if let Some(thread) = mine.then(|| OpenThread(THREAD_QUERY_LIMITED_INFORMATION, false, entry.th32ThreadID).ok()).flatten() {
+                        let mut times = [FILETIME::default(); 4];
+                        let [created, ended, kernel, user] = &mut times;
+                        let known = GetThreadTimes(thread, created, ended, kernel, user).is_ok();
+                        let ticks = |t: &FILETIME| u64::from(t.dwHighDateTime) << 32 | u64::from(t.dwLowDateTime);
+                        let name = GetThreadDescription(thread).map(|text| {
+                            let name = text.to_string().unwrap_or_default();
+                            LocalFree(Some(HLOCAL(text.0.cast())));
+                            name
+                        });
+                        if known {
+                            let name = (name.unwrap_or_default(), entry.th32ThreadID);
+                            all.insert(name, Duration::from_nanos((ticks(kernel) + ticks(user)) * 100));
+                        }
+                        let _ = CloseHandle(thread);
+                    }
+                    more = Thread32Next(threads, &mut entry).is_ok();
+                }
+                let _ = CloseHandle(threads);
+            }
+            all
+        }
+        let screen = capture::sources()
+            .unwrap()
+            .into_iter()
+            .find(|source| matches!(source.id, SourceId::Display(_)))
+            .expect("a screen");
+        let size = source_size(screen.id).unwrap();
+        for (height, fps) in [(720, 30), (0, 60)] {
+            let settings = Settings::new(screen.id, size, quality(height, fps), false).unwrap();
+            println!("{size:?} as {}x{} at {fps} fps", settings.width, settings.height);
+            let wanted = Arc::new(AtomicBool::new(false));
+            let preview = crate::video_receive::Output::new(|| {});
+            let (_worker, mut video) =
+                Worker::start(settings, None, preview, wanted.clone(), Arc::default()).unwrap();
+            std::thread::sleep(Duration::from_secs(1));
+            for (what, shown, sent) in [
+                ("capture", false, false),
+                ("with the preview", true, false),
+                ("with encoding", false, true),
+            ] {
+                video.ready.store(sent, Ordering::Release);
+                std::thread::sleep(Duration::from_millis(500));
+                let (began, before) = (Instant::now(), used());
+                let mut pictures = 0;
+                while began.elapsed() < Duration::from_secs(5) {
+                    if shown {
+                        wanted.store(true, Ordering::Release);
+                    }
+                    while video.frames.try_recv().is_ok() {
+                        pictures += 1;
+                    }
+                    std::thread::sleep(Duration::from_millis(10));
+                }
+                let share = |time: Duration| time.as_secs_f64() / began.elapsed().as_secs_f64() * 100.0;
+                let mut threads: Vec<_> = used()
+                    .into_iter()
+                    .map(|(thread, now)| {
+                        let earlier = before.get(&thread).copied().unwrap_or_default();
+                        (share(now - earlier), thread)
+                    })
+                    .collect();
+                threads.sort_by(|a, b| b.0.total_cmp(&a.0));
+                let all: f64 = threads.iter().map(|(share, _)| share).sum();
+                println!("  {what}: {all:.1} % of one core, {pictures} pictures sent");
+                for (share, (name, id)) in threads.iter().filter(|(share, _)| *share > 0.5) {
+                    println!("    {share:4.1} % {name} {id}");
+                }
+            }
+        }
+    }
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// Go Live 1440p60 benchmark (run by hand, in release):
     /// `cargo test -p voice --lib --release -- --ignored --nocapture go_live_1440p`
     /// Encodes synthetic screen content with the real share encoder, then decodes the
@@ -2461,7 +3016,11 @@ mod tests {
             .unwrap();
             nv12_time += started.elapsed();
             let started = Instant::now();
+<<<<<<< HEAD
             downscale_bgra(&frame, preview_width, preview_height, &mut preview).unwrap();
+=======
+            convert::bgra_to_rgba(&frame, preview_width, preview_height, &mut preview).unwrap();
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             preview_time += started.elapsed();
             let started = Instant::now();
             let (data, keyframe) = encoder.encode(&frame, index == 0).unwrap();

@@ -7,8 +7,14 @@
 // software decoder) on Windows with OpenH264 as the fallback, straight to bounded RGBA
 // pictures published for the UI (no I420 sink, no diagnostics); a decoder is replaced only
 // when it fails, never because of queueing; a backlog is decoded without being shown;
+<<<<<<< HEAD
 // keyframe requests are at least a second apart per source; statistics for the app.
 // RTP reassembly, reordering/repair, keyframe gating and decoder lifetimes follow Serein.
+=======
+// keyframe requests are at least a second apart per source; statistics for the app. What
+// comes through the retransmission stream is told apart from the video itself. RTP
+// reassembly, keyframe gating and decoder lifetimes follow Serein.
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 //! Incoming Go Live video: bounded RTP reassembly per remote SSRC and decoding on a
 //! dedicated thread. Frames stay bounded (4K) and no video is ever written to disk.
 //! Discord's video signaling is unofficial; live interoperability is unverified.
@@ -21,7 +27,11 @@ use std::{
     collections::HashMap,
     sync::{
         Arc, Mutex,
+<<<<<<< HEAD
         atomic::{AtomicBool, AtomicU64, AtomicUsize, Ordering},
+=======
+        atomic::{AtomicBool, AtomicU32, AtomicU64, AtomicUsize, Ordering},
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         mpsc::{Receiver, SyncSender, TrySendError, sync_channel},
     },
     time::{Duration, Instant},
@@ -37,6 +47,12 @@ pub(crate) const MAX_SOURCES: usize = 16;
 /// Decoders kept alive at once; each holds reference pictures for one remote user.
 const MAX_DECODERS: usize = 4;
 const QUEUE_BYTES: usize = 16 * 1024 * 1024;
+<<<<<<< HEAD
+=======
+const QUEUE_PICTURES: usize = 64;
+/// Pictures handed to the decoder at once, when there is somewhere else to wait.
+const EASY_QUEUE: usize = 8;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 const START_CODE: [u8; 4] = [0, 0, 0, 1];
 /// A prediction that waited this long for the decoder is skipped, and the rest until a
 /// keyframe: the decoder cannot keep up. Shorter backlogs are decoded but not shown.
@@ -46,6 +62,16 @@ const MAX_UNSHOWN: Duration = Duration::from_millis(100);
 /// Keyframe requests (PLI) per source are at least this far apart. Each one costs the
 /// sender a large IDR and every viewer a quality dip, so recovery must not spam them.
 const PLI_INTERVAL: Duration = Duration::from_secs(1);
+<<<<<<< HEAD
+=======
+/// After this many unanswered ones they get rarer: nobody may be sending at all.
+const PLI_EAGER: u32 = 5;
+/// A missing packet that froze the video this long is unlikely to come any more: a
+/// keyframe is asked for as well, and whichever comes first is used.
+const FROZEN: Duration = Duration::from_millis(500);
+/// The time until a repair can arrive, before it was ever measured (WebRTC's guess).
+const ROUND_TRIP: Duration = Duration::from_millis(100);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 /// Widest picture handed to the application: 1440p is shown 1:1, 4K is downscaled.
 pub(crate) const MAX_OUTPUT_WIDTH: usize = 2560;
 /// Live reception accepts UHD or portrait/ultrawide pictures within the same pixel budget.
@@ -65,6 +91,11 @@ pub(crate) struct Output {
     /// The stream's statistics (watching: decoder and receiver; streaming: encoder and
     /// sender), read through `WatchHandle::stats` / `StreamHandle::stats`.
     pub stats: Arc<Counters>,
+<<<<<<< HEAD
+=======
+    /// How large the application shows the picture, in pixels (0: not known).
+    pub shown: AtomicU32,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 }
 impl Output {
     pub fn new(wake: impl Fn() + Send + Sync + 'static) -> Arc<Self> {
@@ -72,6 +103,10 @@ impl Output {
             latest: Mutex::new(None),
             wake: Box::new(wake),
             stats: Arc::default(),
+<<<<<<< HEAD
+=======
+            shown: AtomicU32::new(0),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         })
     }
     pub fn latest(&self) -> Option<crate::VideoFrame> {
@@ -98,6 +133,16 @@ pub(crate) struct DecoderQueue {
     pub counters: Arc<DecoderCounters>,
 }
 
+<<<<<<< HEAD
+=======
+impl DecoderQueue {
+    /// Whether the next picture would be decoded soon.
+    pub fn has_room(&self) -> bool {
+        self.pending.load(Ordering::Acquire) < EASY_QUEUE && self.bytes.available_permits() >= MAX_FRAME_BYTES
+    }
+}
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 #[cfg(test)]
 impl Drop for DecoderQueue {
     fn drop(&mut self) {
@@ -299,6 +344,7 @@ impl Assembler {
 struct Source {
     assembler: Assembler,
     window: reorder::Window,
+<<<<<<< HEAD
     /// Forward original-sequence progress; duplicates/old RTX must not steal recovery.
     activity: Option<(u16, Instant)>,
     last_pli: Option<Instant>,
@@ -307,6 +353,18 @@ struct Source {
 }
 
 #[derive(Default)]
+=======
+    /// When video last came for it. Duplicates and repairs don't count: they must not
+    /// steal another layer's recovery.
+    active: Option<Instant>,
+    last_pli: Option<Instant>,
+    /// Keyframe requests since then.
+    asked: u32,
+    /// Quarter turns clockwise to show the picture upright, as last announced.
+    rotation: u8,
+}
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 pub(crate) struct Receivers {
     sources: Vec<(u32, u64, Source)>,
     rtx: Vec<(u32, u32)>,
@@ -315,10 +373,31 @@ pub(crate) struct Receivers {
     /// Users asked for a fresh keyframe while their reference chain is still intact (video
     /// went quiet with nothing lost): their pictures keep being decoded meanwhile.
     refresh: Vec<u64>,
+<<<<<<< HEAD
+=======
+    /// How long a request takes to be answered; missing packets are asked for that often.
+    round_trip: Duration,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// Depacketizer outcomes since the last `take_stats`.
     stats: ReceiveStats,
 }
 
+<<<<<<< HEAD
+=======
+impl Default for Receivers {
+    fn default() -> Self {
+        Self {
+            sources: Vec::new(),
+            rtx: Vec::new(),
+            awaiting_keyframe: Vec::new(),
+            refresh: Vec::new(),
+            round_trip: ROUND_TRIP,
+            stats: ReceiveStats::default(),
+        }
+    }
+}
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 #[derive(Clone, Copy, Default)]
 pub(crate) struct ReceiveStats {
     pub unknown_ssrc: u64,
@@ -326,9 +405,18 @@ pub(crate) struct ReceiveStats {
     pub complete: u64,
     pub repaired: u64,
     pub padding_packets: u64,
+<<<<<<< HEAD
     /// Packets given up on (their picture was incomplete), and repairs that came after.
     pub lost_packets: u64,
     pub late_repairs: u64,
+=======
+    /// Packets given up on (their picture was incomplete).
+    pub lost_packets: u64,
+    /// Packets that had no place in the video: duplicates, probes, stray numbers.
+    pub ignored: u64,
+    /// How often the video went on somewhere else in its numbering.
+    pub restarts: u64,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// Complete predicted pictures refused while a keyframe was owed.
     pub refused: u64,
 }
@@ -397,6 +485,15 @@ impl Receivers {
         self.rtx.push((rtx, media));
         Ok(())
     }
+<<<<<<< HEAD
+=======
+    /// No retransmission SSRC was announced: Discord's is then the one after the video's.
+    pub fn assume_rtx(&mut self, media: u32) {
+        if !self.rtx.iter().any(|(_, known)| *known == media) {
+            let _ = self.announce_rtx(media, media.wrapping_add(1));
+        }
+    }
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// RFC 4588: RTX payload starts with the original sequence number.
     pub fn restore_rtx(&self, ssrc: u32, payload: &mut Vec<u8>) -> Option<(u32, u16)> {
         let (_, media) = self.rtx.iter().find(|(rtx, _)| *rtx == ssrc)?;
@@ -435,12 +532,21 @@ impl Receivers {
             self.sources
                 .iter()
                 .filter(|(_, u, _)| u == user)
+<<<<<<< HEAD
                 .min_by_key(|(_, _, source)| std::cmp::Reverse(source.activity.map(|(_, at)| at)))
+=======
+                .min_by_key(|(_, _, source)| std::cmp::Reverse(source.active))
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 .map(|(ssrc, _, _)| *ssrc)
         })
     }
     /// Cooldowns start only when a request is issued, independently per source. Idle
+<<<<<<< HEAD
     /// ticks cannot postpone a fresh loss; retries remain capped at one per second.
+=======
+    /// ticks cannot postpone a fresh loss; retries remain capped at one per second, and
+    /// at one in eight seconds once nothing seems to be sent at all.
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     pub fn take_keyframe_requests(&mut self, now: Instant) -> Vec<u32> {
         let pending: Vec<_> = self.keyframe_requests().collect();
         // A refresh is asked for once; the stall watch asks again while video stays quiet.
@@ -453,13 +559,24 @@ impl Receivers {
                 else {
                     return false;
                 };
+<<<<<<< HEAD
                 if source
                     .last_pli
                     .is_some_and(|at| now.saturating_duration_since(at) < PLI_INTERVAL)
+=======
+                let interval = PLI_INTERVAL * (1 << source.asked.saturating_sub(PLI_EAGER).min(3));
+                if source
+                    .last_pli
+                    .is_some_and(|at| now.saturating_duration_since(at) < interval)
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 {
                     return false;
                 }
                 source.last_pli = Some(now);
+<<<<<<< HEAD
+=======
+                source.asked += 1;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 true
             })
             .collect()
@@ -480,6 +597,15 @@ impl Receivers {
     pub fn sources_of(&self, user: u64) -> impl Iterator<Item = u32> + '_ {
         self.sources.iter().filter(move |(_, u, _)| *u == user).map(|(ssrc, _, _)| *ssrc)
     }
+<<<<<<< HEAD
+=======
+    /// Everyone with an announced video source.
+    pub fn users(&self) -> Vec<u64> {
+        let mut users: Vec<u64> = self.sources.iter().map(|(_, user, _)| *user).collect();
+        users.dedup();
+        users
+    }
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     pub fn has_source(&self, ssrc: u32) -> bool {
         self.sources.iter().any(|(known, _, _)| *known == ssrc)
     }
@@ -525,6 +651,7 @@ impl Receivers {
         self.stats.refused += u64::from(refused);
         !refused
     }
+<<<<<<< HEAD
     /// Remember a packet's orientation extension; call before queuing that packet.
     /// Senders only repeat it on keyframes and changes, so it holds until the next one.
     pub fn orient(&mut self, ssrc: u32, sequence: u16, rotation: Option<u8>) {
@@ -536,6 +663,8 @@ impl Receivers {
             source.rotation = Some((sequence, rotation));
         }
     }
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// Queue RTP and return the first ready access unit. Call `pop` afterwards: filling
     /// one hole can release several pictures, including later RTP timestamps.
     #[cfg(test)]
@@ -550,6 +679,10 @@ impl Receivers {
         self.push_timed(ssrc, sequence, timestamp, marker, payload)
             .map(|frame| (frame.user, frame.data))
     }
+<<<<<<< HEAD
+=======
+    #[cfg(test)]
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     pub fn push_timed(
         &mut self,
         ssrc: u32,
@@ -558,11 +691,19 @@ impl Receivers {
         marker: bool,
         payload: &[u8],
     ) -> Option<Received> {
+<<<<<<< HEAD
         let Some((_, _, source)) = self.sources.iter_mut().find(|(s, _, _)| *s == ssrc) else {
+=======
+        self.receive(crate::crypto::Rtp::video(ssrc, sequence, timestamp, marker, payload))
+    }
+    pub fn receive(&mut self, rtp: crate::crypto::Rtp) -> Option<Received> {
+        let Some((_, _, source)) = self.sources.iter_mut().find(|(s, _, _)| *s == rtp.ssrc) else {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             self.stats.unknown_ssrc += 1;
             return None;
         };
         let now = Instant::now();
+<<<<<<< HEAD
         self.stats.padding_packets += u64::from(payload.is_empty());
         if source.activity.is_none_or(|(last, _)| {
             let distance = sequence.wrapping_sub(last);
@@ -586,6 +727,34 @@ impl Receivers {
                 lost: true,
                 ..Assembler::default()
             };
+=======
+        let picture = !rtp.payload.is_empty();
+        self.stats.padding_packets += u64::from(!picture);
+        let recovered = rtp.recovered;
+        let packet = reorder::Packet {
+            sequence: rtp.sequence,
+            timestamp: rtp.timestamp,
+            marker: rtp.marker,
+            rotation: rtp.rotation,
+            payload: rtp.payload,
+        };
+        let taken = source.window.push(packet, recovered, now);
+        match taken {
+            reorder::Taken::Queued => {}
+            reorder::Taken::Ignored => self.stats.ignored += 1,
+            reorder::Taken::Restarted => {
+                self.stats.restarts += 1;
+                source.assembler = Assembler {
+                    lost: true,
+                    ..Assembler::default()
+                };
+            }
+        }
+        // Padding keeps no source active: it says nothing about its pictures.
+        if taken != reorder::Taken::Ignored && !recovered && picture {
+            source.active = Some(now);
+            source.asked = 0;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         }
         self.pop_timed_at(now)
     }
@@ -618,6 +787,11 @@ impl Receivers {
                 let Some(packet) = packet else {
                     break;
                 };
+<<<<<<< HEAD
+=======
+                // Senders repeat it on keyframes and changes only: it holds until the next.
+                source.rotation = packet.rotation.unwrap_or(source.rotation);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 frame = source.assembler.push(
                     packet.sequence,
                     packet.timestamp,
@@ -630,15 +804,28 @@ impl Receivers {
             }
             let lost = std::mem::take(&mut source.assembler.lost);
             let timestamp = source.assembler.timestamp;
+<<<<<<< HEAD
             let rotation = source.rotation.map_or(0, |(_, rotation)| rotation);
             self.stats.repaired += std::mem::take(&mut source.window.repaired);
             self.stats.lost_packets += std::mem::take(&mut source.window.expired_packets);
             self.stats.late_repairs += std::mem::take(&mut source.window.late_packets);
+=======
+            let rotation = source.rotation;
+            let frozen = source.window.held_back(now) >= FROZEN;
+            self.stats.repaired += std::mem::take(&mut source.window.repaired);
+            self.stats.lost_packets += std::mem::take(&mut source.window.expired_packets);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             self.stats.incomplete += u64::from(lost);
             self.stats.complete += u64::from(frame.is_some());
             if lost {
                 self.require_keyframe(user);
             }
+<<<<<<< HEAD
+=======
+            if frozen && !self.refresh.contains(&user) {
+                self.refresh.push(user);
+            }
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             if let Some(frame) = frame {
                 return Some(Received {
                     user,
@@ -651,6 +838,7 @@ impl Receivers {
         }
         None
     }
+<<<<<<< HEAD
     /// Only request repair for announced RTX pairs. Source removal drops all pending
     /// packets and feedback; source ownership changes cannot inherit another user's holes.
     pub fn nacks(&mut self, sender: u32, now: Instant) -> Vec<([u8; 8], Vec<u8>)> {
@@ -665,13 +853,59 @@ impl Receivers {
             })
             .collect()
     }
+=======
+    /// How long the media server takes to answer, as last measured.
+    pub fn set_round_trip(&mut self, round_trip: Duration) {
+        self.round_trip = round_trip.clamp(Duration::from_millis(20), Duration::from_millis(500));
+    }
+    /// Requests for missing packets. Source removal drops all pending packets and feedback;
+    /// source ownership changes cannot inherit another user's holes.
+    pub fn nacks(&mut self, sender: u32, now: Instant) -> Vec<([u8; 8], Vec<u8>)> {
+        // The media server's timers and RustCord's own add to the round trip.
+        let retry = self.round_trip + Duration::from_millis(20);
+        self.sources
+            .iter_mut()
+            .filter_map(|(ssrc, _, source)| source.window.nack(sender, *ssrc, retry, now))
+            .collect()
+    }
+    /// Whether part of a picture is waiting for the rest of it.
+    pub fn unfinished(&self) -> bool {
+        self.sources
+            .iter()
+            .any(|(_, _, source)| !source.assembler.frame.is_empty() || !source.window.held_back(Instant::now()).is_zero())
+    }
+    /// Whether a picture is coming in with nothing missing from it so far.
+    pub fn arriving(&self) -> bool {
+        self.sources.iter().any(|(_, _, source)| {
+            let picture = &source.assembler;
+            !picture.frame.is_empty() && !picture.broken && source.window.held_back(Instant::now()).is_zero()
+        })
+    }
+    /// Start over with every source, as closing and opening the stream again would. Nothing
+    /// known needs this; it ends a freeze whose cause isn't known.
+    pub fn start_over(&mut self) {
+        for (_, _, source) in &mut self.sources {
+            *source = Source {
+                rotation: source.rotation,
+                ..Source::default()
+            };
+        }
+        self.require_all_keyframes();
+    }
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 }
 
 /// Decoder thread: cleartext access units in, bounded RGBA frames out through `sink`.
 /// Dropping the returned queue ends the thread and releases every decoder.
 pub(crate) fn spawn_decoder(sink: VideoSink) -> Result<(DecoderQueue, Lost), &'static str> {
+<<<<<<< HEAD
     // Keep short bursts, but recover from a fresh keyframe instead of replaying stale video.
     let (send, receive) = sync_channel(16);
+=======
+    // Room for the pictures that waited for a late packet. (A decoder that can't keep up
+    // skips to a fresh keyframe instead, see `FAR_BEHIND`.)
+    let (send, receive) = sync_channel(QUEUE_PICTURES);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     let lost: Lost = Arc::new(Mutex::new(Vec::new()));
     let report = lost.clone();
     let counters = Arc::new(DecoderCounters::default());
@@ -1237,6 +1471,13 @@ fn decode_loop(
 #[cfg(test)]
 mod tests {
     use super::*;
+<<<<<<< HEAD
+=======
+    use crate::crypto::Rtp;
+
+    /// Longer than a picture waits for its missing packets.
+    const GIVEN_UP: Duration = Duration::from_millis(1501);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 
     #[test]
     #[cfg(target_os = "windows")]
@@ -1426,7 +1667,11 @@ mod tests {
                 assert!(!receivers.awaiting());
                 assert!(
                     receivers
+<<<<<<< HEAD
                         .pop_at(Instant::now() + Duration::from_millis(121))
+=======
+                        .pop_at(Instant::now() + GIVEN_UP)
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                         .is_some()
                 );
             }
@@ -1447,7 +1692,11 @@ mod tests {
         assert!(receivers.push(700, 3, 1800, true, &[0x41, 1]).is_none());
         assert!(
             receivers
+<<<<<<< HEAD
                 .pop_at(Instant::now() + Duration::from_millis(121))
+=======
+                .pop_at(Instant::now() + GIVEN_UP)
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 .is_some()
         );
         let stats = receivers.take_stats();
@@ -1458,6 +1707,37 @@ mod tests {
         assert!(receivers.awaiting());
     }
 
+<<<<<<< HEAD
+=======
+    /// What froze streams from phones: once in a while one packet carries a number that is
+    /// hundreds ahead. It is no picture, and the ones after it go on as before.
+    #[test]
+    fn a_phones_stray_packet_number_costs_no_picture() {
+        let mut receivers = Receivers::default();
+        receivers.announce(7, 700).unwrap();
+        receivers.assume_rtx(700);
+        assert!(receivers.push(700, 65_000, 900, true, &[0x65, 1]).is_some());
+        assert!(receivers.accept(7, true));
+        let mut sequence = 65_000u16;
+        for picture in 1..2_000u32 {
+            let timestamp = 900 + picture * 3_000;
+            for (marker, payload) in [(false, [0x61, 0x80]), (true, [0x41, 2])] {
+                sequence = sequence.wrapping_add(1);
+                let done = receivers.push(700, sequence, timestamp, marker, &payload);
+                assert_eq!(done.is_some(), marker, "picture {picture}");
+            }
+            assert!(receivers.accept(7, false), "picture {picture}");
+            if picture % 90 == 0 {
+                assert!(receivers.push(700, sequence.wrapping_add(738), timestamp, false, &[0x41, 9]).is_none());
+                assert!(receivers.nacks(1, Instant::now() + Duration::from_millis(100)).is_empty());
+            }
+        }
+        assert!(receivers.keyframe_requests().next().is_none() && !receivers.awaiting());
+        let stats = receivers.take_stats();
+        assert_eq!((stats.complete, stats.incomplete, stats.lost_packets, stats.ignored), (2_000, 0, 0, 22));
+    }
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     #[test]
     fn rtx_repairs_an_earlier_picture_and_releases_successors_without_a_keyframe() {
         let mut receivers = Receivers::default();
@@ -1477,10 +1757,16 @@ mod tests {
         assert_eq!(requests[0].1, [0, 0, 2, 188, 0, 3, 0, 0]);
         let mut rtx = vec![0, 3, 0x7c, 0x41, 3];
         let (ssrc, sequence) = receivers.restore_rtx(701, &mut rtx).unwrap();
+<<<<<<< HEAD
         assert_eq!(
             receivers.push(ssrc, sequence, 1800, true, &rtx),
             Some((7, vec![0, 0, 0, 1, 0x61, 2, 3]))
         );
+=======
+        let mut rtp = Rtp::video(ssrc, sequence, 1800, true, &rtx);
+        rtp.recovered = true;
+        assert_eq!(receivers.receive(rtp).unwrap().data, [0, 0, 0, 1, 0x61, 2, 3]);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         assert!(receivers.accept(7, false));
         assert_eq!(receivers.pop(), Some((7, vec![0, 0, 0, 1, 0x41, 4])));
         assert!(receivers.accept(7, false));
@@ -1571,7 +1857,11 @@ mod tests {
         assert!(receivers.push(700, 2, 2700, true, &[0x41, 3]).is_none());
         assert!(
             receivers
+<<<<<<< HEAD
                 .pop_at(Instant::now() + Duration::from_millis(121))
+=======
+                .pop_at(Instant::now() + GIVEN_UP)
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 .is_some()
         );
         assert!(!receivers.accept(7, false));
@@ -1759,6 +2049,7 @@ mod tests {
         receivers.announce(7, 700).unwrap();
         receivers.announce(8, 800).unwrap();
         let mut send = |ssrc, sequence: u16, rotation| {
+<<<<<<< HEAD
             receivers.orient(ssrc, sequence, rotation);
             receivers.push_timed(ssrc, sequence, u32::from(sequence), true, &[0x65, 1]).unwrap().rotation
         };
@@ -1772,6 +2063,26 @@ mod tests {
         receivers.orient(700, 2, Some(1));
         receivers.orient(700, 5, None);
         assert_eq!(receivers.push_timed(700, 5, 5, true, &[0x65, 1]).unwrap().rotation, 0);
+=======
+            let mut rtp = Rtp::video(ssrc, sequence, u32::from(sequence), true, &[0x65, 1]);
+            rtp.rotation = rotation;
+            receivers.receive(rtp).map(|picture| picture.rotation)
+        };
+        assert_eq!(send(700, 1, None), Some(0));
+        assert_eq!(send(700, 2, Some(1)), Some(1));
+        // Packets without the extension keep it, and it is one source's alone.
+        assert_eq!(send(700, 3, None), Some(1));
+        assert_eq!(send(800, 1, None), Some(0));
+        // Pictures are turned in their order, whichever way their packets came.
+        assert_eq!(send(700, 5, Some(0)), None);
+        assert_eq!(send(700, 4, Some(2)), Some(2));
+        assert_eq!(receivers.pop_timed().unwrap().rotation, 0);
+        // A late duplicate from before the last change does not undo it.
+        let mut late = Rtp::video(700, 2, 2, true, &[0x65, 1]);
+        late.rotation = Some(1);
+        assert!(receivers.receive(late).is_none());
+        assert_eq!(receivers.push_timed(700, 6, 6, true, &[0x65, 1]).unwrap().rotation, 0);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     }
 
     #[test]

@@ -784,6 +784,11 @@ pub struct LocalPrefs {
     /// The one-time notice offering the RustCord badge (`share_rustcord`)
     /// was answered: turned on, or dismissed.
     pub badge_offered: bool,
+<<<<<<< HEAD
+=======
+    /// Settings → RAM Leaderboard: the accounts that joined it on this PC.
+    pub ram_board: Vec<crate::ram_board::Own>,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// The Christmas 2026 greeting was closed (`ui::christmas`).
     pub christmas_2026_seen: bool,
     /// "Show what's new after an update" (Settings → About), and the version
@@ -1091,6 +1096,10 @@ impl Default for LocalPrefs {
             // Off until switched on: it contacts RustCord's own server.
             share_rustcord: false,
             badge_offered: false,
+<<<<<<< HEAD
+=======
+            ram_board: Default::default(),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             christmas_2026_seen: false,
             show_whats_new: true,
             whats_new_seen: String::new(),
@@ -1748,16 +1757,26 @@ impl RustCord {
                 .map(|e| crate::emoji::in_chosen_tone(&e).into_owned())
         };
         let mut out = String::with_capacity(text.len());
+<<<<<<< HEAD
         let mut in_code = false;
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let mut rest = text;
         while let Some(i) = rest.find([':', '`', '<']) {
             out.push_str(&rest[..i]);
             let c = rest.as_bytes()[i];
             rest = &rest[i..];
             if c == b'`' {
+<<<<<<< HEAD
                 in_code = !in_code;
                 out.push('`');
                 rest = &rest[1..];
+=======
+                // (Backticks that open no code are text like any other.)
+                let len = crate::markdown::code_len(rest).unwrap_or_else(|| rest.len() - rest.trim_start_matches('`').len());
+                out.push_str(&rest[..len]);
+                rest = &rest[len..];
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 continue;
             }
             if c == b'<' {
@@ -1778,7 +1797,11 @@ impl RustCord {
             let after = &rest[1..];
             let len = after.find(':').filter(|&l| (2..=32).contains(&l));
             match len {
+<<<<<<< HEAD
                 Some(l) if !in_code && after[..l].chars().all(|ch| ch.is_ascii_alphanumeric() || ch == '_' || ch == '-') => {
+=======
+                Some(l) if after[..l].chars().all(|ch| ch.is_ascii_alphanumeric() || ch == '_' || ch == '-') => {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                     match lookup(&after[..l]) {
                         Some(rep) => {
                             out.push_str(&rep);
@@ -1857,10 +1880,14 @@ impl RustCord {
             let name = path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_else(|| "file".into());
             // Pictures are read for their preview; anything else is read
             // while it's sent.
+<<<<<<< HEAD
             let is_dir = std::fs::metadata(&path).is_ok_and(|m| m.is_dir());
             let read = if is_dir {
                 std::fs::metadata(&path).map(|_| (crate::crocshare::store::folder_size_bytes(&path), discord::model::UploadData::Disk(path.clone())))
             } else if is_image_name(&name) {
+=======
+            let read = if is_image_name(&name) {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 std::fs::read(&path).map(|b| (b.len() as u64, discord::model::UploadData::Memory(b.into())))
             } else {
                 std::fs::metadata(&path).map(|m| (m.len(), discord::model::UploadData::Disk(path.clone())))
@@ -1879,6 +1906,7 @@ impl RustCord {
         }
     }
 
+<<<<<<< HEAD
     /// Native folder picker for hyv-share's paired direct transfers.
     pub fn pick_folder(&mut self, channel: Id) {
         if let Some(path) = crate::file_dialog::new().set_title("Send a folder with hyv-share").pick_folder() {
@@ -1886,6 +1914,8 @@ impl RustCord {
         }
     }
 
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// Every file waiting in `channel` goes (a new forum post made or given up).
     pub fn drop_uploads(&mut self, channel: Id) {
         for u in self.uploads.remove(&channel).into_iter().flatten() {

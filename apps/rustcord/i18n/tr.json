@@ -305,6 +305,10 @@
   "Account Info": "Hesap Bilgileri",
   "Account Standing": "Hesap Durumu",
   "Account Status": "Hesap Durumu",
+<<<<<<< HEAD
+=======
+  "Account safety.": "Hesap güvenliği.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "Aktif",
   "Active Now": "Şimdi Aktif",
   "Active Threads": "Aktif Alt Başlıklar",
@@ -423,6 +427,10 @@
   "Affected conversations": "Etkilenen sohbetler",
   "Afrikaans": "Afrikaanca",
   "After": "Şundan sonra",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "Bir ağ sorunundan sonra sohbetlerin ve araman kendiliğinden geri gelir.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "Yaş Grubu",
   "Age-Restricted Channel": "Yaş Sınırlı Kanal",
   "Agree to rules": "Kuralları kabul et",
@@ -539,6 +547,10 @@
   "Also the bell in the message box.": "Mesaj kutusundaki zil de bunu yapar.",
   "Alternative formatting": "Alternatif biçimlendirme",
   "Always": "Her zaman",
+<<<<<<< HEAD
+=======
+  "Always Open": "Her Zaman Açık",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "Bu Kanalı Her Zaman Çevir",
   "Always animate": "Her zaman hareketli",
   "Always on": "Her zaman açık",
@@ -573,6 +585,10 @@
   "Anonymise by default": "Varsayılan olarak anonimleştir",
   "Anonymise file name: off": "Anonim dosya adı: kapalı",
   "Anonymise file name: on": "Anonim dosya adı: açık",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "Bu hesabı kullanan başka bir bilgisayar yerini aldı ya da kaydının süresi bir ay sonra doldu. Listede olmak için yeniden katıl.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "Başka bir emoji",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "Başka bir program mikrofonunu tek başına kullanıyor. O programı kapat ya da başka bir giriş cihazı seç.",
   "Answer a few questions to join {guildName}": "{guildName} sunucusuna katılmak için birkaç soru yanıtla",
@@ -898,7 +914,11 @@
   "Change Nameplate": "İsim Plakasını Değiştir",
   "Change Nickname": "Takma Ad Değiştir",
   "Change Server Icon": "Sunucu Simgesini Değiştir",
+<<<<<<< HEAD
   "Change Stream": "Yayını Değiştir",
+=======
+  "Change Windows": "Pencereyi Değiştir",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "Grup adını ve simgesini değiştir",
   "Change language": "Dili değiştir",
   "Change nickname on this server.": "Bu sunucudaki takma adını değiştir.",
@@ -908,6 +928,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "Renk doygunluğunu değiştir, yüksek kontrast modunu etkinleştir ve daha fazlasını yap",
   "Change sound": "Sesi değiştir",
   "Change the topic": "Konuyu değiştir",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "Yayında gösterdiğin şeyi değiştir.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "Uygulama temasını değiştir",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "Mikrofon sesini değiştirir. Ses ve Görüntü'deki Mikrofon Testi ile dinle.",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "Tüm RustCord'un görünümünü ve hissini değiştirir. Renk teman olduğu gibi kalır.",
@@ -1275,8 +1299,15 @@
   "Couldn't find that message (it may have been deleted).": "Bu mesaj bulunamadı (silinmiş olabilir).",
   "Couldn't finish linking that account: {e}": "Bu hesabın bağlanması tamamlanamadı: {e}",
   "Couldn't generate the template": "Şablon oluşturulamadı",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "Sese katılınamadı: {why}",
   "Couldn't leave the group: {e}": "Gruptan ayrılınamadı: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "Liderlik tablosuna katılınamadı: {error}",
+  "Couldn't join voice: {why}": "Sese katılınamadı: {why}",
+  "Couldn't leave the group: {e}": "Gruptan ayrılınamadı: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "Liderlik tablosundan ayrılınamadı. Daha sonra tekrar dene.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "Sunucudan ayrılınamadı: {e}",
   "Couldn't load commands: {error}": "Komutlar yüklenemedi: {error}",
   "Couldn't load messages: {error}": "Mesajlar yüklenemedi: {error}",
@@ -1289,6 +1320,10 @@
   "Couldn't load the first message in this thread.": "Bu alt başlıktaki ilk mesaj yüklenemedi.",
   "Couldn't load the full profile: {error}": "Tam profil yüklenemedi: {error}",
   "Couldn't load the language ({e})": "Dil yüklenemedi ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "Liderlik tablosu yüklenemedi.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "Üyeler yüklenemedi: {error}",
   "Couldn't load the members: {e}": "Üyeler yüklenemedi: {e}",
   "Couldn't load the posts: {e}": "Gönderiler yüklenemedi: {e}",
@@ -1527,6 +1562,10 @@
   "Default Keybinds": "Varsayılan Tuş Atamaları",
   "Default Permissions": "Varsayılan İzinler",
   "Default Themes": "Varsayılan Temalar",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "Varsayılan Kullanıcı Ses Seviyesi",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "Varsayılan renkler (gradyansız)",
   "Default notifications to only @mentions": "Varsayılan bildirimleri yalnızca @bahsetmeler yap",
   "Default server settings": "Varsayılan sunucu ayarları",
@@ -1620,6 +1659,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord katılmaya yanıt vermedi (izin yok mu, yoksa kanal dolu mu?)",
   "Discord didn't apply the Boost: {e}": "Discord Takviyeyi uygulamadı: {e}",
   "Discord didn't assign a voice server": "Discord bir ses sunucusu atamadı",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord, hesabını doğrulamadı",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord bu izleme süresini saymadı: {e}",
   "Discord didn't disable {title}: {e}": "Discord {title} öğesini devre dışı bırakmadı: {e}",
   "Discord didn't enable {title}: {e}": "Discord {title} öğesini etkinleştirmedi: {e}",
@@ -1877,6 +1920,10 @@
   "Every other {weekday}": "Her 2 haftada bir {weekday} günü",
   "Every role is here already. Type to find members.": "Tüm roller zaten burada. Üye bulmak için yaz.",
   "Every weekday (Monday to Friday)": "Her hafta içi (Pazartesi - Cuma)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "Bundan sonra bu sayfayı açan herkes şunları görür:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "Herkes",
   "Everyone welcome {who}!": "{who} geldi, herkes merhaba desin!",
   "Everything in Basic, plus": "Basic'teki her şey, artı",
@@ -2061,6 +2108,10 @@
   "From a specific user": "Belirli bir kullanıcıdan",
   "From gaming, to music, to learning, there's a place for you.": "Oyundan müziğe ve eğitime kadar burada senin için bir yer var.",
   "From {u}": "{u} tarafından",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "Donan ve bulanıklaşan yayınlar.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "Tam Ekran",
   "GIF": "GIF",
   "GIFs": "GIF'ler",
@@ -2282,6 +2333,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "Bildirimlerin telefonuna gitmeden önce bilgisayarından ne kadar süre uzakta olman gerektiği.",
   "How loud it speaks, in percent.": "Ne kadar yüksek sesle konuştuğu, yüzde olarak.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Mesaj seslerinin, gelen çağrıların ve arama seslerinin ne kadar yüksek olduğu. Aramalardaki sesler kendi ses seviyesini korur.",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "Sen her birinin Kullanıcı Ses Seviyesi'ni değiştirene kadar aramalardaki kişilerin ne kadar yüksek duyulduğu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "Mikrofonundan gönderilen seslerin ne kadar yüksek olduğu, yüzde olarak. Sesin kendi ses seviyesi ve Ses Paneli Ses Seviyen de uygulanır.",
   "How loud the application's audio sent through your mic is, in percent.": "Mikrofonundan gönderilen uygulama sesinin yüzde olarak yüksekliği.",
   "How many are in the party. Only shown when Playing; set both party fields.": "Grupta kaç kişi olduğu. Yalnızca Oynuyor türünde gösterilir; iki grup alanını da doldur.",
@@ -2330,6 +2385,10 @@
   "If you want to join in the future, you’ll have to apply again.": "İleride yine katılmak istersen tekrardan başvuru yapman gerekecek.",
   "Ignore": "Yoksay",
   "Ignore & Block": "Yoksay ve Engelle",
+<<<<<<< HEAD
+=======
+  "Ignore a call.": "Bir aramayı yoksay.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "Botları yoksay",
   "Ignore my messages": "Mesajlarımı yoksay",
   "Ignore yourself": "Kendini yoksay",
@@ -2441,6 +2500,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "Bu, birini engelledikten veya engelini kaldırdıktan hemen sonra oldu ve Discord hesabı askıya almış olabilir.",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "Bu, bir sunucuya katılmaya çalıştıktan hemen sonra oldu ve Discord hesabı askıya almış olabilir.",
   "It may take a few minutes for the DNS record to propagate.": "DNS kaydının uygulanması birkaç dakika sürebilir.",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "Zil sesi sende kesilir, arayan kişiye haber verilmez.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "Yüklendi ve RustCord bir sonraki başladığında başlar. Şimdi kullanmak için yeniden başlat.",
   "It's quiet for now...": "Burası şimdilik sessiz...",
   "It's too late to request a review": "İnceleme talebinde bulunmak için artık çok geç",
@@ -2470,8 +2533,15 @@
   "Join a Server": "Bir Sunucuya Katıl",
   "Join a voice channel to stream.": "Yayın yapmak için bir sesli kanala katıl.",
   "Join a voice channel to use the soundboard.": "Ses panelini kullanmak için bir sesli kanala katıl.",
+<<<<<<< HEAD
   "Join group DMs for you": "Senin için olan grup DM'lerine katıl",
   "Join method not available": "Katılma yöntemi mevcut değil",
+=======
+  "Join and Leave Volume": "Katılma ve Ayrılma Ses Seviyesi",
+  "Join group DMs for you": "Senin için olan grup DM'lerine katıl",
+  "Join method not available": "Katılma yöntemi mevcut değil",
+  "Join the RAM Leaderboard?": "RAM Liderlik Tablosu'na katılmak istiyor musun?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "RustCord topluluğuna katıl",
   "Join the speakers in {stageChannelHook}": "{stageChannelHook} kanalında konuşmacılara katıl",
   "Join the voice channel to watch.": "İzlemek için sesli kanala katıl.",
@@ -2568,6 +2638,10 @@
   "Leave Server": "Sunucudan Ayrıl",
   "Leave Thread": "Alt Başlıktan Ayrıl",
   "Leave calls when alone": "Yalnız kalınca aramadan çık",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "RAM Liderlik Tablosu'ndan ayrılmak istiyor musun?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "Sahneden Ayrıl",
   "Leave the names in servers alone.": "Sunuculardaki isimlere dokunma.",
   "Leave voice?": "Ses kanalından çıkılsın mı?",
@@ -2590,6 +2664,10 @@
   "Levels": "Seviyeler",
   "Light": "Açık",
   "Light skin tone": "Açık ten rengi",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "Daha hafif ekran paylaşımı.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "Açıklık",
   "Like": "Beğen",
   "Likes": "Beğeniler",
@@ -2663,6 +2741,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "Sunucu bazlı kontroller mi arıyorsun? Sunucunun menüsünü aç ve Gizlilik Ayarları'nı seç.",
   "Looking for text…": "Metin aranıyor…",
   "Looks like you already claimed this gift.": "Görünüşe göre bu hediyeyi zaten almışsın.",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "Kopan bağlantılar.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "Lottie çıkartmaları FakeNitro bağlantısı olarak gönderilemez.",
   "Low": "Düşük",
   "Luminary": "Işık Saçan",
@@ -2752,6 +2834,10 @@
   "Maximum video height": "En yüksek video yüksekliği",
   "May contain sensitive content": "Hassas içerik barındırıyor olabilir",
   "Measuring ping…": "Ping ölçülüyor…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "Bellek kullanımın ölçülüyor",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "Ölçülüyor…",
   "Media": "Medya",
   "Media, Files and Links": "Medya, Dosyalar ve Bağlantılar",
@@ -2919,6 +3005,10 @@
   "Mute Server": "Sunucuyu Sustur",
   "Mute Soundboard": "Ses Panelini Sustur",
   "Mute Thread": "Alt Başlığı Sustur",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "Susturma ve Sağırlaştırma Ses Seviyesi",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "Susturma süresi",
   "Mute stream audio": "Yayın sesini sustur",
   "Mute {name}": "{name} mesajlarını sustur",
@@ -3116,8 +3206,16 @@
   "No unused Boosts": "Kullanılmamış Takviye yok",
   "No widgets on screen": "Ekranda widget yok",
   "No, just disconnect quietly": "Hayır, sadece sessizce bağlantıyı kes",
+<<<<<<< HEAD
   "Noice!": "Güzeel!",
   "Noise Suppression": "Gürültü Azaltma",
+=======
+  "Nobody yet": "Henüz kimse yok",
+  "Noice!": "Güzeel!",
+  "Noise Suppression": "Gürültü Azaltma",
+  "Noise Suppression off": "Gürültü Azaltma kapalı",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "Gürültü Azaltma kapatıldı, bu yüzden seçili bir profil yok. Mikrofonun hâlâ yalnızca Giriş duyarlılığı seviyesinin üzerinde gönderilir.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "Yok",
   "None of your servers has a tag yet.": "Sunucularının hiçbirinin henüz etiketi yok.",
   "Norwegian": "Norveççe",
@@ -3202,6 +3300,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "Bazı bilgisayarlarda Windows, özel tam ekrandaki bir oyunu yakalayamaz ve yayının donar. RustCord bu durumda yayın yaptığın sürece oyunun penceresini bir piksel uzatır, böylece Windows onu yakalayabilir. Bu, oyundan biraz performans götürebilir.",
   "On the desktop app": "Masaüstü uygulamasında",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "Masaüstü istemcisindeyken, çıkartmalar üzerine gelindiğinde veya odaklanıldığında hareket eder. Mobil istemcilerde, çıkartmalar uzun süre basınca hareket eder.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "Bildirim Ses Seviyesi'ne ek olarak uygulanır. Yayınların başlaması ve durması Katılma ve Ayrılma, Bas-Konuş ise Susturma ve Sağırlaştırma sayılır.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "Sen kapatana kadar açık.",
   "On until {time}.": "{time} saatine kadar açık.",
   "Once moderators begin moderating, you can moderate the moderation here.": "Moderatörler moderasyona başladıkları zaman moderasyonu buradan modere edebilirsin.",
@@ -3581,6 +3683,11 @@
   "Quiet text": "Soluk metin",
   "Quit RustCord": "RustCord'dan Çık",
   "Quote": "Alıntı Yap",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "RAM Liderlik Tablosu",
+  "RAM Leaderboard.": "RAM Liderlik Tablosu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "Yalnızca RustCord'un kullandığı RAM. {monitor} bu değeri gösterir.",
   "RARE": "Nadir",
   "REGEX PATTERNS": "REGEX DESENLERİ",
@@ -3853,6 +3960,10 @@
   "Right-click to copy its text": "Metnini kopyalamak için sağ tıkla",
   "Right-click to copy the address.": "Adresi kopyalamak için sağ tıkla.",
   "Ring": "Halka",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "Zil Ses Seviyesi",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "Parıltılı halka",
   "Ripple": "Dalgacık",
   "Robot": "Robot",
@@ -3894,6 +4005,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "5 dakika yalnız kaldığın için RustCord aramadan ayrıldı.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord her 5 dakikada bir yeni sürüm arar ve biri çıktığında üstte yeşil düğmeyi gösterir. Hiçbir şey indirilmez.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord henüz ekranı kaydedemiyor: Sistem Ayarları → Gizlilik ve Güvenlik → Ekran Kaydı'ndan izin ver, sonra RustCord'u yeniden başlat",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "Sen katılana kadar RustCord bunun için hiçbir şey ölçmez ve göndermez.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord artık Discord'a isteklerini bir tarayıcının yazdığı gibi yazıyor.",
   "RustCord sends while it hears you speak.": "RustCord, konuştuğunu duyduğu sürece gönderir.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "RustCord, sen konuşurken giriş hassasiyeti seviyesinin üzerinde gönderir.",
@@ -3916,6 +4031,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "RustCord'un yerleşik klavye kısayolları. {keys} bunları her yerde gösterir.",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "RustCord'un yerleşik mod sistemi. \"Vencord portu\" etiketli eklentiler aynı adlı Vencord eklentisi gibi çalışır.",
   "RustCord's language": "RustCord'un dili",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "RustCord'un Discord'a gönderdiği istekler artık bir tarayıcınınkilere daha da yakın.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "Güvenlik Bildirimleri Kanalı",
   "SERVER NAME": "Sunucu Adı",
   "SERVER WIDGET": "Sunucu Widget'ı",
@@ -4097,6 +4216,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "Mikrofonunu yalnızca kısayol basılı tutulurken gönder (Ses ve Görüntü → Giriş Modu).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Discord hesabını işaretlemesin diye arkadaşlık isteklerini tek tek gönderiyor.",
   "Sends an alert with the flagged message to a channel.": "İşaretlenen mesajla birlikte bir kanala uyarı gönderir.",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "Giriş duyarlılığı ne olursa olsun, mikrofonunun aldığı her şeyi gönderir.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "Hassas içerik filtreleri",
   "Sent": "Gönderildi",
   "Sent a sticker: {stickerName}": "Bir çıkartma gönderdin: {stickerName}",
@@ -4185,6 +4308,10 @@
   "Setting: {name}": "Ayar: {name}",
   "Settings": "Ayarlar",
   "Settings saved to the file.": "Ayarlar dosyaya kaydedildi.",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "Ayarlar, RustCord'u en az bellekle kimlerin çalıştırdığını gösterir. Katılmadıkça kimse listede yer almaz.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "Birkaç kişi yazıyor...",
   "Sexual Content": "Cinsel İçerik",
   "Shake": "Titreme",
@@ -4210,6 +4337,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "Ekran paylaşımı için macOS 12.3 veya daha yenisi gerekir",
   "Sharing their screen": "Ekranını paylaşıyor",
   "Sharing your activity (click to stop)": "Etkinliğin paylaşılıyor (durdurmak için tıkla)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "Ekranını paylaşmak artık eskisinin yaklaşık yarısı kadar işlemci zamanı kullanıyor.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "Mağaza",
   "Shop All": "Tümüne göz at",
   "Shop All {name}": "Tümüne göz at: {name}",
@@ -4534,6 +4665,10 @@
   "Stop posting updates from {name} in {server}?": "{server} sunucusunda {name} kaynağından güncelleme gönderilmesi durdurulsun mu?",
   "Stopped watching: {reason}": "İzleme durduruldu: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "Mesajın gönderilmesini engeller. Üyeler kanalda bir bildirim görür.",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "Zil sesini bu cihazda keser. Arayan kişiye haber verilmez.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "Kronometre (1:02:03)",
   "Strawberry Lemonade": "Çilekli Limonata",
   "Stream Attenuation": "Yayın Kısma",
@@ -4605,6 +4740,10 @@
   "Switch accounts, sign in, sign out, go wild.": "Çılgınca hesap değiştir, giriş yap, çıkış yap!",
   "Switch channel": "Kanal değiştir",
   "Switch failed, sorry :(": "Geçiş başarısız oldu, üzgünüz. :(",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "Yayındayken başka bir pencereye veya ekrana geç. Yayın kesintisiz sürer.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "Sessiz yazmayı açıp kapatır.",
   "Switching to a server that's in a closed folder opens that folder.": "Kapalı bir klasördeki sunucuya geçmek o klasörü açar.",
   "Symbols": "Semboller",
@@ -4680,6 +4819,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": "Cömert bir insan sayesinde artık {n} yıl boyunca geliştirilmiş sohbet avantajlarına sahipsin.",
   "Thanks!": "Teşekkürler!",
   "That account needs to log in again.": "Bu hesabın tekrar giriş yapması gerekiyor.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "Bu, onlara ve Discord'a RustCord kullandığını da gösterir.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "Bu kod geçerli değil. Kontrol edip tekrar dene.",
   "That code wasn't accepted.": "Bu kod kabul edilmedi.",
   "That file has no pinned DMs from Vencord.": "Bu dosyada Vencord'dan sabitlenmiş DM yok.",
@@ -4692,6 +4835,10 @@
   "That time has already passed.": "O zaman zaten geçti.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "\"Holografik\" rol stili herhangi bir renk seçmenizi gerektirmez.",
   "The Direct Messages button at the top of the server list closes every open folder.": "Sunucu listesinin üstündeki Direkt Mesajlar düğmesi açık tüm klasörleri kapatır.",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "DoNotTrack eklentisi açık, bu yüzden RustCord ortalamanı göndermiyor.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "GIF seçici, trend sayfası yerine favori GIF'lerinle açılır.",
   "The GIFs in it stay in your favourites.": "İçindeki GIF'ler favorilerinde kalır.",
   "The Gifting Badge": "Hediyeleşme Rozeti",
@@ -4699,6 +4846,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "Rozet paketlerini açabilmek için Sunucu Etiketi avantajı gerekir.",
   "The Stage will end immediately.": "Sahne anında sonlanacak.",
   "The application did not respond.": "Uygulama yanıt vermedi.",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "RustCord penceresi açıkken geçen son saatlerin ortalaması; İşlem Görüntüleyici'deki Bellek gibi hesaplanır. Her sistem belleği farklı hesaplar, bu yüzden her birinin kendi listesi vardır.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "ListenBrainz API'nin temel URL'si.",
   "The base url of your ListenBrainz instance.": "ListenBrainz örneğinin temel URL'si.",
   "The bugs won. Press Enter to try again.": "Bug'lar kazandı. Tekrar denemek için Enter'a bas.",
@@ -4800,6 +4951,10 @@
   "These shortcuts work in any app.": "Bu kısayollar her uygulamada çalışır.",
   "These shortcuts work when focused on a message.": "Bu kısayollar yalnızca bir mesaja odaklanıldığında çalışır.",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "Askıya alma genellikle şifre değişince sona erer ama garantisi yok. Kaybetmeyi göze alamayacağın bir hesabı kullanma.",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "Saniyeler içinde kendiliğinden düzelirler, biri telefondan yayın yapıyor olsa da.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "Spotify dinlemeyi bıraktılar.",
   "Thick": "Kalın",
   "Thickness": "Kalınlık",
@@ -5513,6 +5668,10 @@
   "Which names a message's author shows.": "Bir mesajın yazarında hangi adların görüneceği.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "Yayıncı Modu açıkken sohbetteki her davet bağlantısının kodu nokta olarak gösterilir.",
   "While a game is open": "Bir oyun açıkken",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "RustCord'u en az bellekle çalıştıranlar. Yalnızca katılanlar burada yer alır.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "Aramanda kim konuşuyor",
   "Whoops...": "Tüh...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "Emojilerin kimin resimleriyle çizileceği, yalnızca senin için: diğer herkes kendininkini görür. Windows Microsoft'unkileri, Mac ve iPhone Apple'ınkileri, Android ile çoğu Linux masaüstü Google'ınkileri kullanır.",
@@ -5529,6 +5688,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows resimlerde dillerinden hiçbirini okuyamıyor. Windows dil ayarlarından birine \"Optik karakter tanıma\" ekle.",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows, RustCord'un mikrofonunu kullanmasına izin vermiyor. Windows gizlilik ayarlarında “Masaüstü uygulamalarının mikrofonunuza erişmesine izin verin” seçeneğini aç.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows bu pencerenin paylaşılmasına izin vermiyor. Bunun yerine tüm ekranını paylaş.",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Windows'un ekran yakalama özelliği yanıt vermiyor. Bilgisayarını yeniden başlatıp tekrar dene.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Windows'un ekran yakalama özelliği yanıt vermiyor. Bunun yerine tüm ekranını paylaş veya bilgisayarını yeniden başlat.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "Kazanan yanıt • %{pct}",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "Kendi sıralamanda, Yukarı Taşı ve Aşağı Taşı direkt mesajın sağ tıklama menüsündedir.",
   "Withdraw": "Geri Çek",
@@ -5632,7 +5796,13 @@
   "You have to re-join the community before you can use polls again.": "Anketleri tekrar kullanabilmek için topluluğa yeniden katılman gerekiyor.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "{n} kullanılmamış Takviyen var. {name} sunucusuna takviye yapmak bunlardan birini kullanır.",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "{n} kullanılmamış Takviyen var. {name} sunucusuna takviye yapmak bunlardan birini kullanır.",
+<<<<<<< HEAD
   "You joined voice on another device.": "Başka bir cihazda sese katıldın.",
+=======
+  "You joined the RAM Leaderboard.": "RAM Liderlik Tablosu'na katıldın.",
+  "You joined voice on another device.": "Başka bir cihazda sese katıldın.",
+  "You left the RAM Leaderboard.": "RAM Liderlik Tablosu'ndan ayrıldın.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "Hepsini bitirdin!",
   "You may lose access to some parts of Discord if you break the rules again.": "Kuralları yeniden ihlal edersen Discord'un bazı kısımlarına olan erişimini kaybedebilirsin.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "250 ms veya daha yüksekte gecikmeli ses fark edebilirsin. Düzelmezse bağlantıyı kes ve tekrar katıl.",
@@ -5701,6 +5871,11 @@
   "You're in demo mode: codes aren't checked.": "Demo modundasın: kodlar kontrol edilmez.",
   "You're in demo mode: nothing is sent to Discord.": "Demo modundasın: Discord'a hiçbir şey gönderilmez.",
   "You're muted. Unmute to play sounds through your mic.": "Susturuldun. Mikrofonundan ses çalmak için susturmayı kaldır.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "Liderlik tablosunda değilsin",
+  "You're on the list within a few minutes.": "Birkaç dakika içinde listede olacaksın.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "Sunucuda susturuldun, bu yüzden sesler mikrofonundan çalınamaz.",
   "You've already adopted this server's tag": "Bu sunucunun etiketini zaten kullanıyorsun",
   "You've been gifted a game. Accept the gift to add it to your library.": "Hediye olarak bir oyun aldın. Oyunu kitaplığına eklemek için hediyeyi kabul et.",
@@ -5729,6 +5904,10 @@
   "Your Activity": "Etkinliğin",
   "Your Boosts — {n}": "Takviyelerin — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "Özel Davet Bağlantın anında devre dışı kalacak ancak URL senin için 30 gün daha ayrılır ve sonrasında herkes için erişime açılır.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "Discord adın ve profil resmin",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "Discord temanın",
   "Your Favourites stay saved, even if you toggle this off.": "Bunu kapatsan bile Favorilerin kayıtlı kalır.",
   "Your Members Play": "Hepinizin Oynadığı Oyunlar",
@@ -5756,6 +5935,11 @@
   "Your application to join the server is awaiting review.": "Sunucuya katılma başvurun incelenmeyi bekliyor.",
   "Your application to join {guildName} has been denied.": "{guildName} sunucusuna katılma başvurun reddedildi.",
   "Your application to join {guildName} is awaiting review!": "{guildName} sunucusuna katılma başvurun incelenmeyi bekliyor!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "Ortalama bellek kullanımın ve {system} kullandığın bilgisi",
+  "Your average: {mb}": "Ortalaman: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "Rozetin, hediye gönderdikçe ilerler. Bir hediyenin iade edilmesi veya dolandırıcılık tespit edilmesi durumları istisnadır.",
   "Your badges": "Rozetlerin",
   "Your camera is on in the call.": "Aramada kameran açık.",
@@ -5787,6 +5971,11 @@
   "Your message is too long...": "Mesajın çok uzun...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "Mesajların gönderilmeden önce çevrilir: Enter çeviriyi mesaj kutusuna koyar, tekrar Enter gönderir. Bunu açmak veya kapatmak için çeviri düğmesine sağ tıkla ya da Shift+tıkla.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "Mikrofonun yalnızca kısayolu basılı tuttuğun sürece, her uygulamada gönderilir.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "Mikrofonun açık kalır: aldığı her şey gönderilir.",
+  "Your name, picture and average are deleted from rustcord.app.": "Adın, resmin ve ortalaman rustcord.app sitesinden silinir.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "Bu sunucuda takma adın değiştirilemedi.",
   "Your nickname on this server has been changed to {nickname}.": "Bu sunucudaki takma adın {nickname} olarak değiştirildi.",
   "Your nickname on this server has been reset.": "Bu sunucuda takma adın sıfırlandı.",
@@ -5807,6 +5996,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "Sana ait {guildName} isimli sunucu, Discord'un [{description}] ile ilgili kurallarını ihlal etti.",
   "Your status stays as it is while you're invisible.": "Görünmez olduğun sürece durumun değişmez.",
   "Your stream ended: {reason}": "Yayının sona erdi: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "Yayınında ses yok: RustCord bu bilgisayarda çalan sesi kaydedemedi. Bilgisayarı yeniden başlatmak işe yarayabilir.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "Yayının durdu: {reason}",
   "Your system didn't accept the change.": "Sistemin bu değişikliği kabul etmedi.",
   "Your theme decides this itself.": "Buna temanın kendisi karar veriyor.",
@@ -5955,6 +6148,10 @@
   "remove the timeout": "zamanaşımını kaldır",
   "rocks are really old": "kayalar cidden eski",
   "role": "Rol",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app bunları, kullanıcı ID'ni ve son ortalamanın ne zaman geldiğini saklar. Başka hiçbir şey gönderilmez ve ayrıldığında hepsi silinir.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "Kaydet",
   "set up Family Centre": "Aile Merkezi'ni ayarla",
   "skip this question": "bu soruyu atla",
@@ -5974,6 +6171,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "bu kanal uçtan uca şifreleme çalıştırmıyor (içindeki biri, çoğunlukla bir bot, bunu desteklemiyor). RustCord yalnızca şifreli aramalara katılır.",
   "this conversation": "bu sohbet",
   "this server": "bu sunucu",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "bu yayın uçtan uca şifreli değil ve RustCord yalnızca şifreli yayınlara katılır.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "bu kullanıcı",
   "threads": "Alt Başlıklar",
   "time them out": "onlara zamanaşımı uygula",
@@ -5988,6 +6189,10 @@
   "voice channel": "Ses Kanalı",
   "woah how did you get that": "vay canına, bunu nasıl aldın?",
   "wow, this looks so cool": "vay, bu çok havalı görünüyor",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "Discord hesabın henüz 30 günlük değil",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "dostun",
   "your phone number is changed": "telefon numaran değiştirildi",
   "your profile frame is changed": "profil çerçeven değiştirildi",
@@ -6151,6 +6356,10 @@
   "{n} more friends, groups or servers are gone.": "{n} arkadaş, grup veya sunucu daha gitti.",
   "{n} non-video participant hidden": "{n} videosuz katılımcı gizlendi",
   "{n} non-video participants hidden": "{n} videosuz katılımcı gizlendi",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{all} dakikanın {n} dakikası tamam. Süre, RustCord penceresi açıkken işler.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n} çevrimiçi",
   "{n} people are in voice": "{n} kişi seste",
   "{n} people are interested": "{n} kişi ilgileniyor",
@@ -6185,6 +6394,10 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}/{maxPartySize} Kişi Dinliyor",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} Oynuyor",
   "{percent}% complete": "%{percent} tamamlandı",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "{system} sıralamasındaki yerin: {place} / {people}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/ay",
   "{price}/month billed annually": "{price} / ay olacak şekilde yıllık olarak faturalandırılır",
   "{provider} player": "{provider} oynatıcısı",

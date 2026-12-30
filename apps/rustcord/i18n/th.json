@@ -306,6 +306,10 @@
   "Account Info": "ข้อมูลบัญชี",
   "Account Standing": "สถานะบัญชี",
   "Account Status": "สถานะบัญชี",
+<<<<<<< HEAD
+=======
+  "Account safety.": "ความปลอดภัยของบัญชี",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "ใช้งานอยู่",
   "Active Now": "ดำเนินอยู่",
   "Active Threads": "เธรดที่ใช้งานอยู่",
@@ -424,6 +428,10 @@
   "Affected conversations": "การสนทนาที่ได้รับผล",
   "Afrikaans": "แอฟริกานส์",
   "After": "หลัง",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "หลังเครือข่ายมีปัญหา แชทและสายของคุณจะกลับมาเชื่อมต่อเอง",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "ช่วงอายุ",
   "Age-Restricted Channel": "ช่องจำกัดอายุ",
   "Agree to rules": "ยอมรับกฎ",
@@ -540,6 +548,10 @@
   "Also the bell in the message box.": "สลับได้จากกระดิ่งในกล่องข้อความด้วย",
   "Alternative formatting": "รูปแบบทางเลือก",
   "Always": "ตลอด",
+<<<<<<< HEAD
+=======
+  "Always Open": "เปิดไมค์ตลอดเวลา",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "แปลช่องนี้เสมอ",
   "Always animate": "เคลื่อนไหวเสมอ",
   "Always on": "เปิดตลอดเวลา",
@@ -574,6 +586,10 @@
   "Anonymise by default": "ปกปิดชื่อโดยค่าเริ่มต้น",
   "Anonymise file name: off": "ซ่อนชื่อไฟล์: ปิด",
   "Anonymise file name: on": "ซ่อนชื่อไฟล์: เปิด",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "PC อีกเครื่องที่ใช้บัญชีนี้เข้ามาแทนที่คุณ หรือรายการของคุณหมดอายุหลังครบหนึ่งเดือน เข้าร่วมอีกครั้งเพื่อกลับเข้ารายชื่อ",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "อีโมจิอื่น",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "มีโปรแกรมอื่นยึดไมโครโฟนของคุณไว้ใช้เพียงโปรแกรมเดียว โปรดปิดโปรแกรมนั้น หรือเลือกอุปกรณ์รับข้อมูลอื่น",
   "Answer a few questions to join {guildName}": "ตอบคำถามสั้นๆ เพื่อเข้าร่วม {guildName}",
@@ -901,7 +917,11 @@
   "Change Nameplate": "เปลี่ยนป้ายชื่อ",
   "Change Nickname": "เปลี่ยนชื่อเล่น",
   "Change Server Icon": "เปลี่ยนไอคอนเซิร์ฟเวอร์",
+<<<<<<< HEAD
   "Change Stream": "เปลี่ยนสตรีม",
+=======
+  "Change Windows": "เปลี่ยนหน้าต่าง",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "เปลี่ยนชื่อและไอคอนของกลุ่ม",
   "Change language": "เปลี่ยนภาษา",
   "Change nickname on this server.": "เปลี่ยนชื่อเล่นในเซิร์ฟเวอร์นี้",
@@ -911,6 +931,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "ปรับความอิ่มของสี เปิดใช้งานโหมดคอนทราสต์สูง และอื่นๆ",
   "Change sound": "เปลี่ยนเสียง",
   "Change the topic": "เปลี่ยนหัวข้อ",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "เปลี่ยนสิ่งที่คุณสตรีม",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "เปลี่ยนธีมแอปของคุณ",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "เปลี่ยนเสียงไมโครโฟนของคุณ ลองฟังได้ด้วยการทดสอบไมค์ในเสียงและวิดีโอ",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "เปลี่ยนรูปลักษณ์และความรู้สึกของ RustCord ทั้งหมด ธีมสีของคุณยังคงเหมือนเดิม",
@@ -1278,8 +1302,15 @@
   "Couldn't find that message (it may have been deleted).": "ไม่พบข้อความนั้น (อาจถูกลบไปแล้ว)",
   "Couldn't finish linking that account: {e}": "เชื่อมโยงบัญชีนั้นไม่สำเร็จ: {e}",
   "Couldn't generate the template": "สร้างเทมเพลตไม่ได้",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "เข้าร่วมช่องเสียงไม่ได้: {why}",
   "Couldn't leave the group: {e}": "ออกจากกลุ่มไม่ได้: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "เข้าร่วมลีดเดอร์บอร์ดไม่ได้: {error}",
+  "Couldn't join voice: {why}": "เข้าร่วมช่องเสียงไม่ได้: {why}",
+  "Couldn't leave the group: {e}": "ออกจากกลุ่มไม่ได้: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "ออกจากลีดเดอร์บอร์ดไม่ได้ ลองอีกครั้งในภายหลัง",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "ออกจากเซิร์ฟเวอร์ไม่ได้: {e}",
   "Couldn't load commands: {error}": "โหลดคำสั่งไม่ได้: {error}",
   "Couldn't load messages: {error}": "โหลดข้อความไม่ได้: {error}",
@@ -1292,6 +1323,10 @@
   "Couldn't load the first message in this thread.": "โหลดข้อความแรกในเธรดนี้ไม่สำเร็จ",
   "Couldn't load the full profile: {error}": "โหลดโปรไฟล์แบบเต็มไม่ได้: {error}",
   "Couldn't load the language ({e})": "โหลดภาษาไม่ได้ ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "โหลดลีดเดอร์บอร์ดไม่ได้",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "โหลดสมาชิกไม่ได้: {error}",
   "Couldn't load the members: {e}": "โหลดสมาชิกไม่ได้: {e}",
   "Couldn't load the posts: {e}": "โหลดโพสต์ไม่ได้: {e}",
@@ -1530,6 +1565,10 @@
   "Default Keybinds": "ปุ่มลัดเริ่มต้น",
   "Default Permissions": "การอนุญาตตั้งต้น",
   "Default Themes": "ธีมเริ่มต้น",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "ระดับเสียงผู้ใช้เริ่มต้น",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "สีเริ่มต้น (ไม่มีไล่เฉด)",
   "Default notifications to only @mentions": "ตั้งค่าการแจ้งเตือนเริ่มต้นเป็นเฉพาะ @การกล่าวถึง",
   "Default server settings": "การตั้งค่าเริ่มต้นของเซิร์ฟเวอร์",
@@ -1623,6 +1662,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord ไม่ตอบรับการเข้าร่วม (ไม่มีการอนุญาต หรือช่องเต็ม?)",
   "Discord didn't apply the Boost: {e}": "Discord ไม่ได้ใช้บูสต์: {e}",
   "Discord didn't assign a voice server": "Discord ไม่ได้กำหนดเซิร์ฟเวอร์เสียง",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord ไม่ได้ยืนยันบัญชีของคุณ",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord ไม่ได้นับเวลาการรับชมนั้น: {e}",
   "Discord didn't disable {title}: {e}": "Discord ไม่ได้ปิด {title}: {e}",
   "Discord didn't enable {title}: {e}": "Discord ไม่ได้เปิด {title}: {e}",
@@ -1881,6 +1924,10 @@
   "Every other {weekday}": "สัปดาห์เว้นสัปดาห์ในวัน{weekday}",
   "Every role is here already. Type to find members.": "มีทุกบทบาทที่นี่แล้ว พิมพ์เพื่อค้นหาสมาชิก",
   "Every weekday (Monday to Friday)": "ทุกวันธรรมดา (วันจันทร์ถึงวันศุกร์)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "เมื่อเข้าร่วมแล้ว ทุกคนที่เปิดหน้านี้จะเห็น:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "ทุกคน",
   "Everyone welcome {who}!": "ทุกคน ต้อนรับ {who}หน่อย!",
   "Everything in Basic, plus": "ทุกอย่างใน Basic และ",
@@ -2067,6 +2114,10 @@
   "From a specific user": "จากผู้ใช้ที่ระบุ",
   "From gaming, to music, to learning, there's a place for you.": "ตั้งแต่การเล่นเกม ดนตรี ไปจนถึงการเรียนรู้ เรามีที่สำหรับคุณ",
   "From {u}": "จาก {u}",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "สตรีมที่ค้างหรือเบลอ",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "เต็มหน้าจอ",
   "GIF": "GIF",
   "GIFs": "GIF",
@@ -2290,6 +2341,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "ต้องไม่อยู่หน้าคอมพิวเตอร์นานแค่ไหนจึงจะให้โทรศัพท์ได้รับการแจ้งเตือนแทน",
   "How loud it speaks, in percent.": "ความดังของเสียงพูด เป็นเปอร์เซ็นต์",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "ความดังของเสียงข้อความ เสียงเรียกเข้า และเสียงระหว่างการโทร เสียงพูดในการโทรยังคงใช้ระดับเสียงของตัวเอง",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "ความดังของคนในสาย จนกว่าคุณจะเปลี่ยนระดับเสียงผู้ใช้ของแต่ละคนเอง",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "ความดังของเสียงที่ส่งผ่านไมค์ของคุณ เป็นเปอร์เซ็นต์ ระดับเสียงของเสียงนั้นเองและระดับเสียงของกระดานเสียงก็มีผลด้วย",
   "How loud the application's audio sent through your mic is, in percent.": "ความดังของเสียงแอปพลิเคชันที่ส่งผ่านไมค์ของคุณ เป็นเปอร์เซ็นต์",
   "How many are in the party. Only shown when Playing; set both party fields.": "จำนวนคนในปาร์ตี้ แสดงเฉพาะเมื่อกำลังเล่น ต้องตั้งค่าช่องปาร์ตี้ทั้งสองช่อง",
@@ -2336,8 +2391,14 @@
   "If you need a copy of your personal data from your account's entire history, you can get it here.": "หากต้องการสำเนาข้อมูลส่วนตัวจากประวัติทั้งหมดของบัญชี คุณขอได้ที่นี่",
   "If you want to claim this gift for yourself, go right ahead. We won't judge :)": "หากคุณต้องการรับของขวัญด้วยตัวเอง ให้ดำเนินการต่อ เราจะไม่ตัดสิน :)",
   "If you want to join in the future, you’ll have to apply again.": "หากคุณต้องการเข้าร่วมในอนาคต คุณต้องสมัครใหม่อีกครั้ง",
+<<<<<<< HEAD
   "Ignore": "ลบคำขอ",
   "Ignore & Block": "เพิกเฉยและบล็อก",
+=======
+  "Ignore": "เพิกเฉย",
+  "Ignore & Block": "เพิกเฉยและบล็อก",
+  "Ignore a call.": "เพิกเฉยต่อสายเรียกเข้า",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "ไม่สนใจบอท",
   "Ignore my messages": "ไม่สนใจข้อความของฉัน",
   "Ignore yourself": "ไม่สนใจตัวคุณเอง",
@@ -2449,6 +2510,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "เหตุการณ์นี้เกิดขึ้นทันทีหลังจากคุณบล็อกหรือยกเลิกการบล็อกใครสักคน และ Discord อาจระงับบัญชีแล้ว",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "เหตุการณ์นี้เกิดขึ้นทันทีหลังจากคุณพยายามเข้าร่วมเซิร์ฟเวอร์ และ Discord อาจระงับบัญชีแล้ว",
   "It may take a few minutes for the DNS record to propagate.": "อาจใช้เวลาสักครู่ในการเผยแพร่ระเบียน DNS",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "เสียงเรียกเข้าจะหยุดเฉพาะฝั่งคุณ และผู้โทรจะไม่ได้รับแจ้ง",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "ติดตั้งแล้วและจะเริ่มทำงานเมื่อเปิด RustCord ครั้งต่อไป รีสตาร์ทเพื่อใช้งานทันที",
   "It's quiet for now...": "ช่วงนี้เงียบ ๆ นะ...",
   "It's too late to request a review": "เลยกำหนดเวลาขอให้ตรวจสอบแล้ว",
@@ -2478,9 +2543,17 @@
   "Join a Server": "เข้าร่วมเซิร์ฟเวอร์",
   "Join a voice channel to stream.": "เข้าร่วมช่องเสียงเพื่อสตรีม",
   "Join a voice channel to use the soundboard.": "เข้าร่วมช่องเสียงเพื่อใช้กระดานเสียง",
+<<<<<<< HEAD
   "Join group DMs for you": "เข้าร่วมกลุ่ม DM ให้คุณ",
   "Join method not available": "ไม่มีวิธีเข้าร่วม",
   "Join servers for you": "เข้าร่วมเซิร์ฟเวอร์ให้คุณ",
+=======
+  "Join and Leave Volume": "ระดับเสียงการเข้าร่วมและออก",
+  "Join group DMs for you": "เข้าร่วมกลุ่ม DM ให้คุณ",
+  "Join method not available": "ไม่มีวิธีเข้าร่วม",
+  "Join servers for you": "เข้าร่วมเซิร์ฟเวอร์ให้คุณ",
+  "Join the RAM Leaderboard?": "เข้าร่วมลีดเดอร์บอร์ด RAM หรือไม่?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "เข้าร่วมชุมชน RustCord",
   "Join the speakers in {stageChannelHook}": "เข้าร่วมกับผู้พูดใน {stageChannelHook}",
   "Join the voice channel to watch.": "เข้าร่วมช่องเสียงเพื่อรับชม",
@@ -2576,6 +2649,10 @@
   "Leave Server": "ออกจากเซิร์ฟเวอร์นี้",
   "Leave Thread": "ออกจากเธรด",
   "Leave calls when alone": "ออกจากสายเมื่ออยู่คนเดียว",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "ออกจากลีดเดอร์บอร์ด RAM หรือไม่?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "ออกจากเวที",
   "Leave the names in servers alone.": "ปล่อยชื่อในเซิร์ฟเวอร์ไว้ตามเดิม",
   "Leave voice?": "ออกจากการแชทด้วยเสียงใช่ไหม",
@@ -2598,6 +2675,10 @@
   "Levels": "เลเวล",
   "Light": "แบบสว่าง",
   "Light skin tone": "สกินโทนสว่าง",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "การแชร์หน้าจอที่เบาเครื่องขึ้น",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "ความอ่อนของสี",
   "Like": "ชอบ",
   "Likes": "ไลค์",
@@ -2671,6 +2752,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "กำลังมองหาตัวควบคุมรายเซิร์ฟเวอร์? เปิดเมนูของเซิร์ฟเวอร์แล้วเลือกการตั้งค่าความเป็นส่วนตัว",
   "Looking for text…": "กำลังหาข้อความ…",
   "Looks like you already claimed this gift.": "เหมือนว่าคุณอยากได้ของขวัญชิ้นนี้",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "การเชื่อมต่อที่หลุด",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "ส่งสติกเกอร์ Lottie เป็นลิงก์ FakeNitro ไม่ได้",
   "Low": "ต่ำ",
   "Luminary": "ลูมินารี",
@@ -2761,6 +2846,10 @@
   "Maximum video height": "ความสูงวิดีโอสูงสุด",
   "May contain sensitive content": "อาจมีเนื้อหาที่ละเอียดอ่อน",
   "Measuring ping…": "กำลังวัดค่าปิง…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "กำลังวัดการใช้หน่วยความจำของคุณ",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "กำลังวัด…",
   "Media": "สื่อ",
   "Media, Files and Links": "สื่อ ไฟล์ และลิงก์",
@@ -2927,6 +3016,10 @@
   "Mute Server": "ปิดแจ้งเตือนเซิร์ฟเวอร์",
   "Mute Soundboard": "ปิดเสียงซาวด์บอร์ด",
   "Mute Thread": "ปิดเสียงเธรด",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "ระดับเสียงการปิดเสียงและปิดการได้ยิน",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "ระยะเวลาการปิดแจ้งเตือน",
   "Mute stream audio": "ปิดเสียงการสตรีมเสียง",
   "Mute {name}": "ปิดแจ้งเตือน {name}",
@@ -3124,8 +3217,16 @@
   "No unused Boosts": "ไม่มีบูสต์ที่ยังไม่ได้ใช้",
   "No widgets on screen": "ไม่มีวิดเจ็ตบนหน้าจอ",
   "No, just disconnect quietly": "ไม่ แค่ตัดการเชื่อมต่อเงียบ ๆ",
+<<<<<<< HEAD
   "Noice!": "เยี่ยม!",
   "Noise Suppression": "การลดเสียงรบกวน",
+=======
+  "Nobody yet": "ยังไม่มีใคร",
+  "Noice!": "เยี่ยม!",
+  "Noise Suppression": "การลดเสียงรบกวน",
+  "Noise Suppression off": "ปิดการลดเสียงรบกวนอยู่",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "การลดเสียงรบกวนถูกปิดไว้ จึงไม่มีโปรไฟล์ใดถูกเลือก ไมโครโฟนของคุณจะยังคงส่งเสียงเฉพาะเมื่อดังเกินระดับความไวของไมค์",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "ไม่มี",
   "None of your servers has a tag yet.": "ยังไม่มีเซิร์ฟเวอร์ของคุณที่มีแท็ก",
   "Normal": "ปกติ",
@@ -3211,6 +3312,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "ในพีซีบางเครื่อง Windows ไม่สามารถจับภาพเกมที่อยู่ในโหมดเต็มจอแบบเอกสิทธิ์ได้ และสตรีมของคุณจะค้าง RustCord จึงทำให้หน้าต่างเกมสูงขึ้นหนึ่งพิกเซลระหว่างที่คุณสตรีม เพื่อให้ Windows จับภาพได้ ซึ่งอาจทำให้ประสิทธิภาพของเกมลดลงเล็กน้อย",
   "On the desktop app": "ใช้แอปเดสก์ท็อป",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "ในไคลเอ็นต์เดสก์ท็อป สติกเกอร์จะเคลื่อนไหวด้วยการวางเมาส์หรือโฟกัส ในไคลเอ็นต์อุปกรณ์เคลื่อนที่ สติกเกอร์จะเคลื่อนไหวด้วยการกดค้าง",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "มีผลร่วมกับระดับเสียงการแจ้งเตือน การเริ่มและหยุดสตรีมนับเป็นการเข้าร่วมและออก ส่วนการกดเพื่อพูดคุยนับเป็นการปิดเสียงและปิดการได้ยิน",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "เปิดอยู่จนกว่าคุณจะปิด",
   "On until {time}.": "เปิดอยู่จนถึง {time}",
   "Once moderators begin moderating, you can moderate the moderation here.": "เมื่อมีผู้ดูแลเริ่มต้นทำงานแล้ว คุณสามารถควบคุมการดูแลได้จากที่นี่",
@@ -3591,6 +3696,11 @@
   "Quiet text": "ตัวอักษรจาง",
   "Quit RustCord": "ออกจาก RustCord",
   "Quote": "อ้างอิง",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "ลีดเดอร์บอร์ด RAM",
+  "RAM Leaderboard.": "ลีดเดอร์บอร์ด RAM",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "RAM ที่ RustCord ใช้อยู่เท่านั้น นี่คือตัวเลขที่ {monitor} แสดง",
   "RARE": "ระดับหายาก",
   "REGEX PATTERNS": "รูปแบบ REGEX",
@@ -3863,6 +3973,10 @@
   "Right-click to copy its text": "คลิกขวาเพื่อคัดลอกข้อความ",
   "Right-click to copy the address.": "คลิกขวาเพื่อคัดลอกที่อยู่",
   "Ring": "วงแหวน",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "ระดับเสียงเรียกเข้า",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "วงแหวนเรืองแสง",
   "Ripple": "ระลอก",
   "Robot": "หุ่นยนต์",
@@ -3904,6 +4018,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "RustCord ออกจากการโทรเพราะคุณอยู่คนเดียวมา 5 นาที",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord ตรวจหาเวอร์ชันใหม่ทุก 5 นาที และแสดงปุ่มสีเขียวด้านบนเมื่อมีเวอร์ชันใหม่ โดยไม่ดาวน์โหลดอะไร",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord ยังบันทึกหน้าจอไม่ได้: โปรดอนุญาตในการตั้งค่าระบบ → ความเป็นส่วนตัวและความปลอดภัย → การบันทึกหน้าจอ แล้วรีสตาร์ต RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "RustCord จะไม่วัดหรือส่งอะไรสำหรับลีดเดอร์บอร์ดนี้จนกว่าคุณจะเข้าร่วม",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "ตอนนี้ RustCord เขียนคำขอถึง Discord แบบเดียวกับที่เบราว์เซอร์ทำ",
   "RustCord sends while it hears you speak.": "RustCord จะส่งเสียงขณะที่ได้ยินคุณพูด",
   "RustCord sends while you speak, above the Input Sensitivity level.": "RustCord จะส่งเสียงขณะที่คุณพูด เมื่อเสียงดังเกินระดับความไวของไมค์",
@@ -3926,6 +4044,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "แป้นพิมพ์ลัดในตัวของ RustCord {keys} แสดงแป้นลัดได้ทุกที่",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "ระบบม็อดในตัวของ RustCord ปลั๊กอินที่ติดแท็ก \"Vencord port\" ทำงานเหมือนปลั๊กอิน Vencord ที่มีชื่อเดียวกัน",
   "RustCord's language": "ภาษาของ RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "ตอนนี้คำขอที่ RustCord ส่งถึง Discord ใกล้เคียงกับของเบราว์เซอร์ยิ่งขึ้นไปอีก",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "ช่องแจ้งเตือนความปลอดภัย",
   "SERVER NAME": "ชื่อเซิร์ฟเวอร์",
   "SERVER WIDGET": "widget ของเซิร์ฟเวอร์",
@@ -4107,6 +4229,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "ส่งไมโครโฟนของคุณเฉพาะขณะกดแป้นลัดค้างไว้ (เสียงและวิดีโอ → โหมดอินพุต)",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "ส่งคำขอเป็นเพื่อนทีละคำขอ เพื่อไม่ให้ Discord ติดธงบัญชีของคุณ",
   "Sends an alert with the flagged message to a channel.": "ส่งการแจ้งเตือนพร้อมข้อความที่ถูกติดธงไปยังช่อง",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "ส่งทุกเสียงที่ไมโครโฟนของคุณรับได้ ไม่ว่าความไวของไมค์จะตั้งไว้เท่าใด",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "ตัวกรองเนื้อหาละเอียดอ่อน",
   "Sent": "ส่งแล้ว",
   "Sent a sticker: {stickerName}": "ส่งสติกเกอร์: {stickerName}",
@@ -4195,6 +4321,10 @@
   "Setting: {name}": "การตั้งค่า: {name}",
   "Settings": "การตั้งค่า",
   "Settings saved to the file.": "บันทึกการตั้งค่าลงไฟล์แล้ว",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "ดูในการตั้งค่าได้ว่า RustCord ของใครใช้หน่วยความจำน้อยที่สุด จะไม่มีใครอยู่ในรายชื่อหากไม่ได้เข้าร่วมเอง",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "หลายคนกำลังพิมพ์อยู่...",
   "Sexual Content": "เนื้อหาทางเพศ",
   "Shake": "สั่น",
@@ -4220,6 +4350,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "การแชร์หน้าจอต้องใช้ macOS 12.3 ขึ้นไป",
   "Sharing their screen": "กำลังแบ่งปันหน้าจอ",
   "Sharing your activity (click to stop)": "กำลังแชร์กิจกรรมของคุณ (คลิกเพื่อหยุด)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "การแชร์หน้าจอใช้เวลาโปรเซสเซอร์ประมาณครึ่งหนึ่งของที่เคยใช้",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "ร้านค้า",
   "Shop All": "เลือกซื้อทั้งหมด",
   "Shop All {name}": "เลือกซื้อทั้งหมด {name}",
@@ -4544,6 +4678,10 @@
   "Stop posting updates from {name} in {server}?": "หยุดโพสต์การอัปเดตจาก {name} ใน {server} หรือไม่?",
   "Stopped watching: {reason}": "หยุดรับชมแล้ว: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "หยุดไม่ให้ส่งข้อความ สมาชิกจะเห็นประกาศในช่อง",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "หยุดเสียงเรียกเข้าบนอุปกรณ์นี้ ผู้โทรจะไม่ได้รับแจ้ง",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "นาฬิกาจับเวลา (1:02:03)",
   "Strawberry Lemonade": "สตรอเบอร์รีเลมอนเนด",
   "Stream Attenuation": "การลดระดับเสียงของสตรีม",
@@ -4613,6 +4751,10 @@
   "Switch accounts, sign in, sign out, go wild.": "สลับบัญชี ลงชื่อเข้าใช้ ลงชื่อออก ลุยกันเลย",
   "Switch channel": "สลับช่อง",
   "Switch failed, sorry :(": "การสลับล้มเหลว เสียใจด้วย :(",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "สลับไปหน้าต่างหรือหน้าจออื่นได้ขณะสตรีมอยู่ สตรีมจะดำเนินต่อไปโดยไม่หยุด",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "เปิดและปิดการพิมพ์แบบเงียบ",
   "Switching to a server that's in a closed folder opens that folder.": "การสลับไปยังเซิร์ฟเวอร์ในโฟลเดอร์ที่ปิดอยู่จะเปิดโฟลเดอร์นั้น",
   "Symbols": "สัญลักษณ์",
@@ -4688,6 +4830,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": "ขอบคุณผู้คนที่โอบอ้อมอารี คุณได้เข้าสู่สิทธิประโยชน์ที่เพิ่มขึ้นนาน {n} ปี",
   "Thanks!": "ขอบคุณ!",
   "That account needs to log in again.": "บัญชีนั้นต้องเข้าสู่ระบบอีกครั้ง",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "สิ่งนี้ทำให้พวกเขาและ Discord รู้ด้วยว่าคุณใช้ RustCord",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "รหัสนั้นไม่ถูกต้อง ตรวจสอบแล้วลองอีกครั้ง",
   "That code wasn't accepted.": "ไม่ยอมรับรหัสนั้น",
   "That file has no pinned DMs from Vencord.": "ไฟล์นั้นไม่มี DM ที่ปักหมุดจาก Vencord",
@@ -4700,6 +4846,10 @@
   "That time has already passed.": "เวลานั้นผ่านไปแล้ว",
   "The \"Holographic\" role style doesn't require you to select any colors.": "สไตล์บทบาท \"โฮโลแกรม\" ไม่ต้องเลือกสีใดๆ",
   "The Direct Messages button at the top of the server list closes every open folder.": "ปุ่มข้อความส่วนตัวที่ด้านบนของรายการเซิร์ฟเวอร์จะปิดโฟลเดอร์ที่เปิดทั้งหมด",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "ปลั๊กอิน DoNotTrack เปิดอยู่ RustCord จึงไม่ส่งค่าเฉลี่ยของคุณ",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "ตัวเลือก GIF จะเปิดที่ GIF โปรดของคุณแทนหน้ากำลังฮิต",
   "The GIFs in it stay in your favourites.": "GIF ในนั้นจะยังอยู่ในสิ่งที่ชอบของคุณ",
   "The Gifting Badge": "ป้ายการส่งของขวัญ",
@@ -4707,6 +4857,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "ต้องใช้สิทธิประโยชน์แท็กเซิร์ฟเวอร์สำหรับการปลดล็อกชุดป้าย",
   "The Stage will end immediately.": "เวทีจะจบลงทันที",
   "The application did not respond.": "แอปพลิเคชันไม่ตอบสนอง",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "ค่าเฉลี่ยของช่วงไม่กี่ชั่วโมงล่าสุดที่เปิดหน้าต่าง RustCord ไว้ โดยนับแบบเดียวกับหน่วยความจำในตัวดูกระบวนการ ระบบปฏิบัติการแต่ละระบบนับหน่วยความจำต่างกัน จึงแยกรายชื่อของแต่ละระบบ",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "URL หลักของ API ListenBrainz ของคุณ",
   "The base url of your ListenBrainz instance.": "URL หลักของอินสแตนซ์ ListenBrainz ของคุณ",
   "The bugs won. Press Enter to try again.": "บั๊กชนะ กด Enter เพื่อลองอีกครั้ง",
@@ -4808,6 +4962,10 @@
   "These shortcuts work in any app.": "ปุ่มลัดเหล่านี้ใช้ได้ในทุกแอป",
   "These shortcuts work when focused on a message.": "ปุ่มลัดเหล่านี้ใช้งานได้เมื่อเปิดดูข้อความอยู่",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "การระงับมักสิ้นสุดเมื่อเปลี่ยนรหัสผ่านแล้ว แต่ไม่มีการรับประกัน อย่าใช้บัญชีที่คุณเสียไปไม่ได้",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "ตอนนี้จะกลับมาเป็นปกติเองภายในไม่กี่วินาที รวมถึงเมื่อมีคนสตรีมจากโทรศัพท์",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "เขาหยุดฟัง Spotify แล้ว",
   "Thick": "หนา",
   "Thickness": "ความหนา",
@@ -5521,6 +5679,10 @@
   "Which names a message's author shows.": "ชื่อใดที่จะแสดงสำหรับผู้เขียนข้อความ",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "ขณะเปิดโหมดสตรีมเมอร์ รหัสของลิงก์เชิญทุกอันในแชทจะแสดงเป็นจุด",
   "While a game is open": "ขณะมีเกมเปิดอยู่",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "ดูว่า RustCord ของใครใช้หน่วยความจำน้อยที่สุด มีเฉพาะคนที่เข้าร่วมเท่านั้น",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "ผู้ที่กำลังพูดในการโทรของคุณ",
   "Whoops...": "ขออภัย...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "เลือกว่าอีโมจิจะวาดด้วยภาพของใคร มีผลกับคุณคนเดียว คนอื่นจะเห็นแบบของตัวเอง Windows ใช้ของ Microsoft, Mac และ iPhone ใช้ของ Apple, ส่วน Android และเดสก์ท็อป Linux ส่วนใหญ่ใช้ของ Google",
@@ -5537,6 +5699,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows อ่านภาษาใดของคุณในรูปภาพไม่ได้เลย เพิ่ม \"การรู้จำอักขระด้วยแสง\" ให้ภาษาใดภาษาหนึ่งในการตั้งค่าภาษาของ Windows",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows ไม่อนุญาตให้ RustCord ใช้ไมโครโฟนของคุณ โปรดเปิด “อนุญาตให้แอปเดสก์ท็อปเข้าถึงไมโครโฟนของคุณ” ในการตั้งค่าความเป็นส่วนตัวของ Windows",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows ไม่อนุญาตให้แชร์หน้าต่างนี้ โปรดแชร์ทั้งหน้าจอแทน",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "การจับภาพหน้าจอของ Windows ไม่ตอบสนอง รีสตาร์ท PC แล้วลองอีกครั้ง",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "การจับภาพหน้าจอของ Windows ไม่ตอบสนอง ให้แชร์ทั้งหน้าจอแทน หรือรีสตาร์ท PC",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "คำตอบที่ชนะ • {pct}%",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "เมื่อใช้ลำดับของคุณเอง จะมี “เลื่อนขึ้น” และ “เลื่อนลง” ในเมนูคลิกขวาของข้อความส่วนตัว",
   "Withdraw": "เพิกถอน",
@@ -5640,7 +5807,13 @@
   "You have to re-join the community before you can use polls again.": "คุณต้องเข้าร่วมชุมชนนี้อีกครั้งก่อนจึงจะใช้โพลล์ได้อีกครั้ง",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "คุณมีบูสต์ที่ยังไม่ได้ใช้ {n} รายการ การบูสต์ {name} จะใช้หนึ่งรายการ",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "คุณมีบูสต์ที่ยังไม่ได้ใช้ {n} รายการ การบูสต์ {name} จะใช้หนึ่งรายการ",
+<<<<<<< HEAD
   "You joined voice on another device.": "คุณเข้าร่วมช่องเสียงบนอุปกรณ์อื่น",
+=======
+  "You joined the RAM Leaderboard.": "คุณเข้าร่วมลีดเดอร์บอร์ด RAM แล้ว",
+  "You joined voice on another device.": "คุณเข้าร่วมช่องเสียงบนอุปกรณ์อื่น",
+  "You left the RAM Leaderboard.": "คุณออกจากลีดเดอร์บอร์ด RAM แล้ว",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "คุณจัดการทุกอย่างเสร็จแล้ว!",
   "You may lose access to some parts of Discord if you break the rules again.": "คุณอาจเสียสิทธิ์เข้าถึงฟีเจอร์บางส่วนของ Discord หากคุณละเมิดกฎอีกครั้ง",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "คุณอาจสังเกตเห็นเสียงล่าช้าเมื่อ 250 ms ขึ้นไป หากไม่ดีขึ้น ให้ตัดการเชื่อมต่อแล้วเข้าร่วมใหม่",
@@ -5709,6 +5882,11 @@
   "You're in demo mode: codes aren't checked.": "คุณอยู่ในโหมดเดโม: ไม่มีการตรวจสอบรหัส",
   "You're in demo mode: nothing is sent to Discord.": "คุณอยู่ในโหมดเดโม: ไม่มีอะไรถูกส่งไปยัง Discord",
   "You're muted. Unmute to play sounds through your mic.": "คุณปิดไมค์อยู่ เปิดไมค์เพื่อเล่นเสียงผ่านไมค์ของคุณ",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "คุณไม่ได้อยู่ในลีดเดอร์บอร์ด",
+  "You're on the list within a few minutes.": "คุณจะอยู่ในรายชื่อภายในไม่กี่นาที",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "คุณถูกปิดเสียงในเซิร์ฟเวอร์ จึงเล่นเสียงผ่านไมค์ของคุณไม่ได้",
   "You've already adopted this server's tag": "คุณได้ใช้แท็กของเซิร์ฟเวอร์นี้แล้ว",
   "You've been gifted a game. Accept the gift to add it to your library.": "คุณได้รับของขวัญเป็นเกม ยอมรับของขวัญเพื่อเพิ่มในไลบรารีของคุณ",
@@ -5737,6 +5915,10 @@
   "Your Activity": "กิจกรรมของคุณ",
   "Your Boosts — {n}": "บูสต์ของคุณ — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "ลิงก์คำเชิญแบบกำหนดเองของคุณจะไม่สามารถใช้งานได้ทันที แต่ URL จะได้รับการสงวนไว้สำหรับคุณอีก 30 วันก่อนที่จะเผยแพร่",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "ชื่อ Discord และรูปโปรไฟล์ของคุณ",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "ธีม Discord ของคุณ",
   "Your Favourites stay saved, even if you toggle this off.": "รายการโปรดของคุณยังคงถูกบันทึกไว้ แม้คุณจะปิดตัวเลือกนี้",
   "Your Members Play": "สมาชิกของคุณเล่น",
@@ -5764,6 +5946,11 @@
   "Your application to join the server is awaiting review.": "การสมัครเข้าร่วมเซิร์ฟเวอร์ของคุณกำลังรอการพิจารณาอยู่",
   "Your application to join {guildName} has been denied.": "การสมัครเข้าร่วม {guildName} ของคุณได้ถูกปฏิเสธ",
   "Your application to join {guildName} is awaiting review!": "การสมัครเข้าร่วม {guildName} ของคุณกำลังรอการพิจารณาอยู่!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "ค่าเฉลี่ยการใช้หน่วยความจำของคุณ และข้อมูลว่าคุณใช้ {system}",
+  "Your average: {mb}": "ค่าเฉลี่ยของคุณ: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "ป้ายของคุณจะก้าวหน้าขึ้นเมื่อคุณมอบของขวัญ ข้อยกเว้นได้แก่กรณีที่มีการคืนเงินของขวัญ หรือมีการตรวจพบการฉ้อโกง",
   "Your badges": "ป้ายของคุณ",
   "Your camera is on in the call.": "กล้องของคุณเปิดอยู่ในสาย",
@@ -5795,6 +5982,11 @@
   "Your message is too long...": "ข้อความของคุณยาวเกินไป...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "ข้อความของคุณจะถูกแปลก่อนส่ง: กด Enter เพื่อใส่คำแปลในช่องข้อความ แล้วกด Enter อีกครั้งเพื่อส่ง คลิกขวาหรือกด Shift ค้างแล้วคลิกที่ปุ่มแปลเพื่อเปิดหรือปิดฟีเจอร์นี้",
   "Your microphone is sent only while you hold the shortcut, in any app.": "ไมโครโฟนของคุณจะถูกส่งเฉพาะขณะที่คุณกดทางลัดค้างไว้ ในแอปใดก็ได้",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "ไมโครโฟนของคุณเปิดอยู่ตลอดเวลา: ทุกเสียงที่รับได้จะถูกส่ง",
+  "Your name, picture and average are deleted from rustcord.app.": "ชื่อ รูป และค่าเฉลี่ยของคุณจะถูกลบออกจาก rustcord.app",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "ไม่สามารถเปลี่ยนชื่อเล่นของคุณบนเซิร์ฟเวอร์นี้",
   "Your nickname on this server has been changed to {nickname}.": "ชื่อเล่นของคุณบนเซิร์ฟเวอร์นี้ถูกเปลี่ยนเป็น {nickname}",
   "Your nickname on this server has been reset.": "ชื่อเล่นของคุณบนเซิร์ฟเวอร์นี้ถูกตั้งค่าใหม่แล้ว",
@@ -5815,6 +6007,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "เซิร์ฟเวอร์ {guildName} ของคุณละเมิดกฎของ Discord เกี่ยวกับ[{description}]",
   "Your status stays as it is while you're invisible.": "สถานะของคุณจะคงเดิมขณะคุณไม่ระบุ",
   "Your stream ended: {reason}": "สตรีมของคุณสิ้นสุดแล้ว: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "สตรีมของคุณไม่มีเสียง: RustCord บันทึกเสียงที่เล่นบน PC เครื่องนี้ไม่ได้ การรีสตาร์ท PC อาจช่วยได้",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "สตรีมของคุณหยุดแล้ว: {reason}",
   "Your system didn't accept the change.": "ระบบของคุณไม่ยอมรับการเปลี่ยนแปลง",
   "Your theme decides this itself.": "ธีมของคุณเป็นตัวกำหนดเรื่องนี้เอง",
@@ -5963,6 +6159,10 @@
   "remove the timeout": "ยกเลิกการหมดเวลา",
   "rocks are really old": "หินเก่าเกินไปแล้ว",
   "role": "ตำแหน่ง",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app จะเก็บข้อมูลเหล่านี้ ID ผู้ใช้ของคุณ และเวลาที่ได้รับค่าเฉลี่ยครั้งล่าสุดของคุณ จะไม่มีการส่งข้อมูลอื่นใด และเมื่อคุณออก ทุกอย่างจะถูกลบทั้งหมด",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "บันทึก",
   "set up Family Centre": "ตั้งค่า Family Center",
   "skip this question": "ข้ามคำถามนี้",
@@ -5982,6 +6182,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "ช่องนี้ไม่ได้ใช้การเข้ารหัสแบบ end-to-end (มีคนในช่อง ซึ่งมักเป็นบอท ที่ไม่รองรับ) RustCord เข้าร่วมเฉพาะสายที่เข้ารหัสเท่านั้น",
   "this conversation": "การสนทนานี้",
   "this server": "เซิร์ฟเวอร์นี้",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "สตรีมนี้ไม่ได้เข้ารหัสจากต้นทางถึงปลายทาง และ RustCord เข้าร่วมเฉพาะสตรีมที่เข้ารหัสเท่านั้น",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "ผู้ใช้นี้",
   "threads": "เธรด",
   "time them out": "ให้หมดเวลา",
@@ -5996,6 +6200,10 @@
   "voice channel": "ช่องสำหรับพูด",
   "woah how did you get that": "โว้ว คุณได้มันมายังไง",
   "wow, this looks so cool": "ว้าว ดูดีมาก",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "บัญชี Discord ของคุณมีอายุไม่ถึง 30 วัน",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "เพื่อนรักของคุณ",
   "your phone number is changed": "เปลี่ยนหมายเลขโทรศัพท์ของคุณแล้ว",
   "your profile frame is changed": "เปลี่ยนกรอบโปรไฟล์ของคุณแล้ว",
@@ -6158,6 +6366,10 @@
   "{n} more friends, groups or servers are gone.": "เพื่อน กลุ่ม หรือเซิร์ฟเวอร์อีก {n} รายการหายไป",
   "{n} non-video participant hidden": "ซ่อนผู้เข้าร่วมที่ไม่มีวิดีโอ {n} คน",
   "{n} non-video participants hidden": "ซ่อนผู้เข้าร่วมที่ไม่มีวิดีโอ {n} คน",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{n} จาก {all} นาที นับเฉพาะตอนที่หน้าต่าง RustCord เปิดอยู่",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "ออนไลน์ {n} คน",
   "{n} people are in voice": "มี {n} คนอยู่ในช่องเสียง",
   "{n} people are interested": "{n} คน สนใจ",
@@ -6192,6 +6404,10 @@
   "{partySize}/{maxPartySize} Listening": "กำลังฟัง {partySize}/{maxPartySize}",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} กำลังเล่น",
   "{percent}% complete": "สำเร็จแล้ว {percent}%",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "{place} จาก {people} คนบน {system}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/เดือน",
   "{price}/month billed annually": "{price}/เดือน เรียกเก็บเงินรายปี",
   "{provider} player": "เครื่องเล่น {provider}",

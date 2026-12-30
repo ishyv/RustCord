@@ -145,8 +145,13 @@ fn profile(user_id: u64, guild: Option<u64>) -> Value {
     let (bio, pronouns, accent) = match user_id {
         ME => ("Trying out **RustCord** 🦀", "they/them", 0x5865F2),
         FERRIS => ("Rust's unofficial mascot. I like `cargo`, crabs and *memory safety*.", "it/its", 0xE8590C),
+<<<<<<< HEAD
         CLIPPY => ("It looks like you're reading my bio. Would you like help with that? 📎", "he/him", 0xFEE75C),
         CORRO => ("unsafe { be_spiky() }", "they/them", 0xEB459E),
+=======
+        CLIPPY => ("## Hello there! 📎\nIt looks like you're reading **my bio**. Would you like `help` with that?\n> Yes, please.\n[Office hours](https://www.rust-lang.org)", "he/him", 0xFEE75C),
+        CORRO => ("## Spiky\nunsafe { `be_spiky()` }", "they/them", 0xEB459E),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         BOT => ("I answer `ping`.", "", 0x57F287),
         _ => ("", "", 0x5865F2),
     };
@@ -155,8 +160,17 @@ fn profile(user_id: u64, guild: Option<u64>) -> Value {
         "user": user(user_id),
         "user_profile": {
             "bio": bio, "pronouns": pronouns, "accent_color": accent,
+<<<<<<< HEAD
             // Clippy's profile theme is a light one: its text is dark.
             "theme_colors": (user_id == CLIPPY).then_some([0xFFF4B8, 0xFFE08A]),
+=======
+            // Clippy's profile theme is a light one: its text is dark. Corro's is black.
+            "theme_colors": match user_id {
+                CLIPPY => Some([0xFFF4B8, 0xFFE08A]),
+                CORRO => Some([0x000000, 0x0A0A0A]),
+                _ => None,
+            },
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             // You wear an effect and a frame from Discord's shop.
             "profile_effect": (user_id == ME).then(|| json!({ "id": EFFECT, "sku_id": EFFECT })),
             "collectibles": (user_id == ME).then(|| json!([{ "sku_id": EFFECT, "type": 1 }, { "sku_id": FRAME, "type": 3 }])),
@@ -215,6 +229,13 @@ const MORE_ROLES: &[(u64, &str, u32)] = &[
 /// left for it in the folder `RUSTCORD_DEV_API` ("GET guilds 10 roles.json"),
 /// or that this takes an account.
 fn answer(method: &reqwest::Method, path: &str) -> Result<Value, String> {
+<<<<<<< HEAD
+=======
+    // (Joining the RAM leaderboard.)
+    if path.starts_with(&format!("/oauth2/authorize?client_id={}", crate::ram_board::APPLICATION)) {
+        return Ok(json!({ "location": format!("{}?code=demo", crate::ram_board::CALLBACK) }));
+    }
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     let name = format!("{method}{}.json", path.split('?').next().unwrap_or_default().replace('/', " "));
     crate::diagnostics::dev_var_os("RUSTCORD_DEV_API")
         .and_then(|folder| std::fs::read(std::path::Path::new(&folder).join(name)).ok())
@@ -222,6 +243,31 @@ fn answer(method: &reqwest::Method, path: &str) -> Result<Value, String> {
         .ok_or_else(|| "Needs a real account (this is the demo).".into())
 }
 
+<<<<<<< HEAD
+=======
+/// The RAM leaderboard's pretend answers.
+fn ram_board(ask: crate::ram_board::Ask) -> crate::ram_board::Told {
+    use crate::ram_board::{Ask, Board, List, Person, Told};
+    let list = |names: &[(u64, &str, f32)]| {
+        let top: Vec<Person> = names.iter().map(|(id, name, mb)| Person::new(Id(*id), name, *mb)).collect();
+        List { people: top.len() as u32, marks: Vec::new(), top }
+    };
+    match ask {
+        Ask::Board => {
+            let mut windows = vec![(FERRIS, "Ferris 🦀", 38.4), (CLIPPY, "Clippy", 41.0), (CORRO, "Corro the Unsafe", 44.7), (9 << 22, "borrow checker", 47.1), (10 << 22, "", 48.9), (ME, "You", 52.3)];
+            windows.push((11 << 22, "a name that goes on 🎉 and on 🎉🎉", 55.0));
+            windows.extend((0..40).map(|n| ((12 + n) << 22, ["nina", "Mika", "tokio", "serde", "rayon"][n as usize % 5], 58.0 + 3.7 * n as f32)));
+            let mac = [(CLIPPY, "Clippy", 96.0), (CORRO, "Corro", 121.5), (SUGGESTED, "gopher", 133.0), (BOT, "Crab Bot", 180.0)];
+            Told::Board(Ok(Board { lists: [list(&windows), list(&mac), list(&[(FERRIS, "Ferris 🦀", 61.2)])] }))
+        }
+        Ask::Join { me, .. } => Told::Joined(me, Ok(())),
+        Ask::Measure { me } => Told::Measured(me, 52.3),
+        Ask::Report { me, .. } => Told::Reported(me, Ok(true)),
+        Ask::Leave { me } => Told::Left(me, Ok(true)),
+    }
+}
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 fn roles_json(guild: u64) -> Value {
     // (View Channels, Send Messages, Connect and Speak.)
     let mut roles = vec![json!({ "id": guild.to_string(), "name": "@everyone", "permissions": "3148800", "position": 0 })];
@@ -1356,12 +1402,23 @@ fn group_recipients() -> Value {
 }
 
 /// With RUSTCORD_DEV_CALL: a call running in the group DM, Ferris and Corro
+<<<<<<< HEAD
 /// (deafened) in it, ringing the bot; Clippy joins and leaves it every 10 s.
 async fn group_call(em: Emitter) {
     let state = |id: u64, deaf: bool| json!({ "user_id": id.to_string(), "channel_id": DM_GROUP.to_string(), "guild_id": null, "self_mute": deaf, "self_deaf": deaf });
     dispatch(&em, "CALL_CREATE", json!({
         "channel_id": DM_GROUP.to_string(), "message_id": "1", "region": "rotterdam",
         "ringing": [BOT.to_string()], "voice_states": [state(FERRIS, false), state(CORRO, true)],
+=======
+/// (deafened) in it, ringing the bot (RUSTCORD_DEV_CALL=incoming: ringing you); Clippy joins
+/// and leaves it every 10 s.
+async fn group_call(em: Emitter) {
+    let rung = if crate::diagnostics::dev_var("RUSTCORD_DEV_CALL").as_deref() == Ok("incoming") { ME } else { BOT };
+    let state = |id: u64, deaf: bool| json!({ "user_id": id.to_string(), "channel_id": DM_GROUP.to_string(), "guild_id": null, "self_mute": deaf, "self_deaf": deaf });
+    dispatch(&em, "CALL_CREATE", json!({
+        "channel_id": DM_GROUP.to_string(), "message_id": "1", "region": "rotterdam",
+        "ringing": [rung.to_string()], "voice_states": [state(FERRIS, false), state(CORRO, true)],
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     }));
     let mut here = false;
     loop {
@@ -2057,7 +2114,11 @@ pub async fn run(mut rx: UnboundedReceiver<Command>, em: Emitter) {
                     dispatch(&em, "SOUNDBOARD_SOUNDS", guild_sounds(guild));
                 }
             }
+<<<<<<< HEAD
             Command::VoiceConnect { .. } | Command::VoiceDisconnect | Command::VoiceMoved(_) | Command::VoiceSelfState { .. } | Command::VoiceSuppress(_) | Command::Camera(_) | Command::SpotifyPoll(_) | Command::HideActivities | Command::SoundCloud { .. } | Command::MusicRichPresence { .. } | Command::VoiceUserVolume { .. } | Command::CompareRegions(_) | Command::VoiceBitrate(_) | Command::GatewaySend(_) | Command::RpcUser(_) | Command::RpcActivities(_) | Command::CustomActivity(_) | Command::DetectedGame(_) | Command::FetchDetectables(_) | Command::PresenceSettings(_) => {}
+=======
+            Command::VoiceConnect { .. } | Command::VoiceDisconnect | Command::CheckConnection | Command::VoiceMoved(_) | Command::VoiceSelfState { .. } | Command::VoiceSuppress(_) | Command::Camera(_) | Command::SpotifyPoll(_) | Command::HideActivities | Command::SoundCloud { .. } | Command::MusicRichPresence { .. } | Command::VoiceUserVolume { .. } | Command::VoiceDefaultVolume(_) | Command::CompareRegions(_) | Command::VoiceBitrate(_) | Command::GatewaySend(_) | Command::RpcUser(_) | Command::RpcActivities(_) | Command::CustomActivity(_) | Command::DetectedGame(_) | Command::FetchDetectables(_) | Command::PresenceSettings(_) => {}
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             Command::VoiceState { .. } => em.emit(Event::Error("Voice needs a real account (this is the demo).".into())),
             // Who reacted (the reaction tooltip).
             Command::Api { tag, .. } if tag.starts_with("remove-attachment:") => {
@@ -2391,6 +2452,10 @@ pub async fn run(mut rx: UnboundedReceiver<Command>, em: Emitter) {
                 };
                 em.emit(Event::Registry(crate::registry::Answer { now, every: None, users: users.into_iter().map(|id| (id, row(id))).collect() }));
             }
+<<<<<<< HEAD
+=======
+            Command::RamBoard(ask) => em.emit(Event::RamBoard(ram_board(ask))),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             Command::SpotifyPlay { .. } => em.emit(Event::Error("Listen Along needs a real account (this is the demo).".into())),
             Command::SendFriendRequest { name, .. } => em.emit(Event::FriendRequest(Ok(name))),
             Command::FetchGuildProfile(guild) => {

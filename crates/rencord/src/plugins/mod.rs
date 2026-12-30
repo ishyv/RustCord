@@ -10,7 +10,10 @@ pub mod better_sessions;
 mod better_nsfw_tag;
 mod clear_urls;
 mod compress_to_fit;
+<<<<<<< HEAD
 pub mod crocshare;
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 pub mod do_not_track;
 pub mod fake_nitro;
 pub mod fake_message;
@@ -155,7 +158,10 @@ pub fn builtin() -> Vec<Box<dyn Plugin>> {
         Box::new(FakeMessage::new()),
         Box::new(SpotifyControls),
         Box::new(CompressToFit),
+<<<<<<< HEAD
         Box::new(crocshare::CrocShare),
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         Box::new(MicSoundboard),
         Box::new(volume_booster::VolumeBooster),
         Box::new(voice_effects::VoiceEffects),

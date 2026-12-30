@@ -117,7 +117,11 @@ pub fn init() {
         .target(env_logger::Target::Pipe(Box::new(Tee { file: file.map(Mutex::new) })))
         .format_timestamp_millis()
         .init();
+<<<<<<< HEAD
     log::info!("RustCord {} (hyv-share {}) starting (pid {})", env!("CARGO_PKG_VERSION"), crate::crocshare::VERSION, std::process::id());
+=======
+    log::info!("RustCord {} starting (pid {})", env!("CARGO_PKG_VERSION"), std::process::id());
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     if std::env::var_os("RUSTCORD_KEEP_OTHERS").is_some() {
         let folder = crate::paths::config_dir().and_then(|d| d.file_name().map(|n| n.to_string_lossy().into_owned()));
         log::info!("test window: settings kept apart from the RustCord in use, in {}", folder.as_deref().unwrap_or("no folder"));

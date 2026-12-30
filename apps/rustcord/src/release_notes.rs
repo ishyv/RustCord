@@ -32,6 +32,7 @@ pub struct ReleaseNotes {
 }
 
 pub const NOTES: ReleaseNotes = ReleaseNotes {
+<<<<<<< HEAD
     version: "0.4.63",
     date: (2026, 12, 29),
     sections: &[
@@ -41,14 +42,37 @@ pub const NOTES: ReleaseNotes = ReleaseNotes {
                 ("A security update for your account.", "RustCord now writes its requests to Discord the way a browser does."),
                 ("The same device after every restart.", "Discord now recognises your device after a restart or an update, instead of seeing a new one each time."),
                 ("Fewer requests to Discord.", "RustCord waits as long as Discord asks it to, and no longer repeats a failed request again and again."),
+=======
+    version: "0.4.64",
+    date: (2026, 12, 30),
+    sections: &[
+        Section {
+            kind: Kind::New,
+            changes: &[
+                ("Change what you stream.", "Switch to another window or screen while you're live. The stream keeps running."),
+                ("RAM Leaderboard.", "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it."),
+                ("Ignore a call.", "It stops the ringing on your side, and the caller isn't told."),
+            ],
+        },
+        Section {
+            kind: Kind::Improved,
+            changes: &[
+                ("Lighter screen sharing.", "Sharing your screen takes about half the processor time it took before."),
+                ("Account safety.", "RustCord's requests to Discord are now even closer to a browser's."),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             ],
         },
         Section {
             kind: Kind::Fixed,
             changes: &[
+<<<<<<< HEAD
                 ("Emoji in names and messages.", "You can now select and delete them like any other character, even at the very start."),
                 ("Mentions inside formatting.", "@everyone and other mentions now also work in spoilers and in bold or italic text."),
                 ("Spotify status.", "A song that stopped while you were offline no longer stays in your status."),
+=======
+                ("Frozen and blurry streams.", "They recover by themselves within seconds, also when someone streams from a phone."),
+                ("Lost connections.", "After a network problem, your chats and your call come back by themselves."),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             ],
         },
     ],
