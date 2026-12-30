@@ -4,6 +4,7 @@
 //! unpaired modal, sidebar transfer popup, and live settings status panel.
 
 use crate::crocshare::store::{human_size, JobDirection, JobStatus, PendingInvite, TransferJob};
+use crate::crocshare::preview::{LocalVideoPreview, PreviewKind, SharedVideoPreview};
 use crate::crocshare::{CrocShareState, QueuedAfterPair};
 use crate::style::{bold_font, Theme};
 use eframe::egui::{self, Align2, Color32, CursorIcon, FontId, Rect, RichText, Rounding, Sense, Stroke, TextureHandle, Ui, pos2, vec2};
@@ -230,6 +231,136 @@ fn modern_card(ui: &mut Ui, t: &Theme, stripe: Color32, max_w: f32, add_contents
     ui.ctx().data_mut(|d| d.insert_temp(hover_id, is_hov));
     let bar = Rect::from_min_max(pos2(r.left() + 0.5, r.top() + 0.5), pos2(r.left() + 4.0, r.bottom() - 0.5));
     ui.painter().rect_filled(bar, Rounding { nw: 10.0, sw: 10.0, ne: 0.0, se: 0.0 }, stripe);
+}
+
+fn draw_audio_preview(ui: &mut Ui, t: &Theme, path: &Path, audio: &std::sync::Arc<std::sync::Mutex<crate::audio::AudioPlayer>>) {
+    let Ok(mut player) = audio.lock() else { return };
+    let url = format!("hyv-local:{}", path.display());
+    let state = player.state(&url);
+    let duration = state.duration.unwrap_or_default().as_secs_f32();
+    let position = state.position.as_secs_f32().min(duration.max(0.0));
+    ui.add_space(8.0);
+    ui.horizontal(|ui| {
+        if pill_button(ui, if state.playing { "Pause" } else { "Play" }, t.accent, Color32::WHITE, None, 66.0, 28.0).clicked() {
+            if let Err(e) = player.toggle_file(&url, path) {
+                log::warn!("hyv-share audio preview: {e}");
+            }
+        }
+        let mut fraction = if duration > 0.0 { (position / duration).clamp(0.0, 1.0) } else { 0.0 };
+        let seek = ui.add_sized([170.0, 20.0], egui::Slider::new(&mut fraction, 0.0..=1.0).show_value(false));
+        if seek.changed() {
+            player.seek(&url, fraction);
+        }
+        let total = state.duration.map(crate::audio::fmt_time).unwrap_or_else(|| "--:--".into());
+        ui.label(RichText::new(format!("{} / {total}", crate::audio::fmt_time(state.position))).font(regular_font(11.5)).color(t.text_muted));
+        if pill_button(ui, if player.volume(&url).muted { "Unmute" } else { "Mute" }, t.bg_tertiary, t.header_primary, None, 70.0, 26.0).clicked() {
+            player.toggle_mute(&url);
+        }
+        let mut level = player.volume(&url).level;
+        let volume = ui.add_sized([72.0, 18.0], egui::Slider::new(&mut level, 0.0..=1.0).show_value(false));
+        if volume.changed() {
+            player.set_level(&url, level);
+        }
+    });
+    if state.loading {
+        ui.label(RichText::new("Opening audio…").font(regular_font(11.5)).color(t.text_muted));
+    } else if state.playing {
+        ui.ctx().request_repaint_after(std::time::Duration::from_millis(80));
+    }
+}
+
+fn draw_code_preview(ui: &mut Ui, t: &Theme, path: &Path, tx_id: &str) {
+    let Some(preview) = crate::crocshare::preview::code_preview(path) else { return };
+    let open_id = egui::Id::new(("hyv_code_open", tx_id));
+    let mut expanded = ui.ctx().data(|d| d.get_temp::<bool>(open_id).unwrap_or(false));
+    let max_lines = if expanded { 2000 } else { 24 };
+    let lines: Vec<&str> = preview.text.lines().take(max_lines).collect();
+    let total_lines = preview.text.lines().count();
+    ui.add_space(8.0);
+    egui::Frame::none().fill(Color32::from_black_alpha(95)).rounding(Rounding::same(7.0)).inner_margin(egui::Margin::same(8.0)).show(ui, |ui| {
+        egui::ScrollArea::both().max_height(if expanded { 360.0 } else { 220.0 }).show(ui, |ui| {
+            for (i, line) in lines.iter().enumerate() {
+                ui.horizontal(|ui| {
+                    ui.label(RichText::new(format!("{:>4}", i + 1)).monospace().size(11.5).color(t.text_muted));
+                    ui.label(RichText::new(*line).monospace().size(11.5).color(t.header_primary));
+                });
+            }
+        });
+    });
+    ui.add_space(4.0);
+    ui.horizontal(|ui| {
+        let note = if preview.truncated || total_lines > lines.len() { " · preview truncated" } else { "" };
+        ui.label(RichText::new(format!("{} lines in preview · {}{note}", total_lines, human_size(preview.total_bytes))).font(regular_font(11.0)).color(t.text_muted));
+        if pill_button(ui, if expanded { "Collapse" } else { "Expand" }, t.bg_tertiary, t.header_primary, None, 78.0, 25.0).clicked() {
+            expanded = !expanded;
+            ui.ctx().data_mut(|d| d.insert_temp(open_id, expanded));
+        }
+        if pill_button(ui, "Copy code", t.bg_tertiary, t.header_primary, None, 84.0, 25.0).clicked() {
+            ui.ctx().copy_text(preview.text.clone());
+        }
+    });
+}
+
+fn draw_video_preview(ui: &mut Ui, t: &Theme, path: &Path, video: &SharedVideoPreview) {
+    let Ok(mut shared) = video.lock() else { return };
+    let active = shared.path.as_deref() == Some(path) && shared.player.is_some();
+    ui.add_space(8.0);
+    if !active {
+        if pill_button(ui, "Play video here", t.accent, Color32::WHITE, None, 122.0, 30.0).clicked() {
+            shared.toggle(ui.ctx(), path);
+            ui.ctx().request_repaint();
+        }
+        return;
+    }
+    let LocalVideoPreview { player, audio, .. } = &mut *shared;
+    let Some(p) = player.as_mut() else { return };
+    let _ = p.pump(ui.ctx(), audio);
+    let state = p.state();
+    let texture = p.texture.clone();
+    if let Some(tex) = texture {
+        let [tw, th] = tex.size();
+        let max_w = ui.available_width().min(440.0);
+        let scale = (max_w / tw.max(1) as f32).min(258.0 / th.max(1) as f32);
+        let sz = vec2((tw as f32 * scale).max(160.0), (th as f32 * scale).max(90.0));
+        let pic = ui.add(egui::Image::new(&tex).fit_to_exact_size(sz).rounding(Rounding::same(7.0)).sense(Sense::click()));
+        if pic.on_hover_cursor(CursorIcon::PointingHand).clicked() {
+            p.toggle();
+        }
+    } else {
+        let (rect, _) = ui.allocate_exact_size(vec2(ui.available_width().min(440.0), 180.0), Sense::hover());
+        ui.painter().rect_filled(rect, Rounding::same(7.0), Color32::from_black_alpha(110));
+        let msg = if state.loading { "Opening video…" } else { "Video" };
+        ui.painter().text(rect.center(), Align2::CENTER_CENTER, msg, regular_font(12.0), t.text_muted);
+    }
+    ui.add_space(5.0);
+    if let Some(err) = &state.error {
+        ui.label(RichText::new(err).font(regular_font(12.0)).color(t.danger));
+        return;
+    }
+    ui.horizontal(|ui| {
+        if pill_button(ui, if state.playing { "Pause" } else { "Play" }, t.accent, Color32::WHITE, None, 66.0, 28.0).clicked() {
+            p.toggle();
+        }
+        let duration = state.duration.unwrap_or(0.0).max(0.0);
+        let mut fraction = if duration > 0.0 { (state.position / duration).clamp(0.0, 1.0) as f32 } else { 0.0 };
+        let seek = ui.add_sized([170.0, 20.0], egui::Slider::new(&mut fraction, 0.0..=1.0).show_value(false));
+        if seek.changed() {
+            p.seek(fraction);
+        }
+        let total = state.duration.map(crate::video_player::fmt_time).unwrap_or_else(|| "--:--".into());
+        ui.label(RichText::new(format!("{} / {total}", crate::video_player::fmt_time(state.position))).font(regular_font(11.5)).color(t.text_muted));
+        if pill_button(ui, if p.muted { "Unmute" } else { "Mute" }, t.bg_tertiary, t.header_primary, None, 70.0, 26.0).clicked() {
+            p.toggle_mute();
+        }
+        let mut volume = if p.muted { 0.0 } else { p.volume };
+        let slider = ui.add_sized([72.0, 18.0], egui::Slider::new(&mut volume, 0.0..=1.0).show_value(false));
+        if slider.changed() {
+            p.set_volume(volume);
+        }
+    });
+    if state.playing || state.loading {
+        ui.ctx().request_repaint_after(std::time::Duration::from_millis(33));
+    }
 }
 
 /// Safely loads and caches a small thumbnail preview for a completed local image.
@@ -523,7 +654,13 @@ pub fn draw_pairing_banner(
 /// Senders already own the local source file, so `Open` and `Show file` appear
 /// immediately (even while uploading or after cancellation). Receivers see them
 /// only once the file is completely verified locally.
-pub fn draw_attachment_tile(ui: &mut Ui, t: &Theme, job: &TransferJob) -> Option<CrocUiEvent> {
+pub fn draw_attachment_tile(
+    ui: &mut Ui,
+    t: &Theme,
+    job: &TransferJob,
+    audio: &std::sync::Arc<std::sync::Mutex<crate::audio::AudioPlayer>>,
+    video: &SharedVideoPreview,
+) -> Option<CrocUiEvent> {
     let mut ev = None;
     let done = job.status == JobStatus::Completed;
     let is_send = job.direction == JobDirection::Send;
@@ -534,6 +671,7 @@ pub fn draw_attachment_tile(ui: &mut Ui, t: &Theme, job: &TransferJob) -> Option
     } else {
         done.then(|| job.final_path.as_ref().cloned()).flatten()
     };
+    let is_folder = local_path.as_ref().is_some_and(|p| p.is_dir());
     let can_access_file = local_path.as_ref().is_some_and(|p| is_send || done || p.exists());
     let (stripe, tile_bg, tile_fg, glyph, bar_color) = if done {
         (EMERALD, EMERALD_SOFT, EMERALD_BRIGHT, TileGlyph::Check, EMERALD)
@@ -554,7 +692,7 @@ pub fn draw_attachment_tile(ui: &mut Ui, t: &Theme, job: &TransferJob) -> Option
             if let Some(p) = &local_path {
                 if let Some(tex) = cached_local_thumbnail(ui.ctx(), p) {
                     let [tw, th] = tex.size();
-                    let scale = (320.0 / tw.max(1) as f32).min(200.0 / th.max(1) as f32).min(1.0);
+                    let scale = (420.0 / tw.max(1) as f32).min(260.0 / th.max(1) as f32).min(1.0);
                     let sz = vec2(tw as f32 * scale, th as f32 * scale);
                     let resp = ui.add(egui::Image::new(&tex).fit_to_exact_size(sz).rounding(Rounding::same(8.0)).sense(Sense::click()));
                     if resp.on_hover_cursor(CursorIcon::PointingHand).on_hover_text("Click to open local file").clicked() {
@@ -634,11 +772,23 @@ pub fn draw_attachment_tile(ui: &mut Ui, t: &Theme, job: &TransferJob) -> Option
                     format!("{size_txt} · {}", job.status.label())
                 };
                 ui.horizontal(|ui| {
-                    pill_chip(ui, &file_ext_badge(&job.file_name), t.bg_tertiary, t.text_muted);
+                    let badge = if is_folder { "DIR".to_string() } else { file_ext_badge(&job.file_name) };
+                    pill_chip(ui, &badge, t.bg_tertiary, t.text_muted);
                     ui.label(RichText::new(meta).font(regular_font(12.0)).color(t.text_muted));
                 });
             });
         });
+
+        if done {
+            if let Some(path) = local_path.as_deref().filter(|p| p.exists()) {
+                match crate::crocshare::preview::classify(&job.file_name, Some(path)) {
+                    PreviewKind::Audio => draw_audio_preview(ui, t, path, audio),
+                    PreviewKind::Video => draw_video_preview(ui, t, path, video),
+                    PreviewKind::Code => draw_code_preview(ui, t, path, &job.tx_id),
+                    _ => {}
+                }
+            }
+        }
 
         if !done && !job.status.is_terminal() && job.status != JobStatus::AwaitingAcceptance {
             let sender_verifying = is_send
@@ -694,10 +844,10 @@ pub fn draw_attachment_tile(ui: &mut Ui, t: &Theme, job: &TransferJob) -> Option
                 }
                 if show_file_btns {
                     if let Some(p) = &local_path {
-                        let act_lbl = if is_media_ext(p) { "Play" } else { "Open" };
+                        let act_lbl = if is_folder { "Open folder" } else if is_media_ext(p) { "Play" } else { "Open" };
                         let primary_bg = if done { t.accent } else { t.bg_tertiary };
                         let primary_fg = if done { Color32::WHITE } else { t.header_primary };
-                        if pill_button(ui, act_lbl, primary_bg, primary_fg, None, 68.0, 28.0).clicked() {
+                        if pill_button(ui, act_lbl, primary_bg, primary_fg, None, if is_folder { 104.0 } else { 68.0 }, 28.0).clicked() {
                             ev = Some(CrocUiEvent::OpenFile(p.clone()));
                         }
                         if pill_button(ui, "Show file", t.bg_tertiary, t.header_primary, None, 80.0, 28.0).clicked() {
@@ -738,6 +888,8 @@ pub fn draw_dm_footer(
     dm_id: u64,
     queued: &[&QueuedAfterPair],
     file_only: &[&TransferJob],
+    audio: &std::sync::Arc<std::sync::Mutex<crate::audio::AudioPlayer>>,
+    video: &SharedVideoPreview,
 ) -> Option<CrocUiEvent> {
     if queued.is_empty() && file_only.is_empty() {
         return None;
@@ -776,7 +928,7 @@ pub fn draw_dm_footer(
                 ui.add_space(6.0);
             }
             for job in file_only {
-                if let Some(e) = draw_attachment_tile(ui, t, job) {
+                if let Some(e) = draw_attachment_tile(ui, t, job, audio, video) {
                     ev = Some(e);
                 }
                 ui.add_space(6.0);
@@ -911,7 +1063,7 @@ pub fn draw_settings_status_panel(ui: &mut Ui, t: &Theme, cs: &CrocShareState) -
             ui.add_space(6.0);
         }
         for job in cs.store.jobs.iter().rev().take(8) {
-            if let Some(e) = draw_attachment_tile(ui, t, job) {
+            if let Some(e) = draw_attachment_tile(ui, t, job, &cs.audio_preview, &cs.video_preview) {
                 ev = Some(e);
             }
             ui.add_space(6.0);

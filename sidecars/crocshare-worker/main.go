@@ -68,6 +68,32 @@ func fileSHA256(path string) (string, int64, error) {
 	return hex.EncodeToString(h.Sum(nil)), n, nil
 }
 
+// directoryStats walks a folder without following symlinks or junctions and
+// returns the total regular-file bytes, file count and folder count.
+func directoryStats(root string) (int64, int, int, error) {
+	var total int64
+	var files, dirs int
+	err := filepath.Walk(root, func(path string, info os.FileInfo, walkErr error) error {
+		if walkErr != nil {
+			return walkErr
+		}
+		if info.Mode()&os.ModeSymlink != 0 {
+			return fmt.Errorf("symbolic links aren't transferred: %s", path)
+		}
+		if info.IsDir() {
+			dirs++
+			return nil
+		}
+		if !info.Mode().IsRegular() {
+			return fmt.Errorf("unsupported folder entry: %s", path)
+		}
+		files++
+		total += info.Size()
+		return nil
+	})
+	return total, files, dirs, err
+}
+
 func uniqueDestPath(dir, name string) (string, error) {
 	base := filepath.Base(name)
 	if base == "" || base == "." || base == ".." || base == string(filepath.Separator) {
@@ -245,15 +271,28 @@ func cmdSend(em *emitter, args []string) int {
 		em.emit(Event{Event: "error", Role: "send", TxID: *txID, Code: "missing_source", Error: err.Error()})
 		return 1
 	}
-	if !fi.Mode().IsRegular() {
-		em.emit(Event{Event: "error", Role: "send", TxID: *txID, Code: "invalid_source", Error: "source must be a regular file"})
+	isDir := fi.IsDir()
+	if !isDir && !fi.Mode().IsRegular() {
+		em.emit(Event{Event: "error", Role: "send", TxID: *txID, Code: "invalid_source", Error: "source must be a regular file or folder"})
 		return 1
 	}
 	origSize := fi.Size()
 	origMod := fi.ModTime()
+	if isDir {
+		var files int
+		origSize, files, _, err = directoryStats(*file)
+		if err != nil {
+			em.emit(Event{Event: "error", Role: "send", TxID: *txID, Code: "invalid_source", Error: err.Error()})
+			return 1
+		}
+		if files == 0 {
+			// An empty folder is still a valid transfer.
+			origSize = 0
+		}
+	}
 	em.emit(Event{Event: "preparing", Role: "send", TxID: *txID, File: filepath.Base(*file), Total: origSize})
 	var sum string
-	if *computeSHA || *expectedSHA != "" {
+	if !isDir && (*computeSHA || *expectedSHA != "") {
 		sum, _, err = fileSHA256(*file)
 		if err != nil {
 			em.emit(Event{Event: "error", Role: "send", TxID: *txID, Code: "hash_error", Error: err.Error()})
@@ -319,7 +358,14 @@ func cmdSend(em *emitter, args []string) int {
 		return 1
 	}
 	// Post-send changed-source check
-	if fi2, statErr := os.Lstat(absFile); statErr != nil || fi2.Size() != origSize || !fi2.ModTime().Equal(origMod) {
+	changed := false
+	if isDir {
+		nowSize, _, _, statErr := directoryStats(absFile)
+		changed = statErr != nil || nowSize != origSize
+	} else if fi2, statErr := os.Lstat(absFile); statErr != nil || fi2.Size() != origSize || !fi2.ModTime().Equal(origMod) {
+		changed = true
+	}
+	if changed {
 		em.emit(Event{Event: "error", Role: "send", TxID: *txID, Code: "source_changed", Error: "source file changed during transfer"})
 		return 4
 	}
@@ -417,7 +463,7 @@ func cmdReceive(em *emitter, args []string) int {
 		return 1
 	}
 
-	// Find single received regular file inside isolated staging dir
+	// Find the single received file or folder root inside isolated staging dir.
 	entries, err := os.ReadDir(stage)
 	if err != nil {
 		em.emit(Event{Event: "error", Role: "receive", TxID: *txID, Code: "stage_read", Error: err.Error()})
@@ -425,27 +471,47 @@ func cmdReceive(em *emitter, args []string) int {
 	}
 	var stagedPath, stagedName string
 	for _, e := range entries {
-		if e.Type().IsRegular() {
-			if stagedPath != "" {
-				em.emit(Event{Event: "error", Role: "receive", TxID: *txID, Code: "unexpected_multi", Error: "expected single file in staging"})
-				return 1
-			}
-			stagedName = e.Name()
-			stagedPath = filepath.Join(stage, stagedName)
+		if stagedPath != "" {
+			em.emit(Event{Event: "error", Role: "receive", TxID: *txID, Code: "unexpected_multi", Error: "expected one file or folder in staging"})
+			return 1
 		}
+		stagedName = e.Name()
+		stagedPath = filepath.Join(stage, stagedName)
 	}
 	if stagedPath == "" {
 		em.emit(Event{Event: "error", Role: "receive", TxID: *txID, Code: "missing_output", Error: "no file received into staging"})
 		return 1
 	}
-	sum, n, err := fileSHA256(stagedPath)
+	receivedInfo, err := os.Lstat(stagedPath)
 	if err != nil {
-		em.emit(Event{Event: "error", Role: "receive", TxID: *txID, Code: "hash_error", Error: err.Error()})
+		em.emit(Event{Event: "error", Role: "receive", TxID: *txID, Code: "missing_output", Error: err.Error()})
 		return 1
 	}
-	if *expectedSHA != "" && !strings.EqualFold(sum, strings.TrimSpace(*expectedSHA)) {
-		em.emit(Event{Event: "error", Role: "receive", TxID: *txID, Code: "hash_mismatch", SHA256: sum, Error: "received SHA-256 did not match expected"})
-		return 5
+	var sum string
+	var n int64
+	if receivedInfo.IsDir() {
+		n, _, _, err = directoryStats(stagedPath)
+		if err != nil {
+			em.emit(Event{Event: "error", Role: "receive", TxID: *txID, Code: "invalid_bundle", Error: err.Error()})
+			return 1
+		}
+		if *expectedSize > 0 && n != *expectedSize {
+			em.emit(Event{Event: "error", Role: "receive", TxID: *txID, Code: "size_mismatch", Error: "received folder size did not match expected"})
+			return 5
+		}
+	} else if receivedInfo.Mode().IsRegular() {
+		sum, n, err = fileSHA256(stagedPath)
+		if err != nil {
+			em.emit(Event{Event: "error", Role: "receive", TxID: *txID, Code: "hash_error", Error: err.Error()})
+			return 1
+		}
+		if *expectedSHA != "" && !strings.EqualFold(sum, strings.TrimSpace(*expectedSHA)) {
+			em.emit(Event{Event: "error", Role: "receive", TxID: *txID, Code: "hash_mismatch", SHA256: sum, Error: "received SHA-256 did not match expected"})
+			return 5
+		}
+	} else {
+		em.emit(Event{Event: "error", Role: "receive", TxID: *txID, Code: "invalid_bundle", Error: "received entry is not a file or folder"})
+		return 1
 	}
 	finalPath, err := uniqueDestPath(*dir, stagedName)
 	if err != nil {

@@ -4046,9 +4046,11 @@ impl RustCord {
                 }
                 // hyv-share queued-after-pair items and file-only transfers (pairing management lives in the DM header bar).
                 if channel.kind == channel_kind::DM && self.rencord.enabled(rencord::plugins::crocshare::ID).is_some() {
+                    let preview_audio = self.crocshare.audio_preview.clone();
+                    let preview_video = self.crocshare.video_preview.clone();
                     let queued = self.crocshare.queued_for_dm(channel.id.0);
                     let file_only = self.crocshare.store.file_only_jobs_for_dm(channel.id.0);
-                    if let Some(ev) = crate::crocshare::ui::draw_dm_footer(ui, t, channel.id.0, &queued, &file_only) {
+                    if let Some(ev) = crate::crocshare::ui::draw_dm_footer(ui, t, channel.id.0, &queued, &file_only, &preview_audio, &preview_video) {
                         match ev {
                             crate::crocshare::ui::CrocUiEvent::AcceptInvite(id) => actions.push(UiAction::CrocAccept(id)),
                             crate::crocshare::ui::CrocUiEvent::DenyInvite(id) => actions.push(UiAction::CrocDeny(id)),
@@ -6439,8 +6441,10 @@ impl RustCord {
                 crate::crocshare::ui::CrocUiEvent::DeclineDownload(id) => actions.push(UiAction::CrocDeclineDownload(id)),
                 crate::crocshare::ui::CrocUiEvent::SetAutoDownload { .. } => {}
             };
+            let preview_audio = self.crocshare.audio_preview.clone();
+            let preview_video = self.crocshare.video_preview.clone();
             for job in self.crocshare.store.jobs_for_message(m.channel_id.0, m.id.0) {
-                if let Some(ev) = crate::crocshare::ui::draw_attachment_tile(ui, t, job) {
+                if let Some(ev) = crate::crocshare::ui::draw_attachment_tile(ui, t, job, &preview_audio, &preview_video) {
                     push_croc(ev, actions);
                 }
             }

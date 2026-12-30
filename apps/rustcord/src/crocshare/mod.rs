@@ -4,6 +4,7 @@
 //! normal path.
 
 pub mod protocol;
+pub mod preview;
 pub mod store;
 pub mod ui;
 pub mod worker;
@@ -20,7 +21,7 @@ pub const CTL_EXE: &str = "crocshare-ctl.exe";
 pub const WORKER_EXE: &str = "crocshare-worker.exe";
 /// hyv-share feature version, independent of RustCord's upstream client
 /// version and of the internal signed-build number used by the updater.
-pub const VERSION: &str = "1.2";
+pub const VERSION: &str = "1.3";
 
 fn now_unix() -> i64 {
     SystemTime::now().duration_since(UNIX_EPOCH).unwrap_or_default().as_secs() as i64
@@ -88,6 +89,9 @@ pub struct CrocShareState {
     last_resume_scan: Option<Instant>,
     pub cached_usage_bytes: u64,
     pub status_line: String,
+    /// Local-only players for completed transfer cards (never persisted).
+    pub audio_preview: std::sync::Arc<std::sync::Mutex<crate::audio::AudioPlayer>>,
+    pub video_preview: preview::SharedVideoPreview,
 }
 
 impl CrocShareState {
@@ -796,8 +800,15 @@ impl CrocShareState {
                     log::warn!("crocshare ctl {} peer={:?} id={:?}: {err_txt}", ev.event, ev.peer, ev.id);
                     self.status_line = format!("Send issue: {err_txt}");
                     if let Some(req_id) = ev.id {
-                        let tx_prefix = req_id.split("-a").next().unwrap_or(&req_id).to_string();
-                        self.fail_and_schedule_retry(&tx_prefix, format!("Friend offline or unreachable — retrying ({err_txt})"));
+                        // A failed offer/attempt (`<tx>-a<n>`) or acceptance
+                        // request (`resume-<tx>`) is a transport fault, not a
+                        // terminal transfer result. Match against known job IDs
+                        // instead of splitting on "-a": hexadecimal tx IDs may
+                        // themselves begin with "a".
+                        let target = self.retry_target_for_request(&req_id);
+                        if let Some(tx_id) = target {
+                            self.fail_and_schedule_retry(&tx_id, format!("Friend offline or unreachable — retrying automatically ({err_txt})"));
+                        }
                     }
                 }
                 "rejected" => {
@@ -884,12 +895,16 @@ impl CrocShareState {
                 }
                 "error" => {
                     self.workers.remove(&tx_id);
-                    let fatal = matches!(ev.code.as_deref(), Some("source_changed" | "missing_source" | "hash_mismatch"));
                     if let Some(j) = self.store.jobs.iter_mut().find(|j| j.tx_id == tx_id) {
                         if !j.status.is_terminal() {
+                            // Only a sender's source disappearing/changing is
+                            // unrecoverable here. Corruption or a receive-side
+                            // I/O problem gets a fresh encrypted attempt.
+                            let fatal = j.direction == JobDirection::Send
+                                && matches!(ev.code.as_deref(), Some("source_changed" | "missing_source"));
                             if fatal {
                                 j.status = JobStatus::Cancelled;
-                                j.last_error = ev.error.or(Some("Stopped because file changed".into()));
+                                j.last_error = ev.error.or(Some("Source changed or missing — choose the file again".into()));
                             } else {
                                 j.status = JobStatus::Paused;
                                 j.last_error = ev.error;
@@ -969,6 +984,17 @@ impl CrocShareState {
             j.schedule_retry(now_unix());
         }
         self.persist();
+    }
+
+    /// Maps a failed iroh request ID back to the durable transfer it belongs
+    /// to. Only sender attempt offers and receiver resume requests are retried;
+    /// advisory pending/bind/cancel acknowledgements never pause a transfer.
+    fn retry_target_for_request(&self, req_id: &str) -> Option<String> {
+        self.store
+            .jobs
+            .iter()
+            .find(|j| req_id == format!("resume-{}", j.tx_id) || req_id == format!("{}-a{}", j.tx_id, j.attempt_id))
+            .map(|j| j.tx_id.clone())
     }
 
     fn run_auto_resume(&mut self) -> bool {
@@ -1255,17 +1281,55 @@ impl CrocShareState {
 
     /// Opens the folder with the verified file selected.
     pub fn reveal_file(path: &Path) {
-        let arg = format!("/select,{}", path.display());
-        let _ = std::process::Command::new("explorer.exe").arg(arg).spawn();
+        #[cfg(windows)]
+        {
+            use std::os::windows::process::CommandExt;
+            let resolved = std::fs::canonicalize(path).unwrap_or_else(|_| path.to_path_buf());
+            let arg = explorer_select_arg(&resolved);
+            if let Err(e) = std::process::Command::new("explorer.exe").raw_arg(arg).spawn() {
+                log::warn!("crocshare: couldn't reveal {}: {e}", resolved.display());
+            }
+        }
+        #[cfg(not(windows))]
+        {
+            if let Some(parent) = path.parent() {
+                let _ = std::process::Command::new("xdg-open").arg(parent).spawn();
+            }
+        }
     }
 
     /// Opens a verified local file ONLY on explicit user click (never auto-opens).
     pub fn open_verified_file(path: &Path) {
         #[cfg(windows)]
         {
-            let _ = std::process::Command::new("cmd").args(["/C", "start", ""]).arg(path).spawn();
+            use std::os::windows::ffi::OsStrExt;
+            use windows_sys::Win32::UI::Shell::ShellExecuteW;
+            use windows_sys::Win32::UI::WindowsAndMessaging::SW_SHOWNORMAL;
+            let verb: Vec<u16> = "open\0".encode_utf16().collect();
+            let file: Vec<u16> = path.as_os_str().encode_wide().chain(Some(0)).collect();
+            // ShellExecuteW handles spaces, commas, Unicode and shell verbs
+            // without cmd.exe parsing. More than 32 means success.
+            let ok = unsafe { ShellExecuteW(std::ptr::null_mut(), verb.as_ptr(), file.as_ptr(), std::ptr::null(), std::ptr::null(), SW_SHOWNORMAL) as isize > 32 };
+            if !ok {
+                log::warn!("crocshare: couldn't open {} with the shell", path.display());
+            }
         }
     }
+}
+
+/// Explorer wants `/select,"<absolute path>"` as one raw command-line tail.
+/// Passing `/select,<path>` as a normally quoted argv makes it give up and open
+/// the default folder instead. Strip Rust's verbatim prefix for Explorer too.
+fn explorer_select_arg(path: &Path) -> String {
+    let text = path.to_string_lossy();
+    let shown = if let Some(rest) = text.strip_prefix(r"\\?\UNC\") {
+        format!(r"\\{rest}")
+    } else if let Some(rest) = text.strip_prefix(r"\\?\") {
+        rest.to_string()
+    } else {
+        text.into_owned()
+    };
+    format!("/select,\"{shown}\"")
 }
 
 #[cfg(test)]
@@ -1499,6 +1563,10 @@ mod tests {
             download_approved: true,
         });
         alice.pending_secrets.insert("tx-stage".into(), "cs-stage-secret".into());
+        assert_eq!(alice.retry_target_for_request("tx-stage-a1").as_deref(), Some("tx-stage"));
+        assert_eq!(alice.retry_target_for_request("resume-tx-stage").as_deref(), Some("tx-stage"));
+        assert_eq!(alice.retry_target_for_request("pending-tx-stage"), None);
+        assert_eq!(alice.retry_target_for_request("bind-tx-stage"), None);
 
         // Simulate worker emitting "started" with computed hash -> ConnectingPeer.
         let (w_tx, w_rx) = mpsc::channel();
@@ -1725,5 +1793,12 @@ mod tests {
         assert_eq!(alice.store.jobs[0].status, JobStatus::Active);
 
         let _ = std::fs::remove_dir_all(&dir_a);
+    }
+
+    #[test]
+    fn explorer_select_argument_is_one_quoted_raw_tail_without_verbatim_prefix() {
+        let path = Path::new(r"\\?\C:\Users\A B\AppData\Local\RustCord\cache\CrocShare\release, notes.zip");
+        assert_eq!(explorer_select_arg(path), r#"/select,"C:\Users\A B\AppData\Local\RustCord\cache\CrocShare\release, notes.zip""#);
+        assert_eq!(explorer_select_arg(Path::new(r"\\?\UNC\server\share\a b.zip")), r#"/select,"\\server\share\a b.zip""#);
     }
 }

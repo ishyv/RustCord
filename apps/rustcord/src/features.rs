@@ -1857,7 +1857,10 @@ impl RustCord {
             let name = path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_else(|| "file".into());
             // Pictures are read for their preview; anything else is read
             // while it's sent.
-            let read = if is_image_name(&name) {
+            let is_dir = std::fs::metadata(&path).is_ok_and(|m| m.is_dir());
+            let read = if is_dir {
+                std::fs::metadata(&path).map(|_| (crate::crocshare::store::folder_size_bytes(&path), discord::model::UploadData::Disk(path.clone())))
+            } else if is_image_name(&name) {
                 std::fs::read(&path).map(|b| (b.len() as u64, discord::model::UploadData::Memory(b.into())))
             } else {
                 std::fs::metadata(&path).map(|m| (m.len(), discord::model::UploadData::Disk(path.clone())))
@@ -1873,6 +1876,13 @@ impl RustCord {
     pub fn pick_files(&mut self, channel: Id) {
         if let Some(paths) = crate::file_dialog::new().set_title(crate::i18n::tr("Upload a file")).pick_files() {
             self.add_upload_paths(channel, paths);
+        }
+    }
+
+    /// Native folder picker for hyv-share's paired direct transfers.
+    pub fn pick_folder(&mut self, channel: Id) {
+        if let Some(path) = crate::file_dialog::new().set_title("Send a folder with hyv-share").pick_folder() {
+            self.add_upload_paths(channel, vec![path]);
         }
     }
 

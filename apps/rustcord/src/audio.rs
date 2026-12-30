@@ -7,7 +7,9 @@ use std::sync::Mutex;
 use rodio::source::SeekError;
 use rodio::{ChannelCount, Decoder, Player as Sink, SampleRate, Source};
 use std::collections::HashMap;
-use std::io::Cursor;
+use std::fs::File;
+use std::io::{BufReader, Cursor};
+use std::path::Path;
 use std::sync::Arc;
 use std::time::{Duration, Instant};
 
@@ -479,6 +481,42 @@ impl AudioPlayer {
         // The track switched from may have been the one over budget.
         self.trim_cache(None);
         Ok(())
+    }
+
+    /// Plays a completed local file from a seekable reader instead of loading
+    /// the whole file into memory. Used by hyv-share's inline audio cards.
+    pub fn start_file(&mut self, url: &str, path: &Path) -> Result<(), String> {
+        self.waiting_for = None;
+        if let Some(old) = self.current.take() {
+            old.sink.stop();
+        }
+        let output = self.open_output().ok_or_else(|| crate::i18n::tr("No audio output device"))?;
+        let file = File::open(path).map_err(|e| crate::i18n::trf("Can't open this audio file: {e}", &[("e", &e.to_string())]))?;
+        let source = Decoder::new(BufReader::new(file)).map_err(|e| crate::i18n::trf("Can't play this file: {e}", &[("e", &e.to_string())]))?;
+        let duration = source.total_duration();
+        let sink = Sink::connect_new(&output);
+        sink.set_volume(self.volume(url).gain());
+        let position = Arc::new(Mutex::new(Position::default()));
+        let read = position.clone();
+        sink.append(source.track_position().periodic_access(Duration::from_millis(5), move |source| {
+            let seek = read.lock().unwrap_or_else(|e| e.into_inner()).seek.take();
+            if let Some(at) = seek {
+                let _ = source.try_seek(at);
+            }
+            read.lock().unwrap_or_else(|e| e.into_inner()).at = source.get_pos();
+        }));
+        sink.play();
+        self.current = Some(Playing { url: url.to_string(), sink, position, duration });
+        Ok(())
+    }
+
+    /// Toggles an already-open local preview, or opens it on first play.
+    pub fn toggle_file(&mut self, url: &str, path: &Path) -> Result<(), String> {
+        if self.current.as_ref().is_some_and(|p| p.url == url && !p.sink.empty()) {
+            self.toggle(url).map(|_| ())
+        } else {
+            self.start_file(url, path)
+        }
     }
 
     /// Only hand over the video decoder once the speakers are ready.

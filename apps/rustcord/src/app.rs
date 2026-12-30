@@ -5188,7 +5188,10 @@ let friend = crate::diagnostics::dev_var("RUSTCORD_DEV_CAPTCHA_FRIEND").is_ok();
         {
             let lim = self.upload_limit(channel);
             let has_big = self.uploads.get(&channel).is_some_and(|list| {
-                list.iter().any(|u| u.size > lim && matches!(u.data, discord::model::UploadData::Disk(_) | discord::model::UploadData::Memory(_)))
+                list.iter().any(|u| {
+                    (u.size > lim || matches!(&u.data, discord::model::UploadData::Disk(p) if p.is_dir()))
+                        && matches!(&u.data, discord::model::UploadData::Disk(_) | discord::model::UploadData::Memory(_))
+                })
             });
             if has_big {
                 let peer_uid = self.store.channels.get(&channel).and_then(|c| c.recipients.first()).map(|u| u.id.0).unwrap_or(0);
@@ -5196,7 +5199,9 @@ let friend = crate::diagnostics::dev_var("RUSTCORD_DEV_CAPTCHA_FRIEND").is_ok();
                     let mut remaining = Vec::new();
                     let mut big: Vec<(String, u64, discord::model::UploadData)> = Vec::new();
                     for u in self.uploads.remove(&channel).unwrap_or_default() {
-                        if u.size > lim && matches!(u.data, discord::model::UploadData::Disk(_) | discord::model::UploadData::Memory(_)) {
+                        if (u.size > lim || matches!(&u.data, discord::model::UploadData::Disk(p) if p.is_dir()))
+                            && matches!(&u.data, discord::model::UploadData::Disk(_) | discord::model::UploadData::Memory(_))
+                        {
                             big.push((u.name, u.size, u.data));
                             continue;
                         }

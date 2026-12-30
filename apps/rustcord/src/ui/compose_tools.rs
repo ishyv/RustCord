@@ -901,6 +901,7 @@ impl RustCord {
         };
         enum Pick {
             Upload,
+            Folder,
             TextFile,
             Thread,
             Poll,
@@ -935,6 +936,15 @@ impl RustCord {
                             other |= r.hovered();
                             if r.clicked() {
                                 pick = Some(Pick::Upload);
+                            }
+                            if self.rencord.enabled(rencord::plugins::crocshare::ID).is_some()
+                                && self.crocshare.store.active_peer(ch.0).is_some()
+                            {
+                                let r = menu_row(ui, &t, Some(GLYPH_UPLOAD), "Upload a Folder with hyv-share", false, W);
+                                other |= r.hovered();
+                                if r.clicked() {
+                                    pick = Some(Pick::Folder);
+                                }
                             }
                             // (Discord: only with something typed.)
                             if self.drafts.get(&ch).is_some_and(|d| !d.is_empty()) {
@@ -1037,6 +1047,7 @@ impl RustCord {
         ctx.data_mut(|d| d.insert_temp(sub_id, sub_open));
         match pick {
             Some(Pick::Upload) => self.pick_files(ch),
+            Some(Pick::Folder) => self.pick_folder(ch),
             Some(Pick::TextFile) => {
                 let text = self.drafts.get(&ch).cloned().unwrap_or_default();
                 let (name, content, rest) = text_as_file(&text);

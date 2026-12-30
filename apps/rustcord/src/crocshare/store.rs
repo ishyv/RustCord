@@ -81,7 +81,7 @@ impl JobStatus {
             Self::Queued => "Queued",
             Self::AwaitingAcceptance => "Waiting for approval",
             Self::Active => "Transferring",
-            Self::Paused => "Reconnecting",
+            Self::Paused => "Waiting to retry…",
             Self::Completed => "Saved locally",
             Self::Cancelled => "Cancelled",
             Self::Declined => "Declined",
@@ -148,7 +148,11 @@ impl TransferJob {
         let Ok(meta) = std::fs::metadata(p) else {
             return true;
         };
-        if !meta.is_file() || meta.len() != self.file_size {
+        if meta.is_dir() {
+            if folder_size_bytes(p) != self.file_size {
+                return true;
+            }
+        } else if !meta.is_file() || meta.len() != self.file_size {
             return true;
         }
         if let Some(expected_mtime) = self.source_mtime_secs {
@@ -484,6 +488,26 @@ mod tests {
         job.source_mtime_secs = file_mtime_secs(&fp);
         assert!(!job.source_changed());
         std::fs::write(&fp, b"hello world changed!").unwrap();
+        assert!(job.source_changed());
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn folder_jobs_track_total_bytes_and_changes() {
+        let dir = std::env::temp_dir().join(format!("crocshare-folder-src-test-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        let root = dir.join("project");
+        std::fs::create_dir_all(root.join("empty")).unwrap();
+        std::fs::create_dir_all(root.join("nested")).unwrap();
+        std::fs::write(root.join("a.txt"), b"hello").unwrap();
+        std::fs::write(root.join("nested/b.bin"), b"world!").unwrap();
+        let mut job = sample_job("tx-folder", 42, JobDirection::Send, None, JobStatus::Paused);
+        job.file_size = folder_size_bytes(&root);
+        assert_eq!(job.file_size, 11);
+        job.source_path = Some(root.clone());
+        job.source_mtime_secs = file_mtime_secs(&root);
+        assert!(!job.source_changed());
+        std::fs::write(root.join("nested/extra.txt"), b"new").unwrap();
         assert!(job.source_changed());
         let _ = std::fs::remove_dir_all(&dir);
     }
