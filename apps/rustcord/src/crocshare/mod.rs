@@ -21,7 +21,7 @@ pub const CTL_EXE: &str = "crocshare-ctl.exe";
 pub const WORKER_EXE: &str = "crocshare-worker.exe";
 /// hyv-share feature version, independent of RustCord's upstream client
 /// version and of the internal signed-build number used by the updater.
-pub const VERSION: &str = "1.3";
+pub const VERSION: &str = "1.3.1";
 
 fn now_unix() -> i64 {
     SystemTime::now().duration_since(UNIX_EPOCH).unwrap_or_default().as_secs() as i64
@@ -417,7 +417,7 @@ impl CrocShareState {
     }
 
     /// Intercepts confirmed Discord message envelopes BEFORE channel store trimming.
-    pub fn on_confirmed_message(&mut self, env: &Envelope, content: &str, my_user_id: u64) {
+    pub fn on_confirmed_message(&mut self, env: &Envelope, content: &str, my_user_id: u64) -> Vec<QueuedAfterPair> {
         let now = now_unix();
         if env.author_id == my_user_id {
             if let Some(p) = protocol::parse_invite(content) {
@@ -428,7 +428,7 @@ impl CrocShareState {
                     }
                 }
             }
-            return;
+            return Vec::new();
         }
         if let Some(p) = protocol::validate_invite(env, content, env.dm_id, my_user_id, now) {
             if !self.store.pending_invites.contains_key(&p.invite_id) {
@@ -447,7 +447,7 @@ impl CrocShareState {
                 );
                 self.persist();
             }
-            return;
+            return Vec::new();
         }
         if let Some(own_id) = self.store.own_endpoint_id.clone() {
             let mut matched: Option<(String, u64, u64, String)> = None;
@@ -495,11 +495,12 @@ impl CrocShareState {
                     self.queued_after_pair = stay;
                     go
                 };
-                for q in ready {
-                    self.start_send(dm_id, None, q.source_path, q.file_name, q.file_size);
-                }
+                // The app anchors these queued files to one invisible Discord
+                // placeholder message using a fresh nonce, then starts them.
+                return ready;
             }
         }
+        Vec::new()
     }
 
     /// Materializes an in-memory oversized image upload to a private local file so
@@ -1488,7 +1489,7 @@ mod tests {
     }
 
     #[test]
-    fn queued_file_auto_starts_on_validated_accept() {
+    fn queued_file_returns_for_app_anchored_start_on_validated_accept() {
         let (dir_a, mut alice) = temp_state("alice-q", ALICE_KEY);
         let (dir_b, mut bob) = temp_state("bob-q", BOB_KEY);
         let sample_file = dir_a.join("queued.bin");
@@ -1510,12 +1511,19 @@ mod tests {
         let acc_text = bob.accept_incoming_invite(&inv_id).unwrap();
 
         let acc_env = Envelope { dm_id: 88, author_id: 200, message_id: 4002, edited: false };
-        alice.on_confirmed_message(&acc_env, &acc_text, 100);
+        let ready = alice.on_confirmed_message(&acc_env, &acc_text, 100);
 
         assert!(alice.queued_for_dm(88).is_empty());
+        assert!(alice.store.jobs.is_empty());
+        assert_eq!(ready.len(), 1);
+        assert_eq!(ready[0].dm_id, 88);
+        assert_eq!(ready[0].file_name, "queued.bin");
+        let started = alice.start_send(88, Some("placeholder-nonce".into()), ready[0].source_path.clone(), ready[0].file_name.clone(), ready[0].file_size);
+        assert!(started.is_some());
         assert_eq!(alice.store.jobs.len(), 1);
         assert_eq!(alice.store.jobs[0].file_name, "queued.bin");
         assert_eq!(alice.store.jobs[0].dm_id, 88);
+        assert_eq!(alice.store.jobs[0].pending_nonce.as_deref(), Some("placeholder-nonce"));
 
         let _ = std::fs::remove_dir_all(&dir_a);
         let _ = std::fs::remove_dir_all(&dir_b);

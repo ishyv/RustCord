@@ -3287,7 +3287,10 @@ impl RustCord {
                             message_id: msg.id.0,
                             edited: msg.edited_timestamp.is_some(),
                         };
-                        self.crocshare.on_confirmed_message(&env, &msg.content, me_id.0);
+                        let queued = self.crocshare.on_confirmed_message(&env, &msg.content, me_id.0);
+                        if !queued.is_empty() {
+                            self.send_queued_crocshare_files(queued);
+                        }
                     }
                 }
                 self.store.learn_games(&msg.mention_games);
@@ -5331,6 +5334,58 @@ let friend = crate::diagnostics::dev_var("RUSTCORD_DEV_CAPTCHA_FRIEND").is_ok();
         // (Counts towards Frequently Used, as Discord counts emoji you send.)
         self.track_emoji(used.unwrap_or_else(|| crate::ui::emoji_frecency::keys_in_text(&out.content)), false);
         self.backend.send(Command::Send(out));
+    }
+
+    /// Files queued while a pairing invite was pending are started only after
+    /// the validated Accept arrives. Give all of them one fresh nonce and send
+    /// one invisible placeholder message so the transfer card lands in the
+    /// timeline instead of completing without a visible message.
+    fn send_queued_crocshare_files(&mut self, ready: Vec<crate::crocshare::QueuedAfterPair>) {
+        let Some(dm_id) = ready.first().map(|q| q.dm_id) else { return };
+        let nonce = new_nonce();
+        let nonce_text = nonce.to_string();
+        let mut started = false;
+        for q in ready {
+            if self.crocshare.start_send(dm_id, Some(nonce_text.clone()), q.source_path, q.file_name, q.file_size).is_some() {
+                started = true;
+            }
+        }
+        if !started {
+            return;
+        }
+        let channel = Id(dm_id);
+        let Some(me) = self.store.me.clone() else { return };
+        if self.new_since.is_some_and(|n| n.channel == channel) {
+            self.new_since = None;
+        }
+        self.scroll_to_present(channel);
+        let guild_id = self.store.channels.get(&channel).and_then(|c| c.guild_id);
+        // A queued transfer is its own message, never a reply to whatever the
+        // composer happened to be targeting when the Accept arrived.
+        let saved_reply = self.reply.take();
+        let written = self.written(channel, crate::crocshare::protocol::FILE_PLACEHOLDER.to_string(), Some(Vec::new()), None, nonce);
+        self.reply = saved_reply;
+        let Some((out, _reply)) = written else { return };
+        self.start_slowmode(channel);
+        let uploading = out.uploads.len();
+        let after = self.store.messages.get(&channel).and_then(|cm| cm.list.last()).map_or(nonce, |m| Id(m.id.0 + 1));
+        let local = Message {
+            id: nonce.max(after),
+            channel_id: channel,
+            guild_id,
+            author: me,
+            content: out.content.clone(),
+            timestamp: chrono::Utc::now().to_rfc3339(),
+            nonce: Some(Value::String(out.nonce.clone())),
+            flags: out.flags & discord::model::SILENT_MESSAGE,
+            meta: LocalMeta { pending: true, uploading, outgoing: Some(std::sync::Arc::new(out.clone())), ..Default::default() },
+            ..Default::default()
+        };
+        self.store.insert_message(local);
+        self.typing_signal.message_sent(channel);
+        self.track_emoji(crate::ui::emoji_frecency::keys_in_text(&out.content), false);
+        self.backend.send(Command::Send(out));
+        self.ctx.request_repaint();
     }
 
     /// Hand what you wrote in `channel` to Discord's scheduler, which sends it

@@ -266,7 +266,10 @@ impl CrocShareStore {
         // Terminal legacy jobs without a confirmed message ID stay out of the
         // pinned footer. New file-only sends always bind to their own Discord
         // placeholder message and render at that point in the timeline.
-        self.jobs.iter().filter(|j| j.dm_id == dm_id && j.message_id.is_none() && !j.status.is_terminal()).collect()
+        self.jobs
+            .iter()
+            .filter(|j| j.dm_id == dm_id && j.message_id.is_none() && (!j.status.is_terminal() || j.pending_nonce.is_some()))
+            .collect()
     }
 
     pub fn incoming_invite_for_dm(&self, dm_id: u64, message_id: u64) -> Option<&PendingInvite> {
@@ -406,6 +409,9 @@ mod tests {
         s.jobs.push(sample_job("tx-cancelled", 42, JobDirection::Receive, None, JobStatus::Cancelled));
         s.jobs.push(sample_job("tx-legacy-complete", 42, JobDirection::Receive, None, JobStatus::Completed));
         s.jobs.push(sample_job("tx-pending-footer", 42, JobDirection::Receive, None, JobStatus::AwaitingAcceptance));
+        let mut confirming = sample_job("tx-awaiting-nonce", 42, JobDirection::Send, None, JobStatus::Completed);
+        confirming.pending_nonce = Some("sent-nonce".into());
+        s.jobs.push(confirming);
         s.save(&path).unwrap();
 
         let mut loaded = CrocShareStore::load(&path);
@@ -422,6 +428,9 @@ mod tests {
         assert!(!footer.contains(&"tx-legacy-complete"));
         assert!(!footer.contains(&"tx-cancelled"));
         assert!(footer.contains(&"tx-pending-footer"));
+        // Finished before Discord echoed its placeholder: stay visible until
+        // the confirmed nonce binds the real message ID.
+        assert!(footer.contains(&"tx-awaiting-nonce"));
 
         // Strict message-ID association: different message ID returns empty.
         assert_eq!(loaded.jobs_for_message(42, 555).len(), 1);
