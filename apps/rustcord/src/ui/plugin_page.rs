@@ -181,6 +181,13 @@ impl RustCord {
                 crate::crocshare::ui::CrocUiEvent::CancelQueued(dm) => self.crocshare.cancel_queued_for_dm(dm),
                 crate::crocshare::ui::CrocUiEvent::RevealFile(p) => crate::crocshare::CrocShareState::reveal_file(&p),
                 crate::crocshare::ui::CrocUiEvent::OpenFile(p) => crate::crocshare::CrocShareState::open_verified_file(&p),
+                crate::crocshare::ui::CrocUiEvent::ViewImage(path) => {
+                    if let Ok(link) = url::Url::from_file_path(&path) {
+                        let size = image::image_dimensions(&path).ok().map(|(w, h)| (w as f32, h as f32));
+                        let link = link.to_string();
+                        self.viewer = Some(crate::features::MediaView { image: link.clone(), video: None, link, size, file: None }.into());
+                    }
+                }
                 crate::crocshare::ui::CrocUiEvent::RevokeDm(dm) => self.crocshare.revoke_dm(dm),
                 crate::crocshare::ui::CrocUiEvent::AcceptDownload(id) => {
                     self.crocshare.accept_download(&id);

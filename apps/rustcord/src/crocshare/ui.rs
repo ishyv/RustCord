@@ -28,6 +28,7 @@ pub enum CrocUiEvent {
     CancelQueued(u64),
     RevealFile(PathBuf),
     OpenFile(PathBuf),
+    ViewImage(PathBuf),
     OpenFolder,
     SendInvite { dm_id: u64, peer_user_id: u64 },
     RevokeDm(u64),
@@ -807,9 +808,9 @@ fn draw_native_image(ui: &mut Ui, t: &Theme, path: &Path, file_name: &str, tex: 
     let scale = (550.0 / tw.max(1) as f32).min(600.0 / th.max(1) as f32);
     let sz = vec2((tw as f32 * scale).max(48.0), (th as f32 * scale).max(48.0));
     let pic = ui.add(egui::Image::new(&tex).fit_to_exact_size(sz).rounding(Rounding::same(8.0)).sense(Sense::click()));
-    let pic = pic.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(format!("{file_name} · Click to open"));
+    let pic = pic.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(format!("{file_name} · Click to view"));
     if pic.clicked() {
-        ev = Some(CrocUiEvent::OpenFile(path.to_path_buf()));
+        ev = Some(CrocUiEvent::ViewImage(path.to_path_buf()));
     }
     if pic.hovered() {
         ui.horizontal(|ui| {

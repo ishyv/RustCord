@@ -95,6 +95,7 @@ pub enum UiAction {
     CrocCancelQueued(u64),
     CrocReveal(std::path::PathBuf),
     CrocOpen(std::path::PathBuf),
+    CrocViewImage(std::path::PathBuf),
     CrocRevoke(u64),
     CrocAcceptDownload(String),
     CrocDeclineDownload(String),
@@ -2821,6 +2822,19 @@ impl RustCord {
             UiAction::CrocCancelQueued(dm_id) => self.crocshare.cancel_queued_for_dm(dm_id),
             UiAction::CrocReveal(path) => crate::crocshare::CrocShareState::reveal_file(&path),
             UiAction::CrocOpen(path) => crate::crocshare::CrocShareState::open_verified_file(&path),
+            UiAction::CrocViewImage(path) => {
+                if let Ok(link) = url::Url::from_file_path(&path) {
+                    let size = image::image_dimensions(&path).ok().map(|(w, h)| (w as f32, h as f32));
+                    let link = link.to_string();
+                    self.viewer = Some(crate::features::MediaView {
+                        image: link.clone(),
+                        video: None,
+                        link,
+                        size,
+                        file: None,
+                    }.into());
+                }
+            }
             UiAction::CrocRevoke(dm_id) => self.crocshare.revoke_dm(dm_id),
             UiAction::SaveEdit => self.save_edit(),
             UiAction::CancelEdit => self.editing = None,
@@ -4058,6 +4072,7 @@ impl RustCord {
                             crate::crocshare::ui::CrocUiEvent::CancelQueued(dm) => actions.push(UiAction::CrocCancelQueued(dm)),
                             crate::crocshare::ui::CrocUiEvent::RevealFile(p) => actions.push(UiAction::CrocReveal(p)),
                             crate::crocshare::ui::CrocUiEvent::OpenFile(p) => actions.push(UiAction::CrocOpen(p)),
+                            crate::crocshare::ui::CrocUiEvent::ViewImage(p) => actions.push(UiAction::CrocViewImage(p)),
                             crate::crocshare::ui::CrocUiEvent::OpenFolder => self.crocshare.open_managed_folder(),
                             crate::crocshare::ui::CrocUiEvent::SendInvite { .. } => {}
                             crate::crocshare::ui::CrocUiEvent::RevokeDm(dm) => actions.push(UiAction::CrocRevoke(dm)),
@@ -6321,6 +6336,7 @@ impl RustCord {
                         crate::crocshare::ui::CrocUiEvent::CancelQueued(dm) => actions.push(UiAction::CrocCancelQueued(dm)),
                         crate::crocshare::ui::CrocUiEvent::RevealFile(p) => actions.push(UiAction::CrocReveal(p)),
                         crate::crocshare::ui::CrocUiEvent::OpenFile(p) => actions.push(UiAction::CrocOpen(p)),
+                        crate::crocshare::ui::CrocUiEvent::ViewImage(p) => actions.push(UiAction::CrocViewImage(p)),
                         crate::crocshare::ui::CrocUiEvent::OpenFolder => self.crocshare.open_managed_folder(),
                         crate::crocshare::ui::CrocUiEvent::SendInvite { .. } => {}
                         crate::crocshare::ui::CrocUiEvent::RevokeDm(dm) => actions.push(UiAction::CrocRevoke(dm)),
@@ -6434,6 +6450,7 @@ impl RustCord {
                 crate::crocshare::ui::CrocUiEvent::CancelQueued(dm) => actions.push(UiAction::CrocCancelQueued(dm)),
                 crate::crocshare::ui::CrocUiEvent::RevealFile(p) => actions.push(UiAction::CrocReveal(p)),
                 crate::crocshare::ui::CrocUiEvent::OpenFile(p) => actions.push(UiAction::CrocOpen(p)),
+                crate::crocshare::ui::CrocUiEvent::ViewImage(p) => actions.push(UiAction::CrocViewImage(p)),
                 crate::crocshare::ui::CrocUiEvent::OpenFolder => self.crocshare.open_managed_folder(),
                 crate::crocshare::ui::CrocUiEvent::SendInvite { .. } => {}
                 crate::crocshare::ui::CrocUiEvent::RevokeDm(dm) => actions.push(UiAction::CrocRevoke(dm)),

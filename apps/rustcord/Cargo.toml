@@ -20,7 +20,7 @@ eframe = "0.29"
 # message must never be able to make RustCord open one.)
 # Text on picture uploads and the Windows tray icon, also used by egui.
 ab_glyph = "0.2"
-egui_extras = { version = "0.29", features = ["image", "gif", "svg", "datepicker"] }
+egui_extras = { version = "0.29", features = ["image", "gif", "svg", "datepicker", "file"] }
 # Pictures inside SVGs (Discord's Nitro Home art embeds PNGs): resvg is in
 # the build through egui_extras' "svg"; this turns on its decoders.
 resvg = { version = "0.37", default-features = false, features = ["raster-images"] }
