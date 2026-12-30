@@ -40,6 +40,13 @@ Rule: if the host app already has a native player/viewer, connect to it. Do not
 recreate its controls or its timeline. A wrapper that looks similar will still
 diverge in seek units, repaint scheduling, sizing, and player lifetime.
 
+Terminology note: when the user says "Discord native" or "RustCord's native
+player", they mean the attachment player that RustCord's own UI uses for native
+attachments, not Discord's proprietary client code. That native path is
+`VideoPlayer` over Media Foundation on Windows (GStreamer on Linux). Do not
+claim parity with Discord internals or build another player on that basis; use
+the host pipeline already in the tree.
+
 ## 2. Local image URI: the loader does not percent-decode
 
 `egui_extras`' `FileLoader` strips `file://` and, on Windows, the leading slash.
@@ -53,6 +60,12 @@ prefix, replaces backslashes with slashes, and returns a raw `file:///C:/...`
 URI (or `file:///...` on Unix). The `file` feature of `egui_extras` must remain
 enabled. There is a regression test for a filename containing spaces in
 `crocshare/preview.rs`.
+
+Unverified edge: `MediaView` passes its image URI through `anim_if`, which
+rewrites `.gif` URLs to an animated clip key/video frame path. The static-image
+fix above was verified for PNG/JPEG-style attachments; a local `file://` GIF in
+the focus viewer was not manually verified. If one fails, inspect that
+rewrite before blaming `FileLoader` or the URI encoding again.
 
 ## 3. Video performance: GPU decode was working, then deliberately rejected
 
@@ -159,6 +172,11 @@ Both peers need a version that understands `retransfer` and
   filename, Open/Open externally, and Show file actions revealed on hover. The
   main surface should look and behave like the host's attachment, not like a
   separate product card.
+- **`CrocUiEvent` is matched exhaustively in several places.** Adding a variant
+  requires handling it in all three chat-side matches (message attachments,
+  DM footer, inline card loop) and in `ui/plugin_page.rs`, in addition to the
+  `UiAction` enum/handler. Let the compiler point at any new match sites, and
+  test the plugin-page path if the action is emitted from a card it renders.
 
 ## 6. Build and release discipline
 
@@ -176,6 +194,16 @@ Both peers need a version that understands `retransfer` and
 - Tests are run in the test profile with the MSVC environment, Ninja, the
   BoringSSL toolchain file, and `LIBCLANG_PATH`. The `crocshare` test filter had
   18 passing tests at 1.3.7.
+
+  Focused test command from the repository root, after entering the MSVC
+  `vcvars64` environment (adjust tool paths if this machine changes):
+
+  ```cmd
+  set "CMAKE_TOOLCHAIN_FILE=%CD%\packaging\boringssl-mt-toolchain.cmake"
+  set "LIBCLANG_PATH=C:\Program Files\LLVM\bin"
+  set "CMAKE_GENERATOR=Ninja"
+  cargo test --locked -p rustcord --bin rustcord crocshare -- --quiet
+  ```
 - Before committing: `git diff --check`, `gitleaks git --config .gitleaks.toml
   --redact=100 --no-banner --exit-code 1 --log-level warn .`.
 - Signing/release verification uses the public Ed25519 key embedded in
