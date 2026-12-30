@@ -326,7 +326,13 @@ each folder), changed so text looks as it does in Chrome and so the window costs
 text is in the folder), changed for Windows (`src/host/wasapi`) and without its examples: microphone sound Windows
 flags as silent is silence, a microphone also opens in formats it has to be converted to, a
 microphone Windows blocks is told apart from one that is missing, and the default speaker and
+<<<<<<< HEAD
 microphone still open after a sound device was unplugged.
+=======
+microphone still open after a sound device was unplugged. For Linux (`src/host/pulseaudio`), PulseAudio
+is reached over one shared connection under RustCord's name, its default devices are the server's
+to place and a silent microphone doesn't hold up the call.
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 
 ## Discord's artwork and fonts
 
@@ -462,6 +468,7 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
+<<<<<<< HEAD
 
 
 ## CrocShare bundled components
@@ -495,3 +502,5 @@ SOFTWARE.
 ### iroh 1.7.0 (`github.com/n0-computer/iroh`)
 
 Licensed under either of Apache License, Version 2.0 or MIT license, at your option.
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098

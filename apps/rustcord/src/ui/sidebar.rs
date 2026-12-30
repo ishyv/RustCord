@@ -3398,7 +3398,11 @@ impl RustCord {
             let name_y = if sub.is_some() { inner.center().y - 7.0 } else { inner.center().y };
             let name_pos = pos2(inner.left() + 52.0, name_y);
             // (What stands after the name keeps its room, as on Discord.)
+<<<<<<< HEAD
             let after = match (recipient.filter(|u| u.system).and_then(|u| super::bot_badge_width(&painter, u)), &tag) {
+=======
+            let after = match (recipient.and_then(|u| super::bot_badge_width(&painter, u)), &tag) {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 (Some(badge), _) => 6.0 + badge,
                 (None, Some((tag, badge))) => 6.0 + super::tag_chip_width(&painter, tag, badge.is_some()),
                 (None, None) => 0.0,
@@ -3437,9 +3441,15 @@ impl RustCord {
                 ui.painter().text(pos2(inner.right() - 16.0, inner.center().y), Align2::CENTER_CENTER, icon::PIN, icon_font(14.0), c);
             }
             let (mut x, mut right_edge) = (name_rect.right() + 6.0, name_rect.right());
+<<<<<<< HEAD
             // (Discord's DM rows carry no APP tag for bots; only Discord's own
             // system account keeps its OFFICIAL tag.)
             if let Some(right) = recipient.filter(|u| u.system).and_then(|u| super::paint_bot_badge(&painter, x, name_y, u, t)) {
+=======
+            // (Discord's DM rows carry the OFFICIAL tag, but no APP tag. Here
+            // they do: a bot shouldn't pass for a person.)
+            if let Some(right) = recipient.and_then(|u| super::paint_bot_badge(&painter, x, name_y, u, t)) {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 (x, right_edge) = (right + 4.0, right);
             }
             if let Some((tag, badge)) = &tag {
@@ -3569,7 +3579,12 @@ impl RustCord {
         let (friend, blocked, ignored) = (rel.is_some_and(|r| r.kind == 1), rel.is_some_and(|r| r.kind == 2), rel.is_some_and(|r| r.user_ignored));
         let bot = person.as_ref().is_some_and(|u| u.bot);
         // Discord's mute item: "Mute @name" (a group: "Mute Conversation") with
+<<<<<<< HEAD
         // its lengths, or "Unmute …" with when the mute ends.
+=======
+        // its lengths (clicked itself: the last one, until you turn it back
+        // on), or "Unmute …" with when the mute ends.
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let muted = self.store.channel_muted(id);
         let mute_row = {
             let at_name = format!("@{}", self.store.label(chan));
@@ -3584,7 +3599,11 @@ impl RustCord {
                 Row::Item { glyph: None, label, sub, act: DM_UNMUTE, danger: false, enabled: true }
             } else {
                 let times = MUTE_TIMES.iter().enumerate().map(|(i, (_, l))| item(None, crate::i18n::tr(l), DM_MUTE_FOR + i as u16)).collect();
+<<<<<<< HEAD
                 Row::Sub { glyph: None, label, sub: None, rows: times }
+=======
+                Row::SubAct { label, act: DM_MUTE_FOR + MUTE_TIMES.len() as u16 - 1, rows: times }
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             }
         };
         // Discord's DM menu (2026-11-22): "Mark As Read" alone, then Pin, the
@@ -3825,6 +3844,7 @@ impl RustCord {
         // What you're doing (a song, a game), then your custom status, as Discord shows it here.
         let doing = (self.conn == ConnState::Online).then(|| self.my_line(status_emoji.clone())).flatten();
         let show_game_toggle = self.rencord.enabled("GameActivityToggle").is_some();
+<<<<<<< HEAD
         let show_croc = self.rencord.enabled(rencord::plugins::crocshare::ID).is_some();
         let mut toggle_game = false;
         let mut open_croc_folder = false;
@@ -3833,6 +3853,14 @@ impl RustCord {
         // buttons are 32 + 1 + 16, 8, 32 + 1 + 16, 8, 32 wide (and Rencord's
         // GameActivityToggle adds 32 and 8 more before Settings; CrocShare adds 36).
         let buttons_left = row.right() - 13.0 - if show_game_toggle { 186.0 } else { 146.0 } - if show_croc { 36.0 } else { 0.0 };
+=======
+        let mut toggle_game = false;
+        let cy = row.center().y;
+        // Discord's geometry: 12 px in from the border on both sides; the
+        // buttons are 32 + 1 + 16, 8, 32 + 1 + 16, 8, 32 wide (and Rencord's
+        // GameActivityToggle adds 32 and 8 more before Settings).
+        let buttons_left = row.right() - 13.0 - if show_game_toggle { 186.0 } else { 146.0 };
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let area = Rect::from_min_max(pos2(row.left() + 8.0, cy - 23.5), pos2(buttons_left - 8.0, cy + 23.5));
         let resp = ui.interact(area, ui.id().with("panel_account"), Sense::click()).on_hover_cursor(egui::CursorIcon::PointingHand);
         match &doing {
@@ -3941,7 +3969,11 @@ impl RustCord {
             (0, icon::MIC, self.mic_off() || server_mute, self.mic_button_tip(), VoiceMenuKind::Input, "Input Options"),
             (1, icon::HEADPHONES, self.self_deaf || server_deaf, if server_deaf { "Server Deafened" } else if self.self_deaf { "Undeafen" } else { "Deafen" }, VoiceMenuKind::Output, "Output Options"),
         ] {
+<<<<<<< HEAD
             let r = Rect::from_min_size(pos2(buttons_left + if show_croc { 36.0 } else { 0.0 } + which as f32 * 57.0, cy - 16.0), vec2(49.0, 32.0));
+=======
+            let r = Rect::from_min_size(pos2(buttons_left + which as f32 * 57.0, cy - 16.0), vec2(49.0, 32.0));
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             let main = Rect::from_min_size(r.min, vec2(32.0, 32.0));
             let nub = Rect::from_min_max(pos2(r.left() + 33.0, r.top()), r.max);
             let open = self.voice_menu_open(kind);
@@ -3975,12 +4007,15 @@ impl RustCord {
                 menu_toggle = Some((kind, r));
             }
         }
+<<<<<<< HEAD
         if show_croc {
             let cr = Rect::from_min_size(pos2(buttons_left, cy - 16.0), vec2(32.0, 32.0));
             if crate::crocshare::ui::draw_sidebar_icon(ui, cr, t, &self.crocshare) {
                 open_croc_folder = true;
             }
         }
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         if show_game_toggle {
             let game_on = self.discord_setting("show_current_game", true);
             let gr = Rect::from_min_size(pos2(row.right() - 13.0 - 72.0, cy - 16.0), vec2(32.0, 32.0));
@@ -4011,9 +4046,12 @@ impl RustCord {
         if toggle_deaf {
             self.toggle_self_deaf();
         }
+<<<<<<< HEAD
         if open_croc_folder {
             self.crocshare.open_managed_folder();
         }
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         if toggle_game {
             let cur = self.discord_setting("show_current_game", true);
             self.set_discord_setting("show_current_game", serde_json::Value::Bool(!cur));

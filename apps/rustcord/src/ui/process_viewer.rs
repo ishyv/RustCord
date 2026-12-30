@@ -66,6 +66,14 @@ fn memory(p: &ProcessInfo) -> u64 {
     p.private_working_set.unwrap_or(p.working_set)
 }
 
+<<<<<<< HEAD
+=======
+/// What RustCord and its helpers use together, in MB: the page's "Memory".
+pub(crate) fn memory_now() -> f32 {
+    crate::diagnostics::process_tree().iter().map(memory).sum::<u64>() as f32 / (1024.0 * 1024.0)
+}
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 fn mb(bytes: u64) -> String {
     let v = bytes as f64 / (1024.0 * 1024.0);
     if v >= 100.0 {

@@ -305,6 +305,10 @@
   "Account Info": "Paskyros informacija",
   "Account Standing": "Paskyros būsena",
   "Account Status": "Paskyros būsena",
+<<<<<<< HEAD
+=======
+  "Account safety.": "Paskyros saugumas.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "Aktyvi",
   "Active Now": "Dabar aktyvūs",
   "Active Threads": "Aktyvios gijos",
@@ -423,6 +427,10 @@
   "Affected conversations": "Kuriems pokalbiams taikoma",
   "Afrikaans": "afrikanų",
   "After": "Po",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "Po tinklo sutrikimo tavo pokalbiai ir skambutis atsinaujina savaime.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "Amžiaus grupė",
   "Age-Restricted Channel": "Pagal amžių ribojamas kanalas",
   "Agree to rules": "Sutinku su taisyklėmis",
@@ -539,6 +547,10 @@
   "Also the bell in the message box.": "Tą patį daro ir varpelis žinutės lauke.",
   "Alternative formatting": "Kitoks formatavimas",
   "Always": "Visada",
+<<<<<<< HEAD
+=======
+  "Always Open": "Visada įjungtas",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "Visada versti šį kanalą",
   "Always animate": "Visada rodyti animaciją",
   "Always on": "Visada įjungta",
@@ -573,6 +585,10 @@
   "Anonymise by default": "Anonimizuoti pagal numatytuosius nustatymus",
   "Anonymise file name: off": "Anoniminis failo pavadinimas: išjungta",
   "Anonymise file name: on": "Anoniminis failo pavadinimas: įjungta",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "Arba tavo vietą užėmė kitas kompiuteris su šia paskyra, arba tavo įrašas po mėnesio nustojo galioti. Prisijunk iš naujo, kad vėl būtum sąraše.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "Kitas jaustukas",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "Kita programa naudoja tavo mikrofoną išskirtinai. Uždaryk tą programą arba pasirink kitą įvesties įrenginį.",
   "Answer a few questions to join {guildName}": "Kad prisijungtum, atsakyk į keletą klausimų {guildName}",
@@ -900,7 +916,11 @@
   "Change Nameplate": "Keisti vardo lentelę",
   "Change Nickname": "Pakeisti slapyvardį",
   "Change Server Icon": "Keisti serverio piktogramą",
+<<<<<<< HEAD
   "Change Stream": "Keisti transliaciją",
+=======
+  "Change Windows": "Pakeisti langą",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "Pakeisti grupės pavadinimą ir piktogramą",
   "Change language": "Keisti kalbą",
   "Change nickname on this server.": "Keisti slapyvardį šiame serveryje.",
@@ -910,6 +930,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "Pakeisk spalvų sodrį, įjunk didelio kontrasto režimą ir kt.",
   "Change sound": "Keisti garsą",
   "Change the topic": "Keisti temą",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "Pakeisk, ką transliuoji.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "Pakeisk programėlės temą",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "Pakeisk savo mikrofono skambesį. Pasiklausyk per Mikrofono patikrinimą skiltyje Garsas ir Vaizdas.",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "Pakeičia viso RustCord išvaizdą ir pojūtį. Tavo spalvų tema lieka tokia pati.",
@@ -1277,8 +1301,15 @@
   "Couldn't find that message (it may have been deleted).": "Nepavyko rasti tos žinutės (galbūt ji ištrinta).",
   "Couldn't finish linking that account: {e}": "Nepavyko užbaigti tos paskyros susiejimo: {e}",
   "Couldn't generate the template": "Nepavyko sukurti šablono",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "Nepavyko prisijungti prie balso: {why}",
   "Couldn't leave the group: {e}": "Nepavyko išeiti iš grupės: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "Nepavyko prisijungti prie lyderių lentelės: {error}",
+  "Couldn't join voice: {why}": "Nepavyko prisijungti prie balso: {why}",
+  "Couldn't leave the group: {e}": "Nepavyko išeiti iš grupės: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "Nepavyko palikti lyderių lentelės. Bandyk dar kartą vėliau.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "Nepavyko išeiti iš serverio: {e}",
   "Couldn't load commands: {error}": "Nepavyko įkelti komandų: {error}",
   "Couldn't load messages: {error}": "Nepavyko įkelti žinučių: {error}",
@@ -1291,6 +1322,10 @@
   "Couldn't load the first message in this thread.": "Nepavyko įkelti pirmosios šios gijos žinutės.",
   "Couldn't load the full profile: {error}": "Nepavyko įkelti viso profilio: {error}",
   "Couldn't load the language ({e})": "Nepavyko įkelti kalbos ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "Nepavyko įkelti lyderių lentelės.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "Nepavyko įkelti narių: {error}",
   "Couldn't load the members: {e}": "Nepavyko įkelti narių: {e}",
   "Couldn't load the posts: {e}": "Nepavyko įkelti įrašų: {e}",
@@ -1529,6 +1564,10 @@
   "Default Keybinds": "Numatytieji spartieji klavišai",
   "Default Permissions": "Numatytieji leidimai",
   "Default Themes": "Numatytosios temos",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "Numatytasis vartotojo garsumas",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "Numatytosios spalvos (be gradiento)",
   "Default notifications to only @mentions": "Numatytieji pranešimai tik apie @paminėjimus",
   "Default server settings": "Numatytieji serverio nustatymai",
@@ -1622,6 +1661,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord neatsakė į prisijungimą (nėra leidimo arba kanalas pilnas?)",
   "Discord didn't apply the Boost: {e}": "Discord netaikė stiprinimo: {e}",
   "Discord didn't assign a voice server": "Discord nepriskyrė balso serverio",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord nepatvirtino tavo paskyros",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord nesuskaičiavo to žiūrėjimo laiko: {e}",
   "Discord didn't disable {title}: {e}": "Discord neišjungė {title}: {e}",
   "Discord didn't enable {title}: {e}": "Discord neįjungė {title}: {e}",
@@ -1880,6 +1923,10 @@
   "Every other {weekday}": "Kas antrą {weekday}",
   "Every role is here already. Type to find members.": "Visos rolės jau čia. Rašyk, kad rastum narių.",
   "Every weekday (Monday to Friday)": "Kiekvieną darbo dieną (nuo pirmadienio iki penktadienio)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "Tada visi, atidarę šį puslapį, matys:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "Visi",
   "Everyone welcome {who}!": "Visi pasisveikinkite, čia – {who}!",
   "Everything in Basic, plus": "Viskas, kas yra Basic, ir dar",
@@ -2066,6 +2113,10 @@
   "From a specific user": "Nuo konkretaus naudotojo",
   "From gaming, to music, to learning, there's a place for you.": "Nuo žaidimų iki muzikos ir mokymosi – rasi savo vietą.",
   "From {u}": "Iš {u}",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "Sustingusios ir neryškios transliacijos.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "Visas Ekranas",
   "GIF": "GIF",
   "GIFs": "GIF",
@@ -2287,6 +2338,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "Kiek laiko turi būti atsitraukęs nuo kompiuterio, kad pranešimai vietoj to būtų siunčiami į telefoną.",
   "How loud it speaks, in percent.": "Kaip garsiai kalba, procentais.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Kaip garsiai skamba žinučių garsai, gaunami skambučiai ir skambučių garsai. Balsai skambučiuose išlaiko savo garsumą.",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "Kaip garsiai skambučiuose girdimi žmonės, kol nepakeiti jų vartotojo garsumo.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "Kaip garsiai skamba per tavo mikrofoną siunčiami garsai, procentais. Taip pat taikomas paties garso garsumas ir tavo garsų grotuvo garsas.",
   "How loud the application's audio sent through your mic is, in percent.": "Per mikrofoną siunčiamo programos garso stiprumas procentais.",
   "How many are in the party. Only shown when Playing; set both party fields.": "Kiek žmonių grupėje. Rodoma tik žaidžiant; užpildyk abu grupės laukus.",
@@ -2335,6 +2390,10 @@
   "If you want to join in the future, you’ll have to apply again.": "Turėsi iš naujo pateikti paraišką, jei ateityje vėl norėsi prisijungti.",
   "Ignore": "Ignoruoti",
   "Ignore & Block": "Ignoruoti ir blokuoti",
+<<<<<<< HEAD
+=======
+  "Ignore a call.": "Ignoruok skambutį.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "Ignoruoti botus",
   "Ignore my messages": "Ignoruoti mano žinutes",
   "Ignore yourself": "Ignoruoti save",
@@ -2446,6 +2505,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "Tai nutiko iškart, kai ką nors užblokavai arba atblokavai, ir Discord galėjo sustabdyti paskyrą.",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "Tai nutiko iškart, kai bandei prisijungti prie serverio, ir Discord galėjo sustabdyti paskyrą.",
   "It may take a few minutes for the DNS record to propagate.": "DNS įrašo sukūrimas gali užtrukti keletą minučių.",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "Tavo pusėje skambutis nutyla, o skambinančiajam apie tai nepranešama.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "Įdiegta ir pasileis kitą kartą paleidus RustCord. Paleisk iš naujo, kad naudotum dabar.",
   "It's quiet for now...": "Kol kas tylu.",
   "It's too late to request a review": "Per vėlu pateikti prašymą peržiūrėti",
@@ -2475,9 +2538,17 @@
   "Join a Server": "Prisijungti prie Serverio",
   "Join a voice channel to stream.": "Prisijunk prie balso kanalo, kad galėtum transliuoti.",
   "Join a voice channel to use the soundboard.": "Prisijunk prie balso kanalo, kad galėtum naudoti garsų grotuvą.",
+<<<<<<< HEAD
   "Join group DMs for you": "Prisijungti prie grupinių AŽ už tave",
   "Join method not available": "Prisijungimo būdas neprieinamas",
   "Join servers for you": "Prisijungti į serverius už tave",
+=======
+  "Join and Leave Volume": "Prisijungimo ir atsijungimo garsumas",
+  "Join group DMs for you": "Prisijungti prie grupinių AŽ už tave",
+  "Join method not available": "Prisijungimo būdas neprieinamas",
+  "Join servers for you": "Prisijungti į serverius už tave",
+  "Join the RAM Leaderboard?": "Prisijungti prie RAM lyderių lentelės?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "Prisijunk prie RustCord bendruomenės",
   "Join the speakers in {stageChannelHook}": "Prisijunk prie kalbėtojų: {stageChannelHook}",
   "Join the voice channel to watch.": "Prisijunk prie balso kanalo, kad galėtum žiūrėti.",
@@ -2574,6 +2645,10 @@
   "Leave Server": "Išeiti iš Serverio",
   "Leave Thread": "Palikti giją",
   "Leave calls when alone": "Palikti tuščius skambučius",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "Palikti RAM lyderių lentelę?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "Palikti sceną",
   "Leave the names in servers alone.": "Palikti vardus serveriuose tokius, kokie yra.",
   "Leave voice?": "Išeiti iš balso pokalbio?",
@@ -2596,6 +2671,10 @@
   "Levels": "Lygiai",
   "Light": "Šviesus",
   "Light skin tone": "Šviesus odos atspalvis",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "Taupesnis ekrano bendrinimas.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "Šviesumas",
   "Like": "Patinka",
   "Likes": "Patinkantys",
@@ -2669,6 +2748,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "Ieškai valdiklių kiekvienam serveriui? Atidaryk serverio meniu ir pasirink Privatumo nustatymai.",
   "Looking for text…": "Ieškoma teksto…",
   "Looks like you already claimed this gift.": "Atrodo, kad jau atsiėmei šią dovaną.",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "Nutrūkęs ryšys.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "Lottie lipdukų negalima siųsti kaip FakeNitro nuorodų.",
   "Low": "Žemas",
   "Luminary": "Šviesulys",
@@ -2759,6 +2842,10 @@
   "Maximum video height": "Didžiausias vaizdo įrašo aukštis",
   "May contain sensitive content": "Gali būti neskelbtino turinio",
   "Measuring ping…": "Matuojamas ryšio uždelsimas…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "Matuojamas atminties naudojimas",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "Matuojama…",
   "Media": "Medija",
   "Media, Files and Links": "Medija, failai ir nuorodos",
@@ -2925,6 +3012,10 @@
   "Mute Server": "Nutildyti serverį",
   "Mute Soundboard": "Nutildyti garsų skydelį",
   "Mute Thread": "Nutildyti giją",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "Nutildymo ir garso išjungimo garsumas",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "Nutildymo trukmė",
   "Mute stream audio": "Nutildyti transliacijos garsą",
   "Mute {name}": "Nutildyti {name}",
@@ -3122,8 +3213,16 @@
   "No unused Boosts": "Nėra nepanaudotų stiprinimų",
   "No widgets on screen": "Ekrane valdiklių nėra",
   "No, just disconnect quietly": "Ne, tiesiog tyliai atsijungti",
+<<<<<<< HEAD
   "Noice!": "Puiku!",
   "Noise Suppression": "Triukšmo slopinimas",
+=======
+  "Nobody yet": "Kol kas nė vieno",
+  "Noice!": "Puiku!",
+  "Noise Suppression": "Triukšmo slopinimas",
+  "Noise Suppression off": "Triukšmo slopinimas išjungtas",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "Triukšmo slopinimas buvo išjungtas, todėl joks profilis nepasirinktas. Mikrofono garsas ir toliau siunčiamas tik tada, kai viršija Įvesties jautrumo lygį.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "Nėra",
   "None of your servers has a tag yet.": "Nė vienas tavo serveris dar neturi žymės.",
   "Normal": "Įprastas",
@@ -3210,6 +3309,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "Kai kuriuose kompiuteriuose Windows negali užfiksuoti žaidimo išskirtiniu viso ekrano režimu, ir tavo transliacija sustingsta. Tada RustCord, kol transliuoji, padaro žaidimo langą vienu pikseliu aukštesnį, kad Windows galėtų jį užfiksuoti. Tai gali šiek tiek sumažinti žaidimo našumą.",
   "On the desktop app": "Kompiuterio programėlėje",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "Naudojantis darbalaukio klientu lipdukų animacijos bus rodomos užvedus žymeklį arba sufokusavus. Naudojantis klientais mobiliesiems įrenginiams lipdukų animacijos bus rodomos ilgai spaudžiant.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "Taikoma kartu su pranešimų garsumu. Transliacijų pradžia ir pabaiga laikomos prisijungimu ir atsijungimu, o funkcija Push to talk – nutildymu ir garso išjungimu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "Įjungta, kol neišjungsi.",
   "On until {time}.": "Įjungta iki {time}.",
   "Once moderators begin moderating, you can moderate the moderation here.": "Kai moderatoriai pradės moderuoti, tu galėsi moderuoti moderavimą čia.",
@@ -3589,6 +3692,11 @@
   "Quiet text": "Blankus tekstas",
   "Quit RustCord": "Uždaryti RustCord",
   "Quote": "Cituoti",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "RAM lyderių lentelė",
+  "RAM Leaderboard.": "RAM lyderių lentelė.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "Tik RAM, kurią naudoja RustCord. Šį skaičių rodo {monitor}.",
   "RARE": "Retenybė",
   "REGEX PATTERNS": "REGEX ŠABLONAI",
@@ -3861,6 +3969,10 @@
   "Right-click to copy its text": "Spustelėk dešiniuoju, kad nukopijuotum tekstą",
   "Right-click to copy the address.": "Spustelėk dešiniuoju pelės mygtuku, kad nukopijuotum adresą.",
   "Ring": "Žiedas",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "Skambėjimo garsumas",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "Švytintis žiedas",
   "Ripple": "Bangavimas",
   "Robot": "Robotas",
@@ -3902,6 +4014,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "RustCord paliko skambutį, nes 5 minutes jame nebuvo nieko kito.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord ieško naujų versijų kas 5 minutes ir viršuje rodo žalią mygtuką, kai tokia išleidžiama. Niekas neatsisiunčiama.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord dar negali įrašyti ekrano: leisk tai Sistemos nustatymai → Privatumas ir sauga → Ekrano įrašymas, tada paleisk RustCord iš naujo",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "Kol neprisijungsi, RustCord tam nieko nematuoja ir nesiunčia.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord dabar rašo užklausas „Discord“ taip, kaip tai daro naršyklė.",
   "RustCord sends while it hears you speak.": "RustCord siunčia, kai girdi tave kalbant.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "RustCord siunčia, kai kalbi, virš Įvesties jautrumo lygio.",
@@ -3924,6 +4040,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "Integruoti RustCord spartieji klavišai. {keys} rodo juos bet kur.",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "Integruota RustCord modifikacijų sistema. Papildiniai, pažymėti „Vencord port“, veikia kaip to paties pavadinimo Vencord papildinys.",
   "RustCord's language": "RustCord kalba",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "Į Discord siunčiamos RustCord užklausos dabar dar panašesnės į naršyklės.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "Saugos pranešimų kanalas",
   "SERVER NAME": "Serverio pavadinimas",
   "SERVER WIDGET": "Serverio Valdiklis",
@@ -4105,6 +4225,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "Siųsti mikrofoną tik laikant nuspaustą sparčiąjį klavišą (Balsas ir vaizdas → Įvesties režimas).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Draugų prašymai siunčiami po vieną, kad Discord nepažymėtų tavo paskyros.",
   "Sends an alert with the flagged message to a channel.": "Siunčia įspėjimą su pažymėta žinute į kanalą.",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "Siunčia viską, ką užfiksuoja tavo mikrofonas, nesvarbu, koks Įvesties jautrumas.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "Jautraus turinio filtrai",
   "Sent": "Išsiųsta",
   "Sent a sticker: {stickerName}": "Atsiuntė lipduką: {stickerName}",
@@ -4193,6 +4317,10 @@
   "Setting: {name}": "Nustatymas: {name}",
   "Settings": "Nustatymai",
   "Settings saved to the file.": "Nustatymai išsaugoti faile.",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "Nustatymuose matysi, kieno RustCord naudoja mažiausiai atminties. Į sąrašą patenka tik tie, kurie patys prisijungia.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "Keli žmonės rašo...",
   "Sexual Content": "Seksualinis Turinys",
   "Shake": "Drebėjimas",
@@ -4218,6 +4346,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "Ekrano bendrinimui reikia macOS 12.3 ar naujesnės",
   "Sharing their screen": "Bendrina savo ekraną",
   "Sharing your activity (click to stop)": "Tavo veikla bendrinama (spustelėk, kad sustabdytum)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "Bendrinant ekraną dabar sunaudojama maždaug perpus mažiau procesoriaus laiko nei anksčiau.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "Parduotuvė",
   "Shop All": "Pasižvalgyk po visas",
   "Shop All {name}": "Pasižvalgyk po viską kategorijoje {name}",
@@ -4542,6 +4674,10 @@
   "Stop posting updates from {name} in {server}?": "Nebeskelbti {name} naujienų serveryje {server}?",
   "Stopped watching: {reason}": "Nustota žiūrėti: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "Sustabdo žinutės siuntimą. Nariai kanale mato pranešimą.",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "Nutildo skambutį šiame įrenginyje. Skambinančiajam apie tai nepranešama.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "Chronometras (1:02:03)",
   "Strawberry Lemonade": "Braškių limonadas",
   "Stream Attenuation": "Transliacijos silpninimas",
@@ -4612,6 +4748,10 @@
   "Switch accounts, sign in, sign out, go wild.": "Keisk paskyras, prisijunk, atsijunk, pasiausk.",
   "Switch channel": "Perjungti kanalą",
   "Switch failed, sorry :(": "Perjungti nepavyko, deja :(",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "Transliacijos metu persijunk į kitą langą ar ekraną. Pati transliacija nenutrūksta.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "Įjungia ir išjungia tylų rašymą.",
   "Switching to a server that's in a closed folder opens that folder.": "Perėjus į uždarame aplanke esantį serverį, tas aplankas atidaromas.",
   "Symbols": "Simboliai",
@@ -4687,6 +4827,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": "Dėl dosnaus žmogaus dabar turi {n} m. prieigą prie patobulintų pokalbių pranašumų",
   "Thanks!": "Ačiū!",
   "That account needs to log in again.": "Tai paskyrai reikia prisijungti iš naujo.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "Taip ir jie, ir Discord matys, kad naudoji RustCord.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "Tas kodas negalioja. Patikrink ir bandyk dar kartą.",
   "That code wasn't accepted.": "Tas kodas nebuvo priimtas.",
   "That file has no pinned DMs from Vencord.": "Šiame faile nėra „Vencord“ prisegtų AŽ.",
@@ -4699,6 +4843,10 @@
   "That time has already passed.": "Tas laikas jau praėjo.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "„Holografinis“ vaidmens stilius nereikalauja pasirinkti jokių spalvų.",
   "The Direct Messages button at the top of the server list closes every open folder.": "Mygtukas „Asmeninės žinutės“ serverių sąrašo viršuje uždaro visus atidarytus aplankus.",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "Papildinys DoNotTrack įjungtas, todėl RustCord nesiunčia tavo vidurkio.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "GIF parinkiklis atsidaro su tavo mėgstamais GIF, o ne su populiariausių puslapiu.",
   "The GIFs in it stay in your favourites.": "Jame esantys GIF lieka tarp mėgstamiausių.",
   "The Gifting Badge": "Dovanojimo ženklelis",
@@ -4706,6 +4854,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "Norint atrakinti ženklelių paketus, reikalingas serverio žymės pranašumas.",
   "The Stage will end immediately.": "Ši scena bus nedelsiant užbaigta.",
   "The application did not respond.": "Programa neatsakė.",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "Tai pastarųjų valandų, kai RustCord langas buvo atidarytas, vidurkis, skaičiuojamas taip pat kaip „Atmintis“ Procesų peržiūroje. Kiekviena sistema atmintį skaičiuoja skirtingai, todėl kiekviena turi savo sąrašą.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "Tavo ListenBrainz API bazinis URL.",
   "The base url of your ListenBrainz instance.": "Tavo ListenBrainz egzemplioriaus bazinis URL.",
   "The bugs won. Press Enter to try again.": "Vabalai laimėjo. Paspausk Enter ir bandyk dar kartą.",
@@ -4807,6 +4959,10 @@
   "These shortcuts work in any app.": "Šie spartieji klavišai veikia bet kurioje programėlėje.",
   "These shortcuts work when focused on a message.": "Šie spartieji klavišai veikia, kai žinutė suaktyvinta.",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "Sustabdymas paprastai baigiasi pakeitus slaptažodį, bet garantijos nėra. Nenaudok paskyros, kurios negali sau leisti prarasti.",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "Jos pačios atsistato per kelias sekundes, net ir tada, kai transliuojama iš telefono.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "Jie nustojo klausytis Spotify.",
   "Thick": "Storas",
   "Thickness": "Storis",
@@ -5520,6 +5676,10 @@
   "Which names a message's author shows.": "Kurie vardai rodomi prie žinutės autoriaus.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "Kol įjungtas transliavimo režimas, kiekvienos pakvietimo nuorodos pokalbyje kodas rodomas taškais.",
   "While a game is open": "Kol atidarytas žaidimas",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "Čia matysi, kieno RustCord naudoja mažiausiai atminties. Lentelėje yra tik tie, kurie patys prisijungė.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "Kas skambutyje kalba",
   "Whoops...": "Oi...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "Kieno paveikslėliais piešiami jaustukai, tik tau: visi kiti mato savus. Windows naudoja Microsoft, Mac ir iPhone – Apple, o Android ir dauguma Linux kompiuterių – Google.",
@@ -5536,6 +5696,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows negali paveikslėliuose perskaityti nė vienos iš tavo kalbų. Vienai jų Windows kalbos nustatymuose pridėk „Optinį simbolių atpažinimą“.",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows neleidžia RustCord naudoti tavo mikrofono. Windows privatumo parametruose įjunk „Leisti darbalaukio programoms pasiekti jūsų mikrofoną“.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows neleidžia bendrinti šio lango. Verčiau bendrink visą ekraną.",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Windows ekrano fiksavimas neatsako. Paleisk kompiuterį iš naujo ir bandyk dar kartą.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Windows ekrano fiksavimas neatsako. Verčiau bendrink visą ekraną arba paleisk kompiuterį iš naujo.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "Laimėjęs atsakymas • {pct} %",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "Naudojant savo tvarką, „Perkelti aukštyn“ ir „Perkelti žemyn“ yra asmeninės žinutės dešiniojo mygtuko meniu.",
   "Withdraw": "Atsiimti",
@@ -5639,7 +5804,13 @@
   "You have to re-join the community before you can use polls again.": "Kad vėl galėtum naudoti apklausas, turi iš pradžių prisijungti prie bendruomenės.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": {"plural": "n", "few": "Turi {n} nepanaudotus stiprinimus. Stiprindamas {name} sunaudosi vieną iš jų.", "one": "Turi {n} nepanaudotą stiprinimą. Stiprindamas {name} sunaudosi vieną iš jų.", "other": "Turi {n} nepanaudotų stiprinimų. Stiprindamas {name} sunaudosi vieną iš jų."},
   "You have {n} unused Boosts. Boosting {name} uses one of them.": {"plural": "n", "few": "Turi {n} nepanaudotus stiprinimus. Stiprindamas {name} sunaudosi vieną iš jų.", "one": "Turi {n} nepanaudotą stiprinimą. Stiprindamas {name} sunaudosi vieną iš jų.", "other": "Turi {n} nepanaudotų stiprinimų. Stiprindamas {name} sunaudosi vieną iš jų."},
+<<<<<<< HEAD
   "You joined voice on another device.": "Prisijungei prie balso kitame įrenginyje.",
+=======
+  "You joined the RAM Leaderboard.": "Prisijungei prie RAM lyderių lentelės.",
+  "You joined voice on another device.": "Prisijungei prie balso kitame įrenginyje.",
+  "You left the RAM Leaderboard.": "Palikai RAM lyderių lentelę.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "Tu viską įveikei!",
   "You may lose access to some parts of Discord if you break the rules again.": "Jei dar kartą sulaužysi taisykles, gali netekti prieigos prie tam tikrų Discord funkcijų.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "Gali pastebėti vėluojantį garsą, kai jis 250 ms ar daugiau. Jei nenusistovi, atsijunk ir prisijunk iš naujo.",
@@ -5708,6 +5879,11 @@
   "You're in demo mode: codes aren't checked.": "Esi demonstraciniame režime: kodai netikrinami.",
   "You're in demo mode: nothing is sent to Discord.": "Esi demonstraciniame režime: nieko nesiunčiama Discord.",
   "You're muted. Unmute to play sounds through your mic.": "Tavo mikrofonas nutildytas. Atšauk nutildymą, kad galėtum leisti garsus per mikrofoną.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "Tavęs nėra lyderių lentelėje",
+  "You're on the list within a few minutes.": "Sąraše atsirasi per kelias minutes.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "Serveryje tavo mikrofonas nutildytas, todėl garsų per jį leisti negalima.",
   "You've already adopted this server's tag": "Jau užsidėjai šio serverio žymę",
   "You've been gifted a game. Accept the gift to add it to your library.": "Tau buvo padovanotas žaidimas. Priimk dovaną, kad ją pridėtum į biblioteką.",
@@ -5736,6 +5912,10 @@
   "Your Activity": "Tavo veikla",
   "Your Boosts — {n}": "Tavo stiprinimai — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "Tavo tinkinta pakvietimo nuoroda iškart nebeveiks, tačiau URL bus rezervuotas dar 30 dienų.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "Tavo Discord vardą ir profilio nuotrauką",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "Tavo Discord tema",
   "Your Favourites stay saved, even if you toggle this off.": "Tavo mėgstamiausi lieka išsaugoti, net jei tai išjungsi.",
   "Your Members Play": "Tavo nariai žaidžia",
@@ -5763,6 +5943,11 @@
   "Your application to join the server is awaiting review.": "Tavo prisijungimo prie serverio paraiška laukia peržiūros.",
   "Your application to join {guildName} has been denied.": "Tavo prisijungimo prie {guildName} paraiška buvo atmesta.",
   "Your application to join {guildName} is awaiting review!": "Tavo prisijungimo prie serverio {guildName} paraiška laukia peržiūros!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "Tavo vidutinį atminties naudojimą ir tai, kad naudoji {system}",
+  "Your average: {mb}": "Tavo vidurkis: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "Dovanojant ženklelis pereina į vis aukštesnį lygį. Netaikoma atvejais, kai už dovaną grąžinamos lėšos arba kai nustatoma apgaulė.",
   "Your badges": "Tavo ženkleliai",
   "Your camera is on in the call.": "Tavo kamera skambutyje įjungta.",
@@ -5794,6 +5979,11 @@
   "Your message is too long...": "Tavo žinutė per ilga...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "Tavo žinutės išverčiamos prieš išsiunčiant: Enter įdeda vertimą į žinutės laukelį, o dar kartą paspaudus Enter jis išsiunčiamas. Spustelėk vertimo mygtuką dešiniuoju pelės klavišu arba su Shift, kad tai įjungtum ar išjungtum.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "Tavo mikrofonas siunčiamas tik tol, kol laikai spartųjį klavišą, bet kurioje programoje.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "Tavo mikrofonas lieka įjungtas: siunčiama viskas, ką jis užfiksuoja.",
+  "Your name, picture and average are deleted from rustcord.app.": "Tavo vardas, nuotrauka ir vidurkis bus ištrinti iš rustcord.app.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "Tavo slapyvardžio nepavyko pakeisti šiame serveryje.",
   "Your nickname on this server has been changed to {nickname}.": "Tavo slapyvardis šiame serveryje buvo pakeistas į {nickname}.",
   "Your nickname on this server has been reset.": "Tavo slapyvardis buvo atkurtas šiame serveryje.",
@@ -5814,6 +6004,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "Tavo serveris {guildName} pažeidė Discord taisykles, kurios draudžia [{description}].",
   "Your status stays as it is while you're invisible.": "Kol esi nematomas, būsena nekeičiama.",
   "Your stream ended: {reason}": "Tavo transliacija baigėsi: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "Tavo transliacija be garso: RustCord nepavyko įrašyti šio kompiuterio garso. Gali padėti kompiuterio paleidimas iš naujo.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "Tavo transliacija sustojo: {reason}",
   "Your system didn't accept the change.": "Tavo sistema nepriėmė pakeitimo.",
   "Your theme decides this itself.": "Tai nustato pati tavo tema.",
@@ -5962,6 +6156,10 @@
   "remove the timeout": "pašalinti pertrauką",
   "rocks are really old": "uolos yra išties senos",
   "role": "Vaidmuo",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app saugo šiuos duomenis, tavo naudotojo ID ir laiką, kada buvo gautas paskutinis tavo vidurkis. Daugiau nieko nesiunčiama, o palikus lentelę viskas ištrinama.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "Išsaugoti",
   "set up Family Centre": "Šeimos skyriaus nustatymas",
   "skip this question": "praleisti šį klausimą",
@@ -5981,6 +6179,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "šis kanalas nenaudoja šifravimo nuo galo iki galo (kas nors jame, dažnai botas, jo nepalaiko). RustCord jungiasi tik prie šifruotų skambučių.",
   "this conversation": "šis pokalbis",
   "this server": "šiam serveriui",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "ši transliacija nėra šifruota nuo galo iki galo, o RustCord jungiasi tik prie šifruotų transliacijų.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "šis naudotojas",
   "threads": "Gijos",
   "time them out": "laikinai nutildyti",
@@ -5995,6 +6197,10 @@
   "voice channel": "Balso Kanalas",
   "woah how did you get that": "nieko sau, iš kur gavai",
   "wow, this looks so cool": "vau, atrodo super",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "tavo Discord paskyrai dar nėra 30 dienų",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "tavo bičiulis",
   "your phone number is changed": "tavo telefono numeris pakeistas",
   "your profile frame is changed": "tavo profilio rėmelis pakeistas",
@@ -6157,6 +6363,10 @@
   "{n} more friends, groups or servers are gone.": {"plural": "n", "one": "Dingo dar {n} draugas, grupė ar serveris.", "few": "Dingo dar {n} draugai, grupės ar serveriai.", "other": "Dingo dar {n} draugų, grupių ar serverių."},
   "{n} non-video participant hidden": {"plural": "n", "few": "Paslėpti {n} dalyviai be vaizdo", "one": "Paslėptas {n} dalyvis be vaizdo", "other": "Paslėpta {n} dalyvių be vaizdo"},
   "{n} non-video participants hidden": {"plural": "n", "few": "Paslėpti {n} dalyviai be vaizdo", "one": "Paslėptas {n} dalyvis be vaizdo", "other": "Paslėpta {n} dalyvių be vaizdo"},
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{n} iš {all} minučių. Skaičiuojama, kol RustCord langas atidarytas.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n} prisijungę",
   "{n} people are in voice": {"plural": "n", "few": "{n} žmonės yra balso kanale", "one": "{n} žmogus yra balso kanale", "other": "{n} žmonių yra balso kanale"},
   "{n} people are interested": {"plural": "n", "few": "Domina: {n} žmones", "one": "Domina: {n} žmogų", "other": "Domina: {n} žmonių"},
@@ -6191,6 +6401,10 @@
   "{partySize}/{maxPartySize} Listening": "Klausosi {partySize}/{maxPartySize}",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} žaidžia",
   "{percent}% complete": "{percent} % baigta",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "{place} iš {people} {system} sistemoje",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/mėn.",
   "{price}/month billed annually": "{price}/mėn., mokant kartą per metus",
   "{provider} player": "„{provider}“ grotuvas",

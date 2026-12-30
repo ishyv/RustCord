@@ -305,6 +305,10 @@
   "Account Info": "Fiókadatok",
   "Account Standing": "Fiók állapota",
   "Account Status": "Fiók állapota",
+<<<<<<< HEAD
+=======
+  "Account safety.": "A fiókod biztonsága.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "Aktív",
   "Active Now": "Most aktív",
   "Active Threads": "Aktív gondolatmenetek",
@@ -423,6 +427,10 @@
   "Affected conversations": "Érintett beszélgetések",
   "Afrikaans": "afrikaans",
   "After": "Utána",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "Hálózati probléma után a csevegéseid és a hívásod maguktól helyreállnak.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "Korcsoport",
   "Age-Restricted Channel": "Korhatáros csatorna",
   "Agree to rules": "Szabályok elfogadása",
@@ -539,6 +547,10 @@
   "Also the bell in the message box.": "Az üzenetmezőben lévő csengő is ezt teszi.",
   "Alternative formatting": "Alternatív formázás",
   "Always": "Mindig",
+<<<<<<< HEAD
+=======
+  "Always Open": "Mindig nyitott mikrofon",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "Mindig fordítsa ezt a csatornát",
   "Always animate": "Mindig animált",
   "Always on": "Mindig be van kapcsolva",
@@ -573,6 +585,10 @@
   "Anonymise by default": "Alapértelmezett névtelenítés",
   "Anonymise file name: off": "Névtelen fájlnév: ki",
   "Anonymise file name: on": "Névtelen fájlnév: be",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "Ezzel a fiókkal egy másik számítógép vette át a helyedet, vagy egy hónap után lejárt a részvételed. Csatlakozz újra, hogy felkerülj a listára.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "Másik emotikon",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "Egy másik program kizárólagosan használja a mikrofonodat. Zárd be azt a programot, vagy válassz másik bemeneti eszközt.",
   "Answer a few questions to join {guildName}": "Válaszolj néhány kérdésre, ha csatlakozni szeretnél a következőhöz: {guildName}",
@@ -900,7 +916,11 @@
   "Change Nameplate": "Névjelzés módosítása",
   "Change Nickname": "Becenév megváltoztatása",
   "Change Server Icon": "Szerverikon módosítása",
+<<<<<<< HEAD
   "Change Stream": "Közvetítés módosítása",
+=======
+  "Change Windows": "Ablak váltása",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "Csoportnév és -ikon módosítása",
   "Change language": "Nyelvváltás",
   "Change nickname on this server.": "Becenév módosítása ezen a szerveren.",
@@ -910,6 +930,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "Többek között módosíthatod a színek telítettségét és engedélyezheted a magas kontrasztú módot",
   "Change sound": "Hang módosítása",
   "Change the topic": "Téma módosítása",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "Cseréld le, amit közvetítesz.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "Módosíthatod az alkalmazástémádat",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "Változtasd meg a mikrofonod hangzását. Hallgasd meg a Hang és videó Mikrofonteszt funkciójával.",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "Az egész RustCord megjelenését és hangulatát megváltoztatja. A színtémád marad, ami volt.",
@@ -1277,8 +1301,15 @@
   "Couldn't find that message (it may have been deleted).": "Nem található az üzenet (lehet, hogy törölték).",
   "Couldn't finish linking that account: {e}": "Nem sikerült befejezni a fiók összekapcsolását: {e}",
   "Couldn't generate the template": "Nem sikerült létrehozni a sablont",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "Nem sikerült csatlakozni a hanghoz: {why}",
   "Couldn't leave the group: {e}": "Nem sikerült elhagyni a csoportot: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "Nem sikerült csatlakozni a ranglistához: {error}",
+  "Couldn't join voice: {why}": "Nem sikerült csatlakozni a hanghoz: {why}",
+  "Couldn't leave the group: {e}": "Nem sikerült elhagyni a csoportot: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "Nem sikerült kilépni a ranglistából. Próbáld újra később.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "Nem sikerült elhagyni a szervert: {e}",
   "Couldn't load commands: {error}": "Nem sikerült betölteni a parancsokat: {error}",
   "Couldn't load messages: {error}": "Nem sikerült betölteni az üzeneteket: {error}",
@@ -1291,6 +1322,10 @@
   "Couldn't load the first message in this thread.": "A szál első üzenetét nem sikerült betölteni.",
   "Couldn't load the full profile: {error}": "Nem sikerült betölteni a teljes profilt: {error}",
   "Couldn't load the language ({e})": "Nem sikerült betölteni a nyelvet ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "Nem sikerült betölteni a ranglistát.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "Nem sikerült betölteni a tagokat: {error}",
   "Couldn't load the members: {e}": "Nem sikerült betölteni a tagokat: {e}",
   "Couldn't load the posts: {e}": "Nem sikerült betölteni a bejegyzéseket: {e}",
@@ -1529,6 +1564,10 @@
   "Default Keybinds": "Alapértelmezett billentyűparancsok",
   "Default Permissions": "Alapértelmezett jogosultságok",
   "Default Themes": "Alapértelmezett témák",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "Felhasználó alapértelmezett hangereje",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "Alapértelmezett színek (átmenet nélkül)",
   "Default notifications to only @mentions": "Alapértelmezett értesítések csak @említésekről",
   "Default server settings": "Alapértelmezett szerver beállítások",
@@ -1622,6 +1661,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "A Discord nem válaszolt a csatlakozásra (nincs jogosultság, vagy megtelt a csatorna?)",
   "Discord didn't apply the Boost: {e}": "A Discord nem alkalmazta a gyorsítást: {e}",
   "Discord didn't assign a voice server": "A Discord nem rendelt hozzá hangszervert",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "a Discord nem erősítette meg a fiókodat",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "A Discord nem számolta be a megtekintési időt: {e}",
   "Discord didn't disable {title}: {e}": "A Discord nem kapcsolta ki ezt: {title}: {e}",
   "Discord didn't enable {title}: {e}": "A Discord nem kapcsolta be ezt: {title}: {e}",
@@ -1880,6 +1923,10 @@
   "Every other {weekday}": "Minden második {weekday}",
   "Every role is here already. Type to find members.": "Minden rang már itt van. Gépelj a tagok kereséséhez.",
   "Every weekday (Monday to Friday)": "Minden hétköznap (hétfőtől péntekig)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "Ezután mindenki, aki megnyitja ezt az oldalt, ezeket látja:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "Mindenki",
   "Everyone welcome {who}!": "Mindenki! Köszönjetek {who} felhasználónak!",
   "Everything in Basic, plus": "Minden, ami a Basicben, plusz",
@@ -2066,6 +2113,10 @@
   "From a specific user": "Adott felhasználótól",
   "From gaming, to music, to learning, there's a place for you.": "A videojátékoktól a zenén át a tanulásig, mindenhez megtalálod a megfelelő helyet.",
   "From {u}": "Küldő: {u}",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "Lefagyott és elmosódott közvetítések.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "Teljes képernyő",
   "GIF": "GIF",
   "GIFs": "GIF-ek",
@@ -2288,6 +2339,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "Mennyi ideig kell távol lenned a számítógéptől, mielőtt az értesítések a telefonodra érkeznek.",
   "How loud it speaks, in percent.": "Milyen hangosan beszél, százalékban.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Milyen hangosak az üzenethangok, a bejövő csengetések és a hívások hangjai. A hívásokban hallható hangok saját hangerejüket tartják meg.",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "Milyen hangosak a többiek a hívásokban, amíg egyenként át nem állítod náluk a Felhasználó hangerejét.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "Milyen hangosak a mikrofonodon keresztül küldött hangok, százalékban. A hang saját hangereje és a Soundboard hangereje is érvényes.",
   "How loud the application's audio sent through your mic is, in percent.": "Milyen hangos a mikrofonodon át küldött alkalmazáshang, százalékban.",
   "How many are in the party. Only shown when Playing; set both party fields.": "Hányan vannak a csapatban. Csak játéknál látszik; töltsd ki mindkét csapatmezőt.",
@@ -2336,6 +2391,10 @@
   "If you want to join in the future, you’ll have to apply again.": "Ha a jövőben ismét csatlakozni szeretnél, újra jelentkezned kell.",
   "Ignore": "Mellőzés",
   "Ignore & Block": "Mellőzés és tiltás",
+<<<<<<< HEAD
+=======
+  "Ignore a call.": "Hívás mellőzése.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "Botok mellőzése",
   "Ignore my messages": "Saját üzeneteim mellőzése",
   "Ignore yourself": "Saját magad mellőzése",
@@ -2447,6 +2506,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "Közvetlenül azután történt, hogy letiltottál valakit vagy feloldottad a tiltását, és lehet, hogy a Discord felfüggesztette a fiókot.",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "Közvetlenül azután történt, hogy megpróbáltál csatlakozni egy szerverhez, és lehet, hogy a Discord felfüggesztette a fiókot.",
   "It may take a few minutes for the DNS record to propagate.": "A DNS-rekord propagálása beletelhet néhány percbe.",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "Nálad abbamarad a csengetés, a hívó pedig nem értesül róla.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "Telepítve van, és a RustCord következő indításakor elindul. Indítsd újra, ha most szeretnéd használni.",
   "It's quiet for now...": "Egyelőre csend van...",
   "It's too late to request a review": "Túl késő felülvizsgálatot kérni",
@@ -2476,9 +2539,17 @@
   "Join a Server": "Csatlakozás szerverhez",
   "Join a voice channel to stream.": "Csatlakozz egy hangcsatornához a közvetítéshez.",
   "Join a voice channel to use the soundboard.": "Csatlakozz egy hangcsatornához a Soundboard használatához.",
+<<<<<<< HEAD
   "Join group DMs for you": "Csatlakozás csoport közvetlen üzeneteihez",
   "Join method not available": "Ez a csatlakozási mód nem érhető el",
   "Join servers for you": "Csatlakozás szerverhez",
+=======
+  "Join and Leave Volume": "Csatlakozás és kilépés hangereje",
+  "Join group DMs for you": "Csatlakozás csoport közvetlen üzeneteihez",
+  "Join method not available": "Ez a csatlakozási mód nem érhető el",
+  "Join servers for you": "Csatlakozás szerverhez",
+  "Join the RAM Leaderboard?": "Csatlakozol a RAM-ranglistához?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "Csatlakozz a RustCord közösséghez",
   "Join the speakers in {stageChannelHook}": "Csatlakozz az előadókhoz itt: {stageChannelHook}",
   "Join the voice channel to watch.": "Csatlakozz a hangcsatornához a megtekintéshez.",
@@ -2575,6 +2646,10 @@
   "Leave Server": "Szerver elhagyása",
   "Leave Thread": "Gondolatmenet elhagyása",
   "Leave calls when alone": "Kilépés, ha egyedül maradsz",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "Kilépsz a RAM-ranglistából?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "Pódium elhagyása",
   "Leave the names in servers alone.": "A szervereken lévő neveket hagyja változatlanul.",
   "Leave voice?": "Elhagyod a hangalapú csevegést?",
@@ -2597,6 +2672,10 @@
   "Levels": "Szintek",
   "Light": "Világos",
   "Light skin tone": "Világos bőrárnyalat",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "Takarékosabb képernyőmegosztás.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "Világosság",
   "Like": "Tetszik",
   "Likes": "Kedvelések",
@@ -2670,6 +2749,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "Szerverenkénti beállításokat keresel? Nyisd meg a szerver menüjét, és válaszd az Adatvédelmi beállítások lehetőséget.",
   "Looking for text…": "Szöveg keresése…",
   "Looks like you already claimed this gift.": "Úgy tűnik, hogy már igényelted ezt az ajándékot.",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "Megszakadt kapcsolatok.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "A Lottie matricák nem küldhetők FakeNitro linkként.",
   "Low": "Alacsony",
   "Luminary": "Világítótest",
@@ -2759,6 +2842,10 @@
   "Maximum video height": "Legnagyobb videómagasság",
   "May contain sensitive content": "Érzékeny tartalmat foglalhat magában",
   "Measuring ping…": "Ping mérése…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "A memóriahasználatod mérése",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "Mérés…",
   "Media": "Média",
   "Media, Files and Links": "Média, fájlok és linkek",
@@ -2926,6 +3013,10 @@
   "Mute Server": "Szerver némítása",
   "Mute Soundboard": "Hangtábla némítása",
   "Mute Thread": "Gondolatmenet némítása",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "Némítás és süketítés hangereje",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "Némítás időtartama",
   "Mute stream audio": "Közvetítés hangjának némítása",
   "Mute {name}": "{name} némítása",
@@ -3123,8 +3214,16 @@
   "No unused Boosts": "Nincs fel nem használt gyorsítás",
   "No widgets on screen": "Nincsenek widgetek a képernyőn",
   "No, just disconnect quietly": "Nem, csak csendben bontom a kapcsolatot",
+<<<<<<< HEAD
   "Noice!": "Király!",
   "Noise Suppression": "Zajcsökkentés",
+=======
+  "Nobody yet": "Még senki",
+  "Noice!": "Király!",
+  "Noise Suppression": "Zajcsökkentés",
+  "Noise Suppression off": "Zajcsökkentés kikapcsolva",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "A Zajcsökkentés ki lett kapcsolva, ezért nincs kiválasztott profil. A mikrofonod továbbra is csak a Bemeneti érzékenység szintje felett kerül elküldésre.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "Nincs",
   "None of your servers has a tag yet.": "Egyik szervereden sincs még címke.",
   "Normal": "Normál",
@@ -3210,6 +3309,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "Egyes gépeken a Windows nem tudja rögzíteni a kizárólagos teljes képernyős módban futó játékot, és a közvetítésed lefagy. Ilyenkor a RustCord a közvetítés idejére egy pixellel magasabbra állítja a játék ablakát, hogy a Windows rögzíteni tudja. Ez a játéktól egy kis teljesítményt vehet el.",
   "On the desktop app": "Asztali alkalmazásban",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "Az asztali kliensben a matricák animáltak lesznek, ha föléjük mozgatjuk az egérmutatót vagy rájuk fókuszálunk. A mobilos klienseken a matricák hosszan nyomva lesznek animáltak.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "Az Értesítések hangereje mellett érvényesek. A közvetítések indulása és leállása csatlakozásnak és kilépésnek számít, a Push to Talk pedig némításnak és süketítésnek.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "Bekapcsolva, amíg ki nem kapcsolod.",
   "On until {time}.": "Bekapcsolva eddig: {time}.",
   "Once moderators begin moderating, you can moderate the moderation here.": "Amint a moderátorok megkezdik a moderálást, itt moderálhatod a moderálást.",
@@ -3588,6 +3691,11 @@
   "Quiet text": "Halvány szöveg",
   "Quit RustCord": "RustCord elhagyása",
   "Quote": "Idézet",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "RAM-ranglista",
+  "RAM Leaderboard.": "RAM-ranglista.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "Csak a RustCord által használt RAM. Ezt az értéket mutatja a(z) {monitor}.",
   "RARE": "Ritka",
   "REGEX PATTERNS": "REGEX-MINTÁK",
@@ -3860,6 +3968,10 @@
   "Right-click to copy its text": "Kattints jobb gombbal a szövege másolásához",
   "Right-click to copy the address.": "Kattints jobb gombbal a cím másolásához.",
   "Ring": "Gyűrű",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "Csengetés hangereje",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "Fénylő gyűrű",
   "Ripple": "Fodrozódás",
   "Robot": "Robot",
@@ -3901,6 +4013,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "A RustCord kilépett a hívásból, mert 5 percig egyedül voltál.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "A RustCord 5 percenként keres új verziókat, és felül megjeleníti a zöld gombot, ha megjelent egy. Semmi sem töltődik le.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "A RustCord még nem rögzítheti a képernyőt: engedélyezd a Rendszerbeállítások → Adatvédelem és biztonság → Képernyőfelvétel menüben, majd indítsd újra a RustCordot",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "A RustCord ehhez semmit sem mér és semmit sem küld, amíg nem csatlakozol.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "A RustCord mostantól úgy írja a kéréseit a Discordnak, ahogy egy böngésző.",
   "RustCord sends while it hears you speak.": "A RustCord küld, amíg hallja, hogy beszélsz.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "A RustCord küld, amíg beszélsz, a Bemeneti érzékenység szintje felett.",
@@ -3923,6 +4039,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "A RustCord beépített billentyűparancsai. A(z) {keys} bárhol megjeleníti őket.",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "A RustCord beépített modrendszere. A „Vencord-port” címkéjű bővítmények úgy működnek, mint az azonos nevű Vencord-bővítmény.",
   "RustCord's language": "A RustCord nyelve",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "A RustCord Discordnak küldött kérései mostantól még jobban hasonlítanak egy böngésző kéréseire.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "Biztonsági értesítési csatorna",
   "SERVER NAME": "Szerver neve",
   "SERVER WIDGET": "Szerver widget",
@@ -4104,6 +4224,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "A mikrofon csak a billentyűparancs lenyomva tartása alatt küld (Hang és videó → Beviteli mód).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "A barátkérések egyesével kerülnek elküldésre, hogy a Discord ne jelölje meg a fiókodat.",
   "Sends an alert with the flagged message to a channel.": "Riasztást küld a megjelölt üzenettel egy csatornába.",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "Mindent elküld, amit a mikrofonod felvesz, a Bemeneti érzékenységtől függetlenül.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "Kényes tartalmak szűrői",
   "Sent": "Elküldve",
   "Sent a sticker: {stickerName}": "Matrica elküldve: {stickerName}",
@@ -4191,6 +4315,10 @@
   "Setting: {name}": "Beállítás: {name}",
   "Settings": "Beállítások",
   "Settings saved to the file.": "A beállítások fájlba mentve.",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "A Beállításokban látszik, kiknél fut a legkevesebb memóriával a RustCord. Csatlakozás nélkül senki sem kerül fel a listára.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "Több ember éppen gépel...",
   "Sexual Content": "Szexuális tartalom",
   "Shake": "Rázkódás",
@@ -4216,6 +4344,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "A képernyőmegosztáshoz macOS 12.3 vagy újabb kell",
   "Sharing their screen": "Megosztja a képernyőjét",
   "Sharing your activity (click to stop)": "A tevékenységed meg van osztva (kattints a leállításhoz)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "A képernyőmegosztás nagyjából feleannyi processzoridőt igényel, mint korábban.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "Vásárlás",
   "Shop All": "Vásárlás az összesből",
   "Shop All {name}": "Vásárlás az összesből ({name})",
@@ -4540,6 +4672,10 @@
   "Stop posting updates from {name} in {server}?": "Leállítod {name} frissítéseinek közzétételét itt: {server}?",
   "Stopped watching: {reason}": "A megtekintés leállt: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "Megakadályozza az üzenet elküldését. A tagok értesítést látnak a csatornában.",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "Ezen az eszközön leállítja a csengetést. A hívó nem értesül róla.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "Stopper (1:02:03)",
   "Strawberry Lemonade": "Epres limonádé",
   "Stream Attenuation": "Közvetítés halkítása",
@@ -4611,6 +4747,10 @@
   "Switch accounts, sign in, sign out, go wild.": "Válts fiókot, jelentkezz be, jelentkezz ki, ami a csövön kifér!",
   "Switch channel": "Csatornaváltás",
   "Switch failed, sorry :(": "Sikertelen váltás, sajnáljuk :(",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "Válts másik ablakra vagy képernyőre, miközben élőben vagy. A közvetítés nem szakad meg.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "Be- és kikapcsolja a csendes gépelést.",
   "Switching to a server that's in a closed folder opens that folder.": "Egy zárt mappában lévő szerverre váltás megnyitja azt a mappát.",
   "Symbols": "Szimbólumok",
@@ -4686,6 +4826,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": "Egy másik nagylelkű embernek köszönhetően {n} évig újra hozzáférésed van a továbbfejlesztett csevegési jutalmakhoz.",
   "Thanks!": "Köszönöm!",
   "That account needs to log in again.": "Annak a fióknak újra be kell jelentkeznie.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "Ebből ők és a Discord azt is látják, hogy RustCordot használsz.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "Ez a kód érvénytelen. Ellenőrizd, és próbáld újra.",
   "That code wasn't accepted.": "Ezt a kódot nem fogadták el.",
   "That file has no pinned DMs from Vencord.": "Ebben a fájlban nincsenek kitűzött közvetlen üzenetek a Vencordból.",
@@ -4698,6 +4842,10 @@
   "That time has already passed.": "Ez az időpont már elmúlt.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "A \"Holografikus\" szerepstílushoz nem kell színeket választanod.",
   "The Direct Messages button at the top of the server list closes every open folder.": "A szerverlista tetején lévő Közvetlen üzenetek gomb minden nyitott mappát bezár.",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "A DoNotTrack bővítmény be van kapcsolva, ezért a RustCord nem küldi el az átlagodat.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "A GIF-választó a kedvenc GIF-jeiden nyílik meg a felkapottak oldala helyett.",
   "The GIFs in it stay in your favourites.": "A benne lévő GIF-ek a kedvenceid között maradnak.",
   "The Gifting Badge": "Az ajándékozási jelvény",
@@ -4705,6 +4853,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "A szervercímke jutalomra szükség van a jelvénycsomagok feloldásához.",
   "The Stage will end immediately.": "A pódium azonnal befejeződik.",
   "The application did not respond.": "Az alkalmazás nem válaszolt.",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "Az utóbbi órák átlaga nyitott RustCord-ablak mellett, ugyanúgy számolva, mint a Memória a Folyamatmegjelenítőben. Minden rendszer másképp számolja a memóriát, ezért mindegyiknek saját listája van.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "A ListenBrainz API-d alap URL-je.",
   "The base url of your ListenBrainz instance.": "A ListenBrainz-példányod alap URL-je.",
   "The bugs won. Press Enter to try again.": "A bogarak győztek. Nyomj Entert az újrapróbáláshoz.",
@@ -4806,6 +4958,10 @@
   "These shortcuts work in any app.": "Ezek a billentyűparancsok minden alkalmazásban működnek.",
   "These shortcuts work when focused on a message.": "Ezek a parancsikonok akkor működnek, ha a kurzorral az üzenetre mutat.",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "A felfüggesztés általában véget ér a jelszó módosításával, de erre nincs garancia. Ne használj olyan fiókot, amelynek az elvesztését nem engedheted meg magadnak.",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "Másodperceken belül maguktól helyreállnak, akkor is, ha valaki telefonról közvetít.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "Abbahagyták a Spotify hallgatását.",
   "Thick": "Vastag",
   "Thickness": "Vastagság",
@@ -5519,6 +5675,10 @@
   "Which names a message's author shows.": "Mely nevek jelenjenek meg az üzenet szerzőjénél.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "Amíg a Közvetítő mód be van kapcsolva, a csevegésben lévő összes meghívó hivatkozás kódja pontokként jelenik meg.",
   "While a game is open": "Amíg egy játék nyitva van",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "Azok, akiknél a legkevesebb memóriával fut a RustCord. Csak az szerepel rajta, aki csatlakozik.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "Ők beszélgetnek a hívásodban",
   "Whoops...": "Hoppá...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "Kinek a képeivel rajzolódjanak az emotikonok, csak nálad: mindenki más a sajátját látja. A Windows a Microsoftét használja, a Macek és iPhone-ok az Apple-ét, az Android és a legtöbb Linuxos gép pedig a Google-ét.",
@@ -5535,6 +5695,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "A Windows egyik nyelvedet sem tudja képekből kiolvasni. Add hozzá valamelyikhez az „Optikai karakterfelismerés” összetevőt a Windows nyelvi beállításaiban.",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "A Windows nem engedi, hogy a RustCord használja a mikrofonodat. Kapcsold be a Windows adatvédelmi beállításaiban az „Asztali alkalmazások hozzáférésének engedélyezése a mikrofonhoz” lehetőséget.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "A Windows nem engedi megosztani ezt az ablakot. Oszd meg inkább a teljes képernyőt.",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "A Windows képernyőrögzítése nem válaszol. Indítsd újra a számítógépet, majd próbáld meg ismét.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "A Windows képernyőrögzítése nem válaszol. Oszd meg inkább a teljes képernyőt, vagy indítsd újra a számítógépet.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "Nyertes válasz • {pct}%",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "Saját sorrendnél a Mozgatás fel és a Mozgatás le a közvetlen üzenet jobb gombos menüjében van.",
   "Withdraw": "Visszavonás",
@@ -5638,7 +5803,13 @@
   "You have to re-join the community before you can use polls again.": "A szavazások ismételt használata előtt újra csatlakoznod kell a közösséghez.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "{n} fel nem használt gyorsításod van. A(z) {name} gyorsítása egyet felhasznál közülük.",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "{n} fel nem használt gyorsításod van. A(z) {name} gyorsítása egyet felhasznál közülük.",
+<<<<<<< HEAD
   "You joined voice on another device.": "Egy másik eszközön csatlakoztál a hanghoz.",
+=======
+  "You joined the RAM Leaderboard.": "Csatlakoztál a RAM-ranglistához.",
+  "You joined voice on another device.": "Egy másik eszközön csatlakoztál a hanghoz.",
+  "You left the RAM Leaderboard.": "Kiléptél a RAM-ranglistából.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "Mindenen túl vagy!",
   "You may lose access to some parts of Discord if you break the rules again.": "Ha ismét megszeged a szabályokat, előfordulhat, hogy elveszíted a hozzáférésedet a Discord bizonyos részeihez.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "250 ms vagy afölötti értéknél késleltetett hangot észlelhetsz. Ha nem áll helyre, szakítsd meg a kapcsolatot, és csatlakozz újra.",
@@ -5707,6 +5878,11 @@
   "You're in demo mode: codes aren't checked.": "Demó módban vagy: a kódok nincsenek ellenőrizve.",
   "You're in demo mode: nothing is sent to Discord.": "Demó módban vagy: semmi sem kerül elküldésre a Discordnak.",
   "You're muted. Unmute to play sounds through your mic.": "Le vagy némítva. Oldd fel a némítást, hogy hangokat játszhass le a mikrofonodon keresztül.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "Nem vagy rajta a ranglistán",
+  "You're on the list within a few minutes.": "Néhány percen belül felkerülsz a listára.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "A szerveren le vagy némítva, ezért a hangok nem szólhatnak a mikrofonodon keresztül.",
   "You've already adopted this server's tag": "Már használatba vetted ennek a szervernek a címkéjét",
   "You've been gifted a game. Accept the gift to add it to your library.": "Egy játékot kaptál ajándékba. Fogadd el az ajándékot, hogy hozzáadd a könyvtáradhoz.",
@@ -5735,6 +5911,10 @@
   "Your Activity": "A tevékenységed",
   "Your Boosts — {n}": "Gyorsításaid – {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "Az egyedi meghívó hivatkozásod működése azonnal leáll, az URL-címet viszont 30 további napig megőrizzük számodra, mielőtt elérhetővé tennénk másoknak.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "A Discord-neved és a profilképed",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "A Discord-témád",
   "Your Favourites stay saved, even if you toggle this off.": "A kedvenceid akkor is megmaradnak, ha ezt kikapcsolod.",
   "Your Members Play": "Ezekkel játszanak a tagjaid",
@@ -5762,6 +5942,11 @@
   "Your application to join the server is awaiting review.": "Jelentkezésed a szerverhez való csatlakozásra áttekintésre vár.",
   "Your application to join {guildName} has been denied.": "Elutasították a jelentkezésedet a következő szerverre: {guildName}.",
   "Your application to join {guildName} is awaiting review!": "{guildName} szerverhez való csatlakozásra benyújtott jelentkezésed áttekintésre vár!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "Az átlagos memóriahasználatod, és hogy {system} rendszert használsz",
+  "Your average: {mb}": "Az átlagod: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "A jelvény az ajándékozással együtt változik. Kivételt képez ezalól, amikor az ajándék árát visszatérítjük, vagy ha csalást észlelünk.",
   "Your badges": "Saját jelvények",
   "Your camera is on in the call.": "A kamerád be van kapcsolva a hívásban.",
@@ -5793,6 +5978,11 @@
   "Your message is too long...": "Az üzeneted túl hosszú...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "Az üzeneteid küldés előtt le lesznek fordítva: az Enter a fordítást az üzenetmezőbe teszi, még egy Enter pedig elküldi. A bekapcsoláshoz vagy kikapcsoláshoz kattints a fordítás gombra jobb gombbal, vagy Shift+kattintással.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "A mikrofonod csak addig kerül elküldésre, amíg nyomva tartod a billentyűparancsot, bármely alkalmazásban.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "A mikrofonod nyitva marad: minden, amit felvesz, elküldésre kerül.",
+  "Your name, picture and average are deleted from rustcord.app.": "A neved, a képed és az átlagod törlődik a rustcord.app oldalról.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "A beceneved nem változtatható meg ezen a szerveren.",
   "Your nickname on this server has been changed to {nickname}.": "A beceneved ezen a szerveren megváltozott erre: {nickname}.",
   "Your nickname on this server has been reset.": "A beceneved ezen a szerveren vissza lett állítva.",
@@ -5813,6 +6003,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "A szervered ({guildName}) megszegte a Discord következő szabályait: [{description}].",
   "Your status stays as it is while you're invisible.": "Az állapotod nem változik, amíg láthatatlan vagy.",
   "Your stream ended: {reason}": "A közvetítésed véget ért: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "A közvetítésednek nincs hangja: a RustCord nem tudta rögzíteni a számítógép hangját. A számítógép újraindítása segíthet.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "A közvetítésed leállt: {reason}",
   "Your system didn't accept the change.": "A rendszered nem fogadta el a módosítást.",
   "Your theme decides this itself.": "Erről maga a témád dönt.",
@@ -5961,6 +6155,10 @@
   "remove the timeout": "visszavonni a felfüggesztést",
   "rocks are really old": "a sziklák nagyon öregek",
   "role": "Rang",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "A rustcord.app ezeket tárolja, valamint a felhasználói azonosítódat és azt, hogy mikor érkezett a legutóbbi átlagod. Semmi más nem kerül elküldésre, és ha kilépsz, mindez törlődik.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "Mentés",
   "set up Family Centre": "Családi központ beállítása",
   "skip this question": "kihagyni ezt a kérdést",
@@ -5980,6 +6178,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "ez a csatorna nem használ végpontok közötti titkosítást (valaki benne, gyakran egy bot, nem támogatja). A RustCord csak titkosított hívásokhoz csatlakozik.",
   "this conversation": "ez a beszélgetés",
   "this server": "ez a szerver",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "ez a közvetítés nem végpontok között titkosított, és a RustCord csak titkosított közvetítésekhez csatlakozik.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "ez a felhasználó",
   "threads": "Gondolatmenetek",
   "time them out": "felfüggeszteni",
@@ -5994,6 +6196,10 @@
   "voice channel": "Hangcsatorna",
   "woah how did you get that": "hű, hogy szerezted?",
   "wow, this looks so cool": "nahát, nagyon menőnek tűnik",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "a Discord-fiókod még nincs 30 napos",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "cimborád",
   "your phone number is changed": "a telefonszámod megváltozott",
   "your profile frame is changed": "a profilkereted megváltozik",
@@ -6157,6 +6363,10 @@
   "{n} more friends, groups or servers are gone.": "Még {n} barát, csoport vagy szerver eltűnt.",
   "{n} non-video participant hidden": "{n} videó nélküli résztvevő elrejtve",
   "{n} non-video participants hidden": "{n} videó nélküli résztvevő elrejtve",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{all} percből {n} megvan. Csak az az idő számít, amikor a RustCord ablaka nyitva van.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n} elérhető",
   "{n} people are in voice": "{n} személy van hangcsatornán",
   "{n} people are interested": "{n} személyt érdekel",
@@ -6191,6 +6401,10 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}/{maxPartySize} hallgatja",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} játszik",
   "{percent}% complete": "{percent}% kész",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "Helyezésed: {place} / {people} ({system})",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/hó",
   "{price}/month billed annually": "{price}/hónap évente kiszámlázva",
   "{provider} player": "{provider}-lejátszó",

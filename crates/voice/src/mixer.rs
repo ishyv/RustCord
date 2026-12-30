@@ -22,6 +22,19 @@ struct Speaker {
 pub(crate) struct Mixer {
     speakers: Vec<Speaker>,
 }
+<<<<<<< HEAD
+=======
+
+/// The volume (percent) `user` plays at: their own, or else the default one.
+fn percent_of(user: u64, volumes: &[(u64, u16)], default: u16) -> u16 {
+    volumes
+        .iter()
+        .take(64)
+        .find(|(id, _)| *id == user)
+        .map_or(default, |(_, percent)| *percent)
+}
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 impl Mixer {
     pub fn announce(&mut self, user: u64, ssrc: u32) -> Result<(), &'static str> {
         if self
@@ -99,6 +112,7 @@ impl Mixer {
             .map(|s| s.user)
     }
     /// Someone is talking and heard: not turned all the way down (a local mute is volume 0).
+<<<<<<< HEAD
     pub fn heard_speaking(&self, volumes: &[(u64, u16)]) -> bool {
         self.speakers.iter().any(|s| {
             s.activity > 0
@@ -108,18 +122,30 @@ impl Mixer {
                     .find(|(user, _)| *user == s.user)
                     .is_none_or(|(_, percent)| *percent > 0)
         })
+=======
+    pub fn heard_speaking(&self, volumes: &[(u64, u16)], default: u16) -> bool {
+        self.speakers.iter().any(|s| s.activity > 0 && percent_of(s.user, volumes, default) > 0)
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     }
     /// Mix one 20ms frame, preserving up to 120ms packets without bursting playback queues.
     #[cfg(test)]
     pub fn pop(&mut self) -> (Option<Frame>, bool) {
+<<<<<<< HEAD
         self.pop_with_volumes(&[])
     }
     pub fn pop_with_volumes(&mut self, volumes: &[(u64, u16)]) -> (Option<Frame>, bool) {
+=======
+        self.pop_with_volumes(&[], 100)
+    }
+    /// Each at their own volume in `volumes` (percent), the others at `default`.
+    pub fn pop_with_volumes(&mut self, volumes: &[(u64, u16)], default: u16) -> (Option<Frame>, bool) {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let mut output = [0.0; 960];
         let mut active = false;
         let mut heard = false;
         let limit = crate::volume_limit();
         for speaker in &mut self.speakers {
+<<<<<<< HEAD
             let gain = f32::from(
                 volumes
                     .iter()
@@ -127,6 +153,9 @@ impl Mixer {
                     .find(|(user, _)| *user == speaker.user)
                     .map_or(100, |(_, percent)| (*percent).min(limit)),
             ) / 100.0;
+=======
+            let gain = f32::from(percent_of(speaker.user, volumes, default).min(limit)) / 100.0;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             let mut energy = 0.0;
             let mut filled = 0;
             let mut decoded = 0;
@@ -289,7 +318,11 @@ mod tests {
                     speaker.offset = 0;
                     speaker.length = 960;
                 }
+<<<<<<< HEAD
                 let frame = mixer.pop_with_volumes(&volumes).0.unwrap();
+=======
+                let frame = mixer.pop_with_volumes(&volumes, 100).0.unwrap();
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 assert!(
                     frame
                         .iter()
@@ -297,13 +330,30 @@ mod tests {
                 );
                 assert_eq!(mixer.speaking().count(), 2);
             }
+<<<<<<< HEAD
+=======
+            // The default is for whoever has no volume of their own: 1 keeps 100, 2 gets it.
+            for (default, expected) in [(50, 0.2), (0, 0.1)] {
+                for speaker in &mut mixer.speakers {
+                    speaker.pcm.fill(speaker.user as f32 * 0.1);
+                    speaker.offset = 0;
+                }
+                let frame = mixer.pop_with_volumes(&[(1, 100)], default).0.unwrap();
+                assert!(frame.iter().all(|sample| (*sample - expected).abs() < 0.0001));
+            }
+            assert_eq!(percent_of(5, &[(5, 0)], 100), 0);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             for speaker in &mut mixer.speakers {
                 speaker.pcm.fill(0.8);
                 speaker.offset = 0;
             }
             assert!(
                 mixer
+<<<<<<< HEAD
                     .pop_with_volumes(&[(1, 200)])
+=======
+                    .pop_with_volumes(&[(1, 200)], 100)
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                     .0
                     .unwrap()
                     .iter()

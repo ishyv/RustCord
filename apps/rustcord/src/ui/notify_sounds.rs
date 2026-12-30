@@ -96,7 +96,11 @@ impl RustCord {
         let parent = self.store.channels.get(&channel).filter(|c| channel_kind::is_thread(c.kind)).and_then(|c| c.parent_id);
         match pick(&self.prefs.message_sounds, guild, channel, parent, author, reading).cloned() {
             Some(sound) => self.play_own_sound(&sound),
+<<<<<<< HEAD
             None => self.audio.cue(crate::audio::Cue::Message, self.cue_volume()),
+=======
+            None => self.audio.cue(crate::audio::Cue::Message, self.cue_volume(crate::audio::Cue::Message)),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         }
     }
 
@@ -137,7 +141,11 @@ impl RustCord {
             return volume * self.voice_ui.prefs.soundboard_volume / 100.0 * self.voice_ui.prefs.output_volume / 100.0;
         }
         // (As loud as Discord plays its own message sound.)
+<<<<<<< HEAD
         crate::audio::Cue::Message.gain(self.cue_volume()) * volume
+=======
+        crate::audio::Cue::Message.gain(self.cue_volume(crate::audio::Cue::Message)) * volume
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     }
 
     /// Settings → Voice & Video → Soundboard: that sound.
@@ -154,7 +162,11 @@ impl RustCord {
             return;
         }
         // Gone from the folder: Discord's sound rather than none.
+<<<<<<< HEAD
         let Some(bytes) = self.sound_bytes(&sound.file) else { return self.audio.cue(crate::audio::Cue::Message, self.cue_volume()) };
+=======
+        let Some(bytes) = self.sound_bytes(&sound.file) else { return self.audio.cue(crate::audio::Cue::Message, self.cue_volume(crate::audio::Cue::Message)) };
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         self.audio.own_sound(bytes, self.own_volume(sound));
     }
 
@@ -263,10 +275,17 @@ impl RustCord {
                 None if own => {
                     match self.prefs.message_sounds.iter().find(|s| s.of == SoundFor::All).cloned() {
                         Some(s) => self.play_own_sound(&s),
+<<<<<<< HEAD
                         None => self.audio.cue(crate::audio::Cue::Message, self.cue_volume()),
                     }
                 }
                 None => self.audio.cue(crate::audio::Cue::Message, self.cue_volume()),
+=======
+                        None => self.audio.cue(crate::audio::Cue::Message, self.cue_volume(crate::audio::Cue::Message)),
+                    }
+                }
+                None => self.audio.cue(crate::audio::Cue::Message, self.cue_volume(crate::audio::Cue::Message)),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             }
         }
     }

@@ -1,23 +1,43 @@
 [workspace]
 resolver = "2"
 members = ["crates/discord", "crates/egui-d3d11", "crates/nowplaying", "crates/nowplaying-mac-helper", "crates/rencord", "crates/voice", "apps/rustcord", "apps/setup"]
+<<<<<<< HEAD
 exclude = ["sidecars/iroh-pilot"]
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 # Everything but the Windows installer: `cargo run` at the root starts RustCord,
 # and `cargo build` builds only RustCord. build-installer.cmd builds the
 # installer by name (-p rustcord-setup), and --workspace still takes it in.
 default-members = ["crates/discord", "crates/egui-d3d11", "crates/nowplaying", "crates/rencord", "crates/voice", "apps/rustcord"]
 
 [workspace.package]
+<<<<<<< HEAD
 version = "0.4.63"
+=======
+version = "0.4.64"
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 edition = "2021"
 license = "PolyForm-Noncommercial-1.0.0"
 # The oldest Rust that builds RustCord (wreq, the API connection in crates/discord).
 rust-version = "1.98"
 
+<<<<<<< HEAD
+=======
+# Debug builds keep file names and line numbers for panics and logs, but not what a
+# debugger needs to show variables: that is most of what gets written and linked.
+# `CARGO_PROFILE_DEV_DEBUG=full cargo build` has it back.
+[profile.dev]
+debug = "line-tables-only"
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 # Dependencies (egui, image and audio decoding, crypto) are optimised even in
 # debug builds, otherwise drawing, decoding and voice crawl.
 [profile.dev.package."*"]
 opt-level = 2
+<<<<<<< HEAD
+=======
+debug = false
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 
 [profile.release]
 lto = "thin"
@@ -58,5 +78,11 @@ epaint = { path = "crates/vendor/epaint" }
 # silent, not what was left in the buffer (see process_input in
 # crates/vendor/cpal/src/host/wasapi/stream.rs; RustAudio/cpal#1376), and that
 # still opens the default speaker and microphone after a sound device was
+<<<<<<< HEAD
 # unplugged (see DeviceNews there; RustAudio/cpal#1402).
+=======
+# unplugged (see DeviceNews there; RustAudio/cpal#1402); and with RustCord's
+# changes to its PulseAudio host (marked "RustCord" in
+# crates/vendor/cpal/src/host/pulseaudio).
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 cpal = { path = "crates/vendor/cpal" }

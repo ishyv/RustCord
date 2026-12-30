@@ -146,7 +146,11 @@ impl RustCord {
             return;
         }
         let t = self.theme.clone();
+<<<<<<< HEAD
         let version = crate::updater::RELEASE_VERSION;
+=======
+        let version = env!("CARGO_PKG_VERSION");
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let title = crate::i18n::tr("Go back to the version before this one?");
         let body = crate::i18n::trf(
             "RustCord downloads the release before {version}, checks it like an update and installs it for the next start. You stay signed in and your settings are kept. Automatic updates are switched off, so that it stays.",

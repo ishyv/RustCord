@@ -3,7 +3,11 @@ use std::{
     fmt,
     hash::{Hash, Hasher},
     mem::discriminant,
+<<<<<<< HEAD
     sync::mpsc,
+=======
+    sync::{mpsc, Mutex},
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     time::Duration,
 };
 
@@ -129,17 +133,47 @@ pub struct Host {
     client: pulseaudio::Client,
 }
 
+<<<<<<< HEAD
 impl Host {
     pub fn new() -> Result<Self, Error> {
+=======
+/// RustCord: the one connection, shared by every host. A client's thread and
+/// socket outlive it (pulseaudio 0.3), and RustCord makes hosts all the time.
+static CLIENT: Mutex<Option<pulseaudio::Client>> = Mutex::new(None);
+
+impl Host {
+    pub fn new() -> Result<Self, Error> {
+        let mut shared = CLIENT.lock().unwrap_or_else(|e| e.into_inner());
+        if let Some(client) = &*shared {
+            // (An error once the server has gone or restarted.)
+            if block_on(client.server_info()).is_ok() {
+                return Ok(Self { client: client.clone() });
+            }
+        }
+        *shared = None;
+        let client = Self::connect()?;
+        *shared = Some(client.clone());
+        Ok(Self { client })
+    }
+
+    fn connect() -> Result<pulseaudio::Client, Error> {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         // `Client::from_env` does a blocking auth handshake with no socket timeout. If this never
         // returns, fall through to the next host with no other option than to leak the thread.
         let (tx, rx) = mpsc::channel();
         std::thread::spawn(move || {
+<<<<<<< HEAD
             let name = CString::new(format!("cpal-pulseaudio-{}", std::process::id())).unwrap();
             let _ = tx.send(pulseaudio::Client::from_env(&name));
         });
         let client = rx
             .recv_timeout(INIT_TIMEOUT)
+=======
+            // RustCord: the name sound settings show.
+            let _ = tx.send(pulseaudio::Client::from_env(c"RustCord"));
+        });
+        rx.recv_timeout(INIT_TIMEOUT)
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             .map_err(|err| match err {
                 mpsc::RecvTimeoutError::Timeout => Error::with_message(
                     ErrorKind::HostUnavailable,
@@ -150,9 +184,13 @@ impl Host {
                     "PulseAudio is not available: initialization failed",
                 ),
             })
+<<<<<<< HEAD
             .and_then(|r| r.map_err(Error::from))?;
 
         Ok(Self { client })
+=======
+            .and_then(|r| r.map_err(Error::from))
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     }
 }
 
@@ -174,10 +212,18 @@ impl HostTrait for Host {
             .map(|sink_info| Device::Sink {
                 client: self.client.clone(),
                 info: sink_info,
+<<<<<<< HEAD
+=======
+                default: false,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             })
             .chain(sources.into_iter().map(|source_info| Device::Source {
                 client: self.client.clone(),
                 info: source_info,
+<<<<<<< HEAD
+=======
+                default: false,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             }))
             .collect::<Vec<_>>()
             .into_iter())
@@ -193,6 +239,10 @@ impl HostTrait for Host {
         Some(Device::Source {
             client: self.client.clone(),
             info: source_info,
+<<<<<<< HEAD
+=======
+            default: true,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         })
     }
 
@@ -206,6 +256,10 @@ impl HostTrait for Host {
         Some(Device::Sink {
             client: self.client.clone(),
             info: sink_info,
+<<<<<<< HEAD
+=======
+            default: true,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         })
     }
 }
@@ -216,10 +270,20 @@ pub enum Device {
     Sink {
         client: pulseaudio::Client,
         info: protocol::SinkInfo,
+<<<<<<< HEAD
+=======
+        /// RustCord: got as the system's default. Its streams name no device, so the
+        /// server places them, also where the user moved RustCord's sound before.
+        default: bool,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     },
     Source {
         client: pulseaudio::Client,
         info: protocol::SourceInfo,
+<<<<<<< HEAD
+=======
+        default: bool,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     },
 }
 
@@ -323,7 +387,11 @@ impl DeviceTrait for Device {
         D: FnMut(&Data, &InputCallbackInfo) + Send + 'static,
         E: FnMut(Error) + Send + 'static,
     {
+<<<<<<< HEAD
         let Device::Source { client, info } = self else {
+=======
+        let Device::Source { client, info, default } = self else {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             return Err(Error::with_message(
                 ErrorKind::UnsupportedOperation,
                 "Device does not support input",
@@ -360,7 +428,11 @@ impl DeviceTrait for Device {
         let params = protocol::RecordStreamParams {
             sample_spec,
             channel_map,
+<<<<<<< HEAD
             source_index: Some(info.index),
+=======
+            source_index: (!default).then_some(info.index),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             buffer_attr,
             flags: protocol::stream::StreamFlags {
                 // Start the stream suspended.
@@ -416,7 +488,11 @@ impl DeviceTrait for Device {
         D: FnMut(&mut Data, &OutputCallbackInfo) + Send + 'static,
         E: FnMut(Error) + Send + 'static,
     {
+<<<<<<< HEAD
         let Device::Sink { client, info } = self else {
+=======
+        let Device::Sink { client, info, default } = self else {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             return Err(Error::with_message(
                 ErrorKind::UnsupportedOperation,
                 "Device does not support output",
@@ -453,7 +529,11 @@ impl DeviceTrait for Device {
         let adjust_latency = matches!(config.buffer_size, BufferSize::Fixed(_));
 
         let params = protocol::PlaybackStreamParams {
+<<<<<<< HEAD
             sink_index: Some(info.index),
+=======
+            sink_index: (!default).then_some(info.index),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             sample_spec,
             channel_map,
             buffer_attr,
@@ -647,7 +727,11 @@ fn make_record_buffer_attr(
             protocol::stream::BufferAttr {
                 // fragment_size controls the delivery chunk size for record
                 // streams; target_length is playback-only and is ignored here.
+<<<<<<< HEAD
                 max_length: len,
+=======
+                // (RustCord: `max_length` stays the server's, or sound read late is lost.)
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 fragment_size: len,
                 ..Default::default()
             }

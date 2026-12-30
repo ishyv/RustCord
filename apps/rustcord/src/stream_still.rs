@@ -27,9 +27,19 @@ pub async fn send(http: Http, key: String, stream: Weak<voice::StreamHandle>, wa
         let mut wait = AGAIN;
         if wanted.load(Ordering::Relaxed) {
             if let Some(still) = look(&stream, &wanted).await {
+<<<<<<< HEAD
                 match http.stream_still(&key, &still).await {
                     Ok(()) => wait = EVERY,
                     Err(e) => log::warn!("go live: the preview picture wasn't taken: {e:#}"),
+=======
+                tokio::select! {
+                    sent = http.stream_still(&key, &still) => match sent {
+                        Ok(()) => wait = EVERY,
+                        Err(e) => log::warn!("go live: the preview picture wasn't taken: {e:#}"),
+                    },
+                    // (It may wait for its turn: a request to Discord can be held for minutes.)
+                    () = unwanted(&stream, &wanted) => {}
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 }
             }
         }
@@ -37,6 +47,16 @@ pub async fn send(http: Http, key: String, stream: Weak<voice::StreamHandle>, wa
     }
 }
 
+<<<<<<< HEAD
+=======
+/// Until the stream ends or `wanted` is switched off.
+async fn unwanted<T>(stream: &Weak<T>, wanted: &AtomicBool) {
+    while wanted.load(Ordering::Relaxed) && stream.strong_count() > 0 {
+        tokio::time::sleep(LOOK).await;
+    }
+}
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 /// The stream's picture as it is now, once there is one with something on it.
 /// None when it ends or `wanted` is switched off before that.
 async fn look(stream: &Weak<voice::StreamHandle>, wanted: &AtomicBool) -> Option<String> {
@@ -93,6 +113,21 @@ mod tests {
         assert_eq!(still_size([100_000, 1]), [512, 1]);
     }
 
+<<<<<<< HEAD
+=======
+    #[tokio::test]
+    async fn a_picture_on_its_way_is_dropped_once_it_is_not_wanted() {
+        let (stream, wanted) = (Arc::new(()), AtomicBool::new(true));
+        let weak = Arc::downgrade(&stream);
+        assert!(tokio::time::timeout(LOOK + LOOK / 2, unwanted(&weak, &wanted)).await.is_err());
+        wanted.store(false, Ordering::Relaxed);
+        unwanted(&weak, &wanted).await;
+        wanted.store(true, Ordering::Relaxed);
+        drop(stream);
+        unwanted(&weak, &wanted).await;
+    }
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     #[test]
     fn a_still_is_a_small_jpeg_and_never_a_black_one() {
         let (w, h) = (640u32, 360u32);

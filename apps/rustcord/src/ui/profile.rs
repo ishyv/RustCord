@@ -299,11 +299,34 @@ struct MoreBadge {
     about: String,
 }
 
+<<<<<<< HEAD
+=======
+/// Where the `n`th line of the texts among `shapes` ends. (Bold words, links
+/// and code in a line are texts of their own.)
+fn nth_line_end<'a>(shapes: impl Iterator<Item = &'a egui::Shape>, n: usize) -> Option<f32> {
+    let texts = shapes.filter_map(|s| if let egui::Shape::Text(text) = s { Some(text) } else { None });
+    let mut rows: Vec<(f32, f32)> = texts.flat_map(|s| s.galley.rows.iter().filter(|r| !r.glyphs.is_empty()).map(|r| (s.pos.y + r.rect.top(), s.pos.y + r.rect.bottom()))).collect();
+    rows.sort_by(|a, b| a.0.total_cmp(&b.0));
+    let mut lines: Vec<(f32, f32)> = Vec::new();
+    for (top, bottom) in rows {
+        match lines.last_mut() {
+            Some(line) if top < (line.0 + line.1) / 2.0 => line.1 = line.1.max(bottom),
+            _ => lines.push((top, bottom)),
+        }
+    }
+    lines.get(n - 1).map(|line| line.1)
+}
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 /// The badge chip's "+N": Discord's 20 px slot with the count centred in it.
 /// Pointed at, it lists the badges it stands for. Clicked, the list stays,
 /// each badge with what it says; on your own profile the click is for the
 /// "Your badges" window instead, and the answer is true.
+<<<<<<< HEAD
 fn more_badges(ui: &mut Ui, t: &crate::style::Theme, user: Id, is_me: bool, hidden: &[MoreBadge]) -> bool {
+=======
+fn more_badges(ui: &mut Ui, t: &crate::style::Theme, app: &crate::style::Theme, user: Id, is_me: bool, hidden: &[MoreBadge]) -> bool {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     let galley = ui.painter().layout_no_wrap(format!("+{}", hidden.len()), FontId::proportional(14.0), t.header_primary);
     let (r, resp) = ui.allocate_exact_size(vec2((galley.size().x + 4.0).max(20.0), 20.0), Sense::click());
     let resp = resp.on_hover_cursor(egui::CursorIcon::PointingHand);
@@ -321,7 +344,11 @@ fn more_badges(ui: &mut Ui, t: &crate::style::Theme, user: Id, is_me: bool, hidd
             if let Some(i) = &b.icon {
                 super::paint_contained(ui, slot, egui::Image::new(i.as_str()));
             }
+<<<<<<< HEAD
             let name = RichText::new(&b.name).font(crate::style::medium(14.0)).color(t.header_primary);
+=======
+            let name = RichText::new(&b.name).font(crate::style::medium(14.0)).color(app.header_primary);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             if !about || b.about.is_empty() {
                 ui.label(name);
                 return;
@@ -330,7 +357,11 @@ fn more_badges(ui: &mut Ui, t: &crate::style::Theme, user: Id, is_me: bool, hidd
                 ui.spacing_mut().item_spacing.y = 1.0;
                 ui.label(name);
                 ui.set_max_width(220.0);
+<<<<<<< HEAD
                 ui.label(RichText::new(&b.about).font(FontId::proportional(12.0)).color(t.text_muted));
+=======
+                ui.label(RichText::new(&b.about).font(FontId::proportional(12.0)).color(app.text_muted));
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             });
         });
     };
@@ -658,6 +689,30 @@ fn with_popout_shadow(card: egui::Shape, rect: Rect) -> egui::Shape {
     egui::Shape::Vec(vec![egui::Shape::Rect(high.as_shape(rect, Rounding::same(8.0))), card])
 }
 
+<<<<<<< HEAD
+=======
+/// What "Copy Username" copies: the username, or name#0000 for an account that still has a
+/// tag. (Whole even in Streamer Mode, as Discord copies it.)
+fn whole_username(user: &User) -> String {
+    crate::streamer::tag(user, crate::streamer::Identifiable::Always)
+}
+
+/// A click on `resp` copies the username: "Copy Username" while the pointer is on it, then
+/// "Copied!".
+fn copies_username(ui: &Ui, user: &User, resp: egui::Response) {
+    let copied = resp.id.with("copied");
+    if resp.clicked() {
+        ui.ctx().copy_text(whole_username(user));
+        ui.ctx().data_mut(|d| d.insert_temp(copied, true));
+    }
+    let done = resp.hovered() && ui.ctx().data(|d| d.get_temp::<bool>(copied)).unwrap_or(false);
+    if !resp.hovered() {
+        ui.ctx().data_mut(|d| d.remove::<bool>(copied));
+    }
+    resp.on_hover_text(crate::i18n::tr(if done { "Copied!" } else { "Copy Username" }));
+}
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 /// One of the round buttons in a card's banner (32 px, black 56% with a
 /// white-8% edge, like Discord's).
 fn banner_button(ui: &mut Ui, rect: Rect, id: egui::Id, glyph: &str, tip: &str) -> egui::Response {
@@ -1027,6 +1082,7 @@ impl RustCord {
     /// A bio cut to Discord's three lines, with "View Full Bio" under it
     /// when there's more (returns whether that was clicked).
     fn clamped_bio(&self, ui: &mut Ui, t: &crate::style::Theme, guild: Option<Id>, bio: &str, actions: &mut Vec<UiAction>) -> bool {
+<<<<<<< HEAD
         // Three of Discord's 18 px lines.
         const LINES: f32 = 54.0;
         let fake = Message { guild_id: guild, ..Default::default() };
@@ -1038,6 +1094,34 @@ impl RustCord {
         let full = child.min_rect().height();
         ui.allocate_exact_size(vec2(w, full.min(LINES)), Sense::hover());
         if full <= LINES + 1.0 {
+=======
+        // (A line of text is 18 px high; three of the largest headings fit in this.)
+        const ROOM: f32 = 120.0;
+        let fake = Message { guild_id: guild, ..Default::default() };
+        let top = ui.cursor().min;
+        let w = ui.available_width();
+        let cut_id = ui.id().with(("bio_cut", bio));
+        let known: Option<f32> = ui.data(|d| d.get_temp(cut_id));
+        let mut child = ui.new_child(egui::UiBuilder::new().max_rect(Rect::from_min_size(top, vec2(w, 4000.0))).layout(egui::Layout::top_down(egui::Align::Min)));
+        child.set_clip_rect(Rect::from_min_size(top, vec2(w, known.unwrap_or(ROOM))).intersect(ui.clip_rect()));
+        let layer = ui.layer_id();
+        let from = ui.ctx().graphics_mut(|g| g.entry(layer).next_idx().0);
+        self.render_bio(t, &mut child, &fake, bio, actions);
+        let full = child.min_rect().height();
+        // Where the third line ends is known once they're painted.
+        let cut = ui.ctx().graphics_mut(|g| {
+            let list = g.entry(layer);
+            let end = nth_line_end(list.all_entries().skip(from).map(|s| &s.shape), 3)? + 1.0;
+            for i in from..list.next_idx().0 {
+                list.mutate_shape(egui::layers::ShapeIdx(i), |s| s.clip_rect.max.y = s.clip_rect.max.y.min(end));
+            }
+            Some(end - top.y)
+        });
+        let cut = cut.unwrap_or(ROOM);
+        ui.data_mut(|d| d.insert_temp(cut_id, cut));
+        ui.allocate_exact_size(vec2(w, full.min(cut)), Sense::hover());
+        if full <= cut + 2.0 {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             return false;
         }
         ui.add_space(8.0);
@@ -1669,6 +1753,7 @@ impl RustCord {
             // name#0000 for an account that still has a tag).
             if kind == CardKind::Account && on_card && beside + 20.0 <= name_rect.right() {
                 let r = Rect::from_min_size(pos2(beside, name_rect.center().y - 10.0), vec2(20.0, 20.0));
+<<<<<<< HEAD
                 let id = egui::Id::new(("account_copy_username", user.id.0));
                 let resp = ui.interact(r, id, Sense::click()).on_hover_cursor(egui::CursorIcon::PointingHand);
                 if resp.clicked() {
@@ -1684,6 +1769,12 @@ impl RustCord {
                 let tint = if resp.hovered() { t.header_primary } else { t.interactive_normal };
                 super::paint_icon(ui.painter(), Rect::from_center_size(r.center(), vec2(12.0, 12.0)), icon::COPY, tint);
                 resp.on_hover_text(crate::i18n::tr(if copied { "Copied!" } else { "Copy Username" }));
+=======
+                let resp = ui.interact(r, egui::Id::new(("account_copy_username", user.id.0)), Sense::click()).on_hover_cursor(egui::CursorIcon::PointingHand);
+                let tint = if resp.hovered() { t.header_primary } else { t.interactive_normal };
+                super::paint_icon(ui.painter(), Rect::from_center_size(r.center(), vec2(12.0, 12.0)), icon::COPY, tint);
+                copies_username(ui, &user, resp);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             }
             // Server tag chip + badges chip.
             // Like Discord: six badges, then "+N" (hover lists the rest).
@@ -1762,6 +1853,13 @@ impl RustCord {
                     }
                     if small {
                         out.expand |= ui.interact(username.rect, egui::Id::new(("profile_username", user.id.0, kind as u8)), Sense::click()).on_hover_cursor(egui::CursorIcon::PointingHand).clicked();
+<<<<<<< HEAD
+=======
+                    } else if kind == CardKind::Full && edit.is_none() && !concealed {
+                        // (RustCord's own: a click copies it. Discord's can be selected there.)
+                        let resp = ui.interact(username.rect, egui::Id::new(("copy_username", user.id.0)), Sense::click()).on_hover_cursor(egui::CursorIcon::PointingHand);
+                        copies_username(ui, &user, resp);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                     }
                     if let Some(e) = edit.as_deref_mut() {
                         // Click the pronouns to type them.
@@ -1820,11 +1918,20 @@ impl RustCord {
                         if ui.cursor().left() > ui.max_rect().left() + 1.0 && ui.available_size_before_wrap().x < badges_w {
                             ui.end_row();
                         }
+<<<<<<< HEAD
+=======
+                        // (Their hover windows lie outside the card, in the app's own colours.)
+                        let app = &self.theme;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                         let rustcord_badge = |ui: &mut Ui| {
                             if let Some(m) = &rustcord {
                                 let r = ui.add(egui::Image::new(super::badges::rustcord_icon()).fit_to_exact_size(vec2(20.0, 20.0)).sense(Sense::hover()));
                                 if r.hovered() {
+<<<<<<< HEAD
                                     super::badges::rustcord_tooltip_above(ui, r.rect, t, m);
+=======
+                                    super::badges::rustcord_tooltip_above(ui, r.rect, app, m);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                                 }
                             }
                         };
@@ -1847,7 +1954,11 @@ impl RustCord {
                                         let Some(icon) = b.small_icon() else { continue };
                                         let r = ui.add(egui::Image::new(icon).fit_to_exact_size(vec2(20.0, 20.0)).sense(Sense::click()));
                                         if r.hovered() {
+<<<<<<< HEAD
                                             super::badges::tooltip_above(ui, r.rect, t, b);
+=======
+                                            super::badges::tooltip_above(ui, r.rect, app, b);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                                         }
                                         let r = r.on_hover_cursor(egui::CursorIcon::PointingHand);
                                         if r.clicked() && is_me {
@@ -1862,7 +1973,11 @@ impl RustCord {
                                             .iter()
                                             .map(|b| MoreBadge { icon: b.small_icon(), name: b.title(), about: if b.info_label.is_empty() { b.description.clone() } else { b.info_label.clone() } })
                                             .collect();
+<<<<<<< HEAD
                                         if more_badges(ui, t, user.id, is_me, &hidden) {
+=======
+                                        if more_badges(ui, t, app, user.id, is_me, &hidden) {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                                             out.badges = Some((badges.clone(), 0));
                                         }
                                     }
@@ -1870,7 +1985,11 @@ impl RustCord {
                                 }
                                 for (i, b) in badges.iter().take(SHOWN).enumerate() {
                                     let r = ui.add(egui::Image::new(b.icon_url()).fit_to_exact_size(vec2(20.0, 20.0)).sense(Sense::click()));
+<<<<<<< HEAD
                                     let r = r.on_hover_ui(|ui| badge_tooltip(ui, t, b)).on_hover_cursor(egui::CursorIcon::PointingHand);
+=======
+                                    let r = r.on_hover_ui(|ui| badge_tooltip(ui, app, b)).on_hover_cursor(egui::CursorIcon::PointingHand);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                                     if r.clicked() {
                                         // Yours open Discord's "Your badges" window; others' open their link.
                                         if is_me {
@@ -1884,7 +2003,11 @@ impl RustCord {
                                 if badges.len() > SHOWN {
                                     // Discord: "+N" lists the rest, each with its icon; yours opens the badge window.
                                     let hidden: Vec<MoreBadge> = badges[SHOWN..].iter().map(|b| MoreBadge { icon: Some(b.icon_url()), name: badge_text(b).to_owned(), about: String::new() }).collect();
+<<<<<<< HEAD
                                     if more_badges(ui, t, user.id, is_me, &hidden) {
+=======
+                                    if more_badges(ui, t, app, user.id, is_me, &hidden) {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                                         out.badges = Some((badges.clone(), SHOWN));
                                     }
                                 }
@@ -2018,7 +2141,11 @@ impl RustCord {
                 } else {
                     ui.add_space(24.0);
                     let fake = Message { guild_id: guild, ..Default::default() };
+<<<<<<< HEAD
                     self.render_bio(ui, &fake, bio, t.text_normal, actions);
+=======
+                    self.render_bio(t, ui, &fake, bio, actions);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 }
             }
 
@@ -2914,6 +3041,10 @@ impl RustCord {
                                     pick = Some(Pick::Copy(text));
                                 }
                             };
+<<<<<<< HEAD
+=======
+                            copy(ui, "Copy Username", whole_username(&user));
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                             copy(ui, "Copy User ID", user.id.to_string());
                             copy(ui, "Copy Profile Link", format!("https://discord.com/users/{}", user.id));
                             if user.avatar.is_some() {

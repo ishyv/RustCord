@@ -302,6 +302,10 @@
   "Account Info": "Accountinfo",
   "Account Standing": "Accountstatus",
   "Account Status": "Accountstatus",
+<<<<<<< HEAD
+=======
+  "Account safety.": "Accountveiligheid.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "Actief",
   "Active Now": "Nu actief",
   "Active Threads": "Actieve threads",
@@ -420,6 +424,10 @@
   "Affected conversations": "Betrokken gesprekken",
   "Afrikaans": "Afrikaans",
   "After": "Na",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "Na een netwerkprobleem komen je chats en je gesprek vanzelf terug.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "Leeftijdsgroep",
   "Age-Restricted Channel": "Leeftijdsgebonden kanaal",
   "Agree to rules": "Regels aanvaarden",
@@ -536,6 +544,10 @@
   "Also the bell in the message box.": "Ook de bel in het berichtvak.",
   "Alternative formatting": "Alternatieve opmaak",
   "Always": "Altijd",
+<<<<<<< HEAD
+=======
+  "Always Open": "Altijd open",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "Dit kanaal altijd vertalen",
   "Always animate": "Altijd animeren",
   "Always on": "Altijd aan",
@@ -570,6 +582,10 @@
   "Anonymise by default": "Standaard anonimiseren",
   "Anonymise file name: off": "Anonieme bestandsnaam: uit",
   "Anonymise file name: on": "Anonieme bestandsnaam: aan",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "Een andere pc met dit account heeft je plek ingenomen, of je plek is na een maand verlopen. Neem opnieuw deel om op de lijst te komen.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "Andere emoji",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "Een ander programma houdt je microfoon voor zichzelf. Sluit dat programma of kies een ander invoerapparaat.",
   "Answer a few questions to join {guildName}": "Beantwoord een paar vragen om mee te doen met {guildName}",
@@ -890,7 +906,11 @@
   "Change Nameplate": "Naambordje wijzigen",
   "Change Nickname": "Verander gebruikersnaam",
   "Change Server Icon": "Serverpictogram wijzigen",
+<<<<<<< HEAD
   "Change Stream": "Stream wijzigen",
+=======
+  "Change Windows": "Van venster wisselen",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "Groepsnaam en -pictogram wijzigen",
   "Change language": "Taal aanpassen",
   "Change nickname on this server.": "Wijzig je bijnaam op deze server.",
@@ -900,6 +920,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "Wijzig de kleurverzadiging, schakel de hoge-contrastmodus in en meer",
   "Change sound": "Ander geluid",
   "Change the topic": "Het onderwerp wijzigen",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "Verander wat je streamt.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "Wijzig je appthema",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "Verander het geluid van je microfoon. Luister mee met Microfoontest in Spraak en video.",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "Verandert het uiterlijk en gevoel van heel RustCord. Je kleurthema blijft zoals het is.",
@@ -1264,8 +1288,15 @@
   "Couldn't find that message (it may have been deleted).": "Kon dat bericht niet vinden (het is misschien verwijderd).",
   "Couldn't finish linking that account: {e}": "Kon het koppelen van dat account niet afronden: {e}",
   "Couldn't generate the template": "Kon de template niet genereren",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "Kon niet deelnemen aan spraak: {why}",
   "Couldn't leave the group: {e}": "Kon de groep niet verlaten: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "Kon niet deelnemen aan het klassement: {error}",
+  "Couldn't join voice: {why}": "Kon niet deelnemen aan spraak: {why}",
+  "Couldn't leave the group: {e}": "Kon de groep niet verlaten: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "Kon het klassement niet verlaten. Probeer het later opnieuw.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "Kon de server niet verlaten: {e}",
   "Couldn't load commands: {error}": "Kon opdrachten niet laden: {error}",
   "Couldn't load messages: {error}": "Kon berichten niet laden: {error}",
@@ -1278,6 +1309,10 @@
   "Couldn't load the first message in this thread.": "Het eerste bericht in deze thread kon niet worden geladen.",
   "Couldn't load the full profile: {error}": "Kon het volledige profiel niet laden: {error}",
   "Couldn't load the language ({e})": "Kon de taal niet laden ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "Kon het klassement niet laden.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "Kan de leden niet laden: {error}",
   "Couldn't load the members: {e}": "Kon de leden niet laden: {e}",
   "Couldn't load the posts: {e}": "Kon de posts niet laden: {e}",
@@ -1515,6 +1550,10 @@
   "Default Keybinds": "Standaard toetsencombinaties",
   "Default Permissions": "Standaardrechten",
   "Default Themes": "Standaardthema's",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "Standaard gebruikersvolume",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "Standaardkleuren (geen kleurverloop)",
   "Default notifications to only @mentions": "Meldingen standaard alleen voor @vermeldingen",
   "Default server settings": "Standaard serverinstellingen",
@@ -1607,6 +1646,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord reageerde niet op het deelnemen (geen machtiging, of is het kanaal vol?)",
   "Discord didn't apply the Boost: {e}": "Discord heeft de boost niet toegepast: {e}",
   "Discord didn't assign a voice server": "Discord heeft geen spraakserver toegewezen",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord heeft je account niet bevestigd",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord heeft die kijktijd niet geteld: {e}",
   "Discord didn't disable {title}: {e}": "Discord heeft {title} niet uitgeschakeld: {e}",
   "Discord didn't enable {title}: {e}": "Discord heeft {title} niet ingeschakeld: {e}",
@@ -1861,6 +1904,10 @@
   "Every other {weekday}": "Tweewekelijks op {weekday}",
   "Every role is here already. Type to find members.": "Alle rollen zijn hier al. Typ om leden te vinden.",
   "Every weekday (Monday to Friday)": "Elke weekdag (maandag tot en met vrijdag)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "Iedereen die deze pagina opent, ziet dan:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "Iedereen",
   "Everyone welcome {who}!": "Geef {who} een warm welkom!",
   "Everything in Basic, plus": "Alles van Basic, plus",
@@ -2046,6 +2093,10 @@
   "From a specific user": "Van een specifieke gebruiker",
   "From gaming, to music, to learning, there's a place for you.": "Of het nu gaat om gamen, muziek of leren, er is altijd wel een plek voor je.",
   "From {u}": "Van {u}",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "Bevroren en wazige streams.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "Volledig scherm",
   "GIF": "Gifje",
   "GIFs": "Gifs",
@@ -2264,6 +2315,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "Hoe lang je van je computer weg moet zijn voordat je telefoon de meldingen krijgt.",
   "How loud it speaks, in percent.": "Hoe hard het praat, in procenten.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Hoe hard berichtgeluiden, inkomende oproepen en oproepgeluiden klinken. Stemmen in gesprekken houden hun eigen volume.",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "Hoe hard mensen in gesprekken klinken totdat je hun eigen gebruikersvolume wijzigt.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "Hoe hard geluiden via je microfoon klinken, in procenten. Het eigen volume van het geluid en je soundboardvolume gelden ook.",
   "How loud the application's audio sent through your mic is, in percent.": "Hoe luid de audio van de applicatie via je microfoon klinkt, in procenten.",
   "How many are in the party. Only shown when Playing; set both party fields.": "Hoeveel mensen er in de party zitten. Alleen zichtbaar bij Spelen; vul beide partyvelden in.",
@@ -2312,6 +2367,10 @@
   "If you want to join in the future, you’ll have to apply again.": "Als je in de toekomst weer deel wilt nemen, zul je opnieuw een verzoek in moeten dienen.",
   "Ignore": "Negeren",
   "Ignore & Block": "Negeren en blokkeren",
+<<<<<<< HEAD
+=======
+  "Ignore a call.": "Negeer een oproep.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "Bots negeren",
   "Ignore my messages": "Mijn berichten negeren",
   "Ignore yourself": "Jezelf negeren",
@@ -2422,6 +2481,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "Het gebeurde vlak nadat je iemand blokkeerde of deblokkeerde. Misschien heeft Discord het account geschorst.",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "Het gebeurde vlak nadat je probeerde lid te worden van een server. Misschien heeft Discord het account geschorst.",
   "It may take a few minutes for the DNS record to propagate.": "Het kan even duren voor het DNS-record in werking treedt.",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "Het rinkelen stopt aan jouw kant en de beller krijgt daar geen melding van.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "Het is geïnstalleerd en start de volgende keer dat RustCord start. Start opnieuw op om het nu te gebruiken.",
   "It's quiet for now...": "Het is nog stil...",
   "It's too late to request a review": "Het is te laat om een beoordeling aan te vragen",
@@ -2452,9 +2515,17 @@
   "Join a Server": "Aan server deelnemen",
   "Join a voice channel to stream.": "Neem deel aan een spraakkanaal om te streamen.",
   "Join a voice channel to use the soundboard.": "Neem deel aan een spraakkanaal om het soundboard te gebruiken.",
+<<<<<<< HEAD
   "Join group DMs for you": "Word lid van groeps-pb's voor jou",
   "Join method not available": "Aansluitingsmethode niet beschikbaar",
   "Join servers for you": "Neem deel aan servers voor jou",
+=======
+  "Join and Leave Volume": "Volume voor deelnemen en vertrekken",
+  "Join group DMs for you": "Word lid van groeps-pb's voor jou",
+  "Join method not available": "Aansluitingsmethode niet beschikbaar",
+  "Join servers for you": "Neem deel aan servers voor jou",
+  "Join the RAM Leaderboard?": "Deelnemen aan het RAM-klassement?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "Word lid van de RustCord-community",
   "Join the speakers in {stageChannelHook}": "Voeg je bij de sprekers in {stageChannelHook}",
   "Join the voice channel to watch.": "Neem deel aan het spraakkanaal om te kijken.",
@@ -2551,6 +2622,10 @@
   "Leave Server": "Server verlaten",
   "Leave Thread": "Thread verlaten",
   "Leave calls when alone": "Oproepen verlaten als je alleen bent",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "Het RAM-klassement verlaten?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "De Stage verlaten",
   "Leave the names in servers alone.": "Laat de namen in servers ongemoeid.",
   "Leave voice?": "Voicechat verlaten?",
@@ -2573,6 +2648,10 @@
   "Levels": "Niveaus",
   "Light": "Licht",
   "Light skin tone": "Lichte huidskleur",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "Zuiniger scherm delen.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "Lichtheid",
   "Like": "Liken",
   "Limit reached! Release to Cancel": "Limiet bereikt! Laat los om te annuleren",
@@ -2645,6 +2724,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "Zoek je besturing per server? Open het menu van de server en kies Privacyinstellingen.",
   "Looking for text…": "Tekst zoeken…",
   "Looks like you already claimed this gift.": "Zo te zien heb je dit cadeau al geclaimd.",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "Verbroken verbindingen.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "Lottie-stickers kunnen niet als FakeNitro-links worden verstuurd.",
   "Low": "Laag",
   "MEMBER SINCE": "Lid sinds",
@@ -2733,6 +2816,10 @@
   "Maximum video height": "Maximale videohoogte",
   "May contain sensitive content": "Kan gevoelige content bevatten",
   "Measuring ping…": "Ping meten…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "Je geheugengebruik wordt gemeten",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "Meten…",
   "Media": "Media",
   "Media, Files and Links": "Media, bestanden en links",
@@ -2899,6 +2986,10 @@
   "Mute Server": "Server dempen",
   "Mute Soundboard": "Soundboard dempen",
   "Mute Thread": "Thread dempen",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "Volume voor dempen en onhoorbaar maken",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "Dempingsduur",
   "Mute stream audio": "Streamaudio dempen",
   "Mute {name}": "Demp {name}",
@@ -3096,8 +3187,16 @@
   "No unused Boosts": "Geen ongebruikte boosts",
   "No widgets on screen": "Geen widgets op het scherm",
   "No, just disconnect quietly": "Nee, gewoon stilletjes verbreken",
+<<<<<<< HEAD
   "Noice!": "Mooi!",
   "Noise Suppression": "Ruisonderdrukking",
+=======
+  "Nobody yet": "Nog niemand",
+  "Noice!": "Mooi!",
+  "Noise Suppression": "Ruisonderdrukking",
+  "Noise Suppression off": "Ruisonderdrukking uit",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "Ruisonderdrukking is uitgezet, dus er is geen profiel gekozen. Je microfoon verzendt nog steeds alleen geluid boven het niveau van de invoergevoeligheid.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "Geen",
   "None of your servers has a tag yet.": "Geen van je servers heeft al een tag.",
   "Normal": "Normaal",
@@ -3183,6 +3282,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "Op sommige pc's kan Windows een game in exclusieve fullscreen niet vastleggen en bevriest je stream. RustCord maakt het venster van de game dan één pixel hoger zolang je hem streamt, zodat Windows hem kan vastleggen. Dit kan de game wat prestaties kosten.",
   "On the desktop app": "In de desktopapp",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "Bij de bureaubladclient wordt de stickeranimatie geactiveerd als de cursor erop staat of erop gefocust wordt. Bij clients op mobiele apparaten gebeurt dit na langer drukken.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "Komt boven op het meldingsvolume. Het starten en stoppen van streams telt als deelnemen en vertrekken, Push to Talk als dempen en onhoorbaar maken.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "Aan tot je het uitzet.",
   "On until {time}.": "Aan tot {time}.",
   "Once moderators begin moderating, you can moderate the moderation here.": "Zodra moderators beginnen te modereren, kun je de moderatie hier modereren.",
@@ -3552,6 +3655,11 @@
   "Quiet text": "Gedempte tekst",
   "Quit RustCord": "RustCord afsluiten",
   "Quote": "Citaat",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "RAM-klassement",
+  "RAM Leaderboard.": "RAM-klassement.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "Alleen het RAM dat RustCord gebruikt. Dit is het cijfer dat {monitor} toont.",
   "RARE": "Zeldzaam",
   "REGEX PATTERNS": "REGEX-PATRONEN",
@@ -3824,6 +3932,10 @@
   "Right-click to copy its text": "Klik met rechts om de tekst te kopiëren",
   "Right-click to copy the address.": "Klik met de rechtermuisknop om het adres te kopiëren.",
   "Ring": "Ring",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "Belvolume",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "Gloeiende ring",
   "Ripple": "Rimpel",
   "Robot": "Robot",
@@ -3864,6 +3976,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "RustCord heeft de oproep verlaten omdat je 5 minuten alleen was.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord zoekt elke 5 minuten naar nieuwe versies en toont bovenaan de groene knop als er een uit is. Er wordt niets gedownload.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord mag het scherm nog niet opnemen: sta het toe in Systeeminstellingen → Privacy en beveiliging → Schermopname en start RustCord daarna opnieuw",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "RustCord meet en verstuurt hiervoor niets zolang je niet deelneemt.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord schrijft zijn verzoeken aan Discord nu zoals een browser dat doet.",
   "RustCord sends while it hears you speak.": "RustCord verzendt terwijl het je hoort praten.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "RustCord verzendt terwijl je praat, boven het niveau van de invoergevoeligheid.",
@@ -3886,6 +4002,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "De ingebouwde sneltoetsen van RustCord. {keys} toont ze overal.",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "Het ingebouwde modsysteem van RustCord. Plugins met het label \"Vencord-port\" werken zoals de Vencord-plugin met dezelfde naam.",
   "RustCord's language": "Taal van RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "De verzoeken van RustCord aan Discord lijken nu nog meer op die van een browser.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "Veiligheidsmeldingenkanaal",
   "SERVER NAME": "Servernaam",
   "SERVER WIDGET": "Widget server",
@@ -4067,6 +4187,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "Verstuur je microfoon alleen terwijl de sneltoets wordt ingedrukt (Spraak en video → Invoermodus).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Vriendschapsverzoeken worden één voor één verstuurd, zodat Discord je account niet markeert.",
   "Sends an alert with the flagged message to a channel.": "Stuurt een waarschuwing met het gemarkeerde bericht naar een kanaal.",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "Verzendt alles wat je microfoon opvangt, ongeacht de invoergevoeligheid.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "Filters voor gevoelige content",
   "Sent": "Gestuurd",
   "Sent a sticker: {stickerName}": "Stuurt een sticker: {stickerName}",
@@ -4153,6 +4277,10 @@
   "Setting: {name}": "Instelling: {name}",
   "Settings": "Instellingen",
   "Settings saved to the file.": "Instellingen in het bestand opgeslagen.",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "In Instellingen zie je bij wie RustCord het minste geheugen gebruikt. Niemand komt op de lijst zonder zelf deel te nemen.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "Meerdere mensen zijn aan het typen...",
   "Sexual Content": "Seksuele inhoud",
   "Shake": "Schudden",
@@ -4178,6 +4306,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "Voor het delen van je scherm is macOS 12.3 of nieuwer nodig",
   "Sharing their screen": "Aan het schermdelen",
   "Sharing your activity (click to stop)": "Je deelt je activiteit (klik om te stoppen)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "Je scherm delen kost nog maar ongeveer de helft van de processortijd.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "Winkel",
   "Shop All": "Bekijk het hele winkelaanbod",
   "Shop All {name}": "Bekijk het hele winkelaanbod voor {name}",
@@ -4500,6 +4632,10 @@
   "Stop posting updates from {name} in {server}?": "Stoppen met het plaatsen van updates van {name} in {server}?",
   "Stopped watching: {reason}": "Gestopt met kijken: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "Voorkomt dat het bericht wordt verzonden. Leden zien een melding in het kanaal.",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "Stopt het rinkelen op dit apparaat. De beller krijgt daar geen melding van.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "Stopwatch (1:02:03)",
   "Strawberry Lemonade": "Aardbeienlimonade",
   "Stream Attenuation": "Streamdemping",
@@ -4570,6 +4706,10 @@
   "Switch accounts, sign in, sign out, go wild.": "Wissel van account, meld je aan, log uit, ga uit je plaat.",
   "Switch channel": "Kanaal wisselen",
   "Switch failed, sorry :(": "Switchen mislukt, sorry :(",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "Wissel naar een ander venster of scherm terwijl je live bent. De stream loopt gewoon door.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "Zet stil typen aan en uit.",
   "Switching to a server that's in a closed folder opens that folder.": "Overschakelen naar een server in een gesloten map opent die map.",
   "Symbols": "Symbolen",
@@ -4645,6 +4785,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": {"plural": "n", "one": "Dankzij een gulle andere persoon heb je nu toegang tot verbeterde chatvoordelen gedurende {n} jaar.", "other": "Dankzij een gulle andere persoon heb je nu toegang tot verbeterde chatvoordelen gedurende {n}jaar."},
   "Thanks!": "Bedankt!",
   "That account needs to log in again.": "Dat account moet opnieuw inloggen.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "Daaraan kunnen zij, en ook Discord, zien dat je RustCord gebruikt.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "Die code is niet geldig. Controleer hem en probeer het opnieuw.",
   "That code wasn't accepted.": "Die code is niet geaccepteerd.",
   "That file has no pinned DMs from Vencord.": "In dat bestand staan geen vastgemaakte DM's van Vencord.",
@@ -4657,6 +4801,10 @@
   "That time has already passed.": "Dat tijdstip is al voorbij.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "De rolstijl \"Holografisch\" vereist niet dat je kleuren kiest.",
   "The Direct Messages button at the top of the server list closes every open folder.": "De knop Privéberichten bovenaan de serverlijst sluit alle geopende mappen.",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "De plug-in DoNotTrack staat aan, dus RustCord verstuurt je gemiddelde niet.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "De GIF-kiezer opent op je favoriete GIF's in plaats van de trendingpagina.",
   "The GIFs in it stay in your favourites.": "De GIF's erin blijven in je favorieten.",
   "The Gifting Badge": "De cadeaubadge",
@@ -4664,6 +4812,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "Het servertagvoordeel is vereist om badgepakketten te ontgrendelen.",
   "The Stage will end immediately.": "Het podium eindigt onmiddellijk.",
   "The application did not respond.": "De applicatie reageerde niet.",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "Het gemiddelde van de laatste uren waarin het venster van RustCord open was, geteld zoals Geheugen in de Procesweergave. Elk systeem telt geheugen anders, daarom heeft elk systeem een eigen lijst.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "De basis-URL van je ListenBrainz-API.",
   "The base url of your ListenBrainz instance.": "De basis-URL van je ListenBrainz-instantie.",
   "The bugs won. Press Enter to try again.": "De bugs hebben gewonnen. Druk op Enter om het opnieuw te proberen.",
@@ -4765,6 +4917,10 @@
   "These shortcuts work in any app.": "Deze sneltoetsen werken in elke app.",
   "These shortcuts work when focused on a message.": "Deze snelkoppelingen werken als je bezig bent met een bericht.",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "De schorsing eindigt meestal zodra het wachtwoord is gewijzigd, maar dat is niet gegarandeerd. Gebruik geen account dat je niet kunt missen.",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "Ze herstellen zich binnen enkele seconden vanzelf, ook als iemand vanaf een telefoon streamt.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "Ze zijn gestopt met luisteren naar Spotify.",
   "Thick": "Dik",
   "Thickness": "Dikte",
@@ -5475,6 +5631,10 @@
   "Which names a message's author shows.": "Welke namen de auteur van een bericht toont.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "Zolang de streamer-modus aan staat, wordt de code van elke uitnodigingslink in de chat als puntjes getoond.",
   "While a game is open": "Terwijl er een game open is",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "Hier zie je bij wie RustCord het minste geheugen gebruikt. Alleen wie deelneemt, staat erin.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "Wie er praat in jouw gesprek",
   "Whoops...": "Oeps...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "Met wiens afbeeldingen emoji worden getekend, alleen voor jou: iedereen ziet zijn eigen. Windows gebruikt die van Microsoft, Macs en iPhones die van Apple, en Android en de meeste Linux-desktops die van Google.",
@@ -5491,6 +5651,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows kan geen van je talen in afbeeldingen lezen. Voeg in de taalinstellingen van Windows ‘Optische tekenherkenning’ toe aan een taal.",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows staat niet toe dat RustCord je microfoon gebruikt. Zet in de privacyinstellingen van Windows ‘Toestaan dat bureaublad-apps toegang krijgen tot uw microfoon’ aan.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows staat niet toe dat dit venster wordt gedeeld. Deel in plaats daarvan je hele scherm.",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "De schermopname van Windows reageert niet. Start je pc opnieuw op en probeer het nog eens.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "De schermopname van Windows reageert niet. Deel in plaats daarvan je hele scherm of start je pc opnieuw op.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "Winnend antwoord • {pct}%",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "Bij je eigen volgorde staan Omhoog verplaatsen en Omlaag verplaatsen in het rechtsklikmenu van een privébericht.",
   "Withdraw": "Intrekken",
@@ -5594,7 +5759,13 @@
   "You have to re-join the community before you can use polls again.": "Je moet lid worden van de community voordat je opnieuw gebruik kunt maken van peilingen.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "Je hebt {n} ongebruikte boost. Als je {name} boost, wordt er een gebruikt.",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "Je hebt {n} ongebruikte boosts. Als je {name} boost, wordt er een gebruikt.",
+<<<<<<< HEAD
   "You joined voice on another device.": "Je bent op een ander apparaat met spraak verbonden.",
+=======
+  "You joined the RAM Leaderboard.": "Je neemt nu deel aan het RAM-klassement.",
+  "You joined voice on another device.": "Je bent op een ander apparaat met spraak verbonden.",
+  "You left the RAM Leaderboard.": "Je hebt het RAM-klassement verlaten.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "Je hebt alles doorgewerkt!",
   "You may lose access to some parts of Discord if you break the rules again.": "Je verliest mogelijk toegang tot onderdelen van Discord als je de regels opnieuw schendt.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "Bij 250 ms of hoger kan het geluid vertraagd zijn. Als het niet verbetert, verbreek je de verbinding en neem je opnieuw deel.",
@@ -5663,6 +5834,11 @@
   "You're in demo mode: codes aren't checked.": "Je bent in de demomodus: codes worden niet gecontroleerd.",
   "You're in demo mode: nothing is sent to Discord.": "Je bent in de demomodus: er wordt niets naar Discord verstuurd.",
   "You're muted. Unmute to play sounds through your mic.": "Je bent gedempt. Hef het dempen op om geluiden via je microfoon af te spelen.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "Je staat niet in het klassement",
+  "You're on the list within a few minutes.": "Binnen een paar minuten sta je op de lijst.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "Je bent gedempt op de server, dus geluiden kunnen niet via je microfoon worden afgespeeld.",
   "You've already adopted this server's tag": "Je hebt de tag van deze server al aangenomen",
   "You've been gifted a game. Accept the gift to add it to your library.": "Je hebt een game cadeau gekregen. Accepteer het cadeau om het toe te voegen aan je bibliotheek.",
@@ -5691,6 +5867,10 @@
   "Your Activity": "Je activiteit",
   "Your Boosts — {n}": "Je boosts — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "Je aangepaste uitnodigingslink wordt direct gedeactiveerd, maar de URL blijft nog 30 dagen voor je gereserveerd voordat hij wordt vrijgegeven.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "Je Discord-naam en profielfoto",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "Je Discord-thema",
   "Your Favourites stay saved, even if you toggle this off.": "Je favorieten blijven bewaard, ook als je dit uitschakelt.",
   "Your Members Play": "Je leden spelen",
@@ -5718,6 +5898,11 @@
   "Your application to join the server is awaiting review.": "Je verzoek voor deelname aan een server wacht op beoordeling.",
   "Your application to join {guildName} has been denied.": "Je verzoek voor deelname aan {guildName} is geweigerd.",
   "Your application to join {guildName} is awaiting review!": "Je verzoek voor deelname aan {guildName} wacht op beoordeling!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "Je gemiddelde geheugengebruik, en dat je {system} gebruikt",
+  "Your average: {mb}": "Je gemiddelde: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "Je badge stijgt in niveau naarmate je meer cadeaus geeft, met uitzondering van terugbetaalde cadeaus en bij detectie van fraude.",
   "Your badges": "Je badges",
   "Your camera is on in the call.": "Je camera staat aan in het gesprek.",
@@ -5749,6 +5934,11 @@
   "Your message is too long...": "Je bericht is te lang...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "Je berichten worden vertaald voordat ze worden verzonden: Enter zet de vertaling in het berichtvak en nog een keer Enter verzendt het. Klik met de rechtermuisknop of Shift+klik op de vertaalknop om dit aan of uit te zetten.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "Je microfoon wordt alleen verzonden zolang je de sneltoets ingedrukt houdt, in elke app.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "Je microfoon blijft open: alles wat die opvangt, wordt verzonden.",
+  "Your name, picture and average are deleted from rustcord.app.": "Je naam, foto en gemiddelde worden van rustcord.app verwijderd.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "Je bijnaam op deze server kon niet worden veranderd.",
   "Your nickname on this server has been changed to {nickname}.": "Je bijnaam op deze server is veranderd naar {nickname}.",
   "Your nickname on this server has been reset.": "Je bijnaam op deze server is gereset.",
@@ -5769,6 +5959,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "Je server {guildName} heeft Discords regels voor [{description}] geschonden.",
   "Your status stays as it is while you're invisible.": "Je status blijft zoals die is zolang je onzichtbaar bent.",
   "Your stream ended: {reason}": "Je stream is beëindigd: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "Je stream heeft geen geluid: RustCord kon niet opnemen wat deze pc afspeelt. Misschien helpt het om de pc opnieuw op te starten.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "Je stream is gestopt: {reason}",
   "Your system didn't accept the change.": "Je systeem heeft de wijziging niet geaccepteerd.",
   "Your theme decides this itself.": "Je thema bepaalt dit zelf.",
@@ -5916,6 +6110,10 @@
   "remove the timeout": "de time-out opheffen",
   "rocks are really old": "stenen zijn best wel oud",
   "role": "Rol",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app bewaart dit, je gebruikers-ID en wanneer je laatste gemiddelde binnenkwam. Verder wordt er niets verstuurd, en als je het klassement verlaat, wordt alles verwijderd.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "Opslaan",
   "set up Family Centre": "Stel het Familiecentrum in",
   "skip this question": "deze vraag overslaan",
@@ -5935,6 +6133,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "dit kanaal gebruikt geen end-to-end-versleuteling (iemand erin, vaak een bot, ondersteunt dat niet). RustCord neemt alleen deel aan versleutelde gesprekken.",
   "this conversation": "dit gesprek",
   "this server": "deze server",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "deze stream is niet end-to-end versleuteld en RustCord opent alleen versleutelde streams.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "deze gebruiker",
   "threads": "Threads",
   "time them out": "ze een time-out geven",
@@ -5949,6 +6151,10 @@
   "voice channel": "Spraakkanaal",
   "woah how did you get that": "wow, hoe kom je daaraan",
   "wow, this looks so cool": "wauw dit ziet er zo cool uit",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "je Discord-account is nog geen 30 dagen oud",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "jouw vriend(in)",
   "your phone number is changed": "je telefoonnummer is gewijzigd",
   "your profile frame is changed": "je profielframe is gewijzigd",
@@ -6109,6 +6315,10 @@
   "{n} more friends, groups or servers are gone.": {"plural": "n", "one": "Nog {n} vriend, groep of server is weg.", "other": "Nog {n} vrienden, groepen of servers zijn weg."},
   "{n} non-video participant hidden": "{n} deelnemer zonder video verborgen",
   "{n} non-video participants hidden": "{n} deelnemers zonder video verborgen",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{n} van {all} minuten. De teller loopt zolang het venster van RustCord open is.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n} online",
   "{n} people are in voice": {"plural": "n", "one": "{n} persoon zit in spraak", "other": "{n} mensen zitten in spraak"},
   "{n} people are interested": {"plural": "n", "one": "{n} persoon is geïnteresseerd", "other": "{n} mensen zijn geïnteresseerd"},
@@ -6140,6 +6350,10 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}/{maxPartySize} aan het luisteren",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} aan het spelen",
   "{percent}% complete": "{percent}% voltooid",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "{place} van {people} op {system}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/maand",
   "{price}/month billed annually": "{price}/maand, jaarlijks gefactureerd",
   "{provider} player": "{provider}-speler",

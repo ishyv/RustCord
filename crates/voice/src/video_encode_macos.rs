@@ -290,10 +290,18 @@ impl Encoder {
         Ok(buffer)
     }
 
+<<<<<<< HEAD
     /// Encodes one NV12 picture of the configured size. Empty when the encoder skipped it to keep
     /// to its rate.
     pub(crate) fn encode(&mut self, picture: &CVPixelBuffer, force_keyframe: bool) -> Encoded {
         if !is_picture(picture, self.config.width as usize, self.config.height as usize) {
+=======
+    /// Encodes one NV12 picture, which VideoToolbox scales if it isn't of the configured size.
+    /// Empty when the encoder skipped it to keep to its rate.
+    pub(crate) fn encode(&mut self, picture: &CVPixelBuffer, force_keyframe: bool) -> Encoded {
+        let (width, height) = (CVPixelBufferGetWidth(picture), CVPixelBufferGetHeight(picture));
+        if !is_picture(picture, width, height) {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             return Err(FAILED);
         }
         autoreleasepool(|_| {
@@ -498,8 +506,12 @@ mod tests {
     /// Four plain colours, a quarter of the picture each, as (Y, U, V).
     const COLOURS: [(u8, u8, u8); 4] = [(82, 90, 240), (145, 54, 34), (41, 240, 110), (200, 128, 128)];
 
+<<<<<<< HEAD
     fn quarters(picture: &mut [u8]) {
         let (width, height) = (CONFIG.width as usize, CONFIG.height as usize);
+=======
+    fn quarters(picture: &mut [u8], (width, height): (usize, usize)) {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let quarter = |x: usize, y: usize| COLOURS[usize::from(x >= width / 2) + 2 * usize::from(y >= height / 2)];
         let (luma, chroma) = picture.split_at_mut(width * height);
         for (index, y) in luma.iter_mut().enumerate() {
@@ -520,7 +532,10 @@ mod tests {
 
     #[test]
     fn a_viewer_sees_the_same_picture() {
+<<<<<<< HEAD
         use openh264::formats::YUVSource;
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let mut encoder = encoder(CONFIG);
         let mut decoder = openh264::decoder::Decoder::new().unwrap();
         let (mut keyframes, mut others) = (0, 0);
@@ -528,7 +543,11 @@ mod tests {
             let force = index == 4;
             let (data, keyframe) = encoder
                 .encode_with(640 * 360 * 3 / 2, force, |picture| {
+<<<<<<< HEAD
                     quarters(picture);
+=======
+                    quarters(picture, (640, 360));
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                     Ok(())
                 })
                 .unwrap();
@@ -539,6 +558,7 @@ mod tests {
             // A viewer who has just come can start with any keyframe.
             assert_eq!(keyframe, crate::video_codec::has_parameter_sets(&data));
             if keyframe { keyframes += 1 } else { others += 1 }
+<<<<<<< HEAD
             let sent = crate::video_sps::normalize(&data).unwrap();
             let seen = crate::video_sps::in_order(&sent);
             let picture = decoder.decode(&seen).unwrap().expect("a picture");
@@ -557,12 +577,54 @@ mod tests {
                     "{seen:?} instead of {colour:?}"
                 );
             }
+=======
+            shows_the_quarters(&mut decoder, &data);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         }
         assert_eq!((keyframes, others), (2, 6));
         encoder.set_bitrate(700_000).unwrap();
         assert!(encoder.encode_with(100, false, |_| Ok(())).is_err());
     }
 
+<<<<<<< HEAD
+=======
+    /// Of 640x360, in their colours.
+    fn shows_the_quarters(decoder: &mut openh264::decoder::Decoder, data: &[u8]) {
+        use openh264::formats::YUVSource;
+        let sent = crate::video_sps::normalize(data).unwrap();
+        let seen = crate::video_sps::in_order(&sent);
+        let picture = decoder.decode(&seen).unwrap().expect("a picture");
+        assert_eq!(picture.dimensions(), (640, 360));
+        let (stride, chroma, _) = picture.strides();
+        for (at, colour) in [(160, 90), (480, 90), (160, 270), (480, 270)].into_iter().zip(COLOURS) {
+            let (x, y) = at;
+            let seen = (
+                picture.y()[y * stride + x],
+                picture.u()[y / 2 * chroma + x / 2],
+                picture.v()[y / 2 * chroma + x / 2],
+            );
+            let near = |a: u8, b: u8| a.abs_diff(b) <= 6;
+            assert!(
+                near(seen.0, colour.0) && near(seen.1, colour.1) && near(seen.2, colour.2),
+                "{seen:?} instead of {colour:?}"
+            );
+        }
+    }
+
+    /// What a share does over a poor connection: the screen still comes in its own size.
+    #[test]
+    fn a_larger_picture_is_scaled_to_the_size_that_is_sent() {
+        let mut screen = encoder(Config { width: 1280, height: 720, ..CONFIG });
+        screen.nv12 = vec![0; 1280 * 720 * 3 / 2];
+        quarters(&mut screen.nv12, (1280, 720));
+        let picture = screen.picture().unwrap();
+        let mut encoder = encoder(CONFIG);
+        let (data, keyframe) = encoder.encode(&picture, true).unwrap();
+        assert!(keyframe);
+        shows_the_quarters(&mut openh264::decoder::Decoder::new().unwrap(), &data);
+    }
+
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     #[test]
     fn a_picture_over_the_limit_is_told_apart() {
         let mut encoder = encoder(Config { max_bytes: 200, ..CONFIG });

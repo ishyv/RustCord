@@ -305,6 +305,10 @@
   "Account Info": "Info Akun",
   "Account Standing": "Status Akun",
   "Account Status": "Status Akun",
+<<<<<<< HEAD
+=======
+  "Account safety.": "Keamanan akun.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "Aktif",
   "Active Now": "Sedang Aktif",
   "Active Threads": "Utas Aktif",
@@ -422,6 +426,10 @@
   "Affected conversations": "Percakapan yang terpengaruh",
   "Afrikaans": "Afrikaans",
   "After": "Setelah",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "Setelah ada masalah jaringan, obrolan dan panggilanmu pulih dengan sendirinya.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "Kelompok Usia",
   "Age-Restricted Channel": "Saluran dengan Batasan Usia",
   "Agree to rules": "Setujui aturan",
@@ -538,6 +546,10 @@
   "Also the bell in the message box.": "Juga lonceng di kotak pesan.",
   "Alternative formatting": "Format alternatif",
   "Always": "Selalu",
+<<<<<<< HEAD
+=======
+  "Always Open": "Mikrofon Selalu Terbuka",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "Selalu Terjemahkan Saluran Ini",
   "Always animate": "Selalu animasikan",
   "Always on": "Selalu aktif",
@@ -572,6 +584,10 @@
   "Anonymise by default": "Anonimkan secara default",
   "Anonymise file name: off": "Nama file anonim: nonaktif",
   "Anonymise file name: on": "Nama file anonim: aktif",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "PC lain dengan akun ini mengambil tempatmu, atau masa berlakunya habis setelah sebulan. Gabung lagi agar masuk daftar.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "Emoji lain",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "Program lain sedang memakai mikrofonmu secara eksklusif. Tutup program itu, atau pilih perangkat input lain.",
   "Answer a few questions to join {guildName}": "Jawab beberapa pertanyaan untuk bergabung ke {guildName}",
@@ -895,7 +911,11 @@
   "Change Nameplate": "Ubah Pelat Nama",
   "Change Nickname": "Ubah Nama Panggilan",
   "Change Server Icon": "Ubah Ikon Server",
+<<<<<<< HEAD
   "Change Stream": "Ganti Stream",
+=======
+  "Change Windows": "Ganti Jendela",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "Ubah nama dan ikon grup",
   "Change language": "Ubah bahasa",
   "Change nickname on this server.": "Ubah nama panggilan di server ini.",
@@ -905,6 +925,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "Ubah saturasi warna, aktifkan mode kontras tinggi, dan lainnya",
   "Change sound": "Ubah suara",
   "Change the topic": "Ubah topik",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "Ganti isi streammu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "Ubah tema aplikasimu",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "Ubah suara mikrofonmu. Dengarkan dengan Tes Mikrofon di Suara & Video.",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "Mengubah tampilan dan nuansa seluruh RustCord. Tema warnamu tetap seperti semula.",
@@ -1272,8 +1296,15 @@
   "Couldn't find that message (it may have been deleted).": "Tidak menemukan pesan itu (mungkin sudah dihapus).",
   "Couldn't finish linking that account: {e}": "Gagal menyelesaikan penautan akun itu: {e}",
   "Couldn't generate the template": "Gagal membuat templat",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "Gagal bergabung ke suara: {why}",
   "Couldn't leave the group: {e}": "Gagal keluar dari grup: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "Gagal bergabung ke papan peringkat: {error}",
+  "Couldn't join voice: {why}": "Gagal bergabung ke suara: {why}",
+  "Couldn't leave the group: {e}": "Gagal keluar dari grup: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "Gagal keluar dari papan peringkat. Coba lagi nanti.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "Gagal keluar dari server: {e}",
   "Couldn't load commands: {error}": "Gagal memuat perintah: {error}",
   "Couldn't load messages: {error}": "Gagal memuat pesan: {error}",
@@ -1286,6 +1317,10 @@
   "Couldn't load the first message in this thread.": "Pesan pertama di utas ini tidak dapat dimuat.",
   "Couldn't load the full profile: {error}": "Gagal memuat profil lengkap: {error}",
   "Couldn't load the language ({e})": "Gagal memuat bahasa ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "Gagal memuat papan peringkat.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "Tidak dapat memuat anggota: {error}",
   "Couldn't load the members: {e}": "Gagal memuat anggota: {e}",
   "Couldn't load the posts: {e}": "Gagal memuat postingan: {e}",
@@ -1524,6 +1559,10 @@
   "Default Keybinds": "Pintasan Default",
   "Default Permissions": "Izin Default",
   "Default Themes": "Tema Default",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "Volume Pengguna Default",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "Warna default (tanpa gradien)",
   "Default notifications to only @mentions": "Notifikasi default hanya untuk @sebutan",
   "Default server settings": "Pengaturan server default",
@@ -1617,6 +1656,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord tidak menjawab permintaan bergabung (tidak ada izin, atau saluran penuh?)",
   "Discord didn't apply the Boost: {e}": "Discord tidak menerapkan Boost: {e}",
   "Discord didn't assign a voice server": "Discord tidak menetapkan server suara",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord tidak mengonfirmasi akunmu",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord tidak menghitung waktu menonton itu: {e}",
   "Discord didn't disable {title}: {e}": "Discord tidak menonaktifkan {title}: {e}",
   "Discord didn't enable {title}: {e}": "Discord tidak mengaktifkan {title}: {e}",
@@ -1874,6 +1917,10 @@
   "Every other {weekday}": "Setiap {weekday} selang-seling",
   "Every role is here already. Type to find members.": "Semua peran sudah ada di sini. Ketik untuk mencari anggota.",
   "Every weekday (Monday to Friday)": "Setiap hari kerja (Senin sampai Jumat)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "Setelah itu, semua orang yang membuka halaman ini melihat:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "Semua Orang",
   "Everyone welcome {who}!": "Semuanya, sambut {who}!",
   "Everything in Basic, plus": "Semua yang ada di Basic, plus",
@@ -2059,6 +2106,10 @@
   "From a specific user": "Dari pengguna tertentu",
   "From gaming, to music, to learning, there's a place for you.": "Dari game, musik, hingga belajar, selalu ada tempat untukmu.",
   "From {u}": "Dari {u}",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "Stream yang membeku dan buram.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "Layar Penuh",
   "GIF": "GIF",
   "GIFs": "GIF",
@@ -2279,6 +2330,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "Berapa lama kamu harus menjauh dari komputer sebelum notifikasi dikirim ke ponselmu.",
   "How loud it speaks, in percent.": "Seberapa keras suaranya, dalam persen.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Seberapa keras suara pesan, dering masuk, dan suara panggilan. Suara orang di panggilan tetap memakai volumenya sendiri.",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "Seberapa keras suara orang di panggilan sampai kamu mengubah Volume Pengguna mereka masing-masing.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "Seberapa keras suara yang dikirim lewat mikrofonmu, dalam persen. Volume suara itu sendiri dan Volume Soundboard-mu juga berlaku.",
   "How loud the application's audio sent through your mic is, in percent.": "Seberapa keras audio aplikasi yang dikirim lewat mikrofonmu, dalam persen.",
   "How many are in the party. Only shown when Playing; set both party fields.": "Berapa orang di party. Hanya ditampilkan saat Bermain; isi kedua kolom party.",
@@ -2327,6 +2382,10 @@
   "If you want to join in the future, you’ll have to apply again.": "Jika ingin bergabung di kemudian hari, kamu harus mengajukan lagi.",
   "Ignore": "Abaikan",
   "Ignore & Block": "Abaikan & Blokir",
+<<<<<<< HEAD
+=======
+  "Ignore a call.": "Abaikan panggilan.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "Abaikan bot",
   "Ignore my messages": "Abaikan pesanku",
   "Ignore yourself": "Abaikan diri sendiri",
@@ -2438,6 +2497,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "Ini terjadi tepat setelah kamu memblokir atau membuka blokir seseorang, dan Discord mungkin telah menangguhkan akun itu.",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "Ini terjadi tepat setelah kamu mencoba bergabung ke server, dan Discord mungkin telah menangguhkan akun itu.",
   "It may take a few minutes for the DNS record to propagate.": "Mungkin perlu beberapa menit agar catatan DNS menyebar.",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "Dering berhenti di sisimu, dan penelepon tidak diberi tahu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "Sudah terpasang dan mulai saat RustCord dijalankan berikutnya. Mulai ulang untuk memakainya sekarang.",
   "It's quiet for now...": "Sepi untuk saat ini...",
   "It's too late to request a review": "Sudah terlambat untuk meminta peninjauan",
@@ -2467,9 +2530,17 @@
   "Join a Server": "Gabung ke Server",
   "Join a voice channel to stream.": "Gabung ke saluran suara untuk streaming.",
   "Join a voice channel to use the soundboard.": "Gabung ke saluran suara untuk memakai soundboard.",
+<<<<<<< HEAD
   "Join group DMs for you": "Bergabung ke DM grup untukmu",
   "Join method not available": "Cara bergabung tidak tersedia",
   "Join servers for you": "Bergabung ke server untukmu",
+=======
+  "Join and Leave Volume": "Volume Gabung dan Keluar",
+  "Join group DMs for you": "Bergabung ke DM grup untukmu",
+  "Join method not available": "Cara bergabung tidak tersedia",
+  "Join servers for you": "Bergabung ke server untukmu",
+  "Join the RAM Leaderboard?": "Gabung ke Papan Peringkat RAM?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "Gabung ke komunitas RustCord",
   "Join the speakers in {stageChannelHook}": "Bergabung dengan pembicara di {stageChannelHook}",
   "Join the voice channel to watch.": "Gabung ke saluran suara untuk menonton.",
@@ -2566,6 +2637,10 @@
   "Leave Server": "Keluar dari Server",
   "Leave Thread": "Keluar dari Utas",
   "Leave calls when alone": "Keluar panggilan saat sendirian",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "Keluar dari Papan Peringkat RAM?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "Tinggalkan Stage",
   "Leave the names in servers alone.": "Biarkan nama di server apa adanya.",
   "Leave voice?": "Keluar dari suara?",
@@ -2588,6 +2663,10 @@
   "Levels": "Level",
   "Light": "Terang",
   "Light skin tone": "Warna kulit terang",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "Berbagi layar yang lebih ringan.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "Kecerahan warna",
   "Like": "Suka",
   "Likes": "Suka",
@@ -2661,6 +2740,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "Mencari kontrol per server? Buka menu server dan pilih Pengaturan Privasi.",
   "Looking for text…": "Mencari teks…",
   "Looks like you already claimed this gift.": "Sepertinya kamu sudah mengklaim hadiah ini.",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "Koneksi yang terputus.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "Stiker Lottie tidak dapat dikirim sebagai tautan FakeNitro.",
   "Low": "Rendah",
   "Luminary": "Luminary",
@@ -2750,6 +2833,10 @@
   "Maximum video height": "Tinggi video maksimum",
   "May contain sensitive content": "Mungkin berisi konten sensitif",
   "Measuring ping…": "Mengukur ping…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "Mengukur pemakaian memorimu",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "Mengukur…",
   "Media": "Media",
   "Media, Files and Links": "Media, File, dan Tautan",
@@ -2916,6 +3003,10 @@
   "Mute Server": "Bisukan Server",
   "Mute Soundboard": "Bisukan Soundboard",
   "Mute Thread": "Bisukan Utas",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "Volume Bisukan dan Tulikan",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "Durasi bisu",
   "Mute stream audio": "Bisukan audio stream",
   "Mute {name}": "Bisukan {name}",
@@ -3113,8 +3204,16 @@
   "No unused Boosts": "Tidak ada Boost yang belum dipakai",
   "No widgets on screen": "Tidak ada widget di layar",
   "No, just disconnect quietly": "Tidak, putuskan saja diam-diam",
+<<<<<<< HEAD
   "Noice!": "Mantap!",
   "Noise Suppression": "Peredam Bising",
+=======
+  "Nobody yet": "Belum ada siapa pun",
+  "Noice!": "Mantap!",
+  "Noise Suppression": "Peredam Bising",
+  "Noise Suppression off": "Peredam Bising mati",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "Peredam Bising dimatikan, jadi tidak ada profil yang dipilih. Mikrofonmu tetap hanya dikirim di atas level Sensitivitas Input.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "Tidak ada",
   "None of your servers has a tag yet.": "Belum ada server milikmu yang memiliki tag.",
   "Norwegian": "Norwegia",
@@ -3199,6 +3298,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "Di beberapa PC, Windows tidak bisa merekam game dalam layar penuh eksklusif, dan siaranmu membeku. RustCord lalu membuat jendela game satu piksel lebih tinggi selama kamu menyiarkannya, agar Windows bisa merekamnya. Ini bisa sedikit mengurangi performa game.",
   "On the desktop app": "Di aplikasi desktop",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "Di klien desktop, stiker beranimasi saat kursor di atasnya atau difokuskan. Di klien seluler, stiker beranimasi saat ditekan lama.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "Berlaku bersama Volume Notifikasi. Stream yang dimulai dan berhenti dihitung sebagai Gabung dan Keluar, Push to Talk sebagai Bisukan dan Tulikan.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "Aktif sampai kamu mematikannya.",
   "On until {time}.": "Aktif sampai {time}.",
   "Once moderators begin moderating, you can moderate the moderation here.": "Setelah moderator mulai memoderasi, kamu bisa memoderasi moderasinya di sini.",
@@ -3574,6 +3677,11 @@
   "Quiet text": "Teks redup",
   "Quit RustCord": "Keluar dari RustCord",
   "Quote": "Kutip",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "Papan Peringkat RAM",
+  "RAM Leaderboard.": "Papan Peringkat RAM.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "RAM yang dipakai RustCord saja. Ini angka yang ditampilkan {monitor}.",
   "RARE": "LANGKA",
   "REGEX PATTERNS": "POLA REGEX",
@@ -3846,6 +3954,10 @@
   "Right-click to copy its text": "Klik kanan untuk menyalin teksnya",
   "Right-click to copy the address.": "Klik kanan untuk menyalin alamat.",
   "Ring": "Cincin",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "Volume Dering",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "Cincin bercahaya",
   "Ripple": "Riak",
   "Robot": "Robot",
@@ -3887,6 +3999,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "RustCord keluar dari panggilan karena kamu sendirian selama 5 menit.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord mencari versi baru setiap 5 menit dan menampilkan tombol hijau di bagian atas saat ada yang dirilis. Tidak ada yang diunduh.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord belum boleh merekam layar: izinkan di Pengaturan Sistem → Privasi & Keamanan → Perekaman Layar, lalu mulai ulang RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "RustCord tidak mengukur dan tidak mengirim apa pun untuk ini sampai kamu bergabung.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord kini menulis permintaannya ke Discord seperti yang dilakukan browser.",
   "RustCord sends while it hears you speak.": "RustCord mengirim suara saat mendengar kamu berbicara.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "RustCord mengirim suara saat kamu berbicara, di atas level Sensitivitas Input.",
@@ -3909,6 +4025,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "Pintasan keyboard bawaan RustCord. {keys} menampilkannya di mana saja.",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "Sistem mod bawaan RustCord. Plugin dengan tag \"Port Vencord\" bekerja seperti plugin Vencord dengan nama yang sama.",
   "RustCord's language": "Bahasa RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "Permintaan RustCord ke Discord kini semakin mirip dengan permintaan dari browser.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "SALURAN NOTIFIKASI KEAMANAN",
   "SERVER NAME": "NAMA SERVER",
   "SERVER WIDGET": "WIDGET SERVER",
@@ -4090,6 +4210,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "Kirim mikrofonmu hanya saat pintasan ditahan (Suara & Video → Mode Input).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Mengirim permintaan pertemanan satu per satu, agar Discord tidak menandai akunmu.",
   "Sends an alert with the flagged message to a channel.": "Mengirim peringatan berisi pesan yang ditandai ke sebuah saluran.",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "Mengirim semua yang ditangkap mikrofonmu, berapa pun Sensitivitas Input-nya.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "Filter konten sensitif",
   "Sent": "Terkirim",
   "Sent a sticker: {stickerName}": "Mengirim stiker: {stickerName}",
@@ -4177,6 +4301,10 @@
   "Setting: {name}": "Pengaturan: {name}",
   "Settings": "Pengaturan",
   "Settings saved to the file.": "Pengaturan disimpan ke file.",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "Pengaturan menampilkan siapa yang menjalankan RustCord dengan memori paling sedikit. Tidak ada yang masuk daftar tanpa bergabung.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "Beberapa orang sedang mengetik…",
   "Sexual Content": "Konten Seksual",
   "Shake": "Guncang",
@@ -4202,6 +4330,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "Berbagi layar memerlukan macOS 12.3 atau lebih baru",
   "Sharing their screen": "Membagikan layarnya",
   "Sharing your activity (click to stop)": "Membagikan aktivitasmu (klik untuk berhenti)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "Membagikan layarmu kini hanya memakai sekitar setengah waktu prosesor dari sebelumnya.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "Toko",
   "Shop All": "Belanja Semua",
   "Shop All {name}": "Belanja Semua {name}",
@@ -4526,6 +4658,10 @@
   "Stop posting updates from {name} in {server}?": "Berhenti memposting pembaruan dari {name} di {server}?",
   "Stopped watching: {reason}": "Berhenti menonton: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "Menghentikan pengiriman pesan. Anggota melihat pemberitahuan di saluran.",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "Menghentikan dering di perangkat ini. Penelepon tidak diberi tahu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "Stopwatch (1:02:03)",
   "Strawberry Lemonade": "Limun Stroberi",
   "Stream Attenuation": "Peredaman Stream",
@@ -4595,6 +4731,10 @@
   "Switch accounts, sign in, sign out, go wild.": "Ganti akun, masuk, keluar, bebas.",
   "Switch channel": "Ganti saluran",
   "Switch failed, sorry :(": "Gagal beralih, maaf :(",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "Beralih ke jendela atau layar lain saat kamu sedang live. Stream tetap berjalan.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "Menyalakan dan mematikan mengetik senyap.",
   "Switching to a server that's in a closed folder opens that folder.": "Beralih ke server yang ada di folder tertutup akan membuka folder itu.",
   "Symbols": "Simbol",
@@ -4670,6 +4810,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": "Berkat kebaikan seseorang, kamu sekarang punya akses ke fasilitas chat yang lebih seru selama {n} tahun.",
   "Thanks!": "Terima kasih!",
   "That account needs to log in again.": "Akun itu perlu masuk lagi.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "Itu juga menunjukkan kepada mereka, dan kepada Discord, bahwa kamu memakai RustCord.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "Kode itu tidak valid. Periksa dan coba lagi.",
   "That code wasn't accepted.": "Kode itu tidak diterima.",
   "That file has no pinned DMs from Vencord.": "Berkas itu tidak berisi DM tersemat dari Vencord.",
@@ -4682,6 +4826,10 @@
   "That time has already passed.": "Waktu itu sudah lewat.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "Gaya peran \"Holografik\" tidak mengharuskanmu memilih warna apa pun.",
   "The Direct Messages button at the top of the server list closes every open folder.": "Tombol Pesan Langsung di bagian atas daftar server menutup semua folder yang terbuka.",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "Plugin DoNotTrack aktif, jadi RustCord tidak mengirim rata-ratamu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "Pemilih GIF terbuka di GIF favoritmu, bukan di halaman tren.",
   "The GIFs in it stay in your favourites.": "GIF di dalamnya tetap ada di favoritmu.",
   "The Gifting Badge": "Lencana Pemberi Hadiah",
@@ -4689,6 +4837,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "Keuntungan Tag Server diperlukan untuk membuka Paket Lencana.",
   "The Stage will end immediately.": "Stage akan segera berakhir.",
   "The application did not respond.": "Aplikasi tidak merespons.",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "Rata-rata beberapa jam terakhir saat jendela RustCord terbuka, dihitung seperti Memori di Penampil Proses. Setiap sistem menghitung memori dengan cara berbeda, jadi masing-masing punya daftarnya sendiri.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "URL dasar API ListenBrainz-mu.",
   "The base url of your ListenBrainz instance.": "URL dasar instance ListenBrainz-mu.",
   "The bugs won. Press Enter to try again.": "Bug menang. Tekan Enter untuk coba lagi.",
@@ -4790,6 +4942,10 @@
   "These shortcuts work in any app.": "Pintasan ini berfungsi di aplikasi apa pun.",
   "These shortcuts work when focused on a message.": "Pintasan ini berfungsi saat fokus pada sebuah pesan.",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "Penangguhan ini biasanya berakhir setelah kata sandi diubah, tetapi tidak ada jaminan. Jangan pakai akun yang tidak sanggup kamu relakan.",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "Stream pulih sendiri dalam hitungan detik, juga saat seseorang streaming dari ponsel.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "Mereka berhenti mendengarkan Spotify.",
   "Thick": "Tebal",
   "Thickness": "Ketebalan",
@@ -5500,6 +5656,10 @@
   "Which names a message's author shows.": "Nama mana yang ditampilkan untuk pembuat pesan.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "Saat Mode Streamer aktif, kode setiap tautan undangan di obrolan ditampilkan sebagai titik-titik.",
   "While a game is open": "Saat game terbuka",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "Siapa yang menjalankan RustCord dengan memori paling sedikit. Hanya orang yang bergabung yang tercantum.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "Siapa yang berbicara di panggilanmu",
   "Whoops...": "Ups...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "Gambar siapa yang dipakai untuk emoji, hanya untukmu: orang lain melihat milik mereka sendiri. Windows memakai milik Microsoft, Mac dan iPhone milik Apple, serta Android dan sebagian besar desktop Linux milik Google.",
@@ -5516,6 +5676,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows tidak bisa membaca bahasa apa pun milikmu dari gambar. Tambahkan \"Pengenalan karakter optik\" ke salah satunya di pengaturan bahasa Windows.",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows tidak mengizinkan RustCord memakai mikrofonmu. Aktifkan “Izinkan aplikasi desktop mengakses mikrofon Anda” di pengaturan privasi Windows.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows tidak mengizinkan jendela ini dibagikan. Bagikan seluruh layarmu saja.",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Perekaman layar Windows tidak merespons. Mulai ulang PC-mu, lalu coba lagi.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Perekaman layar Windows tidak merespons. Bagikan seluruh layarmu saja, atau mulai ulang PC-mu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "Jawaban pemenang • {pct}%",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "Dengan urutanmu sendiri, Pindahkan ke Atas dan Pindahkan ke Bawah ada di menu klik kanan pesan langsung.",
   "Withdraw": "Tarik",
@@ -5619,7 +5784,13 @@
   "You have to re-join the community before you can use polls again.": "Kamu harus bergabung kembali ke komunitas sebelum bisa menggunakan polling lagi.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "Kamu punya {n} Boost yang belum dipakai. Mem-boost {name} memakai salah satunya.",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "Kamu punya {n} Boost yang belum dipakai. Mem-boost {name} memakai salah satunya.",
+<<<<<<< HEAD
   "You joined voice on another device.": "Kamu bergabung ke suara di perangkat lain.",
+=======
+  "You joined the RAM Leaderboard.": "Kamu bergabung ke Papan Peringkat RAM.",
+  "You joined voice on another device.": "Kamu bergabung ke suara di perangkat lain.",
+  "You left the RAM Leaderboard.": "Kamu keluar dari Papan Peringkat RAM.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "Kamu berhasil melewati semuanya!",
   "You may lose access to some parts of Discord if you break the rules again.": "Kamu bisa kehilangan akses ke beberapa bagian Discord jika melanggar aturan lagi.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "Kamu mungkin mendengar audio tertunda pada 250 ms atau lebih. Jika tidak membaik, putuskan dan bergabung lagi.",
@@ -5688,6 +5859,11 @@
   "You're in demo mode: codes aren't checked.": "Kamu dalam mode demo: kode tidak diperiksa.",
   "You're in demo mode: nothing is sent to Discord.": "Kamu dalam mode demo: tidak ada yang dikirim ke Discord.",
   "You're muted. Unmute to play sounds through your mic.": "Kamu dibisukan. Batalkan bisu untuk memutar suara lewat mikrofonmu.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "Kamu tidak ada di papan peringkat",
+  "You're on the list within a few minutes.": "Kamu akan masuk daftar dalam beberapa menit.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "Kamu dibisukan di server, jadi suara tidak bisa diputar lewat mikrofonmu.",
   "You've already adopted this server's tag": "Kamu sudah memakai tag server ini",
   "You've been gifted a game. Accept the gift to add it to your library.": "Kamu dihadiahi sebuah game. Terima hadiahnya untuk menambahkannya ke pustakamu.",
@@ -5716,6 +5892,10 @@
   "Your Activity": "Aktivitasmu",
   "Your Boosts — {n}": "Boost-mu — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "Tautan Undangan Kustommu akan langsung berhenti berfungsi, tetapi URL-nya akan dicadangkan untukmu selama 30 hari lagi sebelum dilepas.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "Nama Discord dan gambar profilmu",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "Tema Discord-mu",
   "Your Favourites stay saved, even if you toggle this off.": "Favoritmu tetap tersimpan, meskipun kamu mematikan ini.",
   "Your Members Play": "Game yang Dimainkan Anggotamu",
@@ -5743,6 +5923,11 @@
   "Your application to join the server is awaiting review.": "Pengajuanmu untuk bergabung ke server sedang menunggu ditinjau.",
   "Your application to join {guildName} has been denied.": "Pengajuanmu untuk bergabung ke {guildName} ditolak.",
   "Your application to join {guildName} is awaiting review!": "Pengajuanmu untuk bergabung ke {guildName} menunggu ditinjau!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "Rata-rata pemakaian memorimu, dan bahwa kamu memakai {system}",
+  "Your average: {mb}": "Rata-ratamu: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "Lencanamu berkembang saat kamu memberi hadiah. Pengecualian termasuk saat hadiah dikembalikan dananya atau saat penipuan terdeteksi.",
   "Your badges": "Lencanamu",
   "Your camera is on in the call.": "Kameramu menyala di panggilan.",
@@ -5774,6 +5959,11 @@
   "Your message is too long...": "Pesanmu terlalu panjang...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "Pesanmu diterjemahkan sebelum dikirim: Enter menaruh terjemahan di kotak pesan, dan Enter lagi mengirimnya. Klik kanan atau Shift+klik tombol terjemahan untuk mengaktifkan atau menonaktifkan ini.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "Mikrofonmu dikirim hanya saat kamu menahan pintasan, di aplikasi mana pun.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "Mikrofonmu tetap terbuka: semua yang ditangkapnya dikirim.",
+  "Your name, picture and average are deleted from rustcord.app.": "Nama, gambar, dan rata-ratamu dihapus dari rustcord.app.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "Nama panggilanmu tidak bisa diubah di server ini.",
   "Your nickname on this server has been changed to {nickname}.": "Nama panggilanmu di server ini diubah menjadi {nickname}.",
   "Your nickname on this server has been reset.": "Nama panggilanmu di server ini telah direset.",
@@ -5794,6 +5984,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "Servermu {guildName} melanggar aturan Discord tentang [{description}].",
   "Your status stays as it is while you're invisible.": "Statusmu tidak berubah selama kamu tak terlihat.",
   "Your stream ended: {reason}": "Streammu berakhir: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "Streammu tidak bersuara: RustCord tidak bisa merekam suara yang diputar PC ini. Memulai ulang PC mungkin membantu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "Streammu berhenti: {reason}",
   "Your system didn't accept the change.": "Sistemmu tidak menerima perubahan ini.",
   "Your theme decides this itself.": "Temamu yang menentukannya sendiri.",
@@ -5942,6 +6136,10 @@
   "remove the timeout": "hapus timeout",
   "rocks are really old": "batu itu sudah sangat tua",
   "role": "peran",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app menyimpan semua ini, ID penggunamu, dan kapan rata-rata terakhirmu diterima. Tidak ada hal lain yang dikirim, dan semuanya dihapus saat kamu keluar.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "simpan",
   "set up Family Centre": "siapkan Pusat Keluarga",
   "skip this question": "lewati pertanyaan ini",
@@ -5961,6 +6159,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "saluran ini tidak menjalankan enkripsi ujung ke ujung (seseorang di dalamnya, sering kali bot, tidak mendukungnya). RustCord hanya bergabung ke panggilan terenkripsi.",
   "this conversation": "percakapan ini",
   "this server": "server ini",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "stream ini tidak terenkripsi ujung ke ujung, dan RustCord hanya bergabung ke stream yang terenkripsi.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "pengguna ini",
   "threads": "utas",
   "time them out": "timeout mereka",
@@ -5975,6 +6177,10 @@
   "voice channel": "saluran suara",
   "woah how did you get that": "woah, dapat dari mana itu",
   "wow, this looks so cool": "wow, keren banget",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "akun Discord-mu belum berumur 30 hari",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "temanmu",
   "your phone number is changed": "nomor teleponmu diubah",
   "your profile frame is changed": "bingkai profilmu diubah",
@@ -6137,6 +6343,10 @@
   "{n} more friends, groups or servers are gone.": "{n} teman, grup, atau server lainnya hilang.",
   "{n} non-video participant hidden": "{n} peserta tanpa video disembunyikan",
   "{n} non-video participants hidden": "{n} peserta tanpa video disembunyikan",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{n} dari {all} menit. Dihitung selama jendela RustCord terbuka.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n} online",
   "{n} people are in voice": "{n} orang sedang di suara",
   "{n} people are interested": "{n} orang tertarik",
@@ -6171,6 +6381,10 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}/{maxPartySize} Mendengarkan",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} Bermain",
   "{percent}% complete": "{percent}% selesai",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "Peringkat {place} dari {people} di {system}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/bulan",
   "{price}/month billed annually": "{price}/bulan ditagih tahunan",
   "{provider} player": "Pemutar {provider}",

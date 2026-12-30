@@ -736,6 +736,12 @@ fn line_break(paragraph: &Paragraph, job: &LayoutJob, out_rows: &mut Vec<Row>, e
                 // Start a new row:
                 row_start_idx = last_kept_index + 1;
                 row_start_x = paragraph.glyphs[row_start_idx].pos.x;
+<<<<<<< HEAD
+=======
+                // (RustCord: the indentation was the first row's. Kept, it moved a later row
+                // with a word too long for it to the left, out of its place.)
+                first_row_indentation = 0.0;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 row_break_candidates.forget_before_idx(row_start_idx);
             } else {
                 // Found no place to break, so we have to overrun wrap_width.

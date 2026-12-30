@@ -4,8 +4,13 @@
 use std::{
     collections::VecDeque,
     sync::{
+<<<<<<< HEAD
         Mutex,
         atomic::{AtomicU8, AtomicU32, AtomicU64, Ordering},
+=======
+        Arc, Mutex,
+        atomic::{AtomicBool, AtomicU8, AtomicU32, AtomicU64, Ordering},
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     },
     time::{Duration, Instant},
 };
@@ -83,6 +88,11 @@ pub(crate) struct Counters {
     dropped: AtomicU64,
     late: AtomicU64,
     keyframe_requests: AtomicU64,
+<<<<<<< HEAD
+=======
+    /// The share was to have sound, and it can't be recorded.
+    pub no_sound: Arc<AtomicBool>,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     rates: Mutex<Rates>,
 }
 

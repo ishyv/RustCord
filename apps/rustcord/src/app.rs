@@ -80,6 +80,10 @@ pub enum SettingsTab {
     Connections,
     Developer,
     ProcessViewer,
+<<<<<<< HEAD
+=======
+    RamBoard,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// (Only on the PC that can send them.)
     TeamMessages,
     Experimental,
@@ -443,8 +447,11 @@ pub struct RustCord {
     pub uploads: HashMap<Id, Vec<crate::features::PendingUpload>>,
     /// CompressToFit's work on attachments too big to upload.
     pub compression: crate::compress::Compression,
+<<<<<<< HEAD
     /// CrocShare: direct oversized-file transfers in 1-on-1 DMs.
     pub crocshare: crate::crocshare::CrocShareState,
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// "Mark Unread": channel → first unread message (draws the NEW line).
     pub unread_marker: HashMap<Id, Id>,
     /// Messages you missed in the open channel (Discord's blue "N new
@@ -942,6 +949,10 @@ pub struct RustCord {
     pub perf: Perf,
     /// Settings → Performance → Process Viewer: what it has sampled.
     pub process_viewer: crate::ui::process_viewer::ProcessViewer,
+<<<<<<< HEAD
+=======
+    pub ram_board: crate::ui::ram_board::RamBoard,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     /// Says who joins and leaves the call (Rencord's VcNarrator).
     pub narrator: crate::narrator::Narrator,
     /// The game that was in front last, and its program's file name (Game Mode).
@@ -1230,7 +1241,10 @@ impl RustCord {
             forward: None,
             uploads: HashMap::new(),
             compression: Default::default(),
+<<<<<<< HEAD
             crocshare: crate::crocshare::CrocShareState::load_default(),
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             unread_marker: HashMap::new(),
             new_since: None,
             pending_jump: None,
@@ -1441,6 +1455,10 @@ impl RustCord {
             hover_prefetch: None,
             perf: Perf { on: std::env::var("RUSTCORD_PERF").is_ok(), ..Default::default() },
             process_viewer: Default::default(),
+<<<<<<< HEAD
+=======
+            ram_board: Default::default(),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             game_front: None,
             narrator: Default::default(),
             request_log: Default::default(),
@@ -2176,8 +2194,14 @@ impl RustCord {
         self.clear_onboarding();
         self.api_pending.clear();
         self.api_refreshing.clear();
+<<<<<<< HEAD
         // (What it waits for was asked of the session that ended.)
         self.moderation = Default::default();
+=======
+        // (What they wait for was asked of the session that ended.)
+        self.moderation = Default::default();
+        self.ram_board = Default::default();
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         self.apps.clear();
         self.apps_requested.clear();
         self.member_windows.clear();
@@ -2933,6 +2957,10 @@ impl RustCord {
                     self.registry.insert(user, (row, answer.now, at));
                 }
             }
+<<<<<<< HEAD
+=======
+            Event::RamBoard(told) => self.ram_board_told(told),
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             Event::CachedReady(v) => {
                 // Only while nothing live has arrived yet: the real READY
                 // replaces all of this (and marks loaded messages stale).
@@ -3070,8 +3098,16 @@ impl RustCord {
             "CHANNEL_INFO" => self.store.channel_info(&d),
             "VOICE_CHANNEL_STATUS_UPDATE" => self.store.voice_status_update(&d),
             "VOICE_CHANNEL_START_TIME_UPDATE" => self.store.voice_start_time_update(&d),
+<<<<<<< HEAD
             // (Discord asks again after a resume.)
             "RESUMED" => self.store.channel_info_asked.clear(),
+=======
+            "RESUMED" => {
+                // (Discord asks again after a resume.)
+                self.store.channel_info_asked.clear();
+                self.voice_after_resume();
+            }
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
             // Scheduled events, kept up to date from the gateway as in Discord web.
             "GUILD_SCHEDULED_EVENT_CREATE" | "GUILD_SCHEDULED_EVENT_UPDATE" => self.store.scheduled_event_upsert(&d),
             "GUILD_SCHEDULED_EVENT_DELETE" => self.store.scheduled_event_delete(&d),
@@ -3271,6 +3307,7 @@ impl RustCord {
                     self.store.remember_member(g, &m);
                 }
                 let Some(mut msg) = discord::model::read::<Message>(&d) else { return };
+<<<<<<< HEAD
                 // CrocShare intercepts confirmed DM envelopes before unloaded-channel trimming.
                 if let Some(me_id) = self.store.me_id() {
                     if self.rencord.enabled(rencord::plugins::crocshare::ID).is_some()
@@ -3290,6 +3327,8 @@ impl RustCord {
                         self.crocshare.on_confirmed_message(&env, &msg.content, me_id.0);
                     }
                 }
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 self.store.learn_games(&msg.mention_games);
                 self.rencord.message_create(&mut msg);
                 // A post's first message, for its card in the open forum.
@@ -4099,6 +4138,10 @@ let friend = crate::diagnostics::dev_var("RUSTCORD_DEV_CAPTCHA_FRIEND").is_ok();
                     "settings-themes" => SettingsTab::Themes,
                     "settings-plugins" => SettingsTab::Plugins,
                     "settings-process" => SettingsTab::ProcessViewer,
+<<<<<<< HEAD
+=======
+                    "settings-ram" => SettingsTab::RamBoard,
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                     "settings-experimental" => SettingsTab::Experimental,
                     "settings-team" => SettingsTab::TeamMessages,
                     "settings-language" => SettingsTab::Language,
@@ -5178,6 +5221,7 @@ let friend = crate::diagnostics::dev_var("RUSTCORD_DEV_CAPTCHA_FRIEND").is_ok();
 
     /// [`send_prepared`](Self::send_prepared), or with `voice` a voice message: no text,
     /// Discord's voice message flag, and the one upload (the recording) described.
+<<<<<<< HEAD
     pub fn send_prepared_with(&mut self, channel: Id, mut content: String, uploads: Option<Vec<discord::model::Upload>>, used: Option<Vec<String>>, voice: Option<discord::model::VoiceMessageMeta>) {
         let nonce = new_nonce();
         // CrocShare: intercept oversized disk/memory files in 1-on-1 DMs (ordinary attachments & text keep Discord's path).
@@ -5284,6 +5328,9 @@ let friend = crate::diagnostics::dev_var("RUSTCORD_DEV_CAPTCHA_FRIEND").is_ok();
                 }
             }
         }
+=======
+    pub fn send_prepared_with(&mut self, channel: Id, content: String, uploads: Option<Vec<discord::model::Upload>>, used: Option<Vec<String>>, voice: Option<discord::model::VoiceMessageMeta>) {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         // (The message box's files wait for CompressToFit; a voice message
         // brings its own upload.)
         if uploads.is_none() && self.compressing(channel) {
@@ -5296,6 +5343,10 @@ let friend = crate::diagnostics::dev_var("RUSTCORD_DEV_CAPTCHA_FRIEND").is_ok();
             self.new_since = None;
         }
         self.scroll_to_present(channel);
+<<<<<<< HEAD
+=======
+        let nonce = new_nonce();
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let guild_id = self.store.channels.get(&channel).and_then(|c| c.guild_id);
         let Some((out, reply)) = self.written(channel, content, uploads, voice, nonce) else { return };
         // (Not for one that doesn't go out, such as "@silent" and nothing else.)
@@ -7007,6 +7058,7 @@ impl eframe::App for RustCord {
     fn update(&mut self, ctx: &egui::Context, frame: &mut eframe::Frame) {
         crate::video::new_frame();
         self.poll_compression();
+<<<<<<< HEAD
         if let Some(plugin) = self.rencord.enabled(rencord::plugins::crocshare::ID) {
             let folder = plugin.settings.text("managed_folder");
             self.crocshare.set_managed_override(&folder);
@@ -7053,6 +7105,8 @@ impl eframe::App for RustCord {
                 ctx.request_repaint();
             }
         }
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let frame_start = Instant::now();
         crate::emoji::pump_text_emoji(ctx);
         self.store.show_hidden = self.rencord.enabled("ShowHiddenChannels").is_some();
@@ -7246,6 +7300,10 @@ impl eframe::App for RustCord {
         self.check_window_frame(ctx);
         self.typing_tick(ctx);
         self.battery_tick();
+<<<<<<< HEAD
+=======
+        self.ram_board_tick(ctx);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         self.sync_backdrop(ctx);
         // Games the profile cards drew but RustCord doesn't know yet.
         let wanted: Vec<Id> = self.apps_wanted.borrow_mut().drain().filter(|id| self.apps_requested.insert(*id)).collect();

@@ -304,6 +304,10 @@
   "Account Info": "Informazioni dell'account",
   "Account Standing": "Stato dell'account",
   "Account Status": "Stato dell'account",
+<<<<<<< HEAD
+=======
+  "Account safety.": "Sicurezza del tuo account.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "Attivo",
   "Active Now": "Attivi ora",
   "Active Threads": "Thread attivi",
@@ -422,6 +426,10 @@
   "Affected conversations": "Conversazioni interessate",
   "Afrikaans": "afrikaans",
   "After": "Dopo",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "Dopo un problema di rete, le tue chat e la tua chiamata tornano da sole.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "Gruppo d'età",
   "Age-Restricted Channel": "Canale soggetto a limiti di età",
   "Agree to rules": "Accetta le regole",
@@ -538,6 +546,10 @@
   "Also the bell in the message box.": "Anche la campanella nella casella del messaggio.",
   "Alternative formatting": "Formattazione alternativa",
   "Always": "Sempre",
+<<<<<<< HEAD
+=======
+  "Always Open": "Sempre aperto",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "Traduci sempre questo canale",
   "Always animate": "Sempre animati",
   "Always on": "Sempre attivo",
@@ -572,6 +584,10 @@
   "Anonymise by default": "Anonimizza come impostazione predefinita",
   "Anonymise file name: off": "Nome file anonimo: disattivato",
   "Anonymise file name: on": "Nome file anonimo: attivo",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "Un altro PC con questo account ha preso il tuo posto, oppure la tua iscrizione è scaduta dopo un mese. Unisciti di nuovo per essere nella lista.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "Un'altra emoji",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "Un altro programma sta usando il microfono in esclusiva. Chiudi quel programma o scegli un altro dispositivo di ingresso.",
   "Answer a few questions to join {guildName}": "Rispondi a qualche domanda per unirti a {guildName}",
@@ -895,7 +911,11 @@
   "Change Nameplate": "Cambia targhetta nome",
   "Change Nickname": "Cambia nickname",
   "Change Server Icon": "Cambia l'icona del server",
+<<<<<<< HEAD
   "Change Stream": "Cambia streaming",
+=======
+  "Change Windows": "Cambia finestra",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "Cambia il nome e l'icona del gruppo",
   "Change language": "Cambia lingua",
   "Change nickname on this server.": "Cambia nickname su questo server.",
@@ -905,6 +925,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "Cambia la saturazione dei colori, attiva la modalità ad alto contrasto e altro ancora",
   "Change sound": "Cambia suono",
   "Change the topic": "Cambia argomento",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "Cambia quello che trasmetti.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "Cambia il tema dell'app",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "Cambia il suono del tuo microfono. Ascoltalo con il Test del microfono in Voce e video.",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "Cambia l'aspetto e lo stile di tutto RustCord. Il tuo tema di colori resta com'è.",
@@ -1272,8 +1296,15 @@
   "Couldn't find that message (it may have been deleted).": "Impossibile trovare quel messaggio (potrebbe essere stato eliminato).",
   "Couldn't finish linking that account: {e}": "Impossibile completare il collegamento di quell'account: {e}",
   "Couldn't generate the template": "Impossibile generare il modello",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "Impossibile entrare nella chat vocale: {why}",
   "Couldn't leave the group: {e}": "Impossibile lasciare il gruppo: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "Impossibile unirsi alla classifica: {error}",
+  "Couldn't join voice: {why}": "Impossibile entrare nella chat vocale: {why}",
+  "Couldn't leave the group: {e}": "Impossibile lasciare il gruppo: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "Impossibile lasciare la classifica. Riprova più tardi.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "Impossibile lasciare il server: {e}",
   "Couldn't load commands: {error}": "Impossibile caricare i comandi: {error}",
   "Couldn't load messages: {error}": "Impossibile caricare i messaggi: {error}",
@@ -1286,6 +1317,10 @@
   "Couldn't load the first message in this thread.": "Impossibile caricare il primo messaggio di questo thread.",
   "Couldn't load the full profile: {error}": "Impossibile caricare il profilo completo: {error}",
   "Couldn't load the language ({e})": "Impossibile caricare la lingua ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "Impossibile caricare la classifica.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "Impossibile caricare i membri: {error}",
   "Couldn't load the members: {e}": "Impossibile caricare i membri: {e}",
   "Couldn't load the posts: {e}": "Impossibile caricare i post: {e}",
@@ -1524,6 +1559,10 @@
   "Default Keybinds": "Associazione tasti predefinita",
   "Default Permissions": "Permessi predefiniti",
   "Default Themes": "Temi predefiniti",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "Volume utente predefinito",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "Colori predefiniti (nessun gradiente)",
   "Default notifications to only @mentions": "Notifiche predefinite solo per le @menzioni",
   "Default server settings": "Impostazioni predefinite del server",
@@ -1617,6 +1656,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord non ha risposto all'ingresso (nessun permesso o il canale è pieno?)",
   "Discord didn't apply the Boost: {e}": "Discord non ha applicato il potenziamento: {e}",
   "Discord didn't assign a voice server": "Discord non ha assegnato un server vocale",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord non ha confermato il tuo account",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord non ha conteggiato quel tempo di visione: {e}",
   "Discord didn't disable {title}: {e}": "Discord non ha disattivato {title}: {e}",
   "Discord didn't enable {title}: {e}": "Discord non ha attivato {title}: {e}",
@@ -1873,6 +1916,10 @@
   "Every other {weekday}": "Ogni due settimane: {weekday}",
   "Every role is here already. Type to find members.": "Ci sono già tutti i ruoli. Scrivi per trovare dei membri.",
   "Every weekday (Monday to Friday)": "Ogni giorno feriale (da lunedì a venerdì)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "Chiunque apra questa pagina vedrà:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "Tutti",
   "Everyone welcome {who}!": "Date il benvenuto a {who}!",
   "Everything in Basic, plus": "Tutto ciò che c'è in Basic, più",
@@ -2056,6 +2103,10 @@
   "From a specific user": "Da un utente specifico",
   "From gaming, to music, to learning, there's a place for you.": "Dai giochi, alla musica, fino all'apprendimento: c'è un posto per te.",
   "From {u}": "Da {u}",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "Stream bloccati o sfocati.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "Schermo intero",
   "GIF": "GIF",
   "GIFs": "GIF",
@@ -2278,6 +2329,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "Per quanto tempo devi stare lontano dal computer prima che il telefono riceva le notifiche al suo posto.",
   "How loud it speaks, in percent.": "A che volume parla, in percentuale.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Quanto sono forti i suoni dei messaggi, gli squilli in arrivo e i suoni delle chiamate. Le voci nelle chiamate mantengono il proprio volume.",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "A che volume senti le persone in chiamata finché non cambi il loro Volume utente.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "Quanto forte suonano i suoni inviati tramite il tuo microfono, in percentuale. Valgono anche il volume del suono stesso e il tuo Volume Soundboard.",
   "How loud the application's audio sent through your mic is, in percent.": "Volume dell'audio dell'applicazione inviato dal tuo microfono, in percentuale.",
   "How many are in the party. Only shown when Playing; set both party fields.": "Quante persone ci sono nel gruppo. Mostrato solo mentre giochi; compila entrambi i campi del gruppo.",
@@ -2326,6 +2381,10 @@
   "If you want to join in the future, you’ll have to apply again.": "Se vorrai unirti in futuro, dovrai candidarti di nuovo.",
   "Ignore": "Ignora",
   "Ignore & Block": "Ignora e blocca",
+<<<<<<< HEAD
+=======
+  "Ignore a call.": "Ignora una chiamata.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "Ignora i bot",
   "Ignore my messages": "Ignora i miei messaggi",
   "Ignore yourself": "Ignora te stesso",
@@ -2437,6 +2496,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "È successo subito dopo che hai bloccato o sbloccato qualcuno, e Discord potrebbe aver sospeso l'account.",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "È successo subito dopo che hai provato a entrare in un server, e Discord potrebbe aver sospeso l'account.",
   "It may take a few minutes for the DNS record to propagate.": "la propagazione del registro DNS potrebbe richiedere alcuni minuti.",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "Da te smette di squillare, e chi chiama non viene avvisato.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "È installato e parte al prossimo avvio di RustCord. Riavvia per usarlo subito.",
   "It's quiet for now...": "Tutto tranquillo al momento...",
   "It's too late to request a review": "È troppo tardi per richiedere una riesamina",
@@ -2467,9 +2530,17 @@
   "Join a Server": "Unisciti a un server",
   "Join a voice channel to stream.": "Entra in un canale vocale per fare streaming.",
   "Join a voice channel to use the soundboard.": "Entra in un canale vocale per usare la soundboard.",
+<<<<<<< HEAD
   "Join group DMs for you": "Unirsi alle chat di gruppo per te",
   "Join method not available": "Metodo di partecipazione non disponibile",
   "Join servers for you": "Unirsi ai server per te",
+=======
+  "Join and Leave Volume": "Volume quando qualcuno entra o esce",
+  "Join group DMs for you": "Unirsi alle chat di gruppo per te",
+  "Join method not available": "Metodo di partecipazione non disponibile",
+  "Join servers for you": "Unirsi ai server per te",
+  "Join the RAM Leaderboard?": "Vuoi unirti alla classifica RAM?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "Unisciti alla community di RustCord",
   "Join the speakers in {stageChannelHook}": "Unisciti agli speaker in {stageChannelHook}",
   "Join the voice channel to watch.": "Entra nel canale vocale per guardare.",
@@ -2566,6 +2637,10 @@
   "Leave Server": "Esci dal server",
   "Leave Thread": "Abbandona thread",
   "Leave calls when alone": "Lascia le chiamate vuote",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "Vuoi lasciare la classifica RAM?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "Lascia lo stage",
   "Leave the names in servers alone.": "Lascia invariati i nomi nei server.",
   "Leave voice?": "Uscire dal canale vocale?",
@@ -2588,6 +2663,10 @@
   "Levels": "Livelli",
   "Light": "Chiaro",
   "Light skin tone": "Carnagione chiara",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "Condivisione schermo più leggera.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "Chiarezza",
   "Like": "Mi piace",
   "Likes": "Mi piace",
@@ -2661,6 +2740,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "Cerchi i controlli per server? Apri il menu del server e scegli Impostazioni sulla privacy.",
   "Looking for text…": "Ricerca del testo…",
   "Looks like you already claimed this gift.": "Sembra che tu abbia già riscattato questo regalo.",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "Connessioni perse.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "Gli adesivi Lottie non possono essere inviati come link FakeNitro.",
   "Low": "Basso",
   "Luminary": "Luminare",
@@ -2751,6 +2834,10 @@
   "Maximum video height": "Altezza massima del video",
   "May contain sensitive content": "Potrebbe contenere contenuti sensibili",
   "Measuring ping…": "Misurazione del ping…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "Misurazione della memoria in corso",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "Misurazione…",
   "Media": "Media",
   "Media, Files and Links": "Contenuti multimediali, file e link",
@@ -2916,6 +3003,10 @@
   "Mute Server": "Silenzia server",
   "Mute Soundboard": "Silenzia soundboard",
   "Mute Thread": "Silenzia thread",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "Volume quando silenzi microfono o audio",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "Durata silenziamento",
   "Mute stream audio": "Silenzia audio dello streaming",
   "Mute {name}": "Silenzia {name}",
@@ -3112,8 +3203,16 @@
   "No unused Boosts": "Nessun potenziamento inutilizzato",
   "No widgets on screen": "Nessun widget sullo schermo",
   "No, just disconnect quietly": "No, disconnetti e basta",
+<<<<<<< HEAD
   "Noice!": "Ottimo!",
   "Noise Suppression": "Riduzione del rumore",
+=======
+  "Nobody yet": "Ancora nessuno",
+  "Noice!": "Ottimo!",
+  "Noise Suppression": "Riduzione del rumore",
+  "Noise Suppression off": "Senza riduzione del rumore",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "La riduzione del rumore è stata disattivata, quindi non è selezionato alcun profilo. Il microfono viene ancora inviato solo sopra il livello di sensibilità dell'ingresso.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "Nessuno",
   "None of your servers has a tag yet.": "Nessuno dei tuoi server ha ancora un tag.",
   "Normal": "Normale",
@@ -3200,6 +3299,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "Su alcuni PC Windows non riesce a catturare un gioco a schermo intero esclusivo e il tuo stream si blocca. RustCord allora rende la finestra del gioco più alta di un pixel mentre lo trasmetti, così Windows può catturarlo. Questo può costare al gioco un po' di prestazioni.",
   "On the desktop app": "Sull'app desktop",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "Sulla app desktop gli adesivi si animano quando ci passi sopra o se in primo piano. Sulle app per dispositivi, gli adesivi si animano se premuti a lungo.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "Si applica oltre al Volume notifiche. L'inizio e la fine di uno stream contano come entrare e uscire, il Push-to-talk come silenziare microfono e audio.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "Attiva finché non la disattivi.",
   "On until {time}.": "Attiva fino alle {time}.",
   "Once moderators begin moderating, you can moderate the moderation here.": "Quando i moderatori inizieranno a fare il loro lavoro, potrai controllarli da qui.",
@@ -3576,6 +3679,11 @@
   "Quiet text": "Testo tenue",
   "Quit RustCord": "Esci da RustCord",
   "Quote": "Cita",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "Classifica RAM",
+  "RAM Leaderboard.": "Classifica RAM.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "RAM usata solo da RustCord. È il valore mostrato da {monitor}.",
   "RARE": "Rara",
   "REGEX PATTERNS": "PATTERN REGEX",
@@ -3848,6 +3956,10 @@
   "Right-click to copy its text": "Clic destro per copiarne il testo",
   "Right-click to copy the address.": "Clic destro per copiare l'indirizzo.",
   "Ring": "Anello",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "Volume suoneria",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "Anello con bagliore",
   "Ripple": "Increspatura",
   "Robot": "Robot",
@@ -3889,6 +4001,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "RustCord ha lasciato la chiamata perché non c'era nessun altro da 5 minuti.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord cerca nuove versioni ogni 5 minuti e mostra il pulsante verde in alto quando ne esce una. Non viene scaricato nulla.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord non può ancora registrare lo schermo: consentilo in Impostazioni di Sistema → Privacy e sicurezza → Registrazione schermo, poi riavvia RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "RustCord non misura né invia nulla per la classifica finché non ti unisci.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord ora scrive le sue richieste a Discord come fa un browser.",
   "RustCord sends while it hears you speak.": "RustCord invia mentre ti sente parlare.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "RustCord invia mentre parli, sopra il livello di sensibilità di input.",
@@ -3911,6 +4027,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "Le scorciatoie da tastiera integrate di RustCord. {keys} le mostra ovunque.",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "Il sistema di mod integrato di RustCord. I plugin contrassegnati «Vencord port» funzionano come il plugin Vencord con lo stesso nome.",
   "RustCord's language": "La lingua di RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "Le richieste di RustCord a Discord ora somigliano ancora di più a quelle di un browser.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "Canale delle notifiche di sicurezza",
   "SERVER NAME": "Nome del server",
   "SERVER WIDGET": "Widget del server",
@@ -4092,6 +4212,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "Invia il microfono solo mentre la scorciatoia è tenuta premuta (Voce e video → Modalità di input).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Le richieste di amicizia vengono inviate una alla volta, così Discord non segnala il tuo account.",
   "Sends an alert with the flagged message to a channel.": "Invia a un canale un avviso con il messaggio segnalato.",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "Invia tutto ciò che capta il microfono, qualunque sia la sensibilità dell'ingresso.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "Filtri dei contenuti sensibili",
   "Sent": "Inviato",
   "Sent a sticker: {stickerName}": "Invia un adesivo: {stickerName}",
@@ -4180,6 +4304,10 @@
   "Setting: {name}": "Impostazione: {name}",
   "Settings": "Impostazioni",
   "Settings saved to the file.": "Impostazioni salvate nel file.",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "Nelle Impostazioni vedi chi usa RustCord con meno memoria. Nella lista c'è solo chi sceglie di unirsi.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "Vari utenti stanno scrivendo...",
   "Sexual Content": "Contenuto sessuale",
   "Shake": "Scossa",
@@ -4205,6 +4333,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "Per condividere lo schermo serve macOS 12.3 o successivo",
   "Sharing their screen": "Condividendo schermo",
   "Sharing your activity (click to stop)": "Stai condividendo la tua attività (clicca per smettere)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "Condividere lo schermo richiede circa la metà del tempo di processore rispetto a prima.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "Negozio",
   "Shop All": "Mostra tutto",
   "Shop All {name}": "Mostra tutti ({name})",
@@ -4529,6 +4661,10 @@
   "Stop posting updates from {name} in {server}?": "Vuoi smettere di pubblicare gli aggiornamenti di {name} in {server}?",
   "Stopped watching: {reason}": "Hai smesso di guardare: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "Impedisce l'invio del messaggio. I membri vedono un avviso nel canale.",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "Smette di squillare qui. Chi chiama non viene avvisato.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "Cronometro (1:02:03)",
   "Strawberry Lemonade": "Limonata alla fragola",
   "Stream Attenuation": "Attenuazione dello streaming",
@@ -4599,6 +4735,10 @@
   "Switch accounts, sign in, sign out, go wild.": "Cambia account, accedi, disconnettiti, scatenati.",
   "Switch channel": "Cambia canale",
   "Switch failed, sorry :(": "Passaggio non riuscito :(",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "Passa a un'altra finestra o a un altro schermo mentre sei in diretta. Lo stream continua.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "Attiva e disattiva la digitazione silenziosa.",
   "Switching to a server that's in a closed folder opens that folder.": "Passare a un server in una cartella chiusa la apre.",
   "Symbols": "Simboli",
@@ -4674,6 +4814,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": {"plural": "n", "one": "Grazie a un'altra persona generosa, hai ora accesso a benefici della chat migliorati per {n} anno.", "other": "Grazie a un'altra persona generosa, hai ora accesso a benefici della chat migliorati per {n} anni."},
   "Thanks!": "Grazie!",
   "That account needs to log in again.": "Quell'account deve accedere di nuovo.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "Così queste persone, e Discord, sapranno anche che usi RustCord.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "Quel codice non è valido. Controllalo e riprova.",
   "That code wasn't accepted.": "Quel codice non è stato accettato.",
   "That file has no pinned DMs from Vencord.": "In quel file non ci sono messaggi diretti fissati di Vencord.",
@@ -4686,6 +4830,10 @@
   "That time has already passed.": "Quell'ora è già passata.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "Lo stile di ruolo \"Olografico\" non richiede di selezionare alcun colore.",
   "The Direct Messages button at the top of the server list closes every open folder.": "Il pulsante Messaggi diretti in cima all'elenco dei server chiude tutte le cartelle aperte.",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "Il plugin DoNotTrack è attivo, quindi RustCord non invia la tua media.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "Il selettore GIF si apre sulle tue GIF preferite invece che sulle tendenze.",
   "The GIFs in it stay in your favourites.": "Le GIF che contiene restano nei tuoi preferiti.",
   "The Gifting Badge": "Badge dei regali",
@@ -4693,6 +4841,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "È necessario il beneficio delle tag del server per sbloccare i pacchetti di badge.",
   "The Stage will end immediately.": "La conferenza verrà terminata immediatamente.",
   "The application did not respond.": "L'applicazione non ha risposto.",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "La media delle ultime ore con la finestra di RustCord aperta, calcolata come “Memoria” nel Visualizzatore processi. Ogni sistema conta la memoria in modo diverso, quindi ognuno ha la propria lista.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "L'URL di base della tua API ListenBrainz.",
   "The base url of your ListenBrainz instance.": "L'URL di base della tua istanza ListenBrainz.",
   "The bugs won. Press Enter to try again.": "Hanno vinto i bug. Premi Invio per riprovare.",
@@ -4794,6 +4946,10 @@
   "These shortcuts work in any app.": "Queste scorciatoie funzionano in qualsiasi app.",
   "These shortcuts work when focused on a message.": "Queste scorciatoie funzionano quando un messaggio è in primo piano.",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "Di solito queste sospensioni finiscono quando si cambia la password, ma non c'è garanzia. Non usare un account che non puoi permetterti di perdere.",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "Si riprendono da soli in pochi secondi, anche quando qualcuno trasmette da un telefono.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "Questa persona ha smesso di ascoltare Spotify.",
   "Thick": "Spesso",
   "Thickness": "Spessore",
@@ -5506,6 +5662,10 @@
   "Which names a message's author shows.": "Quali nomi mostra l'autore di un messaggio.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "Quando la modalità streamer è attiva, il codice di ogni link di invito nella chat viene mostrato come puntini.",
   "While a game is open": "Mentre è aperto un gioco",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "Chi usa RustCord con meno memoria. Compare solo chi si unisce.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "Chi sta parlando nella tua chiamata",
   "Whoops...": "Oops...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "Con quali disegni vengono mostrate le emoji, solo per te: gli altri vedono le proprie. Windows usa quelle di Microsoft, i Mac e gli iPhone quelle di Apple, Android e la maggior parte dei desktop Linux quelle di Google.",
@@ -5522,6 +5682,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows non riesce a leggere nessuna delle tue lingue nelle immagini. Aggiungi \"Riconoscimento ottico dei caratteri\" a una di esse nelle impostazioni della lingua di Windows.",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows non permette a RustCord di usare il microfono. Attiva “Consenti alle app desktop di accedere al microfono” nelle impostazioni sulla privacy di Windows.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows non permette di condividere questa finestra. Condividi invece l'intero schermo.",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "La cattura dello schermo di Windows non risponde. Riavvia il PC e riprova.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "La cattura dello schermo di Windows non risponde. Condividi invece l'intero schermo o riavvia il PC.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "Risposta vincente • {pct}%",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "Con il tuo ordine, Sposta su e Sposta giù sono nel menu del clic destro di un messaggio diretto.",
   "Withdraw": "Ritira",
@@ -5625,7 +5790,13 @@
   "You have to re-join the community before you can use polls again.": "Devi rientrare nella community prima di poter utilizzare di nuovo i sondaggi.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "Hai {n} potenziamento inutilizzato. Potenziare {name} ne usa uno.",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "Hai {n} potenziamenti inutilizzati. Potenziare {name} ne usa uno.",
+<<<<<<< HEAD
   "You joined voice on another device.": "Sei entrato in chat vocale su un altro dispositivo.",
+=======
+  "You joined the RAM Leaderboard.": "Ora partecipi alla classifica RAM.",
+  "You joined voice on another device.": "Sei entrato in chat vocale su un altro dispositivo.",
+  "You left the RAM Leaderboard.": "Hai lasciato la classifica RAM.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "Hai finito tutto!",
   "You may lose access to some parts of Discord if you break the rules again.": "Potresti perdere l'accesso ad alcune parti di Discord se infrangi di nuovo le regole.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "Potresti notare un ritardo audio a partire da 250 ms. Se non si stabilizza, disconnettiti e rientra.",
@@ -5694,6 +5865,11 @@
   "You're in demo mode: codes aren't checked.": "Sei in modalità demo: i codici non vengono controllati.",
   "You're in demo mode: nothing is sent to Discord.": "Sei in modalità demo: non viene inviato nulla a Discord.",
   "You're muted. Unmute to play sounds through your mic.": "Il tuo microfono è silenziato. Riattivalo per riprodurre suoni tramite il microfono.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "Non sei in classifica",
+  "You're on the list within a few minutes.": "Entro pochi minuti sarai nella lista.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "Il tuo microfono è silenziato nel server, quindi i suoni non possono essere riprodotti tramite il microfono.",
   "You've already adopted this server's tag": "Hai già adottato il tag di questo server",
   "You've been gifted a game. Accept the gift to add it to your library.": "Ti è stato regalato un gioco. Accetta il regalo e aggiungilo nella tua libreria.",
@@ -5722,6 +5898,10 @@
   "Your Activity": "La tua Attività",
   "Your Boosts — {n}": "I tuoi potenziamenti — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "Il tuo link d'invito personalizzato smetterà di funzionare immediatamente, ma l'URL resterà riservato per te per altri 30 giorni prima di essere rilasciato.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "Il tuo nome e la tua immagine del profilo di Discord",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "Il tuo tema di Discord",
   "Your Favourites stay saved, even if you toggle this off.": "I tuoi preferiti restano salvati anche se lo disattivi.",
   "Your Members Play": "I giochi a cui giocate",
@@ -5749,6 +5929,11 @@
   "Your application to join the server is awaiting review.": "La tua candidatura per unirti al server è in attesa di essere esaminata.",
   "Your application to join {guildName} has been denied.": "La tua candidatura al server {guildName} è stata rifiutata.",
   "Your application to join {guildName} is awaiting review!": "La tua candidatura per accedere al server {guildName} è in attesa di essere esaminata!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "Il tuo consumo medio di memoria e che usi {system}",
+  "Your average: {mb}": "La tua media: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "Il tuo badge cresce man mano che fai regali, tranne quando un regalo viene rimborsato o viene rilevata una frode.",
   "Your badges": "I tuoi badge",
   "Your camera is on in the call.": "La tua fotocamera è attiva nella chiamata.",
@@ -5780,6 +5965,11 @@
   "Your message is too long...": "Il tuo messaggio è troppo lungo...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "I tuoi messaggi vengono tradotti prima di essere inviati: Invio mette la traduzione nella casella del messaggio e un altro Invio la manda. Fai clic destro o Shift+clic sul pulsante di traduzione per attivare o disattivare questa funzione.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "Il microfono viene inviato solo mentre tieni premuta la scorciatoia, in qualsiasi app.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "Il microfono resta aperto: viene inviato tutto ciò che capta.",
+  "Your name, picture and average are deleted from rustcord.app.": "Il tuo nome, la tua immagine e la tua media verranno cancellati da rustcord.app.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "Non puoi cambiare il tuo nickname su questo server.",
   "Your nickname on this server has been changed to {nickname}.": "Il tuo nickname su questo server ora è {nickname}.",
   "Your nickname on this server has been reset.": "Il tuo nickname su questo server è stato rimosso.",
@@ -5800,6 +5990,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "Il tuo server {guildName} ha violato le regole di Discord relative a: [{description}].",
   "Your status stays as it is while you're invisible.": "Il tuo stato resta com'è finché sei invisibile.",
   "Your stream ended: {reason}": "Il tuo stream è terminato: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "Il tuo stream è senza audio: RustCord non è riuscito a registrare i suoni di questo PC. Riavviare il PC può aiutare.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "Il tuo stream si è interrotto: {reason}",
   "Your system didn't accept the change.": "Il tuo sistema non ha accettato la modifica.",
   "Your theme decides this itself.": "Lo decide il tuo tema.",
@@ -5948,6 +6142,10 @@
   "remove the timeout": "rimuovere il timeout",
   "rocks are really old": "le rocce sono molto antiche",
   "role": "Ruolo",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app conserva questi dati, il tuo ID utente e quando è arrivata la tua ultima media. Non viene inviato altro e, se lasci la classifica, viene cancellato tutto.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "Salva",
   "set up Family Centre": "Configura il Centro famiglie",
   "skip this question": "saltare questa domanda",
@@ -5967,6 +6165,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "questo canale non usa la crittografia end-to-end (qualcuno al suo interno, spesso un bot, non la supporta). RustCord entra solo nelle chiamate crittografate.",
   "this conversation": "questa conversazione",
   "this server": "questo server",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "questo stream non è crittografato end-to-end e RustCord entra solo in quelli crittografati.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "questo utente",
   "threads": "Thread",
   "time them out": "metterlo in timeout",
@@ -5981,6 +6183,10 @@
   "voice channel": "Canale vocale",
   "woah how did you get that": "ehi, come hai fatto a ottenerlo?",
   "wow, this looks so cool": "wow sembra davvero forte",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "il tuo account Discord ha meno di 30 giorni",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "il tuo amico",
   "your phone number is changed": "cambia il tuo numero di telefono",
   "your profile frame is changed": "cambia la cornice del tuo profilo",
@@ -6140,6 +6346,10 @@
   "{n} more friends, groups or servers are gone.": {"plural": "n", "one": "{n} altro amico, gruppo o server è sparito.", "other": "Altri {n} amici, gruppi o server sono spariti."},
   "{n} non-video participant hidden": "{n} partecipante senza video nascosto",
   "{n} non-video participants hidden": "{n} partecipanti senza video nascosti",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{n} min su {all}. Conta solo il tempo con la finestra di RustCord aperta.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n} online",
   "{n} people are in voice": "{n} persone sono in chat vocale",
   "{n} people are interested": {"plural": "n", "one": "{n} persona ha mostrato interesse", "other": "{n} persone hanno mostrato interesse"},
@@ -6174,6 +6384,10 @@
   "{partySize}/{maxPartySize} Listening": "In ascolto: {partySize} su {maxPartySize}",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} in gioco",
   "{percent}% complete": "{percent}% completato",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "{place} di {people} su {system}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/mese",
   "{price}/month billed annually": "{price} al mese con fatturazione annuale",
   "{provider} player": "Lettore {provider}",

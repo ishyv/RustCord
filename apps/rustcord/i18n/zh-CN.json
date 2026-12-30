@@ -306,6 +306,10 @@
   "Account Info": "账号信息",
   "Account Standing": "账号信誉",
   "Account Status": "账号状态",
+<<<<<<< HEAD
+=======
+  "Account safety.": "帐户安全。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "活动",
   "Active Now": "当前活跃",
   "Active Threads": "活跃子区",
@@ -424,6 +428,10 @@
   "Affected conversations": "受影响的对话",
   "Afrikaans": "南非荷兰语",
   "After": "后",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "网络出现问题后，你的聊天和通话会自动恢复。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "年龄组",
   "Age-Restricted Channel": "有年龄限制的频道",
   "Agree to rules": "同意规则",
@@ -540,6 +548,10 @@
   "Also the bell in the message box.": "也可通过消息框中的铃铛切换。",
   "Alternative formatting": "另一种格式",
   "Always": "总是",
+<<<<<<< HEAD
+=======
+  "Always Open": "麦克风始终开启",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "始终翻译此频道",
   "Always animate": "总是处于动画状态",
   "Always on": "始终开启",
@@ -574,6 +586,10 @@
   "Anonymise by default": "默认匿名化",
   "Anonymise file name: off": "匿名文件名：关",
   "Anonymise file name: on": "匿名文件名：开",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "使用此帐户的另一台 PC 取代了你的位置，或者你的记录满一个月后已过期。重新加入即可再次上榜。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "其他表情符号",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "另一个程序正在独占你的麦克风。请关闭该程序，或选择其他输入设备。",
   "Answer a few questions to join {guildName}": "回答问题以加入 ** {guildName} **",
@@ -900,7 +916,11 @@
   "Change Nameplate": "更改铭牌",
   "Change Nickname": "修改昵称",
   "Change Server Icon": "更改服务器图标",
+<<<<<<< HEAD
   "Change Stream": "更改直播",
+=======
+  "Change Windows": "更换窗口",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "更改群组名称和图标",
   "Change language": "更改语言",
   "Change nickname on this server.": "更改你在此服务器上的昵称。",
@@ -910,6 +930,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "调整色彩饱和度、开启高对比度模式等功能",
   "Change sound": "更改声音",
   "Change the topic": "更改主题",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "更换直播内容。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "更改您的 APP 主题",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "改变你麦克风的声音。可用“语音和视频”中的麦克风测试试听。",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "改变整个 RustCord 的外观和体验。你的颜色主题保持不变。",
@@ -1277,8 +1301,15 @@
   "Couldn't find that message (it may have been deleted).": "找不到该消息（可能已被删除）。",
   "Couldn't finish linking that account: {e}": "无法完成该帐户的关联：{e}",
   "Couldn't generate the template": "无法生成模板",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "无法加入语音：{why}",
   "Couldn't leave the group: {e}": "无法退出群组：{e}",
+=======
+  "Couldn't join the leaderboard: {error}": "无法加入排行榜：{error}",
+  "Couldn't join voice: {why}": "无法加入语音：{why}",
+  "Couldn't leave the group: {e}": "无法退出群组：{e}",
+  "Couldn't leave the leaderboard. Try again later.": "无法离开排行榜。请稍后重试。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "无法离开服务器：{e}",
   "Couldn't load commands: {error}": "无法加载命令：{error}",
   "Couldn't load messages: {error}": "无法加载消息：{error}",
@@ -1291,6 +1322,10 @@
   "Couldn't load the first message in this thread.": "无法加载此子区中的第一条消息。",
   "Couldn't load the full profile: {error}": "无法加载完整个人资料：{error}",
   "Couldn't load the language ({e})": "无法加载语言（{e}）",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "无法加载排行榜。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "无法加载成员：{error}",
   "Couldn't load the members: {e}": "无法加载成员：{e}",
   "Couldn't load the posts: {e}": "无法加载帖子：{e}",
@@ -1529,6 +1564,10 @@
   "Default Keybinds": "默认热键",
   "Default Permissions": "默认权限",
   "Default Themes": "默认主题",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "默认用户音量",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "默认颜色（无渐变）",
   "Default notifications to only @mentions": "将默认通知设为仅 @提及",
   "Default server settings": "默认服务器设置",
@@ -1622,6 +1661,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord 没有回应加入请求（没有权限，或者频道已满？）",
   "Discord didn't apply the Boost: {e}": "Discord 未应用该助力：{e}",
   "Discord didn't assign a voice server": "Discord 没有分配语音服务器",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord 未确认你的帐户",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord 未计入该观看时长：{e}",
   "Discord didn't disable {title}: {e}": "Discord 未停用 {title}：{e}",
   "Discord didn't enable {title}: {e}": "Discord 未启用 {title}：{e}",
@@ -1880,6 +1923,10 @@
   "Every other {weekday}": "每隔一周的{weekday}",
   "Every role is here already. Type to find members.": "所有身份组都已在这里。输入以查找成员。",
   "Every weekday (Monday to Friday)": "每个工作日（周一至周五）",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "加入后，打开此页面的所有人都会看到：",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "所有人",
   "Everyone welcome {who}!": "大家快来欢迎 {who}！",
   "Everything in Basic, plus": "包含 Basic 的全部内容，外加",
@@ -2067,6 +2114,10 @@
   "From a specific user": "来自特定用户",
   "From gaming, to music, to learning, there's a place for you.": "从游戏、音乐到教育，总有你的一片天地。",
   "From {u}": "来自 {u}",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "直播画面冻结或模糊。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "全屏",
   "GIF": "GIF",
   "GIFs": "动图",
@@ -2289,6 +2340,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "你需要离开电脑多久，手机才会改为接收通知。",
   "How loud it speaks, in percent.": "朗读音量（百分比）。",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "消息提示音、来电铃声和通话音效的音量。通话中的语音音量保持不变。",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "通话中每个人的音量，直到你单独更改他们的用户音量为止。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "通过麦克风发送的声音有多响，以百分比计。声音本身的音量和你的声音板音量同样生效。",
   "How loud the application's audio sent through your mic is, in percent.": "通过麦克风发送的应用程序音频的响度（百分比）。",
   "How many are in the party. Only shown when Playing; set both party fields.": "队伍中的人数。仅在游戏中显示；两个队伍字段都要填写。",
@@ -2337,6 +2392,10 @@
   "If you want to join in the future, you’ll have to apply again.": "如果您未来想要加入，需要再次申请。",
   "Ignore": "忽略",
   "Ignore & Block": "忽略和屏蔽",
+<<<<<<< HEAD
+=======
+  "Ignore a call.": "忽略来电。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "忽略机器人",
   "Ignore my messages": "忽略我的消息",
   "Ignore yourself": "忽略自己",
@@ -2448,6 +2507,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "这发生在您屏蔽或解除屏蔽某人之后，Discord 可能已停用该帐户。",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "这发生在您尝试加入服务器之后，Discord 可能已停用该帐户。",
   "It may take a few minutes for the DNS record to propagate.": "DNS 记录传播可能需要几分钟的时间。",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "只停止你这边的铃声，来电者不会得知。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "已安装，将在 RustCord 下次启动时生效。重启即可立即使用。",
   "It's quiet for now...": "现在很安静……",
   "It's too late to request a review": "时效已过，无法申请审核",
@@ -2477,9 +2540,17 @@
   "Join a Server": "加入服务器",
   "Join a voice channel to stream.": "加入语音频道后才能直播。",
   "Join a voice channel to use the soundboard.": "加入语音频道后才能使用声音板。",
+<<<<<<< HEAD
   "Join group DMs for you": "为您加入群组私信",
   "Join method not available": "加入方法不可用",
   "Join servers for you": "为您加入服务器",
+=======
+  "Join and Leave Volume": "加入和离开提示音量",
+  "Join group DMs for you": "为您加入群组私信",
+  "Join method not available": "加入方法不可用",
+  "Join servers for you": "为您加入服务器",
+  "Join the RAM Leaderboard?": "加入内存排行榜？",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "加入 RustCord 社区",
   "Join the speakers in {stageChannelHook}": "加入 {stageChannelHook} 中的发言者",
   "Join the voice channel to watch.": "加入语音频道后才能观看。",
@@ -2576,6 +2647,10 @@
   "Leave Server": "离开服务器",
   "Leave Thread": "离开子区",
   "Leave calls when alone": "独自一人时退出通话",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "离开内存排行榜？",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "离开讲堂",
   "Leave the names in servers alone.": "服务器中的名称保持不变。",
   "Leave voice?": "要退出语音吗？",
@@ -2598,6 +2673,10 @@
   "Levels": "等级",
   "Light": "明亮",
   "Light skin tone": "浅色皮肤",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "更轻量的屏幕分享。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "明度",
   "Like": "推荐",
   "Likes": "赞",
@@ -2671,6 +2750,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "在找各服务器的控制项吗？打开服务器菜单并选择隐私设置。",
   "Looking for text…": "正在查找文字…",
   "Looks like you already claimed this gift.": "看来您已经领取了此礼物。",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "连接中断。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "Lottie 贴纸无法作为 FakeNitro 链接发送。",
   "Low": "低",
   "Luminary": "光辉",
@@ -2761,6 +2844,10 @@
   "Maximum video height": "视频最大高度",
   "May contain sensitive content": "可能包含敏感内容",
   "Measuring ping…": "正在测量延迟……",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "正在测量你的内存占用",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "测量中……",
   "Media": "媒体",
   "Media, Files and Links": "媒体、文件和链接",
@@ -2928,6 +3015,10 @@
   "Mute Server": "静音服务器",
   "Mute Soundboard": "静音声音板",
   "Mute Thread": "将子区静音",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "静音和耳机静音提示音量",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "静音持续时间",
   "Mute stream audio": "静音直播音频",
   "Mute {name}": "将{name}静音",
@@ -3125,8 +3216,16 @@
   "No unused Boosts": "没有未使用的助力",
   "No widgets on screen": "屏幕上没有小工具",
   "No, just disconnect quietly": "不，只是悄悄断开连接",
+<<<<<<< HEAD
   "Noice!": "棒棒哒！",
   "Noise Suppression": "噪音抑制",
+=======
+  "Nobody yet": "还没有人",
+  "Noice!": "棒棒哒！",
+  "Noise Suppression": "噪音抑制",
+  "Noise Suppression off": "噪音抑制已关闭",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "噪音抑制已关闭，因此未选择任何配置文件。你的麦克风声音仍然只在高于输入灵敏度时发送。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "暂无",
   "None of your servers has a tag yet.": "你的服务器都还没有标签。",
   "Normal": "正常",
@@ -3213,6 +3312,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "在某些电脑上，Windows 无法捕获处于独占全屏模式的游戏，你的直播画面会冻结。此时 RustCord 会在你直播期间把游戏窗口加高一个像素，让 Windows 能够捕获它。这可能会让游戏性能略有下降。",
   "On the desktop app": "使用桌面应用",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "在桌面客户端上，贴纸会在鼠标悬停或聚焦时进入动画状态。在移动客户端上，贴纸会在长按时进入动画状态。",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "在通知音量的基础上生效。直播开始和停止算作“加入和离开”，按键说话算作“静音和耳机静音”。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "开启中，直到你将其关闭。",
   "On until {time}.": "开启至 {time}。",
   "Once moderators begin moderating, you can moderate the moderation here.": "当服务器管理员开始管控后，您可以在这里监督他们的管控工作。",
@@ -3593,6 +3696,11 @@
   "Quiet text": "次要文字",
   "Quit RustCord": "退出 RustCord",
   "Quote": "引用",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "内存排行榜",
+  "RAM Leaderboard.": "内存排行榜。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "仅 RustCord 使用的内存。这是 {monitor} 显示的数值。",
   "RARE": "稀有",
   "REGEX PATTERNS": "正则表达式模式",
@@ -3865,6 +3973,10 @@
   "Right-click to copy its text": "右键点击以复制文本",
   "Right-click to copy the address.": "右键点击以复制地址。",
   "Ring": "光环",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "铃声音量",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "发光光环",
   "Ripple": "涟漪",
   "Robot": "机器人",
@@ -3906,6 +4018,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "由于你已独自一人 5 分钟，RustCord 退出了通话。",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord 每 5 分钟查找一次新版本，有新版本时在顶部显示绿色按钮。不会下载任何内容。",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord 尚无法录制屏幕：请在系统设置 → 隐私与安全性 → 录屏中允许，然后重启 RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "在你加入之前，RustCord 不会为此测量或发送任何数据。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord 现在以与浏览器相同的方式编写发往 Discord 的请求。",
   "RustCord sends while it hears you speak.": "当 RustCord 听到你说话时，才会发送声音。",
   "RustCord sends while you speak, above the Input Sensitivity level.": "当你说话的音量高于输入灵敏度时，RustCord 才会发送声音。",
@@ -3928,6 +4044,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "RustCord 内置的键盘快捷键。{keys} 可在任何地方显示它们。",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "RustCord 内置的模组系统。标有“Vencord 移植版”的插件与同名的 Vencord 插件工作方式相同。",
   "RustCord's language": "RustCord 的语言",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "RustCord 发往 Discord 的请求现在更加接近浏览器的请求。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "安全通知频道",
   "SERVER NAME": "服务器名称",
   "SERVER WIDGET": "服务器小工具",
@@ -4108,6 +4228,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "仅在按住快捷键时发送你的麦克风声音（语音和视频 → 输入模式）。",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "逐个发送好友请求，以免 Discord 标记你的帐户。",
   "Sends an alert with the flagged message to a channel.": "向频道发送包含被标记消息的警报。",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "无论输入灵敏度如何，都会发送麦克风收到的所有声音。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "敏感内容过滤器",
   "Sent": "已发送",
   "Sent a sticker: {stickerName}": "已发送一款贴纸：{stickerName}",
@@ -4195,6 +4319,10 @@
   "Setting: {name}": "设置：{name}",
   "Settings": "设置",
   "Settings saved to the file.": "设置已保存到文件。",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "设置中会显示谁的 RustCord 占用内存最少。只有主动加入的人才会上榜。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "多人正在输入...",
   "Sexual Content": "带有色情内容",
   "Shake": "抖动",
@@ -4220,6 +4348,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "屏幕分享需要 macOS 12.3 或更高版本",
   "Sharing their screen": "正在共享其屏幕",
   "Sharing your activity (click to stop)": "正在分享动态（点击停止）",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "分享屏幕所用的处理器时间约为之前的一半。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "商店",
   "Shop All": "购买全部",
   "Shop All {name}": "购买全部 {name}",
@@ -4544,6 +4676,10 @@
   "Stop posting updates from {name} in {server}?": "停止在 {server} 中发布来自 {name} 的更新？",
   "Stopped watching: {reason}": "已停止观看：{reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "阻止消息被发送。成员会在频道中看到提示。",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "停止此设备上的铃声。来电者不会得知。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "秒表（1:02:03）",
   "Strawberry Lemonade": "草莓柠檬汁",
   "Stream Attenuation": "直播语音优先",
@@ -4614,6 +4750,10 @@
   "Switch accounts, sign in, sign out, go wild.": "切换账户、登录、登出、开始狂欢。",
   "Switch channel": "切换频道",
   "Switch failed, sorry :(": "切换失败，抱歉 :(",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "直播时可以切换到其他窗口或屏幕，直播不会中断。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "开启或关闭静默输入。",
   "Switching to a server that's in a closed folder opens that folder.": "切换到已收起文件夹中的服务器时，展开该文件夹。",
   "Symbols": "符号",
@@ -4689,6 +4829,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": "感谢另一位慷慨的人类，您现在可以享用增强聊天特权，有效期持续 {n} 年。",
   "Thanks!": "谢谢！",
   "That account needs to log in again.": "该帐户需要重新登录。",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "这也会让他们和 Discord 知道你在使用 RustCord。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "该验证码无效。请检查后重试。",
   "That code wasn't accepted.": "该验证码未被接受。",
   "That file has no pinned DMs from Vencord.": "该文件中没有 Vencord 置顶的私信。",
@@ -4701,6 +4845,10 @@
   "That time has already passed.": "该时间已经过去了。",
   "The \"Holographic\" role style doesn't require you to select any colors.": "“全息”身份组样式无需选择任何颜色。",
   "The Direct Messages button at the top of the server list closes every open folder.": "点击服务器列表顶部的私信按钮时，关闭所有已展开的文件夹。",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "DoNotTrack 插件已开启，因此 RustCord 不会发送你的平均值。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "GIF 选择器打开时显示你收藏的 GIF，而非热门页面。",
   "The GIFs in it stay in your favourites.": "其中的 GIF 仍保留在收藏中。",
   "The Gifting Badge": "与人玫瑰徽章",
@@ -4708,6 +4856,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "需要服务器标签特权来解锁徽章包。",
   "The Stage will end immediately.": "讲堂即将结束。",
   "The application did not respond.": "应用程序没有响应。",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "RustCord 窗口打开期间最近几小时的平均值，计算方式与进程查看器中的“内存”相同。不同系统计算内存的方式不同，因此各有各的榜单。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "你的 ListenBrainz API 的基础 URL。",
   "The base url of your ListenBrainz instance.": "你的 ListenBrainz 实例的基础 URL。",
   "The bugs won. Press Enter to try again.": "Bug 赢了。按 Enter 再试一次。",
@@ -4809,6 +4961,10 @@
   "These shortcuts work in any app.": "这些快捷键在任何应用中都有效。",
   "These shortcuts work when focused on a message.": "当光标悬停在该信息上时，这些快捷键就会起作用。",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "更改密码后，停用通常就会解除，但无法保证。请勿使用您承受不起失去的帐户。",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "现在会在几秒内自动恢复，有人用手机直播时也一样。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "对方已停止收听 Spotify。",
   "Thick": "粗",
   "Thickness": "粗细",
@@ -5522,6 +5678,10 @@
   "Which names a message's author shows.": "消息作者显示哪些名称。",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "开启主播模式时，聊天中每个邀请链接的代码都显示为圆点。",
   "While a game is open": "游戏打开时",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "看看谁的 RustCord 占用内存最少。只有加入的人才会上榜。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "您通话中的发言者",
   "Whoops...": "啊哦...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "选择用谁的图案绘制表情符号，仅对你生效：其他人看到的是他们自己的。Windows 使用 Microsoft 的，Mac 和 iPhone 使用 Apple 的，Android 和大多数 Linux 桌面使用 Google 的。",
@@ -5538,6 +5698,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows 无法用你的任何语言识别图片中的文字。请在 Windows 的语言设置中为其中一种语言添加“光学字符识别”。",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows 不允许 RustCord 使用你的麦克风。请在 Windows 隐私设置中打开“允许桌面应用访问麦克风”。",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows 不允许分享此窗口。请改为分享整个屏幕。",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Windows 的屏幕捕获没有响应。请重启 PC 后重试。",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Windows 的屏幕捕获没有响应。请改为分享整个屏幕，或重启 PC。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "获胜答案 • {pct}%",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "使用自定义顺序时，私信的右键菜单中会有“上移”和“下移”。",
   "Withdraw": "撤回",
@@ -5641,7 +5806,13 @@
   "You have to re-join the community before you can use polls again.": "您必须重新加入社区，才能再次投票。",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "你有 {n} 个未使用的助力。为 {name} 助力会使用其中一个。",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "你有 {n} 个未使用的助力。为 {name} 助力会使用其中一个。",
+<<<<<<< HEAD
   "You joined voice on another device.": "你已在另一台设备上加入语音。",
+=======
+  "You joined the RAM Leaderboard.": "你已加入内存排行榜。",
+  "You joined voice on another device.": "你已在另一台设备上加入语音。",
+  "You left the RAM Leaderboard.": "你已离开内存排行榜。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "你已全部处理完毕！",
   "You may lose access to some parts of Discord if you break the rules again.": "如果再次违规，您可能会失去对 Discord 的部分访问权限。",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "延迟达到 250 毫秒或更高时，你可能会注意到音频延迟。如果没有恢复，请断开连接后重新加入。",
@@ -5710,6 +5881,11 @@
   "You're in demo mode: codes aren't checked.": "你处于演示模式：不会检查代码。",
   "You're in demo mode: nothing is sent to Discord.": "你处于演示模式：不会向 Discord 发送任何内容。",
   "You're muted. Unmute to play sounds through your mic.": "你已静音。取消静音后才能通过麦克风播放声音。",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "你不在排行榜上",
+  "You're on the list within a few minutes.": "你会在几分钟内上榜。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "你已被服务器静音，因此无法通过麦克风播放声音。",
   "You've already adopted this server's tag": "您已经认领了这个服务器标签",
   "You've been gifted a game. Accept the gift to add it to your library.": "你收到了一份礼物。接受礼物，添加至您的游戏库中。",
@@ -5738,6 +5914,10 @@
   "Your Activity": "您的动态",
   "Your Boosts — {n}": "你的助力 — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "您的自定义邀请链接将立即失效，但该 URL 会为您额外保留30天。",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "你的 Discord 名称和头像",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "你的 Discord 主题",
   "Your Favourites stay saved, even if you toggle this off.": "即使你关闭此项，你的收藏也会保留。",
   "Your Members Play": "共同游玩的游戏",
@@ -5765,6 +5945,11 @@
   "Your application to join the server is awaiting review.": "您加入服务器的申请正在候审。",
   "Your application to join {guildName} has been denied.": "您加入{guildName}的申请被拒绝了。",
   "Your application to join {guildName} is awaiting review!": "您加入{guildName}的申请正在候审！",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "你的平均内存占用，以及你使用的是 {system}",
+  "Your average: {mb}": "你的平均值：{mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "送出更多礼物可以升级徽章（礼物被退款、检测到诈骗等情况例外）。",
   "Your badges": "您的徽章",
   "Your camera is on in the call.": "你的相机在通话中已开启。",
@@ -5796,6 +5981,11 @@
   "Your message is too long...": "你的消息太长了...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "你的消息会在发送前被翻译：按 Enter 键会把译文放入消息框，再按一次 Enter 键即可发送。右键点击或按住 Shift 点击翻译按钮可开启或关闭此功能。",
   "Your microphone is sent only while you hold the shortcut, in any app.": "仅在你按住快捷键时才发送麦克风声音，在任何应用中都有效。",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "你的麦克风始终开启：收到的所有声音都会发送。",
+  "Your name, picture and average are deleted from rustcord.app.": "你的名称、头像和平均值会从 rustcord.app 中删除。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "您不能在此服务器上更改昵称。",
   "Your nickname on this server has been changed to {nickname}.": "您在此服务器上的昵称被更改为{nickname}。",
   "Your nickname on this server has been reset.": "您在此服务器上的昵称已被重置。",
@@ -5816,6 +6006,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "您的服务器{guildName}违反了 Discord 的[{description}]规则。",
   "Your status stays as it is while you're invisible.": "隐身时，你的状态保持不变。",
   "Your stream ended: {reason}": "你的直播已结束：{reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "你的直播没有声音：RustCord 无法录制这台 PC 播放的声音。重启 PC 可能会有帮助。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "你的直播已停止：{reason}",
   "Your system didn't accept the change.": "系统未接受此更改。",
   "Your theme decides this itself.": "这由你的主题自行决定。",
@@ -5964,6 +6158,10 @@
   "remove the timeout": "解除暂时禁言",
   "rocks are really old": "岩石非常古老",
   "role": "身份组",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app 会保存这些信息、你的用户 ID，以及上次收到你平均值的时间。不会发送任何其他内容，离开后这些信息会全部删除。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "保存",
   "set up Family Centre": "设置家庭中心",
   "skip this question": "跳过此问题",
@@ -5983,6 +6181,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "此频道未启用端到端加密（其中有人，通常是机器人，不支持）。RustCord 只加入加密通话。",
   "this conversation": "此对话",
   "this server": "此服务器",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "此直播未进行端到端加密，而 RustCord 只加入加密的直播。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "该用户",
   "threads": "子区",
   "time them out": "暂时禁言对方",
@@ -5997,6 +6199,10 @@
   "voice channel": "语音频道",
   "woah how did you get that": "哇哦你从哪儿搞到的",
   "wow, this looks so cool": "哇，看起来超酷",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "你的 Discord 帐户注册未满 30 天",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "你的朋友",
   "your phone number is changed": "你的手机号码已更改",
   "your profile frame is changed": "你的个人资料边框已更改",
@@ -6160,6 +6366,10 @@
   "{n} more friends, groups or servers are gone.": "另有 {n} 个好友、群组或服务器已消失。",
   "{n} non-video participant hidden": "已隐藏 {n} 名未开视频的参与者",
   "{n} non-video participants hidden": "已隐藏 {n} 名未开视频的参与者",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "已测量 {n}/{all} 分钟。仅在 RustCord 窗口打开时计时。",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n} 人在线",
   "{n} people are in voice": "{n} 人在语音中",
   "{n} people are interested": "{n} 人感兴趣",
@@ -6194,6 +6404,10 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}/{maxPartySize} 正在听",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} 人正在玩",
   "{percent}% complete": "已完成 {percent}%",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "在 {system} 上的 {people} 人中排名 {place}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/月",
   "{price}/month billed annually": "{price}/月，按年度计费",
   "{provider} player": "{provider} 播放器",

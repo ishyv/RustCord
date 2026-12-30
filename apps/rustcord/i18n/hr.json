@@ -305,6 +305,10 @@
   "Account Info": "Informacije o računu",
   "Account Standing": "Stanje računa",
   "Account Status": "Status računa",
+<<<<<<< HEAD
+=======
+  "Account safety.": "Sigurnost računa.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Active": "Aktivne",
   "Active Now": "Trenutačno aktivan",
   "Active Threads": "Aktivne niti",
@@ -422,6 +426,10 @@
   "Affected conversations": "Zahvaćeni razgovori",
   "Afrikaans": "afrikaans",
   "After": "Nakon",
+<<<<<<< HEAD
+=======
+  "After a network problem, your chats and your call come back by themselves.": "Nakon problema s mrežom tvoji se razgovori i poziv vraćaju sami.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Age Group": "Dobna skupina",
   "Age-Restricted Channel": "Kanal s dobnim ograničenjem",
   "Agree to rules": "Prihvati pravila",
@@ -538,6 +546,10 @@
   "Also the bell in the message box.": "Isto što i zvono u okviru za poruku.",
   "Alternative formatting": "Drugačiji format",
   "Always": "Uvijek",
+<<<<<<< HEAD
+=======
+  "Always Open": "Mikrofon uvijek otvoren",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Always Translate This Channel": "Uvijek prevodi ovaj kanal",
   "Always animate": "Uvijek animiraj",
   "Always on": "Uvijek uključeno",
@@ -572,6 +584,10 @@
   "Anonymise by default": "Anonimiziraj prema zadanom",
   "Anonymise file name: off": "Anonimni naziv datoteke: isključeno",
   "Anonymise file name: on": "Anonimni naziv datoteke: uključeno",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "Drugo računalo s ovim računom zauzelo je tvoje mjesto ili je tvoje sudjelovanje isteklo nakon mjesec dana. Ponovno se pridruži da budeš na popisu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Another emoji": "Drugi emoji",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "Drugi program zauzeo je tvoj mikrofon. Zatvori ga ili odaberi drugi ulazni uređaj.",
   "Answer a few questions to join {guildName}": "Odgovori na nekoliko pitanja prije nego se pridružiš {guildName}",
@@ -894,7 +910,11 @@
   "Change Nameplate": "Promijeni pločicu s imenom",
   "Change Nickname": "Mijenjanje nadimka",
   "Change Server Icon": "Promijeni ikonu servera",
+<<<<<<< HEAD
   "Change Stream": "Promijeni stream",
+=======
+  "Change Windows": "Promijeni prozor",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change group name and icon": "Promijeni naziv grupe i ikonu",
   "Change language": "Promijeni jezik",
   "Change nickname on this server.": "Promijeni nadimak na ovom serveru.",
@@ -904,6 +924,10 @@
   "Change saturation of colours, enable high-contrast mode and more": "Promijeni zasićenost boja, omogući način rada visokog kontrasta i još toga",
   "Change sound": "Promijeni zvuk",
   "Change the topic": "Promijeni temu",
+<<<<<<< HEAD
+=======
+  "Change what you stream.": "Promijeni ono što streamaš.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Change your app theme": "Promijeni svoju temu aplikacije",
   "Change your microphone sound. Listen with Mic Test in Voice & Video.": "Promijeni zvuk svog mikrofona. Poslušaj ga pomoću Probe mikrofona u Glas i video.",
   "Changes the look and feel of all of RustCord. Your colour theme stays as it is.": "Mijenja izgled i dojam cijelog RustCorda. Tvoja tema boja ostaje ista.",
@@ -1270,8 +1294,15 @@
   "Couldn't find that message (it may have been deleted).": "Nije pronađena ta poruka (možda je izbrisana).",
   "Couldn't finish linking that account: {e}": "Nije uspjelo dovršavanje povezivanja tog računa: {e}",
   "Couldn't generate the template": "Nije uspjelo generiranje predloška",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "Nije uspjelo pridruživanje glasu: {why}",
   "Couldn't leave the group: {e}": "Nije uspjelo napuštanje grupe: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "Nije uspjelo pridruživanje ljestvici: {error}",
+  "Couldn't join voice: {why}": "Nije uspjelo pridruživanje glasu: {why}",
+  "Couldn't leave the group: {e}": "Nije uspjelo napuštanje grupe: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "Nije uspjelo napuštanje ljestvice. Pokušaj ponovno kasnije.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't leave the server: {e}": "Nije uspjelo napuštanje servera: {e}",
   "Couldn't load commands: {error}": "Nije uspjelo učitavanje naredbi: {error}",
   "Couldn't load messages: {error}": "Nije uspjelo učitavanje poruka: {error}",
@@ -1284,6 +1315,10 @@
   "Couldn't load the first message in this thread.": "Prva poruka u ovoj niti nije se mogla učitati.",
   "Couldn't load the full profile: {error}": "Nije uspjelo učitavanje cijelog profila: {error}",
   "Couldn't load the language ({e})": "Nije uspjelo učitavanje jezika ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "Nije uspjelo učitavanje ljestvice.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Couldn't load the members: {error}": "Članovi se nisu mogli učitati: {error}",
   "Couldn't load the members: {e}": "Nije uspjelo učitavanje članova: {e}",
   "Couldn't load the posts: {e}": "Nije uspjelo učitavanje objava: {e}",
@@ -1522,6 +1557,10 @@
   "Default Keybinds": "Zadani tipkovnički prečaci",
   "Default Permissions": "Dozvole koje su početno zadane",
   "Default Themes": "Zadane teme",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "Zadana glasnoća korisnika",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Default colours (no gradient)": "Zadane boje (bez prijelaza)",
   "Default notifications to only @mentions": "Zadane obavijesti samo za @spominjanja",
   "Default server settings": "Zadane postavke servera",
@@ -1614,6 +1653,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord nije odgovorio na pridruživanje (nema dozvole ili je kanal pun?)",
   "Discord didn't apply the Boost: {e}": "Discord nije primijenio Boost: {e}",
   "Discord didn't assign a voice server": "Discord nije dodijelio glasovni server",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord nije potvrdio tvoj račun",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Discord didn't count that watch time: {e}": "Discord nije uračunao to vrijeme gledanja: {e}",
   "Discord didn't disable {title}: {e}": "Discord nije isključio {title}: {e}",
   "Discord didn't enable {title}: {e}": "Discord nije uključio {title}: {e}",
@@ -1871,6 +1914,10 @@
   "Every other {weekday}": "Svakog drugog tjedna – {weekday}",
   "Every role is here already. Type to find members.": "Sve uloge su već ovdje. Tipkaj da pronađeš članove.",
   "Every weekday (Monday to Friday)": "Svakog radnog dana u tjednu (od ponedjeljka do petka)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "Svatko tko otvori ovu stranicu tada će vidjeti:",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Everyone": "Svi",
   "Everyone welcome {who}!": "Svi poželite dobrodošlicu, s nama je{who}!",
   "Everything in Basic, plus": "Sve iz Basica, plus",
@@ -2055,6 +2102,10 @@
   "From a specific user": "Od određenog korisnika",
   "From gaming, to music, to learning, there's a place for you.": "Od igranja, preko glazbe pa do učenja – za sve što trebaš ima ponešto.",
   "From {u}": "Od {u}",
+<<<<<<< HEAD
+=======
+  "Frozen and blurry streams.": "Zamrznuti i mutni streamovi.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Full Screen": "Prikaz preko cijelog zaslona",
   "GIF": "GIF",
   "GIFs": "GIF-ovi",
@@ -2275,6 +2326,10 @@
   "How long you have to be away from your computer before your phone gets the notifications instead.": "Koliko dugo moraš biti odsutan/na od računala prije nego obavijesti umjesto toga dobije tvoj mobitel.",
   "How loud it speaks, in percent.": "Koliko glasno govori, u postocima.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Koliko su glasni zvukovi poruka, dolazni pozivi i zvukovi poziva. Glasovi u pozivima zadržavaju svoju glasnoću.",
+<<<<<<< HEAD
+=======
+  "How loud people in calls are until you change their own User Volume.": "Koliko glasno čuješ osobe u pozivima dok im ne promijeniš Glasnoću korisnika.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "Koliko su glasni zvukovi poslani kroz tvoj mikrofon, u postocima. Primjenjuju se i glasnoća samog zvuka i tvoja Glasnoća zvučne ploče.",
   "How loud the application's audio sent through your mic is, in percent.": "Koliko je glasan zvuk aplikacije poslan kroz mikrofon, u postocima.",
   "How many are in the party. Only shown when Playing; set both party fields.": "Koliko ih je u grupi. Samo uz „Igra”; postavi oba polja grupe.",
@@ -2323,6 +2378,10 @@
   "If you want to join in the future, you’ll have to apply again.": "Ako se u budućnosti želiš pridružiti, trebat ćeš se opet prijaviti.",
   "Ignore": "Ignoriraj",
   "Ignore & Block": "Zanemari i blokiraj",
+<<<<<<< HEAD
+=======
+  "Ignore a call.": "Ignoriraj poziv.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ignore bots": "Zanemari botove",
   "Ignore my messages": "Zanemari moje poruke",
   "Ignore yourself": "Zanemari sebe",
@@ -2434,6 +2493,10 @@
   "It happened right after you blocked or unblocked someone, and Discord may have suspended the account.": "Dogodilo se odmah nakon blokiranja ili odblokiranja nekoga i Discord je možda suspendirao račun.",
   "It happened right after you tried to join a server, and Discord may have suspended the account.": "Dogodilo se odmah nakon pokušaja pridruživanja serveru i Discord je možda suspendirao račun.",
   "It may take a few minutes for the DNS record to propagate.": "Propagiranje zapisa DNS-a može potrajati nekoliko minuta.",
+<<<<<<< HEAD
+=======
+  "It stops the ringing on your side, and the caller isn't told.": "Kod tebe prestaje zvoniti, a pozivatelj to neće saznati.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "It's installed and starts the next time RustCord does. Restart to use it now.": "Instalirano je i pokreće se pri sljedećem pokretanju RustCorda. Ponovno pokreni da ga koristiš odmah.",
   "It's quiet for now...": "Za sada se ni muha ne čuje...",
   "It's too late to request a review": "Prekasno je da zatražiš pregled",
@@ -2463,9 +2526,17 @@
   "Join a Server": "Pridruži se serveru",
   "Join a voice channel to stream.": "Pridruži se glasovnom kanalu za streamanje.",
   "Join a voice channel to use the soundboard.": "Pridruži se glasovnom kanalu za korištenje zvučne ploče.",
+<<<<<<< HEAD
   "Join group DMs for you": "Pridruživanje grupnim izravnim porukama za tebe",
   "Join method not available": "Taj način pridruživanja nije dostupan",
   "Join servers for you": "Pridruživanje serverima umjesto tebe",
+=======
+  "Join and Leave Volume": "Glasnoća ulaska i izlaska",
+  "Join group DMs for you": "Pridruživanje grupnim izravnim porukama za tebe",
+  "Join method not available": "Taj način pridruživanja nije dostupan",
+  "Join servers for you": "Pridruživanje serverima umjesto tebe",
+  "Join the RAM Leaderboard?": "Pridružiti se ljestvici potrošnje RAM-a?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Join the RustCord community": "Pridruži se RustCord zajednici",
   "Join the speakers in {stageChannelHook}": "Pridruži se govornicima u {stageChannelHook}",
   "Join the voice channel to watch.": "Pridruži se glasovnom kanalu za gledanje.",
@@ -2562,6 +2633,10 @@
   "Leave Server": "Napusti server",
   "Leave Thread": "Napusti nit",
   "Leave calls when alone": "Napusti poziv kad ostaneš sam",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "Napustiti ljestvicu potrošnje RAM-a?",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Leave the Stage": "Napusti pozornicu",
   "Leave the names in servers alone.": "Imena na serverima ostaju kakva jesu.",
   "Leave voice?": "Želiš li napustiti glasovnu značajku?",
@@ -2584,6 +2659,10 @@
   "Levels": "Razine",
   "Light": "Svijetla",
   "Light skin tone": "Svijetlija boja kože",
+<<<<<<< HEAD
+=======
+  "Lighter screen sharing.": "Manje zahtjevno dijeljenje zaslona.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lightness": "Svjetlina boja",
   "Likes": "Likeovi",
   "Limit reached! Release to Cancel": "Ograničeni doseg! Otpusti za odustajanje",
@@ -2655,6 +2734,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "Tražiš postavke po serveru? Otvori izbornik servera i odaberi Postavke privatnosti.",
   "Looking for text…": "Traženje teksta…",
   "Looks like you already claimed this gift.": "Izgleda da si već uzeo/la ovaj dar.",
+<<<<<<< HEAD
+=======
+  "Lost connections.": "Prekidi veze.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Lottie stickers can't be sent as FakeNitro links.": "Lottie naljepnice ne mogu se poslati kao FakeNitro poveznice.",
   "Low": "Niska",
   "Luminary": "Svjetionik",
@@ -2744,6 +2827,10 @@
   "Maximum video height": "Najveća visina videa",
   "May contain sensitive content": "Može sadržati osjetljive riječi",
   "Measuring ping…": "Mjerenje pinga…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "Mjerenje memorije u tijeku",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Measuring…": "Mjerenje…",
   "Media": "Mediji",
   "Media, Files and Links": "Mediji, datoteke i poveznice",
@@ -2910,6 +2997,10 @@
   "Mute Server": "Utišaj server",
   "Mute Soundboard": "Isključi zvuk zvučne ploče",
   "Mute Thread": "Isključi obavijesti niti",
+<<<<<<< HEAD
+=======
+  "Mute and Deafen Volume": "Glasnoća isključivanja mikrofona i zvuka",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Mute duration": "Trajanje utišavanja",
   "Mute stream audio": "Utišaj zvuk streama",
   "Mute {name}": "Isključi mikrofon {name}",
@@ -3107,8 +3198,16 @@
   "No unused Boosts": "Nema neiskorištenih Boostova",
   "No widgets on screen": "Nema widgeta na zaslonu",
   "No, just disconnect quietly": "Ne, samo tiho prekini vezu",
+<<<<<<< HEAD
   "Noice!": "Strava!",
   "Noise Suppression": "Potiskivanje šuma",
+=======
+  "Nobody yet": "Zasad nitko",
+  "Noice!": "Strava!",
+  "Noise Suppression": "Potiskivanje šuma",
+  "Noise Suppression off": "Potiskivanje šuma isključeno",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "Potiskivanje šuma je isključeno pa nijedan profil nije odabran. Tvoj se mikrofon i dalje šalje samo iznad razine Ulazne osjetljivosti.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "None": "Ništa",
   "None of your servers has a tag yet.": "Nijedan tvoj server još nema tag.",
   "Normal": "Normalno",
@@ -3195,6 +3294,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "Na nekim računalima Windows ne može snimiti igru u ekskluzivnom načinu cijelog zaslona i tvoj stream se zamrzne. RustCord tada povisi prozor igre za jedan piksel dok je streamaš, kako bi je Windows mogao snimati. To igru može stajati malo performansi.",
   "On the desktop app": "U aplikaciji za računalo",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "Na klijentu za stolna računala, naljepnice će biti animirane kad se nad njima lebdi ili su u fokusu. Na mobilnom klijenti, naljepnica se animira dugim pritiskom.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "Primjenjuje se i Glasnoća obavijesti. Početak i kraj streama spadaju pod ulazak i izlazak, a Push to Talk pod isključivanje mikrofona i zvuka.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "On until you turn it off.": "Uključeno dok ga ne isključiš.",
   "On until {time}.": "Uključeno do {time}.",
   "Once moderators begin moderating, you can moderate the moderation here.": "Nakon što moderatori započnu moderirati, možeš ovdje moderirati moderiranja.",
@@ -3571,6 +3674,11 @@
   "Quiet text": "Prigušeni tekst",
   "Quit RustCord": "Izađi RustCord",
   "Quote": "Citiraj",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "Ljestvica potrošnje RAM-a",
+  "RAM Leaderboard.": "Ljestvica potrošnje RAM-a.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RAM only RustCord is using. This is the figure {monitor} shows.": "RAM koji koristi samo RustCord. To je broj koji prikazuje {monitor}.",
   "RARE": "Rijedak",
   "REGEX PATTERNS": "REGEX UZORCI",
@@ -3843,6 +3951,10 @@
   "Right-click to copy its text": "Desni klik za kopiranje teksta",
   "Right-click to copy the address.": "Desni klik za kopiranje adrese.",
   "Ring": "Prsten",
+<<<<<<< HEAD
+=======
+  "Ring Volume": "Glasnoća zvona",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Ring with a glow": "Prsten sa sjajem",
   "Ripple": "Mreškanje",
   "Robot": "Robot",
@@ -3884,6 +3996,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "RustCord je napustio poziv jer 5 minuta u njemu nije bilo nikoga osim tebe.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord traži nove verzije svakih 5 minuta i prikazuje zeleni gumb na vrhu kad neka izađe. Ništa se ne preuzima.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord još ne smije snimati zaslon: dopusti to u Postavke sustava → Privatnost i sigurnost → Snimanje zaslona, a zatim ponovno pokreni RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "RustCord za ljestvicu ništa ne mjeri niti šalje dok se ne pridružiš.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord sada piše svoje zahtjeve Discordu onako kako to radi preglednik.",
   "RustCord sends while it hears you speak.": "RustCord šalje dok čuje da govoriš.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "RustCord šalje dok govoriš, iznad razine Ulazne osjetljivosti.",
@@ -3906,6 +4022,10 @@
   "RustCord's built-in keyboard shortcuts. {keys} shows them anywhere.": "RustCordovi ugrađeni prečaci na tipkovnici. {keys} ih prikazuje bilo gdje.",
   "RustCord's built-in mod system. Plugins tagged \"Vencord port\" work like the Vencord plugin with the same name.": "RustCordov ugrađeni sustav modova. Dodaci označeni „port iz Vencorda” rade kao Vencord dodatak istog naziva.",
   "RustCord's language": "Jezik RustCorda",
+<<<<<<< HEAD
+=======
+  "RustCord's requests to Discord are now even closer to a browser's.": "RustCordovi zahtjevi Discordu sada su još sličniji zahtjevima preglednika.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "SAFETY NOTIFICATIONS CHANNEL": "Kanal za sigurnosne obavijesti",
   "SERVER NAME": "Ime servera",
   "SERVER WIDGET": "Server widget",
@@ -4087,6 +4207,10 @@
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "Šalji mikrofon samo dok je prečac pritisnut (Glas i video → Način unosa).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Zahtjevi za prijateljstvo šalju se jedan po jedan kako Discord ne bi označio tvoj račun.",
   "Sends an alert with the flagged message to a channel.": "Šalje upozorenje s označenom porukom na kanal.",
+<<<<<<< HEAD
+=======
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "Šalje sve što mikrofon uhvati, bez obzira na Ulaznu osjetljivost.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Sensitive content filters": "Filtri osjetljivog sadržaja",
   "Sent": "Poslano",
   "Sent a sticker: {stickerName}": "Poslana naljepnica: {stickerName}",
@@ -4175,6 +4299,10 @@
   "Setting: {name}": "Postavka: {name}",
   "Settings": "Postavke",
   "Settings saved to the file.": "Postavke su spremljene u datoteku.",
+<<<<<<< HEAD
+=======
+  "Settings shows who runs RustCord with the least memory. Nobody is on the list without joining it.": "U Postavkama se vidi kod koga RustCord troši najmanje memorije. Na popisu su samo oni koji su se sami pridružili.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Several people are typing…": "Nekoliko ljudi piše...",
   "Sexual Content": "Seksualni sadržaj",
   "Shake": "Tresnja",
@@ -4200,6 +4328,10 @@
   "Sharing the screen needs macOS 12.3 or newer": "Za dijeljenje zaslona potreban je macOS 12.3 ili noviji",
   "Sharing their screen": "Dijeli svoj zaslon",
   "Sharing your activity (click to stop)": "Dijeliš aktivnost (klikni za zaustavljanje)",
+<<<<<<< HEAD
+=======
+  "Sharing your screen takes about half the processor time it took before.": "Dijeljenje zaslona troši otprilike upola manje procesorskog vremena nego prije.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Shop": "Trgovina",
   "Shop All": "Kupi sve",
   "Shop All {name}": "Kupuj nešto iz kategorije {name}",
@@ -4524,6 +4656,10 @@
   "Stop posting updates from {name} in {server}?": "Prestati objavljivati ažuriranja iz {name} na serveru {server}?",
   "Stopped watching: {reason}": "Gledanje zaustavljeno: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "Sprječava slanje poruke. Članovi vide obavijest na kanalu.",
+<<<<<<< HEAD
+=======
+  "Stops the ringing here. The caller isn't told.": "Na ovom uređaju prestaje zvoniti. Pozivatelj to neće saznati.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Stopwatch (1:02:03)": "Štoperica (1:02:03)",
   "Strawberry Lemonade": "Limunada s jagodama",
   "Stream Attenuation": "Prigušenje streama",
@@ -4593,6 +4729,10 @@
   "Switch accounts, sign in, sign out, go wild.": "Prebacuj se s računa na račun, prijavi se, odjavi se, radi što ti srcu volja.",
   "Switch channel": "Promijeni kanal",
   "Switch failed, sorry :(": "Prebacivanje nije uspjelo i žao nam je :(",
+<<<<<<< HEAD
+=======
+  "Switch to another window or screen while you're live. The stream keeps running.": "Prebaci se na drugi prozor ili zaslon dok si uživo. Stream se ne prekida.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Switches silent typing on and off.": "Uključuje i isključuje tiho tipkanje.",
   "Switching to a server that's in a closed folder opens that folder.": "Prebacivanje na server u zatvorenoj mapi otvara tu mapu.",
   "Symbols": "Simboli",
@@ -4668,6 +4808,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": {"plural": "n", "few": "Zahvaljujući nekom širokogrudom biću, od sada imaš pojačane chat pogodnosti u trajanju od {n} godine.", "one": "Zahvaljujući nekom širokogrudom biću, od sada imaš pojačane chat pogodnosti u trajanju od {n} godine.", "other": "Zahvaljujući nekom širokogrudom biću, od sada imaš pojačane chat pogodnosti u trajanju od {n} godina."},
   "Thanks!": "Hvala!",
   "That account needs to log in again.": "Taj se račun mora ponovno prijaviti.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "Tako će i oni i Discord saznati da koristiš RustCord.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "That code isn't valid. Check it and try again.": "Taj kod nije valjan. Provjeri ga i pokušaj ponovno.",
   "That code wasn't accepted.": "Taj kod nije prihvaćen.",
   "That file has no pinned DMs from Vencord.": "U toj datoteci nema prikvačenih izravnih poruka iz Vencorda.",
@@ -4680,6 +4824,10 @@
   "That time has already passed.": "To je vrijeme već prošlo.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "Stil uloge \"Holografski\" ne zahtijeva odabir boja.",
   "The Direct Messages button at the top of the server list closes every open folder.": "Gumb Izravne poruke na vrhu popisa servera zatvara sve otvorene mape.",
+<<<<<<< HEAD
+=======
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "Dodatak DoNotTrack je uključen pa RustCord ne šalje tvoj prosjek.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "Birač GIF-ova otvara se na omiljenima umjesto na popularnima.",
   "The GIFs in it stay in your favourites.": "GIF-ovi iz nje ostaju u favoritima.",
   "The Gifting Badge": "Badge za darivanje",
@@ -4687,6 +4835,10 @@
   "The Server Tag perk is required to unlock Badge Packs.": "Posebna pogodnost Tag servera potrebna je za otključavanje paketa Badge.",
   "The Stage will end immediately.": "Prijelaz će završiti odmah.",
   "The application did not respond.": "Aplikacija nije odgovorila.",
+<<<<<<< HEAD
+=======
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "Prosjek zadnjih sati s otvorenim prozorom RustCorda, mjeren kao Memorija u Pregledu procesa. Svaki sustav drukčije računa memoriju pa svaki ima svoj popis.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "The base url of your ListenBrainz API.": "Osnovni URL tvog ListenBrainz API-ja.",
   "The base url of your ListenBrainz instance.": "Osnovni URL tvoje ListenBrainz instance.",
   "The bugs won. Press Enter to try again.": "Bube su pobijedile. Pritisni Enter za novi pokušaj.",
@@ -4788,6 +4940,10 @@
   "These shortcuts work in any app.": "Ovi prečaci rade u svakoj aplikaciji.",
   "These shortcuts work when focused on a message.": "Ovi prečaci rade kada su usmjereni na poruku.",
   "These suspensions usually end once the password is changed, but there's no guarantee. Don't use an account you can't afford to lose.": "Suspenzija obično završi kad se lozinka promijeni, ali jamstva nema. Nemoj koristiti račun koji si ne možeš priuštiti izgubiti.",
+<<<<<<< HEAD
+=======
+  "They recover by themselves within seconds, also when someone streams from a phone.": "Sami se oporave za nekoliko sekundi, čak i kad netko streama s mobitela.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "They stopped listening to Spotify.": "Prestao/la je slušati Spotify.",
   "Thick": "Debeo",
   "Thickness": "Debljina",
@@ -5499,6 +5655,10 @@
   "Which names a message's author shows.": "Koja se imena prikazuju kod autora poruke.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "Dok je Streamer način rada uključen, kod svake poveznice pozivnice u chatu prikazuje se kao točkice.",
   "While a game is open": "Dok je igra otvorena",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "Kod koga RustCord troši najmanje memorije. Ovdje su samo oni koji su se sami pridružili.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Who's talking in your call": "Tko razgovara u tvom pozivu",
   "Whoops...": "Ups...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "Čijim se sličicama crtaju emoji, samo kod tebe: svi ostali vide svoje. Windows koristi Microsoftove, Macovi i iPhonei Appleove, a Android i većina Linux računala Googleove.",
@@ -5515,6 +5675,11 @@
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows na slikama ne može pročitati nijedan tvoj jezik. Jednom od njih dodaj „Optičko prepoznavanje znakova“ u jezičnim postavkama Windowsa.",
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows ne dopušta RustCordu da koristi tvoj mikrofon. Uključi „Dopusti aplikacijama za stolna računala pristup mikrofonu” u postavkama privatnosti sustava Windows.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows ne dopušta dijeljenje ovog prozora. Podijeli cijeli zaslon.",
+<<<<<<< HEAD
+=======
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Snimanje zaslona u sustavu Windows ne odgovara. Ponovno pokreni računalo pa pokušaj još jednom.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Snimanje zaslona u sustavu Windows ne odgovara. Umjesto prozora podijeli cijeli zaslon ili ponovno pokreni računalo.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Winning answer • {pct}%": "Pobjednički odgovor • {pct}%",
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "Uz vlastiti redoslijed, Pomakni gore i Pomakni dolje nalaze se u izborniku razgovora.",
   "Withdraw": "Povuci",
@@ -5618,7 +5783,13 @@
   "You have to re-join the community before you can use polls again.": "Moraš se ponovno pridružiti zajednici da bi mogao/la ponovno koristiti ankete.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "Imaš {n} neiskorišteni Boost. Boostanje servera {name} troši jedan od njih.",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": {"plural": "n", "few": "Imaš {n} neiskorištena Boosta. Boostanje servera {name} troši jedan od njih.", "one": "Imaš {n} neiskorišteni Boost. Boostanje servera {name} troši jedan od njih.", "other": "Imaš {n} neiskorištenih Boostova. Boostanje servera {name} troši jedan od njih."},
+<<<<<<< HEAD
   "You joined voice on another device.": "Pridružio/la si se glasu na drugom uređaju.",
+=======
+  "You joined the RAM Leaderboard.": "Sada si na ljestvici potrošnje RAM-a.",
+  "You joined voice on another device.": "Pridružio/la si se glasu na drugom uređaju.",
+  "You left the RAM Leaderboard.": "Više nisi na ljestvici potrošnje RAM-a.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You made it through everything!": "Prošao/la si sve!",
   "You may lose access to some parts of Discord if you break the rules again.": "Možeš izgubiti pravo pristupa nekim dijelovima Discorda ako ponovno prekršiš pravila.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "Pri 250 ms ili više možeš primijetiti zakašnjeli zvuk. Ako se ne smiri, odspoji se i pridruži ponovno.",
@@ -5687,6 +5858,11 @@
   "You're in demo mode: codes aren't checked.": "U demo si načinu: kodovi se ne provjeravaju.",
   "You're in demo mode: nothing is sent to Discord.": "U demo si načinu: ništa se ne šalje Discordu.",
   "You're muted. Unmute to play sounds through your mic.": "Mikrofon ti je utišan. Ukini utišavanje za reprodukciju zvukova kroz mikrofon.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "Nisi na ljestvici",
+  "You're on the list within a few minutes.": "Za nekoliko minuta bit ćeš na popisu.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "You're server muted, so sounds can't play through your mic.": "Mikrofon ti je utišan na serveru, pa se zvukovi ne mogu reproducirati kroz njega.",
   "You've already adopted this server's tag": "Već si usvojio/la ovaj tag servera",
   "You've been gifted a game. Accept the gift to add it to your library.": "Dobio/la si igru na dar. Prihvati dar kako bi mogao ući u tvoju biblioteku.",
@@ -5715,6 +5891,10 @@
   "Your Activity": "Tvoja aktivnost",
   "Your Boosts — {n}": "Tvoji Boostovi — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "Tvoj prilagođeni link pozivnice odmah će prestati raditi, ali URL će te čekati još 30 dana prije nego bude prebačen u raspoložive.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "Tvoje ime i profilnu sliku s Discorda",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your Discord theme": "Tvoja Discord tema",
   "Your Favourites stay saved, even if you toggle this off.": "Tvoji Favoriti ostaju spremljeni, čak i ako ovo isključiš.",
   "Your Members Play": "Tvoji članovi igraju",
@@ -5742,6 +5922,11 @@
   "Your application to join the server is awaiting review.": "Tvoja prijava za pridruživanje serveru čeka pregled.",
   "Your application to join {guildName} has been denied.": "Odbijen ti je zahtjev za pridruživanje u {guildName}.",
   "Your application to join {guildName} is awaiting review!": "Tvoja prijava za pristupanje serveru {guildName} čeka na pregled!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, and that you're on {system}": "Tvoju prosječnu potrošnju memorije i to da koristiš {system}",
+  "Your average: {mb}": "Tvoj prosjek: {mb}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "Tvoj badge napreduje dok daruješ. To ne vrijedi samo ako je za dar izvršen povrat sredstava ili ako je otkrivena prijevara.",
   "Your badges": "Tvoji badgevi",
   "Your camera is on in the call.": "Tvoja kamera je uključena u pozivu.",
@@ -5773,6 +5958,11 @@
   "Your message is too long...": "Tvoja je poruka preduga...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "Tvoje se poruke prevode prije slanja: Enter stavlja prijevod u okvir za poruku, a drugi Enter ga šalje. Desni klik ili Shift+klik na gumb za prevođenje uključuje ili isključuje ovo.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "Tvoj mikrofon šalje se samo dok držiš prečac, u bilo kojoj aplikaciji.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "Tvoj mikrofon ostaje otvoren: šalje se sve što uhvati.",
+  "Your name, picture and average are deleted from rustcord.app.": "Tvoje ime, slika i prosjek bit će izbrisani s rustcord.app.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your nickname could not be changed on this server.": "Tvoj nadimak nije moguće promijeniti na ovom serveru.",
   "Your nickname on this server has been changed to {nickname}.": "Tvoj nadimak na ovom serveru promijenjen je u {nickname}.",
   "Your nickname on this server has been reset.": "Tvoj nadimak na ovom serveru je ponovno postavljen.",
@@ -5793,6 +5983,10 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "Tvoj server {guildName} prekršio je Discordova pravila koja se odnose na [{description}].",
   "Your status stays as it is while you're invisible.": "Dok si nevidljiv/a, status se ne mijenja.",
   "Your stream ended: {reason}": "Tvoj stream je završio: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "Tvoj stream nema zvuka: RustCord nije mogao snimiti ono što ovo računalo reproducira. Moglo bi pomoći ponovno pokretanje računala.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "Your stream stopped: {reason}": "Tvoj stream je stao: {reason}",
   "Your system didn't accept the change.": "Tvoj sustav nije prihvatio promjenu.",
   "Your theme decides this itself.": "Tvoja tema sama odlučuje o tome.",
@@ -5941,6 +6135,10 @@
   "remove the timeout": "ukinuti timeout",
   "rocks are really old": "stijene su fakat jako stare",
   "role": "Uloga",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these, your user ID and when your last average came. Nothing else is sent, and leaving deletes it all.": "rustcord.app čuva te podatke, tvoj ID korisnika i vrijeme kad je stigao zadnji prosjek. Ništa se drugo ne šalje, a napuštanjem ljestvice sve se briše.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "save": "Spremi",
   "set up Family Centre": "Postavi Obiteljski centar",
   "skip this question": "preskočiti ovo pitanje",
@@ -5960,6 +6158,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "ovaj kanal nema sveobuhvatno šifriranje (netko u njemu, često bot, ga ne podržava). RustCord se pridružuje samo šifriranim pozivima.",
   "this conversation": "ovaj razgovor",
   "this server": "ovaj server",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "ovaj stream nema sveobuhvatno šifriranje, a RustCord se pridružuje samo šifriranima.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "this user": "ovaj korisnik",
   "threads": "Niti",
   "time them out": "dati mu timeout",
@@ -5974,6 +6176,10 @@
   "voice channel": "Glasovni kanal",
   "woah how did you get that": "nemoj mi to radit', odakle ti sad to",
   "wow, this looks so cool": "vau, ovo izgleda toliko fora",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "tvoj Discord račun mlađi je od 30 dana",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "your mate": "tvoj(a) frend(ica)",
   "your phone number is changed": "tvoj telefonski broj je promijenjen",
   "your profile frame is changed": "okvir tvog profila se mijenja",
@@ -6135,6 +6341,10 @@
   "{n} more friends, groups or servers are gone.": {"plural": "n", "one": "Još {n} prijatelj, grupa ili server je nestao.", "few": "Još {n} prijatelja, grupe ili servera je nestalo.", "other": "Još {n} prijatelja, grupa ili servera je nestalo."},
   "{n} non-video participant hidden": "Skriven {n} sudionik bez videa",
   "{n} non-video participants hidden": {"plural": "n", "few": "Skrivena {n} sudionika bez videa", "one": "Skriven {n} sudionik bez videa", "other": "Skriveno sudionika bez videa: {n}"},
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{n} od {all} min. Računa se vrijeme dok je prozor RustCorda otvoren.",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{n} online": "{n} na mreži",
   "{n} people are in voice": {"plural": "n", "few": "{n} osobe su na glasovnom kanalu", "one": "{n} osoba je na glasovnom kanalu", "other": "{n} osoba je na glasovnom kanalu"},
   "{n} people are interested": {"plural": "n", "few": "{n} osobe su zainteresirane", "one": "{n} osoba je zainteresirana", "other": "{n} osoba je zainteresirano"},
@@ -6169,6 +6379,10 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}/{maxPartySize} sluša",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} igra",
   "{percent}% complete": "Dovršeno {percent}%",
+<<<<<<< HEAD
+=======
+  "{place} of {people} on {system}": "Mjesto {place} od ukupno {people} na sustavu {system}",
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
   "{price}/month": "{price}/mjesec",
   "{price}/month billed annually": "{price} mjesečno naplaćuje se jednom godišnje",
   "{provider} player": "{provider} reproduktor",

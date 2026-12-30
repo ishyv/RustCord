@@ -3,6 +3,7 @@
 // Copyright (c) 2026 Serein contributors. Licensed under MIT OR Apache-2.0; RustCord's
 // modifications are under the same terms. See crates/voice/NOTICE.md.
 //
+<<<<<<< HEAD
 // RustCord changes: none apart from the header.
 //! Small Annex-B H.264 packetizer for a single Go Live video stream.
 use std::{collections::VecDeque, time::Duration};
@@ -14,6 +15,19 @@ const RTP_HEADER: usize = 12;
 const TRANSPORT_OVERHEAD: usize = 20;
 // Reserve the original sequence number added by RFC 4588 retransmission.
 const MAX_PAYLOAD: usize = MTU - RTP_HEADER - TRANSPORT_OVERHEAD - 2;
+=======
+// RustCord changes: room for header extensions; pacing, repairs and the rate are RustCord's
+// own (`video_send.rs`, `congestion.rs`).
+//! Small Annex-B H.264 packetizer for a single Go Live video stream.
+const MTU: usize = 1200;
+const RTP_HEADER: usize = 12;
+/// The header extensions' preamble and body.
+const EXTENSIONS: usize = 4 + crate::video_send::EXTENSION;
+// XChaCha20-Poly1305 tag plus the rtpsize nonce trailer.
+pub(crate) const TRANSPORT_OVERHEAD: usize = 20;
+// Reserve the original sequence number added by RFC 4588 retransmission.
+const MAX_PAYLOAD: usize = MTU - RTP_HEADER - EXTENSIONS - TRANSPORT_OVERHEAD - 2;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 pub(crate) const MAX_FRAGMENTS: usize = 2048;
 const MAX_DAVE_FRAME: usize = 2 * 1024 * 1024 + 64 * 1024;
 
@@ -22,6 +36,7 @@ pub(crate) struct Packet {
     pub payload: Vec<u8>,
 }
 
+<<<<<<< HEAD
 /// libwebrtc's default: the pacer drains at 2.5x the encoder target, so an average frame
 /// leaves in well under its frame interval while keyframes still avoid a line-rate burst.
 const PACING_FACTOR: f64 = 2.5;
@@ -350,6 +365,8 @@ impl History {
     }
 }
 
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 /// Packetize an already DAVE-encrypted Annex-B H.264 frame as RFC 6184 NAL/FU-A RTP.
 pub(crate) fn packetize(
     frame: &[u8],
@@ -467,6 +484,7 @@ fn nalus(frame: &[u8]) -> Result<Vec<&[u8]>, &'static str> {
 
 #[cfg(test)]
 mod tests {
+<<<<<<< HEAD
     #[test]
     fn stream_headroom_requires_consistent_clean_reports() {
         let start = Instant::now();
@@ -538,6 +556,8 @@ mod tests {
         assert_eq!(step(6, Some(0), Some(2_000_000)), 1_600_000);
     }
 
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     use super::*;
     use crate::{crypto::Dave, test_mls::Delivery};
 
@@ -586,7 +606,11 @@ mod tests {
             packets
                 .iter()
                 .all(
+<<<<<<< HEAD
                     |packet| packet.header.len() + packet.payload.len() + TRANSPORT_OVERHEAD <= MTU
+=======
+                    |packet| packet.header.len() + EXTENSIONS + packet.payload.len() + TRANSPORT_OVERHEAD <= MTU
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                 )
         );
         assert_eq!(packets[0].payload[0] & 0x1f, 28);

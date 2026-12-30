@@ -31,6 +31,7 @@ use windows::Win32::UI::Shell::{
 use windows::Win32::UI::WindowsAndMessaging::{EnumWindows, FindWindowExW, GetWindowThreadProcessId, PostMessageW, RegisterWindowMessageW, SendMessageTimeoutW, SMTO_ABORTIFHUNG, WM_CLOSE};
 
 pub const APP: &str = "RustCord";
+<<<<<<< HEAD
 pub const VERSION: &str = match option_env!("RUSTCORD_RELEASE_VERSION") {
     Some(v) => v,
     None => env!("CARGO_PKG_VERSION"),
@@ -44,12 +45,27 @@ pub const LICENSE_FILE: &str = "LICENSE";
 /// Home page and one-line description for this RustCord build.
 pub const WEBSITE: &str = "https://github.com/ishyv/RustCord";
 pub const DESCRIPTION: &str = "Native Discord client with built-in hyv-share direct large-file transfers (bundled croc v11.7.5 + iroh 1.7.0).";
+=======
+pub const VERSION: &str = env!("CARGO_PKG_VERSION");
+pub const EXE: &str = "rustcord.exe";
+pub const UNINSTALLER: &str = "rustcord-uninstall.exe";
+/// RustCord's home page (its repository), and what it is in one line (the
+/// repository's description): the website and comment that Installed apps
+/// and uninstaller tools show next to RustCord.
+pub const WEBSITE: &str = "https://github.com/VRonGitHub/RustCord";
+pub const DESCRIPTION: &str = "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.";
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 /// RustCord's font for the installer's window (Hanken Grotesk, the files the
 /// app builds in from apps/rustcord/fonts/hanken-grotesk), packed next to the
 /// programs: `fonts/<file>` in the archive.
 pub const FONT_FILES: [&str; 4] = ["HankenGrotesk-Regular.ttf", "HankenGrotesk-Medium.ttf", "HankenGrotesk-SemiBold.ttf", "HankenGrotesk-Bold.ttf"];
 const UNINSTALL_KEY: &str = "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\RustCord";
+<<<<<<< HEAD
 /// What the installer and RustCord both read: `AutoUpdate` (0 = off).
+=======
+/// What the installer and RustCord both read: `AutoUpdate` (a DWORD, 0 = off;
+/// missing = on).
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 const SETTINGS_KEY: &str = "Software\\RustCord";
 const AUTO_UPDATE: &str = "AutoUpdate";
 /// Windows' list of what starts when you sign in, where RustCord's
@@ -185,7 +201,11 @@ pub fn create_shortcut(link: &Path, target: &Path) -> Result<(), String> {
         if let Some(dir) = target.parent() {
             sl.SetWorkingDirectory(&wide(dir)).map_err(|e| e.to_string())?;
         }
+<<<<<<< HEAD
         sl.SetDescription(&HSTRING::from("RustCord: native Discord client with hyv-share")).map_err(|e| e.to_string())?;
+=======
+        sl.SetDescription(&HSTRING::from("RustCord: a native Discord client")).map_err(|e| e.to_string())?;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         sl.SetIconLocation(&wide(target), icon).map_err(|e| e.to_string())?;
         let file: IPersistFile = sl.cast().map_err(|e| e.to_string())?;
         file.Save(&wide(link), true).map_err(|e| e.to_string())
@@ -389,12 +409,16 @@ pub fn older(a: &str, b: &str) -> bool {
 pub fn running_from(dir: &Path) -> Vec<u32> {
     // (One that was open during a silent update runs from the file that was
     // moved aside for it.)
+<<<<<<< HEAD
     let files: Vec<HSTRING> = [EXE, CROC_WORKER, CROC_CTL]
         .iter()
         .flat_map(|name| ["exe", "old", "old2"].map(|ext| dir.join(name).with_extension(ext)))
         .filter(|f| f.exists())
         .map(|f| HSTRING::from(f.as_os_str()))
         .collect();
+=======
+    let files: Vec<HSTRING> = [dir.join(EXE), dir.join(EXE).with_extension("old"), dir.join(EXE).with_extension("old2")].iter().filter(|f| f.exists()).map(|f| HSTRING::from(f.as_os_str())).collect();
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     if files.is_empty() {
         return Vec::new();
     }

@@ -1967,7 +1967,13 @@ impl RustCord {
         let screen = ctx.screen_rect();
         let rect = Rect::from_min_max(pos2(screen.left(), screen.top() + super::TITLE_BAR), screen.max);
         // Discord: sidebar `flex: 1 0 218px`, content `flex: 1 1 800px`.
+<<<<<<< HEAD
         let side_w = 218.0 + ((rect.width() - 1018.0) / 2.0).max(0.0);
+=======
+        // (On a whole pixel: half a one between the two would let the app behind show through.)
+        let px = ctx.pixels_per_point();
+        let side_w = ((218.0 + ((rect.width() - 1018.0) / 2.0).max(0.0)) * px).round() / px;
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let side = Rect::from_min_max(rect.min, pos2(rect.left() + side_w, rect.bottom()));
         let content = Rect::from_min_max(pos2(side.right(), rect.top()), rect.max);
         let col_w = (content.width() - 140.0).clamp(240.0, 740.0);
@@ -1976,8 +1982,13 @@ impl RustCord {
         egui::Area::new(egui::Id::new(LAYER)).order(Order::Foreground).fixed_pos(rect.min).constrain(false).show(ctx, |ui| {
             // Covers the app: clicks and hover stop here.
             ui.allocate_exact_size(rect.size(), Sense::click());
+<<<<<<< HEAD
             ui.painter().rect_filled(side, 0.0, t.bg_secondary);
             ui.painter().rect_filled(content, 0.0, t.bg_primary);
+=======
+            ui.painter().rect_filled(rect, 0.0, t.bg_primary);
+            ui.painter().rect_filled(side, 0.0, t.bg_secondary);
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 
             let mut sui = ui.new_child(UiBuilder::new().max_rect(side).layout(Layout::top_down(Align::Min)));
             crate::ui::scroll::vertical().id_salt("ss_sidebar").auto_shrink([false, false]).drag_to_scroll(false).show(&mut sui, |ui| {

@@ -998,7 +998,11 @@ async fn our_camera_is_announced_encrypted_and_sent() {
                     }
                     // Video never leaves before it is announced.
                     let announced = announcement.clone().expect("camera media before its announcement");
+<<<<<<< HEAD
                     let Some(picture) = receivers.push_timed(rtp.ssrc, rtp.sequence, rtp.timestamp, rtp.marker, &rtp.payload) else { continue };
+=======
+                    let Some(picture) = receivers.receive(rtp) else { continue };
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                     let Ok(clear) = bob.session.decrypt(1, davey::MediaType::VIDEO, &picture.data) else { continue };
                     if reported && let Some(tx) = seen_tx.take() {
                         let _ = tx.send((announced, crate::video_codec::is_keyframe(&clear)));

@@ -65,6 +65,7 @@ use std::time::{Duration, Instant};
 
 use crate::team_message::Mailbox;
 
+<<<<<<< HEAD
 /// Internal signed-build number used to order releases and check updates.
 /// Hotfix tags may carry a fourth numeric part (for example 0.4.63.2) while
 /// Cargo.toml keeps strict three-part SemVer. This is deliberately separate
@@ -87,6 +88,21 @@ const DOWNLOADS: &str = "https://github.com/ishyv/RustCord/releases/download/";
 pub const RELEASES_PAGE: &str = "https://github.com/ishyv/RustCord/releases";
 /// RustCord's GitHub page (Settings → About → GitHub).
 pub const REPO_PAGE: &str = "https://github.com/ishyv/RustCord";
+=======
+/// The latest published (not draft, not pre-release) release.
+const LATEST: &str = "https://api.github.com/repos/VRonGitHub/RustCord/releases/latest";
+/// The newest published releases, betas included (for "Get beta updates").
+const RECENT: &str = "https://api.github.com/repos/VRonGitHub/RustCord/releases?per_page=20";
+/// The public page that redirects to the latest release's tag: read when the
+/// API's allowance (60 an hour per address without a login) is used up (#275),
+/// and opened by the green button of a copy that doesn't update itself.
+pub const LATEST_PAGE: &str = "https://github.com/VRonGitHub/RustCord/releases/latest";
+/// Where downloads come from (nothing else is installed).
+const DOWNLOADS: &str = "https://github.com/VRonGitHub/RustCord/releases/download/";
+pub const RELEASES_PAGE: &str = "https://github.com/VRonGitHub/RustCord/releases";
+/// RustCord's GitHub page (Settings → About → GitHub).
+pub const REPO_PAGE: &str = "https://github.com/VRonGitHub/RustCord";
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 /// The public half of RustCord's update key. A download is installed only
 /// with a `.sig` made with its secret half (`rustcord-sign` in apps/setup, run
 /// on the maintainer's PC by build-installer.cmd for the Windows installer and
@@ -94,12 +110,22 @@ pub const REPO_PAGE: &str = "https://github.com/ishyv/RustCord";
 /// a release on GitHub, the account's or a stolen login's, isn't enough to put
 /// code on every installed RustCord.
 const UPDATE_KEY: [u8; 32] = [
+<<<<<<< HEAD
     0xfd, 0x78, 0x0d, 0x99, 0x82, 0x60, 0x91, 0xc3, 0xa4, 0x51, 0x68, 0x71, 0x4b, 0xb5, 0x93, 0x74,
     0x56, 0xf5, 0xd1, 0x86, 0x49, 0x25, 0xff, 0x10, 0x22, 0x69, 0xfe, 0x75, 0x45, 0x3e, 0x66, 0xcd,
 ];
 /// The newest version numbers, `{"stable":"0.4.62"}`: published with this
 /// fork's GitHub releases. A message from the RustCord team may be beside them.
 const NEWEST: &str = "https://github.com/ishyv/RustCord/releases/latest/download/latest.json";
+=======
+    0xcf, 0x95, 0x49, 0x8b, 0x3f, 0xfe, 0xd4, 0xcd, 0x28, 0xdc, 0x07, 0x77, 0x41, 0x33, 0x30, 0x14,
+    0x65, 0x5a, 0xf6, 0x0b, 0xa2, 0x92, 0x9f, 0x45, 0x5a, 0x8c, 0x26, 0x12, 0x45, 0xe9, 0xf0, 0x5a,
+];
+/// The newest version numbers, `{"stable":"0.4.57","beta":"0.4.58-beta.1"}`: a
+/// static file on RustCord's website, written by its build (website/build.mjs)
+/// on every release. A message from the RustCord team may be beside them.
+const NEWEST: &str = "https://rustcord.app/latest.json";
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
 const FIRST_CHECK: Duration = Duration::from_secs(60);
 /// Between two checks on GitHub, and between two looks at [`NEWEST`].
 const EVERY: Duration = Duration::from_secs(6 * 3600);
@@ -194,7 +220,11 @@ impl Updater {
             return None;
         }
         let first = if pretend.is_some() { Duration::from_secs(5) } else { FIRST_CHECK };
+<<<<<<< HEAD
         let version = pretend.unwrap_or_else(|| RELEASE_VERSION.to_string());
+=======
+        let version = pretend.unwrap_or_else(|| env!("CARGO_PKG_VERSION").to_string());
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         let (check_now, wake) = std::sync::mpsc::channel();
         let enabled = switched_on(install.is_some());
         let mut updater = Self {
@@ -465,7 +495,11 @@ impl Install {
         match self {
             #[cfg(windows)]
             Self::Windows(dir) => {
+<<<<<<< HEAD
                 for old in ["rustcord.old", "rustcord.old2", "crocshare-worker.old", "crocshare-worker.old2", "crocshare-ctl.old", "crocshare-ctl.old2"] {
+=======
+                for old in ["rustcord.old", "rustcord.old2"] {
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
                     let _ = std::fs::remove_file(dir.join(old));
                 }
             }
@@ -1161,7 +1195,11 @@ mod tests {
 
     #[test]
     fn the_release_page_names_the_latest_release() {
+<<<<<<< HEAD
         let r = release_at("https://github.com/ishyv/RustCord/releases/tag/v0.4.48").unwrap();
+=======
+        let r = release_at("https://github.com/VRonGitHub/RustCord/releases/tag/v0.4.48").unwrap();
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         assert_eq!(r["tag_name"], "v0.4.48");
         let urls: Vec<&str> = r["assets"].as_array().unwrap().iter().filter_map(|a| a["browser_download_url"].as_str()).collect();
         let (setup, archive) = if cfg!(target_arch = "aarch64") {
@@ -1171,6 +1209,7 @@ mod tests {
         };
         for file in [setup, archive] {
             for suffix in ["", ".sha256", ".sig"] {
+<<<<<<< HEAD
                 let url = format!("https://github.com/ishyv/RustCord/releases/download/v0.4.48/{file}{suffix}");
                 assert!(urls.contains(&url.as_str()));
             }
@@ -1178,6 +1217,15 @@ mod tests {
         assert!(urls.contains(&"https://github.com/ishyv/RustCord/releases/download/v0.4.48/RustCord-0.4.48-macos-universal.dmg"));
         // (Not redirected: no tag, no release.)
         assert!(release_at("https://github.com/ishyv/RustCord/releases/latest").is_none());
+=======
+                let url = format!("https://github.com/VRonGitHub/RustCord/releases/download/v0.4.48/{file}{suffix}");
+                assert!(urls.contains(&url.as_str()));
+            }
+        }
+        assert!(urls.contains(&"https://github.com/VRonGitHub/RustCord/releases/download/v0.4.48/RustCord-0.4.48-macos-universal.dmg"));
+        // (Not redirected: no tag, no release.)
+        assert!(release_at("https://github.com/VRonGitHub/RustCord/releases/latest").is_none());
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         assert!(release_at("https://example.com/releases/tag/v9").is_none());
     }
     use super::{named_version, newer, previous, release_at, signed_by, update_message, work_dir, Status, UPDATE_KEY};
@@ -1354,15 +1402,24 @@ mod tests {
     #[test]
     fn release_pages_open_without_asking_only_when_they_are_rustcords() {
         let page = super::release_page("0.4.50-beta.1");
+<<<<<<< HEAD
         assert_eq!(page, "https://github.com/ishyv/RustCord/releases/tag/v0.4.50-beta.1");
         assert!(super::is_release_page(&page));
         assert!(!super::is_release_page("https://github.com/ishyv/RustCord/releases/tag/v"));
         assert!(!super::is_release_page("https://github.com/ishyv/RustCord/releases/tag/v1/../../../evil"));
         assert!(!super::is_release_page("https://github.com/ishyv/RustCord/releases/tag/v1.0?x=https://evil"));
+=======
+        assert_eq!(page, "https://github.com/VRonGitHub/RustCord/releases/tag/v0.4.50-beta.1");
+        assert!(super::is_release_page(&page));
+        assert!(!super::is_release_page("https://github.com/VRonGitHub/RustCord/releases/tag/v"));
+        assert!(!super::is_release_page("https://github.com/VRonGitHub/RustCord/releases/tag/v1/../../../evil"));
+        assert!(!super::is_release_page("https://github.com/VRonGitHub/RustCord/releases/tag/v1.0?x=https://evil"));
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         assert!(!super::is_release_page("https://github.com/someone/RustCord/releases/tag/v0.4.50"));
     }
 
     #[test]
+<<<<<<< HEAD
     fn runtime_version_prefers_the_release_override() {
         let expected = option_env!("RUSTCORD_RELEASE_VERSION").unwrap_or(env!("CARGO_PKG_VERSION"));
         assert_eq!(super::RELEASE_VERSION, expected);
@@ -1370,6 +1427,8 @@ mod tests {
     }
 
     #[test]
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
     fn versions_compare_by_number() {
         assert!(newer("0.4.39", "0.4.38"));
         assert!(newer("0.10.0", "0.9.2"));
@@ -1377,11 +1436,14 @@ mod tests {
         assert!(!newer("0.4.38", "0.4.38"));
         assert!(!newer("0.4.38", "0.4.39"));
         assert!(!newer("0.4", "0.4.0"));
+<<<<<<< HEAD
         // hyv-share hotfix builds can carry a fourth numeric part between
         // upstream's three-part releases.
         assert!(newer("0.4.62.1", "0.4.62"));
         assert!(newer("0.4.63", "0.4.62.1"));
         assert!(!newer("0.4.62", "0.4.62.1"));
+=======
+>>>>>>> d2b9163d553fe88729e97638dfc293ba4bcd3098
         // Pre-releases: before their version, after the one before it.
         assert!(!newer("0.4.49", "0.4.50-beta.1"));
         assert!(newer("0.4.50-beta.1", "0.4.49"));
