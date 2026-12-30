@@ -21,7 +21,7 @@ pub const CTL_EXE: &str = "crocshare-ctl.exe";
 pub const WORKER_EXE: &str = "crocshare-worker.exe";
 /// hyv-share feature version, independent of RustCord's upstream client
 /// version and of the internal signed-build number used by the updater.
-pub const VERSION: &str = "1.3.5";
+pub const VERSION: &str = "1.3.6";
 
 fn now_unix() -> i64 {
     SystemTime::now().duration_since(UNIX_EPOCH).unwrap_or_default().as_secs() as i64
@@ -92,6 +92,8 @@ pub struct CrocShareState {
     /// Local-only players for completed transfer cards (never persisted).
     pub audio_previews: preview::SharedAudioPreviews,
     pub video_previews: preview::SharedVideoPreviews,
+    /// Per-message native player key -> verified local video path.
+    pub video_sources: std::sync::Arc<std::sync::Mutex<HashMap<String, String>>>,
 }
 
 impl CrocShareState {

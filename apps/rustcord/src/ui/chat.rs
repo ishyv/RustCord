@@ -2823,9 +2823,8 @@ impl RustCord {
             UiAction::CrocReveal(path) => crate::crocshare::CrocShareState::reveal_file(&path),
             UiAction::CrocOpen(path) => crate::crocshare::CrocShareState::open_verified_file(&path),
             UiAction::CrocViewImage(path) => {
-                if let Ok(link) = url::Url::from_file_path(&path) {
+                if let Some(link) = crate::crocshare::preview::local_file_uri(&path) {
                     let size = image::image_dimensions(&path).ok().map(|(w, h)| (w as f32, h as f32));
-                    let link = link.to_string();
                     self.viewer = Some(crate::features::MediaView {
                         image: link.clone(),
                         video: None,
@@ -2955,7 +2954,28 @@ impl RustCord {
                         v.stop();
                     }
                     self.video_channel = self.current_channel;
-                    self.video_player = Some(crate::video_player::VideoPlayer::start(&self.ctx, url, self.prefs.media_muted, self.prefs.media_volume));
+                    let source = self
+                        .crocshare
+                        .video_sources
+                        .lock()
+                        .ok()
+                        .and_then(|sources| sources.get(&url).cloned());
+                    self.video_player = Some(if let Some(source) = source {
+                        crate::video_player::VideoPlayer::start_local(
+                            &self.ctx,
+                            url,
+                            source,
+                            self.prefs.media_muted,
+                            self.prefs.media_volume,
+                        )
+                    } else {
+                        crate::video_player::VideoPlayer::start(
+                            &self.ctx,
+                            url,
+                            self.prefs.media_muted,
+                            self.prefs.media_volume,
+                        )
+                    });
                 }
             },
             UiAction::VideoSeek(url, f) => {
@@ -6461,6 +6481,45 @@ impl RustCord {
             let preview_audio = self.crocshare.audio_previews.clone();
             let preview_video = self.crocshare.video_previews.clone();
             for job in self.crocshare.store.jobs_for_message(m.channel_id.0, m.id.0) {
+                // Completed videos use RustCord's own player and controls, not
+                // the custom preview beneath this loop. The per-message key
+                // lets two messages carrying the same file own separate
+                // players, while `video_sources` maps that key to the verified
+                // local file Media Foundation should open.
+                if job.status == crate::crocshare::store::JobStatus::Completed {
+                    let local_path = if job.direction == crate::crocshare::store::JobDirection::Send {
+                        job.source_path.clone().or_else(|| job.final_path.clone())
+                    } else {
+                        job.final_path.clone()
+                    };
+                    if let Some(path) = local_path.filter(|p| p.is_file()) {
+                        if crate::crocshare::preview::classify(&job.file_name, Some(&path))
+                            == crate::crocshare::preview::PreviewKind::Video
+                        {
+                            let key = format!("hyv-local-video:{}", job.tx_id);
+                            if let Ok(mut sources) = self.crocshare.video_sources.lock() {
+                                sources.insert(key.clone(), path.to_string_lossy().into_owned());
+                            }
+                            let width = ui.available_width().min(560.0);
+                            let height = (width * 9.0 / 16.0).clamp(160.0, 315.0);
+                            let rect = self.video_box(ui, &key, None, vec2(width, height), 8.0, actions);
+                            let hovered = ui.input(|i| i.pointer.hover_pos()).is_some_and(|p| rect.contains(p));
+                            if hovered {
+                                ui.horizontal(|ui| {
+                                    ui.label(RichText::new(&job.file_name).font(crate::crocshare::ui::regular_font(11.5)).color(t.text_muted));
+                                    ui.add_space(6.0);
+                                    if crate::crocshare::ui::media_text_action(ui, "Open", t) {
+                                        actions.push(UiAction::CrocOpen(path.clone()));
+                                    }
+                                    if crate::crocshare::ui::media_text_action(ui, "Show file", t) {
+                                        actions.push(UiAction::CrocReveal(path.clone()));
+                                    }
+                                });
+                            }
+                            continue;
+                        }
+                    }
+                }
                 if let Some(ev) = crate::crocshare::ui::draw_attachment_tile(ui, t, job, &preview_audio, &preview_video) {
                     push_croc(ev, actions);
                 }

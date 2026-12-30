@@ -125,6 +125,22 @@ pub type SharedVideoPreviews = Arc<Mutex<HashMap<String, LocalVideoPreview>>>;
 /// One independent audio player per completed audio card (`tx_id`).
 pub type SharedAudioPreviews = Arc<Mutex<HashMap<String, AudioPlayer>>>;
 
+/// URI form expected by egui_extras' FileLoader: it strips `file://` and a
+/// leading Windows slash, but does NOT percent-decode. `url::Url` turned
+/// spaces into `%20`, so the native viewer tried to open a literal `%20` path
+/// and failed. Build the raw slash-separated path this loader actually reads.
+pub fn local_file_uri(path: &Path) -> Option<String> {
+    let canonical = std::fs::canonicalize(path).ok()?;
+    let raw = canonical.to_string_lossy();
+    let stripped = raw.strip_prefix(r"\\?\").unwrap_or(&raw);
+    let slashed = stripped.replace('\\', "/");
+    Some(if slashed.starts_with('/') {
+        format!("file://{slashed}")
+    } else {
+        format!("file:///{slashed}")
+    })
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -137,5 +153,18 @@ mod tests {
         assert_eq!(classify("main.rs", None), PreviewKind::Code);
         assert_eq!(classify("Dockerfile", None), PreviewKind::Code);
         assert_eq!(classify("archive.zip", None), PreviewKind::File);
+    }
+
+    #[test]
+    fn local_file_uri_keeps_spaces_for_the_file_loader() {
+        let dir = std::env::temp_dir().join(format!("hyv-share uri {}", std::process::id()));
+        let file = dir.join("photo with space.png");
+        std::fs::create_dir_all(&dir).unwrap();
+        std::fs::write(&file, b"png").unwrap();
+        let uri = local_file_uri(&file).unwrap();
+        let _ = std::fs::remove_dir_all(&dir);
+        assert!(uri.starts_with("file:///"), "{uri}");
+        assert!(uri.ends_with("/photo with space.png"), "{uri}");
+        assert!(!uri.contains("%20"), "{uri}");
     }
 }

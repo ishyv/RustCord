@@ -10,7 +10,7 @@ use crate::style::{bold_font, Theme};
 use eframe::egui::{self, Align2, Color32, CursorIcon, FontId, Rect, RichText, Rounding, Sense, Stroke, TextureHandle, Ui, pos2, vec2};
 use std::path::{Path, PathBuf};
 
-fn regular_font(size: f32) -> FontId {
+pub(crate) fn regular_font(size: f32) -> FontId {
     FontId::proportional(size)
 }
 
@@ -265,7 +265,7 @@ fn media_slider(ui: &mut Ui, t: &Theme, value: &mut f32, width: f32) -> egui::Re
     .inner
 }
 
-fn media_text_action(ui: &mut Ui, label: &str, t: &Theme) -> bool {
+pub(crate) fn media_text_action(ui: &mut Ui, label: &str, t: &Theme) -> bool {
     let resp = ui.add(egui::Label::new(RichText::new(label).font(regular_font(12.0)).color(t.text_muted)).sense(Sense::click()));
     let resp = resp.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(label);
     if resp.hovered() {

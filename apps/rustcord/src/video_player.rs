@@ -122,6 +122,10 @@ pub struct VideoState {
 
 pub struct VideoPlayer {
     pub url: String,
+    /// Where the bytes really come from. Native attachments use `url` for
+    /// both; a local hyv-share card uses a per-message key in `url` so two
+    /// messages of the same file never own the same player.
+    source: String,
     shared: Arc<Mutex<Shared>>,
     ctl: Arc<Ctl>,
     pub texture: Option<egui::TextureHandle>,
@@ -415,13 +419,21 @@ impl rodio::Source for StreamSource {
 impl VideoPlayer {
     /// Start playing `url`.
     pub fn start(ctx: &egui::Context, url: String, muted: bool, volume: f32) -> Self {
-        Self::launch(ctx, url, muted, volume, None, false, None)
+        let source = url.clone();
+        Self::launch(ctx, url, source, muted, volume, None, false, None)
+    }
+
+    /// Play a local file under a stable per-message key. The key is what the
+    /// UI compares and seeks by; `source` is the actual file path for the
+    /// native Media Foundation pipeline.
+    pub fn start_local(ctx: &egui::Context, key: String, source: String, muted: bool, volume: f32) -> Self {
+        Self::launch(ctx, key, source, muted, volume, None, false, None)
     }
 
     /// Start playing `url` (from its downloaded copy `local`, if there is
     /// one), from `at` seconds and paused if asked. The position is set
     /// before the threads start, so the sound never begins from the start.
-    fn launch(ctx: &egui::Context, url: String, muted: bool, volume: f32, at: Option<f64>, paused: bool, local: Option<String>) -> Self {
+    fn launch(ctx: &egui::Context, url: String, source: String, muted: bool, volume: f32, at: Option<f64>, paused: bool, local: Option<String>) -> Self {
         let shared = Arc::new(Mutex::new(Shared { loading: true, position: at.unwrap_or(0.0), local: local.clone(), ..Default::default() }));
         let ctl = Arc::new(Ctl::default());
         ctl.paused.store(paused, Ordering::Relaxed);
@@ -430,7 +442,7 @@ impl VideoPlayer {
             *ctl.seek.lock().unwrap_or_else(|e| e.into_inner()) = Some(at);
             *ctl.audio_seek.lock().unwrap_or_else(|e| e.into_inner()) = Some((at, 1));
         }
-        let (sh, c, ctx2, u) = (shared.clone(), ctl.clone(), ctx.clone(), url.clone());
+        let (sh, c, ctx2, u) = (shared.clone(), ctl.clone(), ctx.clone(), source.clone());
         let _ = std::thread::Builder::new().name("rustcord-video".into()).spawn(move || {
             if let Err(e) = run(&u, local, &sh, &c, &ctx2) {
                 if let Ok(mut s) = sh.lock() {
@@ -440,7 +452,7 @@ impl VideoPlayer {
                 ctx2.request_repaint();
             }
         });
-        Self { url, shared, ctl, texture: None, sink: None, audio_started: false, muted, volume: volume.clamp(0.0, 1.0), fullscreen: false, ctx: ctx.clone(), idle_since: None, suspended: None }
+        Self { url, source, shared, ctl, texture: None, sink: None, audio_started: false, muted, volume: volume.clamp(0.0, 1.0), fullscreen: false, ctx: ctx.clone(), idle_since: None, suspended: None }
     }
 
     /// Whether it is suspended (nothing running, see [`Self::suspend`]).
@@ -471,7 +483,7 @@ impl VideoPlayer {
     /// A suspended video, running again at `at` (seconds), paused or not,
     /// from the copy it had downloaded if it had to.
     fn resume(&mut self, at: f64, paused: bool, local: Option<String>) {
-        let mut fresh = VideoPlayer::launch(&self.ctx, self.url.clone(), self.muted, self.volume, (at > 0.0).then_some(at), paused, local);
+        let mut fresh = VideoPlayer::launch(&self.ctx, self.url.clone(), self.source.clone(), self.muted, self.volume, (at > 0.0).then_some(at), paused, local);
         fresh.texture = self.texture.take();
         fresh.fullscreen = self.fullscreen;
         *self = fresh;

@@ -1876,6 +1876,7 @@ impl RustCord {
     pub fn pick_files(&mut self, channel: Id) {
         if let Some(paths) = crate::file_dialog::new().set_title(crate::i18n::tr("Upload a file")).pick_files() {
             self.add_upload_paths(channel, paths);
+            self.compose.focus_composer = true;
         }
     }
 
@@ -1883,6 +1884,7 @@ impl RustCord {
     pub fn pick_folder(&mut self, channel: Id) {
         if let Some(path) = crate::file_dialog::new().set_title("Send a folder with hyv-share").pick_folder() {
             self.add_upload_paths(channel, vec![path]);
+            self.compose.focus_composer = true;
         }
     }
 
