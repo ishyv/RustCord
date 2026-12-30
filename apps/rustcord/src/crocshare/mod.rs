@@ -21,7 +21,7 @@ pub const CTL_EXE: &str = "crocshare-ctl.exe";
 pub const WORKER_EXE: &str = "crocshare-worker.exe";
 /// hyv-share feature version, independent of RustCord's upstream client
 /// version and of the internal signed-build number used by the updater.
-pub const VERSION: &str = "1.3.2";
+pub const VERSION: &str = "1.3.3";
 
 fn now_unix() -> i64 {
     SystemTime::now().duration_since(UNIX_EPOCH).unwrap_or_default().as_secs() as i64
@@ -157,6 +157,17 @@ impl CrocShareState {
     pub fn persist(&self) {
         if let Some(p) = &self.store_path {
             let _ = self.store.save(p);
+        }
+    }
+
+    /// Pumps the completed-media video preview once per app frame, exactly like
+    /// RustCord's native attachment player (not only while the card repaints).
+    pub fn pump_video_preview(&mut self, ctx: &eframe::egui::Context) {
+        if let Ok(mut shared) = self.video_preview.lock() {
+            let preview::LocalVideoPreview { player, audio, .. } = &mut *shared;
+            if let Some(p) = player.as_mut() {
+                let _ = p.pump(ctx, audio);
+            }
         }
     }
 
@@ -373,6 +384,33 @@ impl CrocShareState {
             }
         }
         true
+    }
+
+    /// Receiver already has this exact content (same SHA-256) in the managed
+    /// folder. Confirm the new timeline message without transferring payload
+    /// bytes again. The sender stops its croc worker on this receipt.
+    #[allow(clippy::too_many_arguments)]
+    fn notify_already_have(&mut self, peer: &PairedPeer, tx_id: &str, attempt_id: u32, message_id: Option<u64>, file_name: &str, file_size: u64, sha256: Option<&str>) {
+        self.ensure_ctl();
+        if let Some(ctl) = &mut self.ctl {
+            ctl.send(
+                &format!("reuse-{tx_id}"),
+                &peer.endpoint_id,
+                &ControlMsg {
+                    v: 1,
+                    kind: "already_have".into(),
+                    transfer_id: tx_id.to_string(),
+                    attempt_id,
+                    dm_id: Some(peer.dm_id.to_string()),
+                    message_id: message_id.map(|m| m.to_string()),
+                    file_name: Some(file_name.to_string()),
+                    file_size: Some(file_size),
+                    sha256: sha256.map(str::to_string),
+                    croc_code: None,
+                    sent_ms: now_ms(),
+                },
+            );
+        }
     }
 
     /// Binds a confirmed Discord message ID to any CrocShare job that was sent
@@ -1097,11 +1135,63 @@ impl CrocShareState {
                 let file_name = msg.file_name.unwrap_or_else(|| "file".into());
                 let file_size = msg.file_size.unwrap_or(0);
                 let message_id = msg.message_id.and_then(|s| s.parse::<u64>().ok());
-                let approved;
-                if let Some(existing) = self.store.jobs.iter_mut().find(|j| j.tx_id == msg.transfer_id) {
-                    if existing.status.is_terminal() || existing.direction != JobDirection::Receive {
+                let existing_status = self.store.jobs.iter().find(|j| j.tx_id == msg.transfer_id).map(|j| (j.status, j.direction));
+                if let Some((status, direction)) = existing_status {
+                    if direction != JobDirection::Receive {
                         return;
                     }
+                    if status == JobStatus::Completed {
+                        // Our previous receipt may have been lost. Re-confirm
+                        // the same timeline item without transferring again.
+                        self.notify_already_have(&peer, &msg.transfer_id, msg.attempt_id, message_id, &file_name, file_size, msg.sha256.as_deref());
+                        return;
+                    }
+                    if status.is_terminal() {
+                        return;
+                    }
+                } else if let Some(sha) = msg.sha256.as_deref().filter(|s| s.len() == 64) {
+                    // Content deduplication: the same bytes already exist in
+                    // this receiver's managed folder for this paired chat.
+                    let reused = self.store.jobs.iter().find(|j| {
+                        j.dm_id == peer.dm_id
+                            && j.direction == JobDirection::Receive
+                            && j.status == JobStatus::Completed
+                            && j.file_size == file_size
+                            && j.sha256.as_deref().is_some_and(|old| old.eq_ignore_ascii_case(sha))
+                            && j.final_path.as_ref().is_some_and(|p| p.is_file())
+                    }).and_then(|j| j.final_path.clone());
+                    if let Some(path) = reused {
+                        self.store.jobs.push(TransferJob {
+                            tx_id: msg.transfer_id.clone(),
+                            dm_id: peer.dm_id,
+                            peer_user_id: peer.peer_user_id,
+                            message_id,
+                            pending_nonce: None,
+                            direction: JobDirection::Receive,
+                            file_name: file_name.clone(),
+                            file_size,
+                            source_path: None,
+                            source_mtime_secs: None,
+                            final_path: Some(path),
+                            sha256: msg.sha256.clone(),
+                            attempt_id: msg.attempt_id,
+                            bytes_done: file_size,
+                            bps: 0,
+                            status: JobStatus::Completed,
+                            last_error: None,
+                            created_unix: now_unix(),
+                            attempt_started_unix: now_unix(),
+                            retry_count: 0,
+                            next_retry_unix: 0,
+                            download_approved: true,
+                        });
+                        self.persist();
+                        self.notify_already_have(&peer, &msg.transfer_id, msg.attempt_id, message_id, &file_name, file_size, msg.sha256.as_deref());
+                        return;
+                    }
+                }
+                let approved;
+                if let Some(existing) = self.store.jobs.iter_mut().find(|j| j.tx_id == msg.transfer_id) {
                     if message_id.is_some() && existing.message_id.is_none() {
                         existing.message_id = message_id;
                     }
@@ -1170,6 +1260,27 @@ impl CrocShareState {
                             },
                         );
                     }
+                }
+            }
+            "already_have" => {
+                // The receiver verified it already has exactly these bytes.
+                // Stop our waiting croc process and mark this timeline message
+                // Sent immediately; no payload was sent again.
+                if let Some(mut h) = self.workers.remove(&msg.transfer_id) {
+                    h.cancel();
+                }
+                self.pending_secrets.remove(&msg.transfer_id);
+                if let Some(j) = self.store.jobs.iter_mut().find(|j| {
+                    j.tx_id == msg.transfer_id && j.dm_id == peer.dm_id && j.direction == JobDirection::Send && !j.status.is_terminal()
+                }) {
+                    j.status = JobStatus::Completed;
+                    j.bytes_done = j.file_size;
+                    j.bps = 0;
+                    j.last_error = None;
+                    if let Some(sha) = msg.sha256 {
+                        j.sha256 = Some(sha);
+                    }
+                    self.persist();
                 }
             }
             "resume" => {
@@ -1808,5 +1919,60 @@ mod tests {
         let path = Path::new(r"\\?\C:\Users\A B\AppData\Local\RustCord\cache\CrocShare\release, notes.zip");
         assert_eq!(explorer_select_arg(path), r#"/select,"C:\Users\A B\AppData\Local\RustCord\cache\CrocShare\release, notes.zip""#);
         assert_eq!(explorer_select_arg(Path::new(r"\\?\UNC\server\share\a b.zip")), r#"/select,"\\server\share\a b.zip""#);
+    }
+
+    #[test]
+    fn receiver_reuses_verified_duplicate_and_sender_stops_immediately() {
+        let (dir_b, mut bob) = temp_state("bob-dedupe", BOB_KEY);
+        let alice_ep = protocol::endpoint_id_from_secret_bytes(&[0x11; 32]);
+        bob.store.paired.insert(42, PairedPeer { dm_id: 42, peer_user_id: 100, endpoint_id: alice_ep.clone(), paired_at_unix: now_unix(), revoked: false, auto_download: true });
+        let existing = dir_b.join("Existing Video.mp4");
+        std::fs::write(&existing, b"same verified bytes").unwrap();
+        let sha = "a".repeat(64);
+        let mut old = TransferJob {
+            tx_id: "tx-original".into(), dm_id: 42, peer_user_id: 100, message_id: Some(10), pending_nonce: None,
+            direction: JobDirection::Receive, file_name: "Existing Video.mp4".into(), file_size: 19,
+            source_path: None, source_mtime_secs: None, final_path: Some(existing.clone()), sha256: Some(sha.clone()),
+            attempt_id: 1, bytes_done: 19, bps: 0, status: JobStatus::Completed, last_error: None,
+            created_unix: now_unix(), attempt_started_unix: 0, retry_count: 0, next_retry_unix: 0, download_approved: true,
+        };
+        old.status = JobStatus::Completed;
+        bob.store.jobs.push(old);
+        let offer = |tx: &str| ControlMsg {
+            v: 1, kind: "offer".into(), transfer_id: tx.into(), attempt_id: 1, dm_id: Some("42".into()),
+            message_id: Some("20".into()), file_name: Some("Renamed Video.mp4".into()), file_size: Some(19),
+            sha256: Some(sha.clone()), croc_code: Some("cs-unused".into()), sent_ms: now_ms(),
+        };
+        bob.handle_control_msg(&alice_ep, offer("tx-duplicate"));
+        assert_eq!(bob.store.jobs.len(), 2);
+        let reused = &bob.store.jobs[1];
+        assert_eq!(reused.status, JobStatus::Completed);
+        assert_eq!(reused.final_path.as_deref(), Some(existing.as_path()));
+        assert_eq!(reused.bytes_done, 19);
+        assert_eq!(reused.message_id, Some(20));
+        // A repeated receipt request for the same tx stays idempotent.
+        bob.handle_control_msg(&alice_ep, offer("tx-duplicate"));
+        assert_eq!(bob.store.jobs.len(), 2);
+
+        let (dir_a, mut alice) = temp_state("alice-dedupe", ALICE_KEY);
+        let bob_ep = protocol::endpoint_id_from_secret_bytes(&[0x22; 32]);
+        alice.store.paired.insert(42, PairedPeer { dm_id: 42, peer_user_id: 200, endpoint_id: bob_ep.clone(), paired_at_unix: now_unix(), revoked: false, auto_download: false });
+        alice.store.jobs.push(TransferJob {
+            tx_id: "tx-duplicate".into(), dm_id: 42, peer_user_id: 200, message_id: Some(20), pending_nonce: None,
+            direction: JobDirection::Send, file_name: "Original.mp4".into(), file_size: 19,
+            source_path: Some(existing.clone()), source_mtime_secs: None, final_path: None, sha256: Some(sha.clone()),
+            attempt_id: 1, bytes_done: 0, bps: 500, status: JobStatus::ConnectingPeer, last_error: None,
+            created_unix: now_unix(), attempt_started_unix: now_unix(), retry_count: 0, next_retry_unix: 0, download_approved: true,
+        });
+        alice.handle_control_msg(&bob_ep, ControlMsg {
+            v: 1, kind: "already_have".into(), transfer_id: "tx-duplicate".into(), attempt_id: 1,
+            dm_id: Some("42".into()), message_id: Some("20".into()), file_name: Some("Original.mp4".into()),
+            file_size: Some(19), sha256: Some(sha), croc_code: None, sent_ms: now_ms(),
+        });
+        assert_eq!(alice.store.jobs[0].status, JobStatus::Completed);
+        assert_eq!(alice.store.jobs[0].bytes_done, 19);
+        assert_eq!(alice.store.jobs[0].bps, 0);
+        let _ = std::fs::remove_dir_all(&dir_a);
+        let _ = std::fs::remove_dir_all(&dir_b);
     }
 }

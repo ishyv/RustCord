@@ -245,6 +245,25 @@ fn media_icon_button(ui: &mut Ui, glyph: &str, tip: &str) -> egui::Response {
     resp.on_hover_text(tip)
 }
 
+fn media_slider(ui: &mut Ui, t: &Theme, value: &mut f32, width: f32) -> egui::Response {
+    ui.scope(|ui| {
+        let v = ui.visuals_mut();
+        // egui's dark defaults leave the rail and grip nearly invisible on our
+        // charcoal media chrome. Give handles and track clearly lighter tones;
+        // only the played portion / selection keeps the Discord accent.
+        v.widgets.inactive.bg_fill = Color32::from_rgb(0xa9, 0xad, 0xb7);
+        v.widgets.hovered.bg_fill = Color32::from_rgb(0xd4, 0xd7, 0xde);
+        v.widgets.active.bg_fill = Color32::from_rgb(0xff, 0xff, 0xff);
+        v.widgets.inactive.fg_stroke = Stroke::new(1.5_f32, Color32::from_rgb(0xc8, 0xcc, 0xd4));
+        v.widgets.hovered.fg_stroke = Stroke::new(1.5_f32, Color32::WHITE);
+        v.widgets.active.fg_stroke = Stroke::new(1.5_f32, Color32::WHITE);
+        v.selection.bg_fill = t.accent;
+        v.selection.stroke = Stroke::new(1.0_f32, Color32::WHITE);
+        ui.add_sized([width, 20.0], egui::Slider::new(value, 0.0..=1.0).show_value(false))
+    })
+    .inner
+}
+
 fn media_text_action(ui: &mut Ui, label: &str, t: &Theme) -> bool {
     let resp = ui.add(egui::Label::new(RichText::new(label).font(regular_font(12.0)).color(t.text_muted)).sense(Sense::click()));
     let resp = resp.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(label);
@@ -292,7 +311,7 @@ fn draw_native_audio(
                     ui.add_space(2.0);
                     ui.horizontal(|ui| {
                         let mut fraction = if duration > 0.0 { (position / duration).clamp(0.0, 1.0) } else { 0.0 };
-                        let seek = ui.add_sized([190.0, 18.0], egui::Slider::new(&mut fraction, 0.0..=1.0).show_value(false));
+                        let seek = media_slider(ui, t, &mut fraction, 190.0);
                         if seek.changed() {
                             player.seek(&url, fraction);
                         }
@@ -306,7 +325,7 @@ fn draw_native_audio(
                         player.toggle_mute(&url);
                     }
                     let mut level = player.volume(&url).level;
-                    let volume = ui.add_sized([64.0, 18.0], egui::Slider::new(&mut level, 0.0..=1.0).show_value(false));
+                    let volume = media_slider(ui, t, &mut level, 64.0);
                     if volume.changed() {
                         player.set_level(&url, level);
                     }
@@ -384,9 +403,8 @@ fn draw_native_video(ui: &mut Ui, t: &Theme, path: &Path, file_name: &str, video
     let mut muted = false;
     let mut volume_level = 0.8_f32;
     if active {
-        let LocalVideoPreview { player, audio, .. } = &mut *shared;
+        let LocalVideoPreview { player, .. } = &mut *shared;
         if let Some(p) = player.as_mut() {
-            let _ = p.pump(ui.ctx(), audio);
             let state = p.state();
             texture = p.texture.clone();
             playing = state.playing;
@@ -439,7 +457,7 @@ fn draw_native_video(ui: &mut Ui, t: &Theme, path: &Path, file_name: &str, video
                     let dur = duration.unwrap_or(0.0).max(0.0);
                     let mut fraction = if dur > 0.0 { (position / dur).clamp(0.0, 1.0) as f32 } else { 0.0 };
                     let seek_w = (surface_w - 270.0).max(100.0);
-                    let seek = ui.add_sized([seek_w, 18.0], egui::Slider::new(&mut fraction, 0.0..=1.0).show_value(false));
+                    let seek = media_slider(ui, t, &mut fraction, seek_w);
                     if seek.changed() {
                         if let Some(p) = shared.player.as_mut() {
                             p.seek(fraction);
@@ -453,7 +471,7 @@ fn draw_native_video(ui: &mut Ui, t: &Theme, path: &Path, file_name: &str, video
                         }
                     }
                     let mut v = volume_level;
-                    let vol = ui.add_sized([64.0, 18.0], egui::Slider::new(&mut v, 0.0..=1.0).show_value(false));
+                    let vol = media_slider(ui, t, &mut v, 64.0);
                     if vol.changed() {
                         if let Some(p) = shared.player.as_mut() {
                             p.set_volume(v);
@@ -483,7 +501,7 @@ fn draw_native_video(ui: &mut Ui, t: &Theme, path: &Path, file_name: &str, video
         }
     });
     if playing || loading {
-        ui.ctx().request_repaint_after(std::time::Duration::from_millis(33));
+        ui.ctx().request_repaint_after(std::time::Duration::from_millis(16));
     }
     ev
 }
@@ -494,7 +512,7 @@ fn cached_local_thumbnail(ctx: &egui::Context, path: &Path) -> Option<TextureHan
         return None;
     }
     let meta = std::fs::metadata(path).ok()?;
-    if !meta.is_file() || meta.len() == 0 || meta.len() > 20 * 1024 * 1024 {
+    if !meta.is_file() || meta.len() == 0 || meta.len() > 100 * 1024 * 1024 {
         return None;
     }
     let cache_id = egui::Id::new(("crocshare_thumb", path.to_string_lossy().to_string(), meta.len()));
@@ -504,13 +522,16 @@ fn cached_local_thumbnail(ctx: &egui::Context, path: &Path) -> Option<TextureHan
     let loaded = (|| {
         let img = image::open(path).ok()?;
         let (w, h) = (img.width(), img.height());
-        if w == 0 || h == 0 || w > 4096 || h > 4096 {
+        // The old 4096 px ceiling sent large, perfectly valid PNG artwork to
+        // the generic file card. Bound memory generously while accepting
+        // modern high-resolution images and keep a 2x sharp in-chat preview.
+        if w == 0 || h == 0 || w > 16384 || h > 16384 || u64::from(w) * u64::from(h) > 120_000_000 {
             return None;
         }
-        let thumb = img.thumbnail(360, 220).to_rgba8();
+        let thumb = img.thumbnail(1080, 800).to_rgba8();
         let size = [thumb.width() as usize, thumb.height() as usize];
         let color = egui::ColorImage::from_rgba_unmultiplied(size, thumb.as_raw());
-        Some(ctx.load_texture(format!("hyv_thumb_{}", path.display()), color, egui::TextureOptions::LINEAR))
+        Some(ctx.load_texture(format!("hyv_thumb_{}_{}", path.display(), meta.len()), color, egui::TextureOptions::LINEAR))
     })();
     ctx.data_mut(|d| d.insert_temp(cache_id, loaded.clone()));
     loaded
@@ -780,7 +801,7 @@ pub fn draw_pairing_banner(
 fn draw_native_image(ui: &mut Ui, t: &Theme, path: &Path, file_name: &str, tex: TextureHandle) -> Option<CrocUiEvent> {
     let mut ev = None;
     let [tw, th] = tex.size();
-    let scale = (540.0 / tw.max(1) as f32).min(400.0 / th.max(1) as f32);
+    let scale = (550.0 / tw.max(1) as f32).min(600.0 / th.max(1) as f32);
     let sz = vec2((tw as f32 * scale).max(48.0), (th as f32 * scale).max(48.0));
     let pic = ui.add(egui::Image::new(&tex).fit_to_exact_size(sz).rounding(Rounding::same(8.0)).sense(Sense::click()));
     let pic = pic.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(format!("{file_name} · Click to open"));

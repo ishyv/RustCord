@@ -6894,7 +6894,8 @@ impl RustCord {
             self.video_player = None;
         }
         self.play_dev_video();
-        if self.video_player.as_mut().is_some_and(|p| p.pump(ctx, &mut self.audio)) {
+            self.crocshare.pump_video_preview(ctx);
+            if self.video_player.as_mut().is_some_and(|p| p.pump(ctx, &mut self.audio)) {
             // (It is laid out already, for the picture before.)
             ctx.request_repaint();
         }
