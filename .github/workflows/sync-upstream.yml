@@ -67,7 +67,11 @@ jobs:
           echo "Merging $TAG ($(git rev-parse --short FETCH_HEAD)) into $(git rev-parse --short HEAD)"
 
           set +e
-          git merge --no-edit FETCH_HEAD
+          # This fork's public history was intentionally rebuilt as a clean
+          # root after the secret-scan remediation, so upstream shares no
+          # ancestor commit. The trees file paths are identical; allow Git to
+          # merge them on content and surface real conflicts as a draft PR.
+          git merge --no-edit --allow-unrelated-histories FETCH_HEAD
           MERGE_STATUS=$?
           set -e
           if [ "$MERGE_STATUS" -eq 0 ]; then
