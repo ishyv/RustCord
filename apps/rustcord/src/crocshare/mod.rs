@@ -21,7 +21,7 @@ pub const CTL_EXE: &str = "crocshare-ctl.exe";
 pub const WORKER_EXE: &str = "crocshare-worker.exe";
 /// hyv-share feature version, independent of RustCord's upstream client
 /// version and of the internal signed-build number used by the updater.
-pub const VERSION: &str = "1.3.6";
+pub const VERSION: &str = "1.3.7";
 
 fn now_unix() -> i64 {
     SystemTime::now().duration_since(UNIX_EPOCH).unwrap_or_default().as_secs() as i64
@@ -386,6 +386,54 @@ impl CrocShareState {
                     },
                 );
             }
+        }
+        true
+    }
+
+    /// The receiver removed a completed file locally. Ask the sender for a
+    /// fresh attempt under the same `tx_id`, so this timeline card moves from
+    /// "missing" back to progress and then completed without a new message.
+    pub fn request_retransfer(&mut self, tx_id: &str) -> bool {
+        let Some((dm_id, attempt_id, message_id, file_name, file_size, sha256)) = self
+            .store
+            .jobs
+            .iter()
+            .find(|j| {
+                j.tx_id == tx_id
+                    && j.direction == JobDirection::Receive
+                    && j.status == JobStatus::Completed
+                    && j.final_path.as_ref().is_none_or(|p| !p.exists())
+            })
+            .map(|j| (j.dm_id, j.attempt_id, j.message_id, j.file_name.clone(), j.file_size, j.sha256.clone()))
+        else {
+            return false;
+        };
+        let Some(peer) = self.store.active_peer(dm_id).cloned() else {
+            return false;
+        };
+        if let Some(j) = self.store.jobs.iter_mut().find(|j| j.tx_id == tx_id && j.direction == JobDirection::Receive) {
+            j.last_error = Some("Re-transfer requested — waiting for your friend…".into());
+        }
+        self.persist();
+        self.ensure_ctl();
+        if let Some(ctl) = &mut self.ctl {
+            ctl.send(
+                &format!("retransfer-{tx_id}-{}", now_ms()),
+                &peer.endpoint_id,
+                &ControlMsg {
+                    v: 1,
+                    kind: "retransfer".into(),
+                    transfer_id: tx_id.to_string(),
+                    attempt_id,
+                    dm_id: Some(dm_id.to_string()),
+                    message_id: message_id.map(|m| m.to_string()),
+                    file_name: Some(file_name),
+                    file_size: Some(file_size),
+                    sha256,
+                    croc_code: None,
+                    sent_ms: now_ms(),
+                },
+            );
         }
         true
     }
@@ -1145,12 +1193,23 @@ impl CrocShareState {
                         return;
                     }
                     if status == JobStatus::Completed {
-                        // Our previous receipt may have been lost. Re-confirm
-                        // the same timeline item without transferring again.
-                        self.notify_already_have(&peer, &msg.transfer_id, msg.attempt_id, message_id, &file_name, file_size, msg.sha256.as_deref());
-                        return;
+                        let still_here = self
+                            .store
+                            .jobs
+                            .iter()
+                            .find(|j| j.tx_id == msg.transfer_id && j.direction == JobDirection::Receive)
+                            .and_then(|j| j.final_path.as_ref())
+                            .is_some_and(|p| p.exists());
+                        if still_here {
+                            // Our previous receipt may have been lost. Re-confirm
+                            // the same timeline item without transferring again.
+                            self.notify_already_have(&peer, &msg.transfer_id, msg.attempt_id, message_id, &file_name, file_size, msg.sha256.as_deref());
+                            return;
+                        }
+                        // The receiver deleted its copy. A re-transfer request
+                        // resets this same card below and launches a fresh worker.
                     }
-                    if status.is_terminal() {
+                    if status.is_terminal() && status != JobStatus::Completed {
                         return;
                     }
                 } else if let Some(sha) = msg.sha256.as_deref().filter(|s| s.len() == 64) {
@@ -1196,6 +1255,14 @@ impl CrocShareState {
                 }
                 let approved;
                 if let Some(existing) = self.store.jobs.iter_mut().find(|j| j.tx_id == msg.transfer_id) {
+                    let receiving_again = existing.direction == JobDirection::Receive && existing.status == JobStatus::Completed;
+                    if receiving_again {
+                        existing.final_path = None;
+                        existing.bytes_done = 0;
+                        existing.retry_count = 0;
+                        existing.next_retry_unix = 0;
+                        existing.bps = 0;
+                    }
                     if message_id.is_some() && existing.message_id.is_none() {
                         existing.message_id = message_id;
                     }
@@ -1313,6 +1380,68 @@ impl CrocShareState {
                         }
                         self.start_staged_send(&job.tx_id, &src, &secret, job.sha256.as_deref());
                     }
+                }
+            }
+            "retransfer" => {
+                // The receiver deleted its verified copy. If our source is
+                // still intact, reuse the same card and message with a fresh
+                // attempt; otherwise tell the receiver why nothing is coming.
+                let found = self
+                    .store
+                    .jobs
+                    .iter()
+                    .find(|j| j.tx_id == msg.transfer_id && j.dm_id == peer.dm_id && j.direction == JobDirection::Send && j.status == JobStatus::Completed)
+                    .cloned();
+                let ready = found.filter(|j| !j.source_changed() && j.source_path.as_ref().is_some_and(|p| p.exists()));
+                if let Some(job) = ready {
+                    if let Some(src) = job.source_path.clone() {
+                        let next_att = job.attempt_id.saturating_add(1);
+                        let secret = fresh_token("cs");
+                        if let Some(j) = self.store.jobs.iter_mut().find(|j| j.tx_id == job.tx_id) {
+                            j.attempt_id = next_att;
+                            j.status = JobStatus::Paused;
+                            j.bytes_done = 0;
+                            j.bps = 0;
+                            j.retry_count = 0;
+                            j.next_retry_unix = 0;
+                            j.last_error = None;
+                            j.final_path = None;
+                        }
+                        self.persist();
+                        self.start_staged_send(&job.tx_id, &src, &secret, job.sha256.as_deref());
+                        return;
+                    }
+                }
+                self.ensure_ctl();
+                if let Some(ctl) = &mut self.ctl {
+                    ctl.send(
+                        &format!("retransfer-na-{}-{}", msg.transfer_id, now_ms()),
+                        &peer.endpoint_id,
+                        &ControlMsg {
+                            v: 1,
+                            kind: "retransfer_unavailable".into(),
+                            transfer_id: msg.transfer_id.clone(),
+                            attempt_id: msg.attempt_id,
+                            dm_id: msg.dm_id.clone(),
+                            message_id: msg.message_id.clone(),
+                            file_name: msg.file_name.clone(),
+                            file_size: msg.file_size,
+                            sha256: msg.sha256.clone(),
+                            croc_code: None,
+                            sent_ms: now_ms(),
+                        },
+                    );
+                }
+            }
+            "retransfer_unavailable" => {
+                if let Some(j) = self.store.jobs.iter_mut().find(|j| {
+                    j.tx_id == msg.transfer_id
+                        && j.dm_id == peer.dm_id
+                        && j.direction == JobDirection::Receive
+                        && j.status == JobStatus::Completed
+                }) {
+                    j.last_error = Some("Your friend no longer has the original file. Restore it on their side, then ask again.".into());
+                    self.persist();
                 }
             }
             "bind_msg" => {
@@ -1977,6 +2106,75 @@ mod tests {
         assert_eq!(alice.store.jobs[0].bytes_done, 19);
         assert_eq!(alice.store.jobs[0].bps, 0);
         let _ = std::fs::remove_dir_all(&dir_a);
+        let _ = std::fs::remove_dir_all(&dir_b);
+    }
+
+    #[test]
+    fn receiver_accepts_fresh_attempt_after_its_copy_was_deleted() {
+        let (dir_b, mut bob) = temp_state("bob-retransfer", BOB_KEY);
+        let alice_ep = protocol::endpoint_id_from_secret_bytes(&[0x11; 32]);
+        bob.store.paired.insert(
+            42,
+            PairedPeer {
+                dm_id: 42,
+                peer_user_id: 100,
+                endpoint_id: alice_ep.clone(),
+                paired_at_unix: now_unix(),
+                revoked: false,
+                auto_download: false,
+            },
+        );
+        let deleted = dir_b.join("deleted clip.mp4");
+        let sha = "b".repeat(64);
+        bob.store.jobs.push(TransferJob {
+            tx_id: "tx-gone".into(),
+            dm_id: 42,
+            peer_user_id: 100,
+            message_id: Some(30),
+            pending_nonce: None,
+            direction: JobDirection::Receive,
+            file_name: "deleted clip.mp4".into(),
+            file_size: 17,
+            source_path: None,
+            source_mtime_secs: None,
+            final_path: Some(deleted.clone()),
+            sha256: Some(sha.clone()),
+            attempt_id: 1,
+            bytes_done: 17,
+            bps: 0,
+            status: JobStatus::Completed,
+            last_error: Some("Re-transfer requested — waiting for your friend…".into()),
+            created_unix: now_unix(),
+            attempt_started_unix: 0,
+            retry_count: 0,
+            next_retry_unix: 0,
+            download_approved: false,
+        });
+        assert!(!deleted.exists());
+
+        bob.handle_control_msg(
+            &alice_ep,
+            ControlMsg {
+                v: 1,
+                kind: "attempt".into(),
+                transfer_id: "tx-gone".into(),
+                attempt_id: 2,
+                dm_id: Some("42".into()),
+                message_id: Some("30".into()),
+                file_name: Some("deleted clip.mp4".into()),
+                file_size: Some(17),
+                sha256: Some(sha),
+                croc_code: Some("cs-fresh".into()),
+                sent_ms: now_ms(),
+            },
+        );
+
+        let job = &bob.store.jobs[0];
+        assert_eq!(job.status, JobStatus::AwaitingAcceptance);
+        assert_eq!(job.attempt_id, 2);
+        assert_eq!(job.bytes_done, 0);
+        assert!(job.final_path.is_none());
+        assert!(job.last_error.is_none());
         let _ = std::fs::remove_dir_all(&dir_b);
     }
 }

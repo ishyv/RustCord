@@ -29,6 +29,7 @@ pub enum CrocUiEvent {
     RevealFile(PathBuf),
     OpenFile(PathBuf),
     ViewImage(PathBuf),
+    RequestRetransfer(String),
     OpenFolder,
     SendInvite { dm_id: u64, peer_user_id: u64 },
     RevokeDm(u64),
@@ -126,6 +127,7 @@ enum TileGlyph {
     Clock,
     Share,
     Stopped,
+    Warning,
 }
 
 /// Paints a modern 40×40 rounded icon square with a crisp vector glyph.
@@ -163,6 +165,13 @@ fn paint_icon_tile(ui: &mut Ui, size: f32, bg: Color32, fg: Color32, glyph: Tile
         TileGlyph::Stopped => {
             p.line_segment([pos2(c.x - s * 0.55, c.y - s * 0.55), pos2(c.x + s * 0.55, c.y + s * 0.55)], st);
             p.line_segment([pos2(c.x + s * 0.55, c.y - s * 0.55), pos2(c.x - s * 0.55, c.y + s * 0.55)], st);
+        }
+        TileGlyph::Warning => {
+            p.line_segment([pos2(c.x, c.y - s * 0.9), pos2(c.x + s * 0.95, c.y + s * 0.8)], st);
+            p.line_segment([pos2(c.x + s * 0.95, c.y + s * 0.8), pos2(c.x - s * 0.95, c.y + s * 0.8)], st);
+            p.line_segment([pos2(c.x - s * 0.95, c.y + s * 0.8), pos2(c.x, c.y - s * 0.9)], st);
+            p.line_segment([pos2(c.x, c.y - s * 0.28), pos2(c.x, c.y + s * 0.28)], st);
+            p.circle_filled(pos2(c.x, c.y + s * 0.58), 1.5, fg);
         }
     }
 }
@@ -827,6 +836,55 @@ fn draw_native_image(ui: &mut Ui, t: &Theme, path: &Path, file_name: &str, tex: 
     ev
 }
 
+/// A completed transfer whose bytes are no longer at the local path. The card
+/// stops pretending the file is available: receivers can ask the sender for a
+/// fresh copy, while senders are told that restoring the source is required.
+fn draw_missing_file_card(ui: &mut Ui, t: &Theme, job: &TransferJob, is_send: bool) -> Option<CrocUiEvent> {
+    let mut ev = None;
+    modern_card(ui, t, AMBER, 460.0, |ui| {
+        ui.horizontal(|ui| {
+            paint_icon_tile(ui, 40.0, AMBER_SOFT, AMBER, TileGlyph::Warning);
+            ui.add_space(4.0);
+            ui.vertical(|ui| {
+                ui.add(egui::Label::new(RichText::new(&job.file_name).font(bold_font(14.5)).color(t.header_primary)).truncate());
+                ui.label(
+                    RichText::new(if is_send {
+                        "Original file moved or deleted"
+                    } else {
+                        "File no longer on this device"
+                    })
+                    .font(bold_font(12.5))
+                    .color(AMBER),
+                );
+                let detail = job.last_error.as_deref().unwrap_or(if is_send {
+                    "Restore it at the original path to send it again."
+                } else {
+                    "The earlier copy was removed. Ask your friend to transfer it again."
+                });
+                ui.add(egui::Label::new(RichText::new(detail).font(regular_font(12.0)).color(t.text_muted)).wrap());
+            });
+        });
+        if !is_send {
+            ui.add_space(8.0);
+            ui.horizontal(|ui| {
+                let btn = pill_button(
+                    ui,
+                    "Ask for re-transfer",
+                    AMBER,
+                    Color32::from_rgb(0x1f, 0x18, 0x08),
+                    Some(Stroke::new(1.0_f32, AMBER.gamma_multiply(0.7))),
+                    156.0,
+                    30.0,
+                );
+                if btn.on_hover_cursor(CursorIcon::PointingHand).clicked() {
+                    ev = Some(CrocUiEvent::RequestRetransfer(job.tx_id.clone()));
+                }
+            });
+        }
+    });
+    ev
+}
+
 /// Renders a modern transfer/local-file card for generic files and code.
 /// Senders already own the local source file, so `Open` and `Show file` appear
 /// immediately (even while uploading or after cancellation). Receivers see them
@@ -848,6 +906,10 @@ pub fn draw_attachment_tile(
     } else {
         done.then(|| job.final_path.as_ref().cloned()).flatten()
     };
+    let file_missing = done && local_path.as_ref().is_none_or(|p| !p.exists());
+    if file_missing {
+        return draw_missing_file_card(ui, t, job, is_send);
+    }
     let is_folder = local_path.as_ref().is_some_and(|p| p.is_dir());
     let can_access_file = local_path.as_ref().is_some_and(|p| is_send || done || p.exists());
     if done && !is_folder {

@@ -1962,7 +1962,15 @@ fn read_frames<Picture>(
             // 640x640 clip) and takes longer.
             let nv12 = ask(&MFVideoFormat_NV12).is_ok();
             let mut layout = format(&reader, nv12)?;
-            if layout.7.as_ref().is_some_and(|m| !m.exact) || !nv12 {
+            // A hardware decoder hands us NV12 directly and is by far the
+            // fastest path. Our renderer has coefficients for every MF colour
+            // matrix/range, so a full-range or BT.2020 clip may differ from
+            // Windows' converter by a rounding step but is still correct.
+            // Falling back to the CPU solely for that last bit turned ordinary
+            // screen recordings into ~3 FPS playback.
+            let converter_needed = decoder != Decoder::GraphicsCard
+                && layout.7.as_ref().is_some_and(|m| !m.exact);
+            if converter_needed || !nv12 {
                 if decoder == Decoder::GraphicsCard {
                     // (Its converter's colours needn't be Windows' own.)
                     return Err("colours only Windows' converter has right".into());

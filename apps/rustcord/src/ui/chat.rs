@@ -99,6 +99,7 @@ pub enum UiAction {
     CrocRevoke(u64),
     CrocAcceptDownload(String),
     CrocDeclineDownload(String),
+    CrocRequestRetransfer(String),
     /// Hide the Translate plugin's translation of a message.
     DismissTranslation(Id),
     VisibleText(Id, Vec<Id>),
@@ -2819,6 +2820,9 @@ impl RustCord {
             UiAction::CrocDeclineDownload(tx_id) => {
                 self.crocshare.decline_download(&tx_id);
             }
+            UiAction::CrocRequestRetransfer(tx_id) => {
+                self.crocshare.request_retransfer(&tx_id);
+            }
             UiAction::CrocCancelQueued(dm_id) => self.crocshare.cancel_queued_for_dm(dm_id),
             UiAction::CrocReveal(path) => crate::crocshare::CrocShareState::reveal_file(&path),
             UiAction::CrocOpen(path) => crate::crocshare::CrocShareState::open_verified_file(&path),
@@ -4098,6 +4102,7 @@ impl RustCord {
                             crate::crocshare::ui::CrocUiEvent::RevokeDm(dm) => actions.push(UiAction::CrocRevoke(dm)),
                             crate::crocshare::ui::CrocUiEvent::AcceptDownload(id) => actions.push(UiAction::CrocAcceptDownload(id)),
                             crate::crocshare::ui::CrocUiEvent::DeclineDownload(id) => actions.push(UiAction::CrocDeclineDownload(id)),
+                            crate::crocshare::ui::CrocUiEvent::RequestRetransfer(id) => actions.push(UiAction::CrocRequestRetransfer(id)),
                             crate::crocshare::ui::CrocUiEvent::SetAutoDownload { .. } => {}
                         }
                     }
@@ -6362,6 +6367,7 @@ impl RustCord {
                         crate::crocshare::ui::CrocUiEvent::RevokeDm(dm) => actions.push(UiAction::CrocRevoke(dm)),
                         crate::crocshare::ui::CrocUiEvent::AcceptDownload(id) => actions.push(UiAction::CrocAcceptDownload(id)),
                         crate::crocshare::ui::CrocUiEvent::DeclineDownload(id) => actions.push(UiAction::CrocDeclineDownload(id)),
+                        crate::crocshare::ui::CrocUiEvent::RequestRetransfer(id) => actions.push(UiAction::CrocRequestRetransfer(id)),
                         crate::crocshare::ui::CrocUiEvent::SetAutoDownload { .. } => {}
                     }
                 }
@@ -6476,6 +6482,7 @@ impl RustCord {
                 crate::crocshare::ui::CrocUiEvent::RevokeDm(dm) => actions.push(UiAction::CrocRevoke(dm)),
                 crate::crocshare::ui::CrocUiEvent::AcceptDownload(id) => actions.push(UiAction::CrocAcceptDownload(id)),
                 crate::crocshare::ui::CrocUiEvent::DeclineDownload(id) => actions.push(UiAction::CrocDeclineDownload(id)),
+                crate::crocshare::ui::CrocUiEvent::RequestRetransfer(id) => actions.push(UiAction::CrocRequestRetransfer(id)),
                 crate::crocshare::ui::CrocUiEvent::SetAutoDownload { .. } => {}
             };
             let preview_audio = self.crocshare.audio_previews.clone();

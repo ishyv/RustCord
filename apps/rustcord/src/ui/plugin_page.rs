@@ -194,6 +194,9 @@ impl RustCord {
                 crate::crocshare::ui::CrocUiEvent::DeclineDownload(id) => {
                     self.crocshare.decline_download(&id);
                 }
+                crate::crocshare::ui::CrocUiEvent::RequestRetransfer(id) => {
+                    self.crocshare.request_retransfer(&id);
+                }
                 crate::crocshare::ui::CrocUiEvent::SetAutoDownload { dm_id, enabled } => {
                     self.crocshare.set_auto_download(dm_id, enabled);
                 }
