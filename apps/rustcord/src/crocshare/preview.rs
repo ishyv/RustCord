@@ -95,6 +95,19 @@ pub struct LocalVideoPreview {
 }
 
 impl LocalVideoPreview {
+    fn reset(&mut self, path: &Path) {
+        self.audio = AudioPlayer::default();
+        self.path = Some(path.to_path_buf());
+    }
+
+    /// Opens a completed video paused so its first frame can be the poster.
+    pub fn prepare_paused(&mut self, ctx: &egui::Context, path: &Path) {
+        self.reset(path);
+        let mut player = VideoPlayer::start(ctx, path.to_string_lossy().into_owned(), false, 0.8);
+        player.toggle();
+        self.player = Some(player);
+    }
+
     pub fn toggle(&mut self, ctx: &egui::Context, path: &Path) {
         if self.path.as_deref() == Some(path) {
             if let Some(p) = &mut self.player {
@@ -102,8 +115,7 @@ impl LocalVideoPreview {
                 return;
             }
         }
-        self.audio = AudioPlayer::default();
-        self.path = Some(path.to_path_buf());
+        self.reset(path);
         self.player = Some(VideoPlayer::start(ctx, path.to_string_lossy().into_owned(), false, 0.8));
     }
 }

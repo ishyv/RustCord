@@ -233,40 +233,102 @@ fn modern_card(ui: &mut Ui, t: &Theme, stripe: Color32, max_w: f32, add_contents
     ui.painter().rect_filled(bar, Rounding { nw: 10.0, sw: 10.0, ne: 0.0, se: 0.0 }, stripe);
 }
 
-fn draw_audio_preview(ui: &mut Ui, t: &Theme, path: &Path, audio: &std::sync::Arc<std::sync::Mutex<crate::audio::AudioPlayer>>) {
-    let Ok(mut player) = audio.lock() else { return };
+/// A small unboxed media control, like Discord's player chrome: white glyph
+/// on hover-darkened chrome, never a magenta call-to-action button.
+fn media_icon_button(ui: &mut Ui, glyph: &str, tip: &str) -> egui::Response {
+    let (rect, resp) = ui.allocate_exact_size(vec2(28.0, 28.0), Sense::click());
+    let resp = resp.on_hover_cursor(CursorIcon::PointingHand);
+    if resp.hovered() {
+        ui.painter().rect_filled(rect, Rounding::same(5.0), Color32::from_white_alpha(22));
+    }
+    ui.painter().text(rect.center(), Align2::CENTER_CENTER, glyph, FontId::proportional(15.0), Color32::from_rgb(0xf2, 0xf3, 0xf5));
+    resp.on_hover_text(tip)
+}
+
+fn media_text_action(ui: &mut Ui, label: &str, t: &Theme) -> bool {
+    let resp = ui.add(egui::Label::new(RichText::new(label).font(regular_font(12.0)).color(t.text_muted)).sense(Sense::click()));
+    let resp = resp.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(label);
+    if resp.hovered() {
+        ui.painter().line_segment([resp.rect.left_bottom(), resp.rect.right_bottom()], Stroke::new(1.0_f32, t.text_muted));
+    }
+    resp.clicked()
+}
+
+/// Native-style audio attachment: dark rounded player, circular play control,
+/// filename, waveform-like progress strip, elapsed time and quiet volume.
+fn draw_native_audio(
+    ui: &mut Ui,
+    t: &Theme,
+    path: &Path,
+    file_name: &str,
+    audio: &std::sync::Arc<std::sync::Mutex<crate::audio::AudioPlayer>>,
+) -> Option<CrocUiEvent> {
+    let Ok(mut player) = audio.lock() else { return None };
+    let mut ev = None;
     let url = format!("hyv-local:{}", path.display());
     let state = player.state(&url);
     let duration = state.duration.unwrap_or_default().as_secs_f32();
     let position = state.position.as_secs_f32().min(duration.max(0.0));
-    ui.add_space(8.0);
-    ui.horizontal(|ui| {
-        if pill_button(ui, if state.playing { "Pause" } else { "Play" }, t.accent, Color32::WHITE, None, 66.0, 28.0).clicked() {
-            if let Err(e) = player.toggle_file(&url, path) {
-                log::warn!("hyv-share audio preview: {e}");
+    egui::Frame::none()
+        .fill(Color32::from_rgb(0x1e, 0x1f, 0x22))
+        .stroke(Stroke::new(1.0_f32, t.border_subtle))
+        .rounding(Rounding::same(10.0))
+        .inner_margin(egui::Margin { left: 12.0, right: 12.0, top: 9.0, bottom: 9.0 })
+        .show(ui, |ui| {
+            ui.set_width(ui.available_width().min(448.0));
+            ui.horizontal(|ui| {
+                let (r, resp) = ui.allocate_exact_size(vec2(36.0, 36.0), Sense::click());
+                let resp = resp.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(if state.playing { "Pause" } else { "Play" });
+                ui.painter().circle_filled(r.center(), 17.0, Color32::from_white_alpha(28));
+                ui.painter().text(r.center(), Align2::CENTER_CENTER, if state.playing { "Ⅱ" } else { "▶" }, FontId::proportional(15.0), Color32::WHITE);
+                if resp.clicked() {
+                    if let Err(e) = player.toggle_file(&url, path) {
+                        log::warn!("hyv-share audio preview: {e}");
+                    }
+                }
+                ui.add_space(7.0);
+                ui.vertical(|ui| {
+                    ui.add(egui::Label::new(RichText::new(file_name).font(bold_font(13.5)).color(t.header_primary)).truncate());
+                    ui.add_space(2.0);
+                    ui.horizontal(|ui| {
+                        let mut fraction = if duration > 0.0 { (position / duration).clamp(0.0, 1.0) } else { 0.0 };
+                        let seek = ui.add_sized([190.0, 18.0], egui::Slider::new(&mut fraction, 0.0..=1.0).show_value(false));
+                        if seek.changed() {
+                            player.seek(&url, fraction);
+                        }
+                        let total = state.duration.map(crate::audio::fmt_time).unwrap_or_else(|| "--:--".into());
+                        ui.label(RichText::new(format!("{} / {total}", crate::audio::fmt_time(state.position))).font(regular_font(11.0)).color(t.text_muted));
+                    });
+                });
+                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                    let muted = player.volume(&url).muted;
+                    if media_icon_button(ui, if muted { "🔇" } else { "🔊" }, if muted { "Unmute" } else { "Mute" }).clicked() {
+                        player.toggle_mute(&url);
+                    }
+                    let mut level = player.volume(&url).level;
+                    let volume = ui.add_sized([64.0, 18.0], egui::Slider::new(&mut level, 0.0..=1.0).show_value(false));
+                    if volume.changed() {
+                        player.set_level(&url, level);
+                    }
+                });
+            });
+        });
+    if ui.rect_contains_pointer(ui.min_rect()) {
+        ui.horizontal(|ui| {
+            if media_text_action(ui, "Open externally", t) {
+                ev = Some(CrocUiEvent::OpenFile(path.to_path_buf()));
             }
-        }
-        let mut fraction = if duration > 0.0 { (position / duration).clamp(0.0, 1.0) } else { 0.0 };
-        let seek = ui.add_sized([170.0, 20.0], egui::Slider::new(&mut fraction, 0.0..=1.0).show_value(false));
-        if seek.changed() {
-            player.seek(&url, fraction);
-        }
-        let total = state.duration.map(crate::audio::fmt_time).unwrap_or_else(|| "--:--".into());
-        ui.label(RichText::new(format!("{} / {total}", crate::audio::fmt_time(state.position))).font(regular_font(11.5)).color(t.text_muted));
-        if pill_button(ui, if player.volume(&url).muted { "Unmute" } else { "Mute" }, t.bg_tertiary, t.header_primary, None, 70.0, 26.0).clicked() {
-            player.toggle_mute(&url);
-        }
-        let mut level = player.volume(&url).level;
-        let volume = ui.add_sized([72.0, 18.0], egui::Slider::new(&mut level, 0.0..=1.0).show_value(false));
-        if volume.changed() {
-            player.set_level(&url, level);
-        }
-    });
+            if media_text_action(ui, "Show file", t) {
+                ev = Some(CrocUiEvent::RevealFile(path.to_path_buf()));
+            }
+        });
+    }
     if state.loading {
-        ui.label(RichText::new("Opening audio…").font(regular_font(11.5)).color(t.text_muted));
+        ui.label(RichText::new("Opening audio…").font(regular_font(11.0)).color(t.text_muted));
     } else if state.playing {
         ui.ctx().request_repaint_after(std::time::Duration::from_millis(80));
     }
+    ev
 }
 
 fn draw_code_preview(ui: &mut Ui, t: &Theme, path: &Path, tx_id: &str) {
@@ -301,66 +363,129 @@ fn draw_code_preview(ui: &mut Ui, t: &Theme, path: &Path, tx_id: &str) {
     });
 }
 
-fn draw_video_preview(ui: &mut Ui, t: &Theme, path: &Path, video: &SharedVideoPreview) {
-    let Ok(mut shared) = video.lock() else { return };
+/// Discord-native video presentation: no file card, checkmark or CTA button.
+/// The first completed video prepares a paused poster frame; clicking either
+/// the picture or the play glyph starts it. Transport chrome sits underneath
+/// in neutral dark colours with a single magenta seek progress.
+fn draw_native_video(ui: &mut Ui, t: &Theme, path: &Path, file_name: &str, video: &SharedVideoPreview) -> Option<CrocUiEvent> {
+    let Ok(mut shared) = video.lock() else { return None };
+    let mut ev = None;
+    if shared.path.is_none() {
+        shared.prepare_paused(ui.ctx(), path);
+        ui.ctx().request_repaint();
+    }
     let active = shared.path.as_deref() == Some(path) && shared.player.is_some();
-    ui.add_space(8.0);
-    if !active {
-        if pill_button(ui, "Play video here", t.accent, Color32::WHITE, None, 122.0, 30.0).clicked() {
-            shared.toggle(ui.ctx(), path);
-            ui.ctx().request_repaint();
+    let mut texture = None;
+    let mut playing = false;
+    let mut loading = active;
+    let mut position = 0.0_f64;
+    let mut duration = None;
+    let mut error = None;
+    let mut muted = false;
+    let mut volume_level = 0.8_f32;
+    if active {
+        let LocalVideoPreview { player, audio, .. } = &mut *shared;
+        if let Some(p) = player.as_mut() {
+            let _ = p.pump(ui.ctx(), audio);
+            let state = p.state();
+            texture = p.texture.clone();
+            playing = state.playing;
+            loading = state.loading;
+            position = state.position;
+            duration = state.duration;
+            error = state.error;
+            muted = p.muted;
+            volume_level = p.volume;
         }
-        return;
     }
-    let LocalVideoPreview { player, audio, .. } = &mut *shared;
-    let Some(p) = player.as_mut() else { return };
-    let _ = p.pump(ui.ctx(), audio);
-    let state = p.state();
-    let texture = p.texture.clone();
-    if let Some(tex) = texture {
+    let surface_w = ui.available_width().min(560.0);
+    let clicked_play = if let Some(tex) = texture.as_ref() {
         let [tw, th] = tex.size();
-        let max_w = ui.available_width().min(440.0);
-        let scale = (max_w / tw.max(1) as f32).min(258.0 / th.max(1) as f32);
-        let sz = vec2((tw as f32 * scale).max(160.0), (th as f32 * scale).max(90.0));
-        let pic = ui.add(egui::Image::new(&tex).fit_to_exact_size(sz).rounding(Rounding::same(7.0)).sense(Sense::click()));
-        if pic.on_hover_cursor(CursorIcon::PointingHand).clicked() {
-            p.toggle();
-        }
+        let scale = (surface_w / tw.max(1) as f32).min(320.0 / th.max(1) as f32);
+        let sz = vec2(tw as f32 * scale, th as f32 * scale);
+        let pic = ui.add(egui::Image::new(tex).fit_to_exact_size(sz).rounding(Rounding::same(8.0)).sense(Sense::click()));
+        let pic = pic.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(file_name);
+        pic.clicked()
     } else {
-        let (rect, _) = ui.allocate_exact_size(vec2(ui.available_width().min(440.0), 180.0), Sense::hover());
-        ui.painter().rect_filled(rect, Rounding::same(7.0), Color32::from_black_alpha(110));
-        let msg = if state.loading { "Opening video…" } else { "Video" };
-        ui.painter().text(rect.center(), Align2::CENTER_CENTER, msg, regular_font(12.0), t.text_muted);
+        let h = (surface_w * 9.0 / 16.0).min(280.0);
+        let (rect, resp) = ui.allocate_exact_size(vec2(surface_w, h), Sense::click());
+        ui.painter().rect_filled(rect, Rounding::same(8.0), Color32::from_rgb(0x14, 0x15, 0x18));
+        if error.is_none() {
+            // A quiet play disc on the dark surface while the poster loads or
+            // when another video currently owns the shared decoder.
+            ui.painter().circle_filled(rect.center(), 26.0, Color32::from_black_alpha(150));
+            ui.painter().text(rect.center(), Align2::CENTER_CENTER, "▶", FontId::proportional(22.0), Color32::WHITE);
+        }
+        resp.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(file_name).clicked()
+    };
+    if clicked_play {
+        shared.toggle(ui.ctx(), path);
+        ui.ctx().request_repaint();
     }
-    ui.add_space(5.0);
-    if let Some(err) = &state.error {
+    if active {
+        ui.add_space(1.0);
+        egui::Frame::none()
+            .fill(Color32::from_rgb(0x18, 0x19, 0x1c))
+            .rounding(Rounding::same(7.0))
+            .inner_margin(egui::Margin { left: 6.0, right: 8.0, top: 4.0, bottom: 4.0 })
+            .show(ui, |ui| {
+                ui.set_width((surface_w - 14.0).max(180.0));
+                ui.horizontal(|ui| {
+                    if media_icon_button(ui, if playing { "Ⅱ" } else { "▶" }, if playing { "Pause" } else { "Play" }).clicked() {
+                        if let Some(p) = shared.player.as_mut() {
+                            p.toggle();
+                        }
+                    }
+                    let dur = duration.unwrap_or(0.0).max(0.0);
+                    let mut fraction = if dur > 0.0 { (position / dur).clamp(0.0, 1.0) as f32 } else { 0.0 };
+                    let seek_w = (surface_w - 270.0).max(100.0);
+                    let seek = ui.add_sized([seek_w, 18.0], egui::Slider::new(&mut fraction, 0.0..=1.0).show_value(false));
+                    if seek.changed() {
+                        if let Some(p) = shared.player.as_mut() {
+                            p.seek(fraction);
+                        }
+                    }
+                    let total = duration.map(crate::video_player::fmt_time).unwrap_or_else(|| "--:--".into());
+                    ui.label(RichText::new(format!("{} / {total}", crate::video_player::fmt_time(position))).font(regular_font(11.0)).color(Color32::from_rgb(0xd0, 0xd3, 0xd8)));
+                    if media_icon_button(ui, if muted { "🔇" } else { "🔊" }, if muted { "Unmute" } else { "Mute" }).clicked() {
+                        if let Some(p) = shared.player.as_mut() {
+                            p.toggle_mute();
+                        }
+                    }
+                    let mut v = volume_level;
+                    let vol = ui.add_sized([64.0, 18.0], egui::Slider::new(&mut v, 0.0..=1.0).show_value(false));
+                    if vol.changed() {
+                        if let Some(p) = shared.player.as_mut() {
+                            p.set_volume(v);
+                        }
+                    }
+                });
+            });
+    }
+    if let Some(err) = &error {
+        ui.add_space(4.0);
         ui.label(RichText::new(err).font(regular_font(12.0)).color(t.danger));
-        return;
+    } else if loading && texture.is_none() {
+        ui.add_space(4.0);
+        ui.label(RichText::new("Loading video preview…").font(regular_font(11.0)).color(t.text_muted));
     }
+    ui.add_space(3.0);
     ui.horizontal(|ui| {
-        if pill_button(ui, if state.playing { "Pause" } else { "Play" }, t.accent, Color32::WHITE, None, 66.0, 28.0).clicked() {
-            p.toggle();
+        if active {
+            ui.label(RichText::new(file_name).font(regular_font(11.5)).color(t.text_muted));
+            ui.add_space(8.0);
         }
-        let duration = state.duration.unwrap_or(0.0).max(0.0);
-        let mut fraction = if duration > 0.0 { (state.position / duration).clamp(0.0, 1.0) as f32 } else { 0.0 };
-        let seek = ui.add_sized([170.0, 20.0], egui::Slider::new(&mut fraction, 0.0..=1.0).show_value(false));
-        if seek.changed() {
-            p.seek(fraction);
+        if media_text_action(ui, "Open externally", t) {
+            ev = Some(CrocUiEvent::OpenFile(path.to_path_buf()));
         }
-        let total = state.duration.map(crate::video_player::fmt_time).unwrap_or_else(|| "--:--".into());
-        ui.label(RichText::new(format!("{} / {total}", crate::video_player::fmt_time(state.position))).font(regular_font(11.5)).color(t.text_muted));
-        if pill_button(ui, if p.muted { "Unmute" } else { "Mute" }, t.bg_tertiary, t.header_primary, None, 70.0, 26.0).clicked() {
-            p.toggle_mute();
-        }
-        let mut volume = if p.muted { 0.0 } else { p.volume };
-        let slider = ui.add_sized([72.0, 18.0], egui::Slider::new(&mut volume, 0.0..=1.0).show_value(false));
-        if slider.changed() {
-            p.set_volume(volume);
+        if media_text_action(ui, "Show file", t) {
+            ev = Some(CrocUiEvent::RevealFile(path.to_path_buf()));
         }
     });
-    if state.playing || state.loading {
+    if playing || loading {
         ui.ctx().request_repaint_after(std::time::Duration::from_millis(33));
     }
+    ev
 }
 
 /// Safely loads and caches a small thumbnail preview for a completed local image.
@@ -650,7 +775,34 @@ pub fn draw_pairing_banner(
     None
 }
 
-/// Renders a modern transfer/local-file card.
+/// A completed picture is simply the picture, like a native Discord
+/// attachment. File actions only appear while the pointer is over it.
+fn draw_native_image(ui: &mut Ui, t: &Theme, path: &Path, file_name: &str, tex: TextureHandle) -> Option<CrocUiEvent> {
+    let mut ev = None;
+    let [tw, th] = tex.size();
+    let scale = (540.0 / tw.max(1) as f32).min(400.0 / th.max(1) as f32);
+    let sz = vec2((tw as f32 * scale).max(48.0), (th as f32 * scale).max(48.0));
+    let pic = ui.add(egui::Image::new(&tex).fit_to_exact_size(sz).rounding(Rounding::same(8.0)).sense(Sense::click()));
+    let pic = pic.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(format!("{file_name} · Click to open"));
+    if pic.clicked() {
+        ev = Some(CrocUiEvent::OpenFile(path.to_path_buf()));
+    }
+    if pic.hovered() {
+        ui.horizontal(|ui| {
+            ui.label(RichText::new(file_name).font(regular_font(11.5)).color(t.text_muted));
+            ui.add_space(6.0);
+            if media_text_action(ui, "Open", t) {
+                ev = Some(CrocUiEvent::OpenFile(path.to_path_buf()));
+            }
+            if media_text_action(ui, "Show file", t) {
+                ev = Some(CrocUiEvent::RevealFile(path.to_path_buf()));
+            }
+        });
+    }
+    ev
+}
+
+/// Renders a modern transfer/local-file card for generic files and code.
 /// Senders already own the local source file, so `Open` and `Show file` appear
 /// immediately (even while uploading or after cancellation). Receivers see them
 /// only once the file is completely verified locally.
@@ -673,6 +825,20 @@ pub fn draw_attachment_tile(
     };
     let is_folder = local_path.as_ref().is_some_and(|p| p.is_dir());
     let can_access_file = local_path.as_ref().is_some_and(|p| is_send || done || p.exists());
+    if done && !is_folder {
+        if let Some(path) = local_path.as_deref().filter(|p| p.is_file()) {
+            match crate::crocshare::preview::classify(&job.file_name, Some(path)) {
+                PreviewKind::Image => {
+                    if let Some(tex) = cached_local_thumbnail(ui.ctx(), path) {
+                        return draw_native_image(ui, t, path, &job.file_name, tex);
+                    }
+                }
+                PreviewKind::Audio => return draw_native_audio(ui, t, path, &job.file_name, audio),
+                PreviewKind::Video => return draw_native_video(ui, t, path, &job.file_name, video),
+                _ => {}
+            }
+        }
+    }
     let (stripe, tile_bg, tile_fg, glyph, bar_color) = if done {
         (EMERALD, EMERALD_SOFT, EMERALD_BRIGHT, TileGlyph::Check, EMERALD)
     } else if job.status.is_terminal() {
@@ -780,12 +946,9 @@ pub fn draw_attachment_tile(
         });
 
         if done {
-            if let Some(path) = local_path.as_deref().filter(|p| p.exists()) {
-                match crate::crocshare::preview::classify(&job.file_name, Some(path)) {
-                    PreviewKind::Audio => draw_audio_preview(ui, t, path, audio),
-                    PreviewKind::Video => draw_video_preview(ui, t, path, video),
-                    PreviewKind::Code => draw_code_preview(ui, t, path, &job.tx_id),
-                    _ => {}
+            if let Some(path) = local_path.as_deref().filter(|p| p.is_file()) {
+                if crate::crocshare::preview::classify(&job.file_name, Some(path)) == PreviewKind::Code {
+                    draw_code_preview(ui, t, path, &job.tx_id);
                 }
             }
         }
