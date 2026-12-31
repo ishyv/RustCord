@@ -6,23 +6,43 @@
 // RustCord changes: screen sharing only (the camera's Baseline profile and I420 entry
 // point removed); `Config` is `screen.rs`'s `HardwareConfig`; the keyframe interval comes
 // from the caller; a half-second rate-control buffer bounds keyframe size; a picture over
+<<<<<<< HEAD
 // the transport limit is reported as `OVERSIZED` (dropped) instead of a failed encoder.
+=======
+// the transport limit is reported as `OVERSIZED` (dropped) instead of a failed encoder, and so
+// is one that a busy graphics card doesn't get done in time (`LATE`); an encoder that still has
+// a picture inside is closed once that is out.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 //! Bounded Media Foundation hardware H.264 encoder for Windows screen sharing.
 // Media Foundation is a COM API: every call below goes through the `windows` crate's
 // unsafe bindings. Each block states the invariant it relies on.
 #![allow(unsafe_code)]
 
+<<<<<<< HEAD
 use super::HardwareConfig as Config;
 use crate::stats::Engine;
 use std::{
     marker::PhantomData,
     rc::Rc,
+=======
+use super::{HardwareConfig as Config, LATE, OVERSIZED};
+use crate::stats::Engine;
+use std::{
+    mem::ManuallyDrop,
+    sync::atomic::{AtomicU32, Ordering},
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     time::{Duration, Instant},
 };
 use windows::{
     Win32::{
         Media::MediaFoundation::*,
+<<<<<<< HEAD
         System::Com::{COINIT_MULTITHREADED, CoInitializeEx, CoTaskMemFree, CoUninitialize},
+=======
+        System::Com::{
+            CO_MTA_USAGE_COOKIE, CoDecrementMTAUsage, CoIncrementMTAUsage, CoTaskMemFree,
+        },
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         System::Variant::VARIANT,
     },
     core::Interface,
@@ -32,6 +52,7 @@ pub(crate) const ENGINE: Engine = Engine::MediaFoundationHardware;
 
 const UNAVAILABLE: &str = "Windows hardware video encoding is unavailable";
 const FAILED: &str = "Windows hardware video encoding failed";
+<<<<<<< HEAD
 /// One encoded picture exceeded `Config::max_bytes`; the encoder itself is fine.
 pub(crate) const OVERSIZED: &str = "Encoded screen frame exceeds the sharing limit";
 
@@ -50,34 +71,206 @@ impl Runtime {
             }
         }
         Ok(Self(PhantomData))
+=======
+/// How long a picture may take before the next one is due.
+const PATIENCE: Duration = Duration::from_millis(250);
+/// How long an encoder that worked may stay silent before it counts as broken: a graphics card
+/// can be busy for a while when a game loads or changes the display mode.
+const SILENT_FOR: Duration = Duration::from_secs(3);
+/// The same for one that hasn't encoded anything yet.
+const FIRST_WITHIN: Duration = Duration::from_secs(1);
+/// How long an encoder with a picture inside is waited for before it is left open for good.
+const CLOSE_WITHIN: Duration = Duration::from_secs(20);
+/// With so many waiting to be closed, or left open, no new one is opened: each keeps memory, and
+/// one of the few encoders a graphics card runs at once.
+const MOST_CLOSING: u32 = 3;
+
+/// How many encoders are waiting to be closed, or were left open.
+static CLOSING: AtomicU32 = AtomicU32::new(0);
+
+/// Media Foundation, and the multithreaded apartment of COM that it needs, for whichever thread
+/// has this.
+struct Runtime(CO_MTA_USAGE_COOKIE);
+
+// SAFETY: Both are counted for the whole process, not for a thread.
+unsafe impl Send for Runtime {}
+
+impl Runtime {
+    fn open() -> Result<Self, &'static str> {
+        // SAFETY: `drop` gives back what is taken here.
+        unsafe {
+            let apartment = CoIncrementMTAUsage().map_err(|_| UNAVAILABLE)?;
+            if MFStartup(MF_VERSION, MFSTARTUP_NOSOCKET).is_err() {
+                let _ = CoDecrementMTAUsage(apartment);
+                return Err(UNAVAILABLE);
+            }
+            Ok(Self(apartment))
+        }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 }
 
 impl Drop for Runtime {
     fn drop(&mut self) {
+<<<<<<< HEAD
         // SAFETY: Balanced with Runtime::open on the same worker thread.
         unsafe {
             let _ = MFShutdown();
             CoUninitialize();
+=======
+        // SAFETY: Taken by `Runtime::open`, and given back once.
+        unsafe {
+            let _ = MFShutdown();
+            let _ = CoDecrementMTAUsage(self.0);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         }
     }
 }
 
 pub(crate) struct Encoder {
+<<<<<<< HEAD
     transform: IMFTransform,
     events: IMFMediaEventGenerator,
     codec: ICodecAPI,
     _activate: Activated,
     _runtime: Runtime,
+=======
+    /// Closed by `drop`.
+    session: ManuallyDrop<Session>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     frame: i64,
     duration: i64,
     need_input: usize,
     have_output: usize,
+<<<<<<< HEAD
+=======
+    silence: Silence,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     provides_samples: bool,
     max_bytes: usize,
     max_buffer_bytes: usize,
 }
 
+<<<<<<< HEAD
+=======
+/// What there is to close.
+struct Session {
+    transform: IMFTransform,
+    codec: ICodecAPI,
+    events: IMFMediaEventGenerator,
+    _activate: Activated,
+    /// Whether a picture was handed in that hasn't come out yet.
+    busy: bool,
+    /// (Given back last.)
+    _runtime: Runtime,
+}
+
+// SAFETY: An asynchronous MFT may be called from every thread of the multithreaded apartment,
+// and all that have a session are in it. One at a time has it.
+unsafe impl Send for Session {}
+
+impl Drop for Session {
+    fn drop(&mut self) {
+        // SAFETY: Stop immediately; unsent video is disposable and flushing avoids blocking teardown.
+        unsafe {
+            let _ = self.transform.ProcessMessage(MFT_MESSAGE_COMMAND_FLUSH, 0);
+            let _ = self
+                .transform
+                .ProcessMessage(MFT_MESSAGE_NOTIFY_END_STREAMING, 0);
+        }
+    }
+}
+
+impl Session {
+    /// What the encoder says next, if it has anything to say.
+    fn event(&self) -> Result<Option<i32>, &'static str> {
+        // SAFETY: Event polling stays on the one thread that has the session.
+        unsafe {
+            let event = match self.events.GetEvent(MF_EVENT_FLAG_NO_WAIT) {
+                Ok(event) => event,
+                Err(error) if error.code() == MF_E_NO_EVENTS_AVAILABLE => return Ok(None),
+                Err(_) => return Err(FAILED),
+            };
+            if event.GetStatus().map_err(|_| FAILED)?.is_err() {
+                return Err(FAILED);
+            }
+            match event.GetType().map_err(|_| FAILED)? as i32 {
+                kind if kind == MEError.0 => Err(FAILED),
+                kind => Ok(Some(kind)),
+            }
+        }
+    }
+
+    /// Waits for the picture inside. False if it doesn't come out.
+    fn finish(&self) -> bool {
+        let asked = Instant::now();
+        loop {
+            match self.event() {
+                Ok(Some(kind)) if kind == METransformHaveOutput.0 => return true,
+                Ok(Some(_)) => {}
+                Ok(None) if asked.elapsed() < CLOSE_WITHIN => {
+                    std::thread::sleep(Duration::from_millis(5));
+                }
+                Ok(None) | Err(_) => return false,
+            }
+        }
+    }
+
+    /// Closes it once the picture inside is out, on a thread of its own: NVIDIA's encoder works
+    /// on that in the background, and takes the whole application down with it when it gets done
+    /// with nothing there any more. One that never does stays open.
+    fn close_later(self) {
+        CLOSING.fetch_add(1, Ordering::Relaxed);
+        let session = ManuallyDrop::new(self);
+        let closing = std::thread::Builder::new()
+            .name("rustcord-encoder-closing".into())
+            .spawn(move || {
+                if !session.finish() {
+                    log::warn!("video: the graphics card's encoder didn't finish its last picture");
+                    return;
+                }
+                // (And it is out of its own code again.)
+                std::thread::sleep(Duration::from_millis(100));
+                drop(ManuallyDrop::into_inner(session));
+                CLOSING.fetch_sub(1, Ordering::Relaxed);
+            });
+        if closing.is_err() {
+            log::warn!("video: nothing is there to close the graphics card's encoder");
+        }
+    }
+}
+
+impl Drop for Encoder {
+    fn drop(&mut self) {
+        // SAFETY: Taken only here, and not used any more.
+        let session = unsafe { ManuallyDrop::take(&mut self.session) };
+        if session.busy {
+            session.close_later();
+        }
+    }
+}
+
+/// How long the encoder has kept RustCord waiting.
+#[derive(Default)]
+struct Silence {
+    since: Option<Instant>,
+    /// Whether anything has come out of it yet.
+    proven: bool,
+}
+
+impl Silence {
+    /// What to make of nothing having come between `asked` and `now`, if it is time for that.
+    fn verdict(&mut self, asked: Instant, now: Instant) -> Option<&'static str> {
+        if now.duration_since(asked) < PATIENCE {
+            return None;
+        }
+        let most = if self.proven { SILENT_FOR } else { FIRST_WITHIN };
+        let since = *self.since.get_or_insert(asked);
+        Some(if now.duration_since(since) < most { LATE } else { FAILED })
+    }
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 struct Activated(IMFActivate);
 
 impl Drop for Activated {
@@ -91,6 +284,12 @@ impl Drop for Activated {
 
 impl Encoder {
     pub(crate) fn new(config: Config) -> Result<Self, &'static str> {
+<<<<<<< HEAD
+=======
+        if CLOSING.load(Ordering::Relaxed) >= MOST_CLOSING {
+            return Err(UNAVAILABLE);
+        }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let runtime = Runtime::open()?;
         // SAFETY: Media Foundation owns returned COM objects; the activation array is cleared
         // before its CoTaskMem allocation is released.
@@ -172,18 +371,35 @@ impl Encoder {
             transform
                 .ProcessMessage(MFT_MESSAGE_NOTIFY_START_OF_STREAM, 0)
                 .map_err(|_| UNAVAILABLE)?;
+<<<<<<< HEAD
             Ok(Self {
                 transform,
                 events,
                 codec,
                 _activate: activate,
                 _runtime: runtime,
+=======
+            let session = Session {
+                transform,
+                codec,
+                events,
+                _activate: activate,
+                busy: false,
+                _runtime: runtime,
+            };
+            Ok(Self {
+                session: ManuallyDrop::new(session),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 frame: 0,
                 duration: 10_000_000 / i64::from(config.fps),
                 max_bytes: config.max_bytes,
                 max_buffer_bytes,
                 need_input: 0,
                 have_output: 0,
+<<<<<<< HEAD
+=======
+                silence: Silence::default(),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 provides_samples,
             })
         }
@@ -192,24 +408,60 @@ impl Encoder {
     pub(crate) fn set_bitrate(&mut self, bitrate: u32) -> Result<(), &'static str> {
         // SAFETY: Dynamic codec control stays on the encoder's owning worker.
         unsafe {
+<<<<<<< HEAD
             self.codec
+=======
+            self.session
+                .codec
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 .SetValue(&CODECAPI_AVEncCommonMeanBitRate, &VARIANT::from(bitrate))
                 .map_err(|_| FAILED)
         }
     }
 
+<<<<<<< HEAD
     /// Encode one `length`-byte NV12 picture that `fill` writes into the native buffer.
+=======
+    /// Encode one `length`-byte NV12 picture that `fill` writes into the native buffer. With
+    /// `LATE` or `OVERSIZED` only that picture is lost: the next one must be a keyframe.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     pub(crate) fn encode_with(
         &mut self,
         length: usize,
         force_keyframe: bool,
         fill: impl FnOnce(&mut [u8]) -> Result<(), &'static str>,
     ) -> Result<(Vec<u8>, bool), &'static str> {
+<<<<<<< HEAD
+=======
+        if self.session.busy {
+            // Its picture is no use to viewers any more, as another one follows it.
+            match self.take_output() {
+                Ok(_) | Err(OVERSIZED) => {}
+                Err(reason) => return Err(reason),
+            }
+        }
+        self.hand_in(length, force_keyframe, fill)?;
+        self.take_output()
+    }
+
+    /// Hands one picture to the encoder, as soon as it takes one.
+    fn hand_in(
+        &mut self,
+        length: usize,
+        force_keyframe: bool,
+        fill: impl FnOnce(&mut [u8]) -> Result<(), &'static str>,
+    ) -> Result<(), &'static str> {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         self.wait_for_input()?;
         if force_keyframe {
             // SAFETY: Codec control is called on the owning worker before this input sample.
             unsafe {
+<<<<<<< HEAD
                 self.codec
+=======
+                self.session
+                    .codec
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     // Microsoft specifies ULONG (VT_UI4), not VARIANT_BOOL. A rejected
                     // command otherwise silently sends camera and screen share to software.
                     .SetValue(&CODECAPI_AVEncVideoForceKeyFrame, &force_keyframe_value())
@@ -245,12 +497,22 @@ impl Encoder {
                 .SetSampleDuration(self.duration)
                 .map_err(|_| FAILED)?;
             self.frame += 1;
+<<<<<<< HEAD
             self.transform
                 .ProcessInput(0, &sample, 0)
                 .map_err(|_| FAILED)?;
         }
         self.wait_for_output()?;
         self.take_output()
+=======
+            self.session
+                .transform
+                .ProcessInput(0, &sample, 0)
+                .map_err(|_| FAILED)?;
+        }
+        self.session.busy = true;
+        Ok(())
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 
     fn wait_for_input(&mut self) -> Result<(), &'static str> {
@@ -266,6 +528,7 @@ impl Encoder {
     }
 
     fn wait_until(&mut self, ready: impl Fn(&Self) -> bool) -> Result<(), &'static str> {
+<<<<<<< HEAD
         let deadline = Instant::now() + Duration::from_millis(250);
         while !ready(self) {
             // SAFETY: Event polling stays on the worker that owns this MFT.
@@ -295,13 +558,46 @@ impl Encoder {
     }
 
     fn take_output(&self) -> Result<(Vec<u8>, bool), &'static str> {
+=======
+        let asked = Instant::now();
+        while !ready(self) {
+            match self.session.event()? {
+                Some(kind) if kind == METransformNeedInput.0 => self.need_input += 1,
+                Some(kind) if kind == METransformHaveOutput.0 => self.have_output += 1,
+                Some(_) => {}
+                None => {
+                    if let Some(reason) = self.silence.verdict(asked, Instant::now()) {
+                        return Err(reason);
+                    }
+                    std::thread::sleep(Duration::from_millis(1));
+                }
+            }
+        }
+        self.silence.since = None;
+        Ok(())
+    }
+
+    /// Waits for the picture inside, and takes it.
+    fn take_output(&mut self) -> Result<(Vec<u8>, bool), &'static str> {
+        self.wait_for_output()?;
+        self.session.busy = false;
+        self.silence.proven = true;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         // SAFETY: The output struct is fully initialized. RustCord takes ownership of either the
         // transform-provided sample or RustCord's cloned sample before releasing its native fields.
         unsafe {
             let own = if self.provides_samples {
                 None
             } else {
+<<<<<<< HEAD
                 let info = self.transform.GetOutputStreamInfo(0).map_err(|_| FAILED)?;
+=======
+                let info = self
+                    .session
+                    .transform
+                    .GetOutputStreamInfo(0)
+                    .map_err(|_| FAILED)?;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 let size = output_buffer_size(&info, self.max_buffer_bytes)?;
                 let buffer = MFCreateMemoryBuffer(size).map_err(|_| FAILED)?;
                 let sample = MFCreateSample().map_err(|_| FAILED)?;
@@ -315,9 +611,17 @@ impl Encoder {
                 pEvents: std::mem::ManuallyDrop::new(None),
             };
             let mut status = 0;
+<<<<<<< HEAD
             let result =
                 self.transform
                     .ProcessOutput(0, std::slice::from_mut(&mut output), &mut status);
+=======
+            let result = self.session.transform.ProcessOutput(
+                0,
+                std::slice::from_mut(&mut output),
+                &mut status,
+            );
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             let sample = std::mem::ManuallyDrop::into_inner(output.pSample).or(own);
             drop(std::mem::ManuallyDrop::into_inner(output.pEvents));
             result.map_err(|_| FAILED)?;
@@ -341,6 +645,7 @@ fn output_buffer_size(info: &MFT_OUTPUT_STREAM_INFO, limit: usize) -> Result<u32
     Ok(info.cbSize)
 }
 
+<<<<<<< HEAD
 impl Drop for Encoder {
     fn drop(&mut self) {
         // SAFETY: Stop immediately; unsent video is disposable and flushing avoids blocking teardown.
@@ -353,6 +658,8 @@ impl Drop for Encoder {
     }
 }
 
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 unsafe fn hardware_encoder() -> Result<IMFActivate, &'static str> {
     unsafe {
         let input = MFT_REGISTER_TYPE_INFO {
@@ -495,4 +802,64 @@ mod tests {
             assert_eq!(u32::try_from(&value).unwrap(), 1);
         }
     }
+<<<<<<< HEAD
+=======
+
+    #[test]
+    fn a_silent_encoder_is_late_before_it_is_broken() {
+        let start = Instant::now();
+        let after = |ms| start + Duration::from_millis(ms);
+        // One that has never worked.
+        let mut silence = Silence::default();
+        assert_eq!(silence.verdict(start, after(249)), None);
+        assert_eq!(silence.verdict(start, after(250)), Some(LATE));
+        assert_eq!(silence.verdict(after(260), after(400)), None);
+        assert_eq!(silence.verdict(after(260), after(510)), Some(LATE));
+        assert_eq!(silence.verdict(after(760), after(1010)), Some(FAILED));
+        // One that has: a graphics card may be busy for longer.
+        let mut silence = Silence { since: None, proven: true };
+        for at in (0..2700).step_by(260) {
+            assert_eq!(silence.verdict(after(at), after(at + 250)), Some(LATE), "{at}");
+        }
+        assert_eq!(silence.verdict(after(2800), after(3050)), Some(FAILED));
+    }
+
+    fn grey(picture: &mut [u8]) -> Result<(), &'static str> {
+        picture.fill(0x60);
+        Ok(())
+    }
+
+    /// Until RustCord 0.4.65, NVIDIA's encoder took the application down here. (Nothing to
+    /// test without a graphics card that encodes.)
+    #[test]
+    fn an_encoder_with_a_picture_inside_is_closed_later() {
+        let config = Config {
+            width: 1280,
+            height: 720,
+            fps: 60,
+            bit_rate: 4_000_000,
+            max_bytes: 2_000_000,
+            keyframe_interval: 600,
+        };
+        let size = 1280 * 720 * 3 / 2;
+        for round in 0..3 {
+            let Ok(mut encoder) = Encoder::new(config) else { return };
+            // One that was late is thrown away, and the next one goes out.
+            encoder.hand_in(size, true, grey).unwrap();
+            let (picture, keyframe) = encoder.encode_with(size, true, grey).unwrap();
+            assert!(!picture.is_empty() && keyframe, "round {round}");
+            assert!(!encoder.session.busy);
+            encoder.hand_in(size, false, grey).unwrap();
+            assert!(encoder.session.busy);
+            let closing = Instant::now();
+            drop(encoder);
+            assert!(closing.elapsed() < Duration::from_millis(500), "round {round}");
+        }
+        let asked = Instant::now();
+        while CLOSING.load(Ordering::Relaxed) > 0 {
+            assert!(asked.elapsed() < Duration::from_secs(5));
+            std::thread::sleep(Duration::from_millis(10));
+        }
+    }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }

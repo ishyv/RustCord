@@ -87,7 +87,27 @@ pub(super) enum Pressed {
     Search,
 }
 
+<<<<<<< HEAD
 impl RustCord {
+=======
+fn channel_filter(name: &str) -> String {
+    format!("in: {} ", super::filter_value(&format!("#{name}")))
+}
+
+impl RustCord {
+    pub(in crate::ui) fn focus_channel_search(&mut self, ctx: &egui::Context, ch: Id, prefill: bool) {
+        let id = box_id();
+        if prefill && self.search_input.is_empty() && self.store.channels.get(&ch).is_some_and(|c| c.guild_id.is_some()) {
+            if let Some(room) = self.search_from(ch).this_room() {
+                self.search_input = channel_filter(&super::parts::unquoted(&room.written));
+                self.search_suggest.reopen();
+                put_caret(ctx, id, &self.search_input, self.search_input.len());
+            }
+        }
+        ctx.memory_mut(|m| m.request_focus(id));
+    }
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// The tags of the box's `text`, worked out when it changes.
     fn search_tags(&self, ch: Id, text: &str) -> Rc<[Tag]> {
         let held = self.search_held(ch);
@@ -262,6 +282,15 @@ mod tests {
     use super::*;
 
     #[test]
+<<<<<<< HEAD
+=======
+    fn channel_prefill_leaves_room_for_words() {
+        assert_eq!(channel_filter("general~1"), "in: #general~1 ");
+        assert_eq!(channel_filter("Road Trip"), "in: \"#Road Trip\" ");
+    }
+
+    #[test]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fn a_filter_and_the_value_it_can_use_are_one_tag() {
         let known = |_: Filter, v: &str| v == "vr" || v == "\"Road Trip\"";
         let text = "hi from: vr in:\"Road Trip\" from: v has:";

@@ -10,7 +10,13 @@ use super::model::{Action, ImageKey, Model};
 use super::raster::{self, Textures};
 use super::ui;
 use eframe::egui::{self, pos2, vec2, Pos2, Rect, Vec2};
+<<<<<<< HEAD
 use std::collections::HashMap;
+=======
+use std::cell::RefCell;
+use std::collections::HashMap;
+use std::rc::Rc;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 use std::sync::mpsc::Sender;
 use std::sync::Arc;
 use std::time::{Duration, Instant};
@@ -147,7 +153,11 @@ struct Gui {
     ctx: egui::Context,
     state: ui::State,
     textures: Textures,
+<<<<<<< HEAD
     images: HashMap<ImageKey, egui::TextureHandle>,
+=======
+    images: Rc<RefCell<HashMap<ImageKey, egui::TextureHandle>>>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     start: Instant,
     events: Vec<egui::Event>,
 }
@@ -171,12 +181,29 @@ impl Gui {
         // shapes); the CPU needs them as triangles. A feathering of exactly
         // one pixel is what turns GPU shapes on.
         ctx.tessellation_options_mut(|o| o.feathering_size_in_pixels = 1.0 - 1.0e-6);
+<<<<<<< HEAD
         Self { ctx, state: ui::State::default(), textures: Textures::default(), images: HashMap::new(), start: Instant::now(), events: Vec::new() }
+=======
+        // The emoji in names and messages: the pictures RustCord sent for them
+        // (its window's textures aren't this context's).
+        let images: Rc<RefCell<HashMap<ImageKey, egui::TextureHandle>>> = Default::default();
+        let pictures = Rc::downgrade(&images);
+        egui::epaint::emoji::set_source_here(Some(Box::new(move |emoji| {
+            let pictures = pictures.upgrade()?;
+            let picture = pictures.borrow().get(&super::emoji_key(emoji)).map(egui::TextureHandle::id);
+            picture
+        })));
+        Self { ctx, state: ui::State::default(), textures: Textures::default(), images, start: Instant::now(), events: Vec::new() }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 
     fn add_image(&mut self, key: ImageKey, image: &Arc<egui::ColorImage>) {
         let handle = self.ctx.load_texture(format!("overlay-{key:x}"), egui::ImageData::Color(image.clone()), egui::TextureOptions::LINEAR);
+<<<<<<< HEAD
         self.images.insert(key, handle);
+=======
+        self.images.borrow_mut().insert(key, handle);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 }
 
@@ -274,7 +301,11 @@ impl<P: Platform> Core<P> {
                 self.request_frame();
             }
             Cmd::Image(key, image) => {
+<<<<<<< HEAD
                 if self.pictures.len() >= 256 {
+=======
+                if self.pictures.len() >= 512 {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     self.pictures.clear();
                 }
                 if let Some(gui) = &mut self.gui {
@@ -302,10 +333,18 @@ impl<P: Platform> Core<P> {
     }
 
     /// The lock shortcut: taken from the game while one is in front, else
+<<<<<<< HEAD
     /// read by the key thread without taking it (Windows; `hotkey.rs`).
     fn update_shortcut(&mut self) {
         let combo = self.config.map(|c| (c.key, c.mods));
         let wanted = combo.filter(|_| self.target != 0);
+=======
+    /// read by the key thread without taking it (Windows; `hotkey.rs`), also
+    /// if it is of keys a game needs itself.
+    fn update_shortcut(&mut self) {
+        let combo = self.config.map(|c| (c.key, c.mods));
+        let wanted = combo.filter(|combo| self.target != 0 && crate::hotkey::taken_from_game(*combo));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         if wanted != self.hotkey {
             if self.hotkey.take().is_some() {
                 self.platform.grab_shortcut(None);
@@ -395,7 +434,11 @@ impl<P: Platform> Core<P> {
         let now = Instant::now();
         let mut out = ui::Output::default();
         let Gui { ctx, state, images, .. } = gui;
+<<<<<<< HEAD
         let image = |key: ImageKey| images.get(&key).map(egui::TextureHandle::id);
+=======
+        let image = |key: ImageKey| images.borrow().get(&key).map(egui::TextureHandle::id);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let input = ui::Input { model: &model, unlocked, image: &image, now, refused: self.refused, fullscreen: self.fullscreen };
         let full = ctx.run(raw, |ctx| out = ui::show(ctx, state, &input));
         // (Glyphs added to the font's texture change no picture; a texture made anew might.)

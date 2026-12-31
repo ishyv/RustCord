@@ -1,5 +1,8 @@
 /target
+<<<<<<< HEAD
 /sidecars/iroh-pilot/target/
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 /dist
 **/*.rs.bk
 *.log

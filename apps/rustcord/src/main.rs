@@ -16,6 +16,10 @@ mod keybinds;
 mod music_rich_presence;
 mod quest_video;
 mod quiet;
+<<<<<<< HEAD
+=======
+mod ram_board;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 mod registry;
 mod release_notes;
 mod rgb;
@@ -41,7 +45,10 @@ mod backend;
 mod better_sessions;
 mod browser_locale;
 mod compress;
+<<<<<<< HEAD
 mod crocshare;
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 mod dates;
 mod decompress;
 mod bad_domains;
@@ -69,6 +76,10 @@ mod overlay;
 mod lottie;
 mod narrator;
 mod palette;
+<<<<<<< HEAD
+=======
+mod passkey;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 mod paths;
 mod play_time;
 mod picture_text;
@@ -174,6 +185,12 @@ fn main() -> eframe::Result<()> {
     }
     diagnostics::tune_allocator();
     diagnostics::init();
+<<<<<<< HEAD
+=======
+    // (Beside the start, which it would hold up by a few ms.)
+    #[cfg(windows)]
+    std::thread::spawn(voice::note_what_started_this);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     #[cfg(target_os = "linux")]
     linux::init();
     diagnostics::close_other_instances();

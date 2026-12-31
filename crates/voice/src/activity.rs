@@ -3,6 +3,12 @@
 // Copyright (c) 2026 Serein contributors. Licensed under MIT OR Apache-2.0; RustCord's
 // modifications are under the same terms. See crates/voice/NOTICE.md.
 //! Display activity, microphone levels and the send gate.
+<<<<<<< HEAD
+=======
+/// The level (dBFS) [`hold`] shows someone as speaking above.
+pub(crate) const SPEAKING_DB: i16 = -45;
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 // (A -45 dBFS level threshold detects sound, not speech: steady noise above it shows as talking.)
 pub(crate) fn hold(energy: f32, previous: u8) -> u8 {
     if energy.is_finite() && energy > 960.0 * 0.000_031_623 {
@@ -65,13 +71,34 @@ impl InputGate {
         };
         let closing = self.remaining > 0;
         let held = threshold == i16::MIN;
+<<<<<<< HEAD
         let threshold = f32::from(threshold.clamp(-80, 0)) - if closing { 3.0 } else { 0.0 };
         if speech != Some(false) && level_db(frame) > threshold {
+=======
+        // Push to Talk let go: closed at once, without the 200 ms release (its release
+        // delay has run out by now).
+        let shut = threshold == i16::MAX;
+        // (Never under the quietest level there is, or digital silence would hold it open.)
+        let threshold = (f32::from(threshold.clamp(-100, 0)) - if closing { 3.0 } else { 0.0 }).max(-100.0);
+        if shut {
+            self.remaining = 0;
+        } else if speech != Some(false) && level_db(frame) > threshold {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             self.remaining = 10;
         } else {
             self.remaining = self.remaining.saturating_sub(1);
         }
         let open = self.remaining > 0;
+<<<<<<< HEAD
+=======
+        if shut && self.gain == 0.0 {
+            // (Nor is any of it kept: it must not go out as a lead-in once the key is held.)
+            self.forget();
+            frame.fill(0.0);
+            self.effects.reset();
+            return false;
+        }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         if !open && self.gain == 0.0 {
             self.previous.copy_within(1.., 0);
             self.previous[KEPT - 1] = *frame;
@@ -118,7 +145,11 @@ fn ramp(gain: &mut f32, frame: &mut [f32; 960], step: f32) {
 
 pub(crate) fn hold_at(energy: f32, previous: u8, threshold: i16) -> u8 {
     if energy.is_finite()
+<<<<<<< HEAD
         && energy > 960.0 * 10.0_f32.powf(f32::from(threshold.clamp(-80, 0)) / 10.0)
+=======
+        && energy > 960.0 * 10.0_f32.powf(f32::from(threshold.clamp(-100, 0)) / 10.0)
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     {
         10
     } else {
@@ -151,6 +182,25 @@ mod tests {
     }
 
     #[test]
+<<<<<<< HEAD
+=======
+    fn a_key_let_go_closes_the_gate_at_once_and_leaves_nothing_behind() {
+        for before in [i16::MIN, -55] {
+            let mut gate = InputGate::default();
+            assert!(gate.apply(&mut [0.1; 960], Some(before), None));
+            // The frame the key changes on fades out in 5 ms, and that was it.
+            let mut last = [0.1; 960];
+            assert!(gate.apply(&mut last, Some(i16::MAX), None));
+            assert!(last[0] > 0.09 && last[240..] == [0.0; 720]);
+            let mut cough = [0.5; 960];
+            assert!(!gate.apply(&mut cough, Some(i16::MAX), Some(true)) && cough == [0.0; 960]);
+            // Back to voice activity: the cough isn't sent as the next word's start.
+            assert!(gate.apply(&mut [0.1; 960], Some(-55), None) && gate.take_lead().is_empty());
+        }
+    }
+
+    #[test]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fn isolation_opens_on_a_voice_with_its_start_and_holds_through_the_pause() {
         let mut gate = InputGate::default();
         // Loud, but not speech (a key strike, a breath): it stays home.
@@ -209,6 +259,22 @@ mod tests {
     }
 
     #[test]
+<<<<<<< HEAD
+=======
+    fn the_lowest_sensitivity_lets_a_whisper_through_but_not_silence() {
+        let mut gate = InputGate::default();
+        // -90 dBFS: under the old -80 floor.
+        let whisper = [10f32.powf(-90.0 / 20.0); 960];
+        assert!(!gate.apply(&mut { whisper }, Some(-80), None));
+        assert!(gate.apply(&mut { whisper }, Some(-100), None));
+        let sent = (0..20).filter(|_| gate.apply(&mut [0.0; 960], Some(-100), None)).count();
+        assert_eq!(sent, 10, "digital silence closes it after 200 ms");
+        assert_eq!(hold_at(whisper.iter().map(|s| s * s).sum(), 0, -100), 10);
+        assert_eq!(hold_at(whisper.iter().map(|s| s * s).sum(), 0, -80), 0);
+    }
+
+    #[test]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fn activity_holds_for_ten_ticks() {
         let loud = 960.0 * 0.01;
         assert_eq!(hold(loud, 0), 10);

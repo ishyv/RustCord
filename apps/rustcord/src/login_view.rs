@@ -18,7 +18,11 @@ use eframe::egui;
 use std::collections::HashMap;
 use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
 use std::sync::mpsc::{sync_channel, Receiver, SyncSender};
+<<<<<<< HEAD
 use std::sync::{Arc, Mutex};
+=======
+use std::sync::{Arc, Mutex, OnceLock};
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 use std::time::{Duration, Instant};
 use wry::dpi::{PhysicalPosition, PhysicalSize};
 use wry::raw_window_handle::HasWindowHandle;
@@ -156,6 +160,11 @@ struct Answers {
     tokens: SyncSender<String>,
     /// Discord refused a sign-in until the account's password is changed.
     locked: Arc<AtomicBool>,
+<<<<<<< HEAD
+=======
+    /// It took one, and wants the password changed.
+    new_password: Arc<AtomicBool>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     calls: Arc<Mutex<Calls>>,
     in_flight: Arc<AtomicUsize>,
     ctx: egui::Context,
@@ -196,6 +205,11 @@ impl Answers {
                     }
                     if !login.required_actions.is_empty() {
                         log::info!("login page: Discord's login answer lists required actions: {}", login.required_actions.join(", "));
+<<<<<<< HEAD
+=======
+                        let password = login.required_actions.iter().any(|a| a.eq_ignore_ascii_case("update_password"));
+                        self.new_password.store(password, Ordering::Relaxed);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     }
                     log::info!("login page: signed in (login answer)");
                     let _ = self.tokens.try_send(login.token);
@@ -225,8 +239,14 @@ pub struct LoginView {
     /// The page couldn't be fetched: no connection, or discord.com is blocked.
     unreachable: Arc<AtomicBool>,
     tokens: Receiver<String>,
+<<<<<<< HEAD
     /// See [`LoginView::locked`].
     locked: Arc<AtomicBool>,
+=======
+    /// See [`LoginView::locked`] and [`LoginView::new_password`].
+    locked: Arc<AtomicBool>,
+    new_password: Arc<AtomicBool>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Problems the page reports that need the person's attention.
     notes: Receiver<String>,
     /// Links on the page that lead away from Discord: for the browser.
@@ -331,6 +351,35 @@ pub fn runtime_missing() -> bool {
     false
 }
 
+<<<<<<< HEAD
+=======
+/// The web engine that shows Discord's page, where it comes with the system
+/// and gets old with it: WebKit on a Mac ("16614.2.9.1.12", the first two
+/// digits naming its macOS), WebKitGTK on Linux ("2.46.1"). None on Windows,
+/// whose WebView2 updates itself.
+pub fn engine_version() -> Option<&'static str> {
+    static VERSION: OnceLock<Option<String>> = OnceLock::new();
+    VERSION.get_or_init(|| if cfg!(windows) { None } else { wry::webview_version().ok() }).as_deref()
+}
+
+/// The engine's name when it is from before autumn 2023 (Safari 17), if it is:
+/// Discord's page may stay empty in one that old (#774).
+pub fn dated_engine() -> Option<&'static str> {
+    let mac = cfg!(target_os = "macos");
+    engine_version().filter(|v| is_dated(v, mac)).map(|_| if mac { "Safari" } else { "WebKitGTK" })
+}
+
+fn is_dated(version: &str, mac: bool) -> bool {
+    let mut parts = version.split('.').map(|p| p.parse::<u32>().unwrap_or(0));
+    let (major, minor) = (parts.next().unwrap_or(0), parts.next().unwrap_or(0));
+    if mac {
+        (1..616).contains(&(major % 1000))
+    } else {
+        major == 2 && minor < 42
+    }
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 /// Builds a page into `parent`, shown only once it has been made. On Windows,
 /// wry makes the page's window before WebView2 starts; when WebView2 then
 /// fails, that window stays behind, empty, over everything RustCord draws in
@@ -343,7 +392,16 @@ pub fn build_hidden(builder: WebViewBuilder, parent: &impl HasWindowHandle) -> w
         // (A page that can't be shown is no page either: dropped, its window goes with it.)
         let built = builder.with_visible(false).with_focused(false).build_as_child(parent).and_then(|view| {
             view.set_visible(true)?;
+<<<<<<< HEAD
             let _ = view.focus();
+=======
+            // (Not while another program is in front: that one keeps the keyboard.)
+            // SAFETY: no arguments; it gives a handle or null.
+            let front = unsafe { windows_sys::Win32::UI::WindowsAndMessaging::GetForegroundWindow() };
+            if window_of(parent) == Some(front as isize) {
+                let _ = view.focus();
+            }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             Ok(view)
         });
         if built.is_err() {
@@ -360,10 +418,23 @@ pub fn build_hidden(builder: WebViewBuilder, parent: &impl HasWindowHandle) -> w
     builder.build_as_child(parent)
 }
 
+<<<<<<< HEAD
+=======
+#[cfg(windows)]
+fn window_of(parent: &impl HasWindowHandle) -> Option<isize> {
+    use wry::raw_window_handle::RawWindowHandle;
+    parent.window_handle().ok().and_then(|h| match h.as_raw() {
+        RawWindowHandle::Win32(w) => Some(w.hwnd.get()),
+        _ => None,
+    })
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 /// The windows wry has made for pages directly in `parent`.
 #[cfg(windows)]
 fn page_windows(parent: &impl HasWindowHandle) -> Vec<isize> {
     use windows_sys::Win32::UI::WindowsAndMessaging::FindWindowExW;
+<<<<<<< HEAD
     use wry::raw_window_handle::RawWindowHandle;
     let Some(parent) = parent.window_handle().ok().and_then(|h| match h.as_raw() {
         RawWindowHandle::Win32(w) => Some(w.hwnd.get()),
@@ -371,6 +442,9 @@ fn page_windows(parent: &impl HasWindowHandle) -> Vec<isize> {
     }) else {
         return Vec::new();
     };
+=======
+    let Some(parent) = window_of(parent) else { return Vec::new() };
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     let class: Vec<u16> = "WRY_WEBVIEW\0".encode_utf16().collect();
     let mut found = Vec::new();
     let mut after = std::ptr::null_mut();
@@ -479,7 +553,12 @@ impl LoginView {
             .replace("__RUSTCORD_MAX_REQUEST__", &MAX_PAGE_REQUEST.to_string());
         let calls = Arc::new(Mutex::new(Calls::default()));
         let locked = Arc::new(AtomicBool::new(false));
+<<<<<<< HEAD
         let replies = Answers { send: send_answer, tokens: send.clone(), locked: locked.clone(), calls: calls.clone(), in_flight: Default::default(), ctx: ctx.clone() };
+=======
+        let new_password = Arc::new(AtomicBool::new(false));
+        let replies = Answers { send: send_answer, tokens: send.clone(), locked: locked.clone(), new_password: new_password.clone(), calls: calls.clone(), in_flight: Default::default(), ctx: ctx.clone() };
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let nav_link = send_link.clone();
         let (nav_ctx, popup_ctx, ipc_ctx) = (ctx.clone(), ctx.clone(), ctx.clone());
         let loaded = Arc::new(AtomicBool::new(false));
@@ -601,7 +680,11 @@ impl LoginView {
         watch_processes(&view, send_failed, unreachable.clone(), ctx.clone());
         #[cfg(not(windows))]
         drop(send_failed);
+<<<<<<< HEAD
         Ok(Self { view, _context: context, failed, loaded, empty_since, unreachable, tokens, locked, notes, links, answers, answer_fn, calls, ctx: ctx.clone() })
+=======
+        Ok(Self { view, _context: context, failed, loaded, empty_since, unreachable, tokens, locked, new_password, notes, links, answers, answer_fn, calls, ctx: ctx.clone() })
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 
     /// Give the page the answers Discord has sent it since the last frame.
@@ -645,6 +728,15 @@ impl LoginView {
         self.locked.swap(false, Ordering::Relaxed)
     }
 
+<<<<<<< HEAD
+=======
+    /// Whether the login it handed out came with Discord's wish for another
+    /// password.
+    pub fn new_password(&self) -> bool {
+        self.new_password.load(Ordering::Relaxed)
+    }
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Whether the page has gone for good (see `watch_processes`).
     pub fn failed(&self) -> bool {
         self.failed.try_recv().is_ok()
@@ -680,6 +772,20 @@ mod tests {
     use super::*;
 
     #[test]
+<<<<<<< HEAD
+=======
+    fn engines_from_before_autumn_2023_are_dated() {
+        // Safari 14.1 and 16.6 on macOS 11, 17.0 on macOS 13, 18.2 on macOS 15.
+        for (version, dated) in [("16611.4.1.1.4", true), ("16615.3.12.11.3", true), ("18616.1.27.111.22", false), ("20620.1.16.11.8", false), ("", false)] {
+            assert_eq!(is_dated(version, true), dated, "{version}");
+        }
+        for (version, dated) in [("2.36.8", true), ("2.42.0", false), ("2.46.1", false), ("", false)] {
+            assert_eq!(is_dated(version, false), dated, "{version}");
+        }
+    }
+
+    #[test]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fn logged_addresses_carry_no_query_or_fragment() {
         assert_eq!(short("https://example.com/cb?code=secret&state=x#token=abc"), "https://example.com/cb");
         assert_eq!(short("not a url?token=abc"), "not a url");
@@ -706,7 +812,11 @@ mod tests {
     fn page() -> (Answers, Receiver<Queued>, Receiver<String>) {
         let (send, replies) = sync_channel(MAX_QUEUED);
         let (tokens_in, tokens) = sync_channel(1);
+<<<<<<< HEAD
         let answers = Answers { send, tokens: tokens_in, locked: Default::default(), calls: Default::default(), in_flight: Default::default(), ctx: egui::Context::default() };
+=======
+        let answers = Answers { send, tokens: tokens_in, locked: Default::default(), new_password: Default::default(), calls: Default::default(), in_flight: Default::default(), ctx: egui::Context::default() };
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         answers.calls.lock().unwrap().page_loaded(PAGE);
         (answers, replies, tokens)
     }

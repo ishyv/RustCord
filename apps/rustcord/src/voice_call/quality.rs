@@ -25,6 +25,15 @@ impl Quality {
         self.reports.push_back((Instant::now(), jitter, loss));
     }
 
+<<<<<<< HEAD
+=======
+    /// What is lost of your voice on its way to Discord, in percent: what the
+    /// voice server last reported.
+    pub fn loss(&self) -> Option<f32> {
+        self.reports.back().map(|&(_, _, fraction)| f32::from(fraction) * 100.0 / 256.0)
+    }
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     pub fn graphs(&self, ui: &mut Ui, t: &Theme) {
         let mut jitter = Vec::new();
         let mut loss = Vec::new();
@@ -83,6 +92,17 @@ fn reports_are_bounded() {
     for n in 0..500 {
         q.report(n, 0);
     }
+<<<<<<< HEAD
+=======
+    assert_eq!(q.loss(), Some(0.0));
+    q.report(0, 64);
+    assert_eq!(q.loss(), Some(25.0));
+    q = Quality::default();
+    assert_eq!(q.loss(), None);
+    for n in 0..500 {
+        q.report(n, 0);
+    }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     assert_eq!(q.reports.len(), 300);
     assert_eq!(q.reports.front().unwrap().1, 200);
 }

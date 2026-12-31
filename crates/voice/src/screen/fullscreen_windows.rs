@@ -62,6 +62,11 @@ pub(super) struct Freshness {
     origin: Instant,
     /// When it last changed, in milliseconds after `origin`.
     changed: AtomicU64,
+<<<<<<< HEAD
+=======
+    /// When Windows last brought one, changed or not, counted from 1 in the same way.
+    arrived: AtomicU64,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fingerprint: AtomicU64,
 }
 
@@ -70,10 +75,27 @@ impl Freshness {
         Self {
             origin: Instant::now(),
             changed: AtomicU64::new(0),
+<<<<<<< HEAD
+=======
+            arrived: AtomicU64::new(0),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             fingerprint: AtomicU64::new(0),
         }
     }
 
+<<<<<<< HEAD
+=======
+    /// Windows has brought a picture, whether it goes out or not.
+    pub(super) fn arrived(&self) {
+        let now = self.millis(Instant::now()).saturating_add(1);
+        self.arrived.store(now, Ordering::Relaxed);
+    }
+
+    pub(super) fn arrived_since(&self, at: Instant) -> bool {
+        self.arrived.load(Ordering::Relaxed) > self.millis(at)
+    }
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// One BGRA picture whose rows lie `width * 4` bytes apart.
     pub(super) fn record(&self, picture: &[u8], width: u32, height: u32) {
         let print = fingerprint(picture, width as usize, height as usize);
@@ -651,6 +673,21 @@ mod tests {
     }
 
     #[test]
+<<<<<<< HEAD
+=======
+    fn a_picture_that_does_not_go_out_has_arrived_too() {
+        let freshness = Freshness::new();
+        let first = Instant::now();
+        assert!(!freshness.arrived_since(first));
+        freshness.arrived();
+        assert!(freshness.arrived_since(first));
+        assert!(!freshness.changed_since(first));
+        std::thread::sleep(Duration::from_millis(5));
+        assert!(!freshness.arrived_since(Instant::now()));
+    }
+
+    #[test]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fn the_extra_row_goes_where_no_screen_is() {
         // Far away from any real screen: both sides are free, so it grows downward.
         let lonely = RECT {

@@ -1,5 +1,10 @@
 //! Login screen: Discord's own login page (`login_view`) fills the window
+<<<<<<< HEAD
 //! under the title bar, with a notice bar above it when there is something to say.
+=======
+//! under the title bar, or "Choose an account" (`switch_accounts`) while others
+//! are saved, with a notice bar above it when there is something to say.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 
 use crate::app::RustCord;
 use eframe::egui::{self, vec2, Align2, CentralPanel, Color32, Frame, Rect, RichText, Sense, Stroke, UiBuilder};
@@ -12,10 +17,27 @@ impl RustCord {
         let t = self.theme.clone();
         CentralPanel::default().frame(Frame::none().fill(t.bg_tertiary)).show(ctx, |ui| {
             let mut area = ui.max_rect();
+<<<<<<< HEAD
             // Adding an account: a bar that says so, whose × goes back to the running one.
             let slow = self.login.slow_notice && self.login.notice.is_none();
             let adding = self.adding_account && self.login.notice.is_none() && !slow;
             let notice = self.login.notice.clone().or_else(|| {
+=======
+            // Adding an account: a bar that says so, whose × goes back to the
+            // running one, or to the saved ones.
+            let choosing = self.login.choose.is_some();
+            let back = self.adding_account || !choosing && self.account.is_none() && !self.accounts.list.is_empty();
+            let slow = self.login.slow_notice && self.login.notice.is_none() && !choosing;
+            let adding = back && self.login.notice.is_none() && !slow;
+            let notice = self.login.notice.clone().or_else(|| {
+                let dated = if slow { crate::login_view::dated_engine() } else { None };
+                if let Some(engine) = dated {
+                    return Some(crate::i18n::trf(
+                        "Discord's login page is still empty. The version of {engine} on this computer may be too old for it: update it, then start RustCord again.",
+                        &[("engine", &engine)],
+                    ));
+                }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 let text = if slow {
                     "Discord's login page is taking a long time to load. If it stays empty, check that discord.com opens in your browser."
                 } else if adding {
@@ -53,11 +75,25 @@ impl RustCord {
                         self.login.slow_notice = false;
                     } else if self.adding_account {
                         self.cancel_add_account();
+<<<<<<< HEAD
+=======
+                    } else if back {
+                        self.login.notice = None;
+                        self.choose_account();
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     } else {
                         self.login.notice = None;
                     }
                 }
             }
+<<<<<<< HEAD
+=======
+            if self.login.choose.is_some() {
+                self.login.webview_rect = None;
+                self.choose_account_ui(ui, area);
+                return;
+            }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             match self.login.open_error.clone() {
                 // WebView2 couldn't start: say so, and offer another go (and,
                 // where it isn't installed, Microsoft's installer first).

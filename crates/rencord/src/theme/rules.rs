@@ -75,6 +75,13 @@ pub(super) fn parse<'a>(css: &'a str, switches: Option<&HashMap<String, String>>
         }
         i += 1;
     }
+<<<<<<< HEAD
+=======
+    // (A rule still open at the end of the file ends there, as in a browser.)
+    if let Some(of) = open.last() {
+        push(&mut out, of, &css[from..]);
+    }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     out
 }
 
@@ -193,6 +200,17 @@ mod tests {
     }
 
     #[test]
+<<<<<<< HEAD
+=======
+    fn a_rule_left_open_ends_with_the_file() {
+        assert_eq!(flat(".a { color: red } .b { color: blue"), pairs(&[(".a", "color: red"), (".b", "color: blue")]));
+        assert_eq!(flat(".a { color: red; &:hover { color: blue;"), pairs(&[(".a", "color: red;"), (".a:hover", "color: blue;")]));
+        assert_eq!(flat(".a { color: red } @media (min-width: 1px) {"), pairs(&[(".a", "color: red")]));
+        assert_eq!(flat(".a { color: red } \\"), pairs(&[(".a", "color: red")]));
+    }
+
+    #[test]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fn statements_and_at_rules_are_no_selectors() {
         let css = r#"@charset "utf-8";@import url("https://a.example/x;y.css");.a{color:red}@media (min-width:1px){.b{color:blue}}
             @font-face { font-family: X; src: url(x.woff2) } @keyframes k { from { top: 0 } 50% { top: 1px } } .c { color: green }"#;

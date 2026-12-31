@@ -11,6 +11,11 @@ discord = { path = "../../crates/discord" }
 rencord = { path = "../../crates/rencord" }
 nowplaying = { path = "../../crates/nowplaying" }
 voice = { path = "../../crates/voice" }
+<<<<<<< HEAD
+=======
+# The errors of `discord`'s requests.
+anyhow = "1"
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 chrono = "0.4"
 # The PC's time zone for the client identity (already in the graph through chrono).
 iana-time-zone = "0.1"
@@ -20,7 +25,11 @@ eframe = "0.29"
 # message must never be able to make RustCord open one.)
 # Text on picture uploads and the Windows tray icon, also used by egui.
 ab_glyph = "0.2"
+<<<<<<< HEAD
 egui_extras = { version = "0.29", features = ["image", "gif", "svg", "datepicker", "file"] }
+=======
+egui_extras = { version = "0.29", features = ["image", "gif", "svg", "datepicker"] }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 # Pictures inside SVGs (Discord's Nitro Home art embeds PNGs): resvg is in
 # the build through egui_extras' "svg"; this turns on its decoders.
 resvg = { version = "0.37", default-features = false, features = ["raster-images"] }
@@ -170,7 +179,13 @@ windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_System_
     # Whether the PC runs on its battery, for Battery Saver (src/battery.rs).
     "Win32_System_Power",
     # The Process Viewer's graphics card figures (gpu_use.rs)
+<<<<<<< HEAD
     "Win32_System_Performance"] }
+=======
+    "Win32_System_Performance",
+    # Passkeys: only the types, the library is looked for at run time (src/passkey.rs).
+    "Win32_Networking_WindowsWebServices"] }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 # Video decoding (Media Foundation), the spell checker and COM helpers.
 windows = { version = "0.58", features = [
     "Foundation_Numerics",

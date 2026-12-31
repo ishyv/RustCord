@@ -12,11 +12,20 @@ lib/github.js        reads releases and stars from GitHub (used by the build and
 lib/donations.js     reads the donations from Buy Me a Coffee (used by the build and a Function)
 lib/paypal.js        counts the donations through PayPal (used by the Functions)
 lib/discord.js       connects a donor's Discord account and gives them the role (the same)
+<<<<<<< HEAD
 schema.sql           the database those are in (Cloudflare D1)
 lib/team-message.js  checks the RustCord team's message (used by the build)
 donations.json       the donation goal, and donations whose names stay off the site
 functions/           /download/<os>, /api/releases, /api/stars, /api/donations, /api/paypal,
                      /api/discord
+=======
+lib/ram.js           the RAM leaderboard in RustCord's settings (used by a Function)
+schema.sql           the database those three are in (Cloudflare D1)
+lib/team-message.js  checks the RustCord team's message (used by the build)
+donations.json       what the donation goal is made of, and donations whose names stay off the site
+functions/           /download/<os>, /api/releases, /api/stars, /api/donations, /api/paypal,
+                     /api/discord, /api/ram
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 ```
 
 The home, download and donate pages come in 11 languages (English at `/`, the others under
@@ -46,10 +55,18 @@ message. A running RustCord that looks for updates reads it every 5 minutes, so 
 file (those don't count towards the Functions' daily limit), keep its two keys, `stable` and
 `beta`, and keep it under 4 KB, which is all RustCord reads.
 
+<<<<<<< HEAD
 A message is written, signed and sent from the maintainer's RustCord, which starts the Website
 workflow with it. The build publishes it only if the signature is right (`lib/team-message.js`;
 `node lib/team-message.test.mjs` tests that), keeps it in later builds by reading it back from
 the live site, and drops it once it has ended.
+=======
+A message, and the invite its "Join Server" button opens, if it has one, is written, signed and
+sent from the maintainer's RustCord, which starts the Website workflow with it. The build
+publishes it only if the signatures are right (`lib/team-message.js`; `node
+lib/team-message.test.mjs` tests that), keeps it in later builds by reading it back from the live
+site, and drops it once it has ended.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 
 The home page's changelog shows the newest four releases (a beta drops out once its full
 release is out): a sentence from each one's notes and the headings of its lists of changes.
@@ -64,6 +81,7 @@ lasts ten minutes at most: it shows that the answer coming back belongs to the s
 
 ## Donations
 
+<<<<<<< HEAD
 `/donate` shows the total against the goal, the ten highest amounts and everyone's names, and
 the home page has the total on one line. The button in the top bar leads there, and so does the
 one in the repository's README. PayPal is the preferred way to donate, so its button comes first.
@@ -71,6 +89,15 @@ It leads to `/donate/paypal`, where donors can connect Discord before they pay (
 below). The build reads the numbers from Buy Me a Coffee's API with the token in `BMC_TOKEN`. Without the token, or when
 the API doesn't answer, it takes the ones the live site shows (`/donations.json`), and with
 neither the pages leave them out.
+=======
+`/donate` shows the total against the goal, what the goal is made of, the ten highest amounts and
+everyone's names, and the home page has the total on one line. The button in the top bar leads
+there, and so does the one in the repository's README. PayPal is the preferred way to donate, so
+its button comes first. It leads to `/donate/paypal`, where donors can connect Discord before they
+pay (see Discord below). The build reads the numbers from Buy Me a Coffee's API with the token in
+`BMC_TOKEN`. Without the token, or when the API doesn't answer, it takes the ones the live site
+shows (`/donations.json`), and with neither the pages leave them out.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 
 A new donation is on `/donate` within about a minute: the page asks `/api/donations`, which
 asks Buy Me a Coffee at most every 30 seconds per Cloudflare location, and only while somebody
@@ -82,9 +109,20 @@ has the page open. The home page gets its total from the build, so within the ho
   without a name and names that are an address or an advert count as "without a public name".
   Donations from one e-mail address or under one name are one person. The address itself, the
   name on the payment and the message never reach the site.
+<<<<<<< HEAD
 - `donations.json` sets the `goal`. While `names` is `false`, the site shows the total and no
   names at all. Its `hide` list takes the IDs (`support_id`) of donations whose names shouldn't
   show.
+=======
+- `donations.json` lists a year's `costs`, in whole US dollars before tax. Together they are the
+  goal, and donations cover them in that order: each gets a tick once the total reaches its end, on
+  the bar and in the list under it. A cost with `months` is paid that often: the bar is cut at
+  every month, and each covered one has a tick too. Each `id` has its name and text in
+  `src/i18n/*.json` (`donate.costs.<id>` and `<id>Text`). Donations are never set back to zero, so
+  the next year's costs come on top of these.
+- While `names` is `false`, the site shows the total and no names at all. The `hide` list takes
+  the IDs (`support_id`) of donations whose names shouldn't show.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 
 ### PayPal
 
@@ -138,6 +176,36 @@ or gives them the role if they are in it already. A payment without a code count
 
 `node --no-warnings lib/paypal.test.mjs` tests PayPal and Discord.
 
+<<<<<<< HEAD
+=======
+## The RAM leaderboard
+
+Settings → RAM Leaderboard in RustCord shows who runs it with the least memory, one list per
+system. Nobody is on it who didn't join there. It uses the Discord application above.
+
+- `POST /api/ram/join` puts somebody on it. RustCord asks Discord to confirm the account to the
+  application (scope `identify`) and passes Discord's code on with a random secret of its own. The
+  name and the picture come from Discord, so nobody can choose what shows, and the site hands
+  Discord's permission back at once. Only the secret's SHA-256 is kept.
+- `POST /api/ram` brings an average with that secret, a few times a day at most. One within 50
+  minutes of the last changes nothing.
+- `POST /api/ram/leave` deletes the row.
+- `GET /api/ram` is the list: the best 100 of each system with when their average came, and how
+  many people use each whole number of megabytes, from which everybody else's RustCord works out
+  their place. Who is below 10 MB comes apart (`low`) and only shows under "Any number". It's made
+  at most every ten minutes and kept in one row, and Cloudflare keeps the answer for five.
+- IDs, hashes and numbers each have to match exactly, only small JSON posts are read, a name
+  that is an address or an advert stays off it, and an account has to be 30 days old. RustCord
+  checks what comes back once more.
+- The averages come from people's own computers, so somebody who changes RustCord's code can send
+  a wrong one. To take an account off the list, which keeps working after they join again: `npx
+  wrangler d1 execute rustcord-donations --remote --command "INSERT INTO ram_hidden VALUES
+  ('<their user ID>')"`. It's gone within a quarter of an hour.
+- Somebody who doesn't send an average for 14 days is off the list, and deleted after 30.
+
+`node --no-warnings lib/ram.test.mjs` tests it.
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 ## Run it locally
 
 ```sh

@@ -501,6 +501,11 @@ impl RustCord {
                 self.gifts.claimed(code);
                 Step::Claimed
             }
+<<<<<<< HEAD
+=======
+            // (The window still asks whether to accept it.)
+            Err(refused) if refused.given_up => return,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             Err(refused) => {
                 log::info!(
                     "claiming a gift failed (HTTP {:?}, code {:?})",
@@ -508,12 +513,16 @@ impl RustCord {
                     refused.code
                 );
                 self.gifts.refused(code, refused.code);
+<<<<<<< HEAD
                 let captcha =
                     crate::captcha_view::Challenge::from_error(&refused.message).is_some();
                 Step::Failed {
                     why: why(refused, &gift.name),
                     browser: captcha,
                 }
+=======
+                Step::Failed(why(refused, &gift.name))
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             }
         };
         if let Some(win) = self.gifts.window.as_mut().filter(|w| w.code == code) {
@@ -521,11 +530,19 @@ impl RustCord {
             return;
         }
         match step {
+<<<<<<< HEAD
             Step::Failed { why, .. } if by_plugin => self.toast_failure(trf(
                 "AutoClaimGifts couldn't claim a gift: {why}",
                 &[("why", &why)],
             )),
             Step::Failed { why, .. } => self.toast_failure(why),
+=======
+            Step::Failed(why) if by_plugin => self.toast_failure(trf(
+                "AutoClaimGifts couldn't claim a gift: {why}",
+                &[("why", &why)],
+            )),
+            Step::Failed(why) => self.toast_failure(why),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             _ if gift.name.is_empty() => self.toast_success(tr("Noice!")),
             _ => self.toast_success(trf("You got {gift}!", &[("gift", &gift.name)])),
         }
@@ -593,6 +610,7 @@ impl RustCord {
                 "Sweet!",
             ),
             Step::Claimed => (tr("Noice!").to_string(), thanks(&gift), "Noice!"),
+<<<<<<< HEAD
             Step::Failed { why, browser } => (
                 tr("Sad Trombone").to_string(),
                 why.clone(),
@@ -612,15 +630,27 @@ impl RustCord {
         } else {
             alert.alone()
         };
+=======
+            Step::Failed(why) => (tr("Sad Trombone").to_string(), why.clone(), "Oh ok."),
+        };
+        let button = Button::primary(action).loading(busy && win.step == Step::Confirm);
+        let alert = Alert::new("gift_window", &title, button)
+            .subtitle(&body)
+            .enter_confirms()
+            .alone();
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let answer = alert.show(ctx, &t, |_| {});
         if answer.confirm && win.step == Step::Confirm {
             if !busy {
                 self.claim_gift(win.code, win.channel, false);
             }
         } else if answer.confirm || answer.cancel {
+<<<<<<< HEAD
             if answer.confirm && matches!(win.step, Step::Failed { browser: true, .. }) {
                 super::leaving::open_link(ctx, &format!("https://discord.gift/{}", win.code));
             }
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             self.gifts.window = None;
         }
     }
@@ -884,7 +914,11 @@ mod tests {
         let refused = |status, code| Refusal {
             status,
             code,
+<<<<<<< HEAD
             message: String::new(),
+=======
+            given_up: false,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         };
         assert!(why(&refused(Some(400), Some(50050)), "Nitro").contains("beat you to the punch"));
         assert!(why(&refused(Some(400), Some(100_023)), "Nitro").ends_with("subscribed to Nitro."));

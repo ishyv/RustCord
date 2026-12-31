@@ -392,6 +392,10 @@ impl Microphone {
     }
 
     fn on(device: &cpal::Device) -> Result<Self, &'static str> {
+<<<<<<< HEAD
+=======
+        let device = &crate::past_effects::microphone(device.clone());
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         crate::audio::first_that_opens(device, |config| Self::with(device, config)).map_err(|error| {
             log::warn!("voice message: the microphone didn't open: {error}");
             match error.problem {
@@ -412,7 +416,11 @@ impl Microphone {
             resampler: crate::mic::Resampler::new(config.sample_rate()),
             framer: Framer { frame: [0.0; 960], index: 0, output: write },
         };
+<<<<<<< HEAD
         let stream_config = crate::audio::input_stream_config(config);
+=======
+        let stream_config = crate::audio::input_stream_config(device, config);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let stream = match config.sample_format() {
             cpal::SampleFormat::F32 => input_stream::<f32>(device, stream_config, capture, failed.clone()),
             cpal::SampleFormat::I16 => input_stream::<i16>(device, stream_config, capture, failed.clone()),

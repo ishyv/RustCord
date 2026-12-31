@@ -55,6 +55,7 @@ if not defined LIBCLANG_PATH if exist "%ProgramFiles%\LLVM\bin\libclang.dll" set
 if not defined LIBCLANG_PATH (echo LLVM is missing: install it, see the README's Quick Start. & exit /b 1)
 echo LLVM: found
 
+<<<<<<< HEAD
 rem Ensure BoringSSL uses static /MT CRT without passing MSVC_RUNTIME_LIBRARY to ASM_NASM.
 if not defined CMAKE_TOOLCHAIN_FILE set "CMAKE_TOOLCHAIN_FILE=%CD%\packaging\boringssl-mt-toolchain.cmake"
 if not defined CMAKE_GENERATOR where ninja >nul 2>nul && set "CMAKE_GENERATOR=Ninja"
@@ -89,6 +90,19 @@ copy /y "sidecars\iroh-pilot\target\release\iroh-pilot.exe" "target\release\croc
 if not exist dist mkdir dist
 target\release\rustcord-pack.exe target\release\rustcord-setup.exe "dist\RustCordSetup-%VER%%SUFFIX%.exe" || exit /b 1
 pwsh -NoProfile -NonInteractive -Command "$ErrorActionPreference = 'Stop'; $h = (Get-FileHash -Algorithm SHA256 'dist\RustCordSetup-%VER%%SUFFIX%.exe').Hash.ToLowerInvariant(); Set-Content -Encoding ascii 'dist\RustCordSetup-%VER%%SUFFIX%.exe.sha256' ($h + '  RustCordSetup-%VER%%SUFFIX%.exe')" || exit /b 1
+=======
+cargo build --release %REMAP% -p rustcord || exit /b 1
+cargo build --release %REMAP% -p rustcord-setup || exit /b 1
+
+rem The installer's name carries the version (the workspace's, in Cargo.toml).
+set "VER="
+for /f "tokens=2 delims== " %%v in ('findstr /b /c:"version = " Cargo.toml') do if not defined VER set "VER=%%~v"
+if not defined VER (echo Couldn't read the version from Cargo.toml & exit /b 1)
+
+if not exist dist mkdir dist
+target\release\rustcord-pack.exe target\release\rustcord-setup.exe "dist\RustCordSetup-%VER%%SUFFIX%.exe" || exit /b 1
+powershell -NoProfile -Command "$h = (Get-FileHash -Algorithm SHA256 'dist\RustCordSetup-%VER%%SUFFIX%.exe').Hash.ToLower(); Set-Content -Encoding ascii 'dist\RustCordSetup-%VER%%SUFFIX%.exe.sha256' ($h + '  RustCordSetup-%VER%%SUFFIX%.exe')" || exit /b 1
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 
 rem The update key's signature, made where the key is (only the maintainer's PC).
 if exist "dist\RustCordSetup-%VER%%SUFFIX%.exe.sig" del "dist\RustCordSetup-%VER%%SUFFIX%.exe.sig"

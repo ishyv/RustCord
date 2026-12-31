@@ -811,6 +811,20 @@ fn inline_code(chars: &[char]) -> Option<(String, usize)> {
     Some((code.to_string(), end + n))
 }
 
+<<<<<<< HEAD
+=======
+/// How long the code is that `text` starts with, its backticks included: a
+/// block, or a piece of a line. `None`: the backticks there open none.
+pub fn code_len(text: &str) -> Option<usize> {
+    if let Some(end) = text.strip_prefix("```").and_then(|block| block.find("```")) {
+        return Some(end + 6);
+    }
+    let chars: Vec<char> = text.chars().collect();
+    let (_, len) = inline_code(&chars)?;
+    Some(chars[..len].iter().map(|c| c.len_utf8()).sum())
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 /// True if a parsed message is only emoji (Discord shows these "jumbo").
 pub fn is_emoji_only(blocks: &[Block]) -> bool {
     let mut count = 0;
@@ -958,6 +972,17 @@ mod tests {
     }
 
     #[test]
+<<<<<<< HEAD
+=======
+    fn code_is_as_long_as_it_shows() {
+        for (code, after) in [("`:a:`", " :b:"), ("``a ` :b:``", ":c:"), ("```rs\n`:a:`\n```", "`"), ("`é`", "é"), ("``` a```", "```")] {
+            assert_eq!(code_len(&format!("{code}{after}")), Some(code.len()), "{code}");
+        }
+        assert!(["`", "``` :a:", "`:a:", "``"].iter().all(|text| code_len(text).is_none()));
+    }
+
+    #[test]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fn quotes_hold_what_messages_hold() {
         assert_eq!(lines("hi\n>>> one\n# two\n\n- three\n```\ncode\n```"), ["hi", "> one", "> h1 two", "> ", "> •0 three", "> code : \"code\""]);
         assert_eq!(lines("> ```\n> code\n> ```\nafter"), ["> code : \"code\"", "after"]);

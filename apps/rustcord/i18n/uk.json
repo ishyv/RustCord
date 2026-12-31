@@ -1,6 +1,9 @@
 {
   "  Looking for devices…": "  Пошук пристроїв…",
+<<<<<<< HEAD
   " (Discord wants your two-factor code: delete it on discord.com)": " (Discord запитує код двофакторної автентифікації: видаліть його на discord.com)",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   " / month": " / міс.",
   " / year": " / рік",
   " Vencord port ": " порт Vencord ",
@@ -137,6 +140,10 @@
   "...and more!": "... і багато іншого!",
   "1 Event": "1 подія",
   "1 Hour": "1 год.",
+<<<<<<< HEAD
+=======
+  "1 Item": "1 предмет",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "1 Message": "1 повідомлення",
   "1 Message ›": "1 повідомлення ›",
   "1 Month": "1 місяць",
@@ -162,6 +169,10 @@
   "1 webhook": "1 вебхук",
   "1 week": "1 тиждень",
   "1.  Sign in to your domain name provider": "1.  Увійдіть в обліковий запис вашого реєстратора доменів",
+<<<<<<< HEAD
+=======
+  "10 MB and up": "Від 10 МБ",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "10 mins": "10 хв.",
   "10 minutes": "10 хвилин",
   "10 seconds": "10 секунд",
@@ -221,13 +232,21 @@
   "50MB File Uploads": "Завантаження файлів до 50 МБ",
   "50MB uploads": "Завантаження до 50 МБ",
   "6 hours": "6 годин",
+<<<<<<< HEAD
   "6-DIGIT CODE FROM YOUR AUTHENTICATOR APP": "6-ЗНАЧНИЙ КОД ІЗ ПРОГРАМИ-АВТЕНТИФІКАТОРА",
+=======
+  "6-digit authentication code": "6-значний код підтвердження",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "60 Custom Sticker Slots (+30)": "60 слотів для користувацьких стікерів (+30)",
   "60 secs": "60 сек.",
   "7 Boosts": "7 бустів",
   "7 days": "7 днів",
   "8 hours": "8 год.",
+<<<<<<< HEAD
   "8-DIGIT BACKUP CODE": "8-значний резервний код",
+=======
+  "8-digit backup code": "8-значний резервний код",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   ">30d ago": ">30 дн. тому",
   "? You won't be able to rejoin this group unless you are re-invited.": "? Ви не зможете повернутися до цієї групи, доки вас не запросять знову.",
   "@everyone and other mentions now also work in spoilers and in bold or italic text.": "@everyone та інші згадування тепер працюють і в спойлерах, і в жирному тексті, і в курсиві.",
@@ -424,8 +443,15 @@
   "Affected conversations": "Охоплені розмови",
   "Afrikaans": "африкаанс",
   "After": "Після",
+<<<<<<< HEAD
   "Age Group": "Вікова група",
   "Age-Restricted Channel": "Канал з віковим обмеженням",
+=======
+  "After a quest's video, and when you open Quests.": "Після відео квесту й коли ти відкриваєш «Квести».",
+  "Age Group": "Вікова група",
+  "Age-Restricted Channel": "Канал з віковим обмеженням",
+  "Agree": "Погодитися",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Agree to rules": "Погодитися з правилами",
   "Agreed to Rules": "Прийнято правила",
   "Albanian": "албанська",
@@ -540,6 +566,10 @@
   "Also the bell in the message box.": "Те саме, що дзвіночок у полі повідомлення.",
   "Alternative formatting": "Інший формат",
   "Always": "Завжди",
+<<<<<<< HEAD
+=======
+  "Always Open": "Мікрофон завжди відкритий",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Always Translate This Channel": "Завжди перекладати цей канал",
   "Always animate": "Завжди анімувати",
   "Always on": "Завжди ввімкнено",
@@ -550,6 +580,10 @@
   "An edited picture is sent as a PNG that doesn't move.": "Відредаговане зображення надсилається як нерухомий PNG.",
   "An emoji, like 🔥 or :fire:": "Емодзі, наприклад 🔥 або :fire:",
   "An error occurred, please try again.": "Виникла помилка. Спробуй ще раз.",
+<<<<<<< HEAD
+=======
+  "An error occurred. Please try again.": "Виникла помилка. Спробуйте ще раз.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "An internal server error has occurred, please try again.": "Сталася внутрішня помилка сервера. Спробуй ще раз",
   "An open folder's servers move out of the server list into a column of their own beside it, as in Vencord's BetterFolders.": "Сервери відкритої папки переносяться зі списку серверів в окрему колонку поруч, як у BetterFolders з Vencord.",
   "An unknown error occurred. Maybe check your handle?": "Виникла невідома помилка. Перевірте ім'я користувача.",
@@ -574,6 +608,10 @@
   "Anonymise by default": "Анонімізувати за замовчуванням",
   "Anonymise file name: off": "Анонімна назва файлу: вимк.",
   "Anonymise file name: on": "Анонімна назва файлу: увімк.",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "Ваше місце зайняв інший комп'ютер із цим обліковим записом, або через місяць сплив термін участі. Приєднайтеся знову, щоб повернутися до списку.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Another emoji": "Інший емодзі",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "Інша програма зайняла ваш мікрофон. Закрийте її або виберіть інший пристрій введення.",
   "Answer a few questions to join {guildName}": "Дайте кілька відповідей, щоб приєднатися до {guildName}",
@@ -583,6 +621,10 @@
   "Any content": "Будь-який контент",
   "Any font installed on this PC, in place of RustCord's or a theme's.": "Будь-який установлений на комп'ютері шрифт замість шрифту RustCord чи оформлення.",
   "Any notifications you receive while in game will go here.": "Тут будуть відображені сповіщення, отримані під час гри.",
+<<<<<<< HEAD
+=======
+  "Any number": "Будь-яке значення",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Anyone can invite": "Усі можуть запрошувати",
   "Anyone can join this server.": "Хто завгодно може приєднатися до цього сервера.",
   "Anyone can join your server directly through Server Discovery": "Будь-хто може приєднатися до вашого сервера безпосередньо через функцію «Знайомство із серверами»",
@@ -608,6 +650,10 @@
   "Applies to messages, reactions and the emoji picker.": "Діє для повідомлень, реакцій і вікна вибору емодзі.",
   "Applies to servers you join from now on. Each server's own setting is under its Privacy Settings.": "Застосовується до серверів, до яких ви приєднаєтеся надалі. Власне налаштування кожного сервера міститься в його налаштуваннях приватності.",
   "Applies your notification and channel choices once when you join a server in RustCord. These settings sync with Discord.": "Один раз застосовує ваші налаштування сповіщень і каналів, коли ви приєднуєтеся до сервера в RustCord. Ці налаштування синхронізуються з Discord.",
+<<<<<<< HEAD
+=======
+  "Apply": "Застосувати",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Apply Filters": "Застосувати фільтри",
   "Apply QuickCSS": "Застосувати QuickCSS",
   "Apply on edit": "Застосовувати при редагуванні",
@@ -663,7 +709,11 @@
   "Audio Quality": "Якість звуку",
   "Audit Log": "Журнал аудиту",
   "Aurora": "Полярне сяйво",
+<<<<<<< HEAD
   "Authenticator app code": "Код із програми-автентифікатора",
+=======
+  "Authenticate with a passkey or security key": "Аутентифікація за допомогою ключа доступу або ключа безпеки",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Author Type": "Тип автора",
   "Authorised Apps": "Дозволені програми",
   "Auto": "Авто",
@@ -703,11 +753,20 @@
   "Available with Nitro": "Доступно з Nitro",
   "Avatar": "Аватар",
   "Avatar & Decoration": "Аватар та прикраси",
+<<<<<<< HEAD
+=======
+  "Avatar Decoration": "Прикраса аватару",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Avatar Decorations": "Прикраси аватару",
   "Avatar Size": "Розмір аватара",
   "Avatars, with the name above the message.": "Аватари, ім'я над повідомленням.",
   "Average": "У середньому",
   "Average ping": "Середній пінг",
+<<<<<<< HEAD
+=======
+  "Averages below 10 MB don't count in this list. Pick “Any number” to see them too.": "Середні значення, менші за 10 МБ, у цьому списку не враховуються. Виберіть «Будь-яке значення», щоб побачити і їх.",
+  "Averages below 10 MB only count under “Any number”.": "Середні значення, менші за 10 МБ, враховуються лише в списку «Будь-яке значення».",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Azerbaijani": "азербайджанська",
   "BACK": "Назад",
   "BAN REASON": "Причина блокування",
@@ -722,7 +781,11 @@
   "Background check": "Фонова перевірка",
   "Backspace and click deletes": "Видалення через Backspace і клік",
   "Backup": "Резервна копія",
+<<<<<<< HEAD
   "Backup code": "Резервний код",
+=======
+  "Backup codes can only be used one time each and are for emergency access to your account!": "Кожен резервний код можна використовувати лише один раз, і вони призначені для екстреного доступу до вашого акаунта!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Badge is always visible": "Значок завжди показується",
   "Badge is always visible and appears first": "Значок завжди показується першим",
   "Badges": "Значки",
@@ -777,6 +840,11 @@
   "Block message": "Блокувати повідомлення",
   "Block messages with an excessive # of role and user mentions": "Блокувати повідомлення з великою кількістю згадувань ролей та користувачів",
   "Block specific language in your member's usernames.": "Блокуйте певну лексику в іменах користувачів ваших учасників.",
+<<<<<<< HEAD
+=======
+  "Block {username}": "Заблокувати {username}",
+  "Blocked": "Заблоковано",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Blocked accounts": "Заблоковані користувачі",
   "Blocked message": "Заблоковане повідомлення",
   "Blocked — {n}": "Заблоковані — {n}",
@@ -838,6 +906,10 @@
   "Buying, moving and cancelling Boosts happens on Discord (mind the 7-day cooldown).": "Купівля, переміщення та скасування прискорень відбуваються в Discord (зважайте на 7-денний інтервал).",
   "By applying, you give the server admins permission to message you regarding your application.": "Подаючи заявку, ви даєте дозвіл адміністраторам сервера на надсилання вам повідомлень щодо неї.",
   "By clicking \"Finish\", you have read and agreed to the Server Rules.": "Натискаючи «Завершити», ви підтверджуєте, що ознайомилися та погодилися із правилами сервера.",
+<<<<<<< HEAD
+=======
+  "By clicking Agree, you agree to Discord’s Terms of Service and acknowledge that you have read our Privacy Policy.": "Натискаючи кнопку «Погоджуюся», ви погоджуєтеся з Умовами надання послуг Discord і підтверджуєте, що ознайомилися з нашою Політикою конфіденційності.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "By creating a server, you agree to Discord's ": "Створюючи сервер, ви погоджуєтеся з ",
   "By default, searching in DMs...": "За замовчуванням пошук у ЛП...",
   "By default…": "За замовчуванням…",
@@ -845,6 +917,10 @@
   "By making a category private, only select members and roles will be able to view this category. Linked channels in this category will automatically match to this setting.": "Якщо зробити категорію приватною, бачити її зможуть лише вибрані учасники та ролі. Пов’язані канали в цій категорії автоматично приймуть це налаштування.",
   "By making a category private, only selected members and roles will be able to view this category. Synced channels in this category will automatically match to this setting.": "Якщо зробити категорію приватною, лише вибрані учасники й ролі зможуть її переглядати. Синхронізовані канали в цій категорії автоматично відповідатимуть цьому налаштуванню.",
   "By making a channel private, only select members and roles will be able to view this channel.": "Якщо ти зробиш канал приватним, тільки обрані учасники та ролі зможуть дивитися цей канал.",
+<<<<<<< HEAD
+=======
+  "By submitting this report you confirm that it is truthful and made in good faith. Please follow our [Community Guidelines](https://discord.com/guidelines) and do not submit false or duplicate reports.": "Подаючи цей звіт, ти підтверджуєш, що він є правдивим і щирим. Дотримуйся [Правил спільноти](https://discord.com/guidelines) та не надсилай неправдиві або дублюючі звіти.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "CATEGORY NAME": "Назва категорії",
   "CHANGE\nAVATAR": "Змінити аватар",
   "CHANGE\nICON": "Змінити\nпіктограму",
@@ -862,6 +938,10 @@
   "Call duration (mm:ss), 0:00 for a missed call": "Тривалість дзвінка (хх:сс), 0:00 — пропущений",
   "Call minutes ago (0 = right now)": "Дзвінок хвилин тому (0 = щойно)",
   "Calling…": "Дзвінок…",
+<<<<<<< HEAD
+=======
+  "Calls without a microphone.": "Виклики без мікрофона.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Calls, voice channels and voice messages.": "Дзвінки, голосові канали та голосові повідомлення.",
   "Camera": "Камера",
   "Camera Preview": "Попередній перегляд камери",
@@ -900,8 +980,14 @@
   "Change Image": "Змінити зображення",
   "Change Nameplate": "Змінити табличку з іменем",
   "Change Nickname": "Змінити нікнейм",
+<<<<<<< HEAD
   "Change Server Icon": "Змінити піктограму сервера",
   "Change Stream": "Змінити трансляцію",
+=======
+  "Change Password": "Змінити пароль",
+  "Change Server Icon": "Змінити піктограму сервера",
+  "Change Windows": "Змінити вікно",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Change group name and icon": "Змінити назву й іконку групи",
   "Change language": "Змінити мову",
   "Change nickname on this server.": "Змінити нікнейм на цьому сервері.",
@@ -951,6 +1037,10 @@
   "Check for Updates": "Перевірити оновлення",
   "Check for new sessions in the background and show a notification when one appears.": "Перевіряти нові сеанси у фоні та сповіщати, коли вони з’являються.",
   "Check for new versions": "Перевіряти нові версії",
+<<<<<<< HEAD
+=======
+  "Check it out and discover more!": "Подивіться і дізнайтеся більше!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Check it over, then create it.": "Перевірте все та створіть.",
   "Check out Discoverable communities in Server Discovery.": "Ознайомтеся зі спільнотами, про які можна дізнатися більше у «Знайомстві із серверам».",
   "Check your current email's inbox and enter the code Discord sent.": "Перевірте поштову скриньку вашої поточної адреси та введіть код, який надіслав Discord.",
@@ -981,6 +1071,10 @@
   "Choose a server icon": "Виберіть значок сервера",
   "Choose a sound": "Вибери звук",
   "Choose all that apply.": "Оберіть усі варіанти, що підходять.",
+<<<<<<< HEAD
+=======
+  "Choose an account": "Обрати акаунт",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Choose an avatar": "Виберіть аватар",
   "Choose an image": "Виберіть зображення",
   "Choose from 20+ color app themes and custom app icons.": "Вибирайте з 20+ кольорових тем програми та власних значків програми.",
@@ -1001,12 +1095,22 @@
   "Claim": "Отримати",
   "Claim Account": "Отримати акаунт",
   "Claim Reward": "Отримати нагороду",
+<<<<<<< HEAD
+=======
+  "Claim finished quests": "Забирати нагороди за завершені квести",
+  "Claim reward: {rewardName}": "Отримати винагороду: {rewardName}",
+  "Claim rewards, codes and Orbs in RustCord. The new plugin QuestHelper plays the videos and claims for you.": "Отримуй нагороди, коди й Orbs просто в RustCord. Новий плагін QuestHelper сам вмикає відео й забирає нагороди.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Claim {discountPercent}% off at Logitech G each month, plus one-time discounts on PRO Series sim racing gear and new products. Terms apply.": "Отримуй знижку {discountPercent}% на Logitech G щомісяця, а також разові знижки на обладнання PRO Series для симуляторів перегонів і на новинки. Діють умови.",
   "Claim {reward}": "Отримати винагороду: {reward}",
   "Claimed": "Отримано",
   "Claimed Quests": "Завершені квести",
   "Claimed Quests – {count}": "Отримані квести – {count}",
+<<<<<<< HEAD
   "Claiming opens on discord.com": "Отримання відкривається на discord.com",
+=======
+  "Claimed: {reward}": "Отримано: {reward}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Claims every gift in the chat you have open, as soon as it shows up. Your own gifts and ones that are already claimed are left alone. Discord doesn't allow automating an account, so using this is at your own risk.": "Забирає кожен подарунок у відкритому чаті, щойно він з'являється. Твої власні подарунки й уже отримані не чіпає. Discord не дозволяє автоматизувати облікові записи, тому ти користуєшся цим на власний ризик.",
   "Classic": "Класична",
   "Clean edited messages": "Очищати змінені повідомлення",
@@ -1037,6 +1141,11 @@
   "Click a shortcut's keys to change them, or × to remove them; Reset puts the built-in ones back.": "Натисни на клавіші сполучення, щоб змінити їх, або на ×, щоб прибрати; «Скинути» поверне початкові.",
   "Click again to block": "Натисніть ще раз, щоб заблокувати",
   "Click again to confirm": "Натисніть ще раз для підтвердження",
+<<<<<<< HEAD
+=======
+  "Click for Grid View": "Клацання для вигляду таблиці",
+  "Click the big stream or camera in a call to go back to Grid View.": "Клацни велику трансляцію чи камеру у виклику, щоб повернутися до вигляду таблиці.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Click to add a note": "Натисни, щоб додати нотатку",
   "Click to change this keybind": "Натисни, щоб змінити це сполучення",
   "Click to disable pinging the original author.": "Натисни, щоб вимкнути сповіщення автора оригінального повідомлення.",
@@ -1074,6 +1183,10 @@
   "Close your account": "Закрийте свій акаунт",
   "Cmd + Enter sends and Enter starts a new line, so the Enter that confirms an IME candidate never sends.": "Cmd + Enter надсилає, а Enter починає новий рядок, тож Enter, який підтверджує варіант IME, ніколи не надішле повідомлення.",
   "Code": "Код",
+<<<<<<< HEAD
+=======
+  "Code Claim Instructions": "Інструкції для отримання коду",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Collapse": "Згорнути",
   "Collapse All Categories": "Згорнути всі категорії",
   "Collapse Category": "Згорнути категорію",
@@ -1089,6 +1202,10 @@
   "Colour effects": "Кольорові ефекти",
   "Colour the names in the member list as well.": "Розфарбовувати імена і в списку учасників.",
   "Colours": "Кольори",
+<<<<<<< HEAD
+=======
+  "Come back in {countdownString} to do more!": "Повертайтеся за {countdownString}, щоб виконати більше квестів!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Commands": "Команди",
   "Commands matching {prefix}": "Команди за запитом {prefix}",
   "Communication Emails": "Повідомлення про спілкування",
@@ -1112,7 +1229,11 @@
   "Complete": "Завершити",
   "Complete on mobile": "Завершити на телефоні",
   "Complete the quest in {game} and win {reward}.": "Виконайте квест у {game} і вигравайте {reward}.",
+<<<<<<< HEAD
   "Completed!": "Завершено!",
+=======
+  "Complete the video to unlock and claim!": "Перегляньте відео до кінця, щоб розблокувати й отримати нагороду!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Compress to fit": "Стиснути до ліміту",
   "Compressing…": "Стискання…",
   "Compressing… {percent}%": "Стискання… {percent}%",
@@ -1124,6 +1245,11 @@
   "Confirm": "Підтвердити",
   "Confirm your age group on discord.com to see this.": "Щоб побачити це, підтвердь свою вікову групу на discord.com.",
   "Congrats! Your server now has full access to all of the {title} perks.": "Вітаємо! Ваш сервер тепер має повний доступ до всіх переваг «{title}».",
+<<<<<<< HEAD
+=======
+  "Congratulations!": "Вітаємо!",
+  "Congratulations! Be sure to follow the [claim instructions] to get your reward.": "Вітаємо! Дотримуйтесь [інструкцій], щоб отримати нагороду.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Connect": "Під'єднувати",
   "Connect to a voice channel to see a list of users here.": "При підключенні до голосового каналу тут буде відображатися список його користувачів.",
   "Connect to voice for you": "Підключення до голосу замість тебе",
@@ -1142,6 +1268,10 @@
   "Connecting…": "Підключення...",
   "Connection failed": "Не вдалося підключитися",
   "Connections": "З'єднання",
+<<<<<<< HEAD
+=======
+  "Connects like today's browsers.": "Під'єднується як сучасні браузери.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Content": "Вміст",
   "Content Filters": "Фільтр умісту",
   "Continue Boosting this server to unlock new perks for everyone! ": "Продовжуйте прискорювати цей сервер, щоб відкрити нові переваги для всіх! ",
@@ -1184,6 +1314,10 @@
   "Copy Message Link": "Скопіювати посилання на повідомлення",
   "Copy Message Timestamp": "Копіювати час повідомлення",
   "Copy Profile Link": "Копіювати посилання на профіль",
+<<<<<<< HEAD
+=======
+  "Copy Quest Link": "Копіювати посилання квесту",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Copy Role ID": "Копіювати ID ролі",
   "Copy Server Banner Image Link": "Копіювати посилання на банер сервера",
   "Copy Server ID": "Копіювати ID сервера",
@@ -1222,7 +1356,10 @@
   "Could not find that user.": "Не вдалося знайти цього користувача.",
   "Couldn't accept the friend request: {error}": "Не вдалося прийняти запит у друзі: {error}",
   "Couldn't accept the quest: {e}": "Не вдалося прийняти квест: {e}",
+<<<<<<< HEAD
   "Couldn't add friend: {error}": "Не вдалося додати друга: {error}",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Couldn't add the app here ({e}); opening Discord's page for it.": "Не вдалося додати програму тут ({e}); відкриваємо її сторінку в Discord.",
   "Couldn't add the role or member": "Не вдалося додати роль або учасника",
   "Couldn't add them to the group: {e}": "Не вдалося додати користувача до групи: {e}",
@@ -1269,7 +1406,10 @@
   "Couldn't download RustCord {version} ({e})": "Не вдалося завантажити RustCord {version} ({e})",
   "Couldn't download the file: {e}": "Не вдалося завантажити файл: {e}",
   "Couldn't download the language ({e})": "Не вдалося завантажити мову ({e})",
+<<<<<<< HEAD
   "Couldn't download the video: {e}": "Не вдалося завантажити відео: {e}",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Couldn't edit message: {e}": "Не вдалося змінити повідомлення: {e}",
   "Couldn't find a DM called \"{name}\".": "Не вдалося знайти особисте повідомлення з назвою \"{name}\".",
   "Couldn't find a DM called \"{v}\".": "Не вдалося знайти ЛП з назвою «{v}».",
@@ -1278,8 +1418,15 @@
   "Couldn't find that message (it may have been deleted).": "Не вдалося знайти це повідомлення (можливо, його видалено).",
   "Couldn't finish linking that account: {e}": "Не вдалося завершити прив'язку облікового запису: {e}",
   "Couldn't generate the template": "Не вдалося створити шаблон",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "Не вдалося приєднатися до голосового каналу: {why}",
   "Couldn't leave the group: {e}": "Не вдалося залишити групу: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "Не вдалося приєднатися до рейтингу: {error}",
+  "Couldn't join voice: {why}": "Не вдалося приєднатися до голосового каналу: {why}",
+  "Couldn't leave the group: {e}": "Не вдалося залишити групу: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "Не вдалося покинути рейтинг. Спробуйте пізніше.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Couldn't leave the server: {e}": "Не вдалося залишити сервер: {e}",
   "Couldn't load commands: {error}": "Не вдалося завантажити команди: {error}",
   "Couldn't load messages: {error}": "Не вдалося завантажити повідомлення: {error}",
@@ -1292,6 +1439,10 @@
   "Couldn't load the first message in this thread.": "Не вдалося завантажити перше повідомлення в цій гілці.",
   "Couldn't load the full profile: {error}": "Не вдалося завантажити повний профіль: {error}",
   "Couldn't load the language ({e})": "Не вдалося відкрити мову ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "Не вдалося завантажити рейтинг.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Couldn't load the members: {error}": "Не вдалося завантажити учасників: {error}",
   "Couldn't load the members: {e}": "Не вдалося завантажити учасників: {e}",
   "Couldn't load the posts: {e}": "Не вдалося завантажити дописи: {e}",
@@ -1525,11 +1676,19 @@
   "Decline": "Відхилити",
   "Decline incoming call": "Відхилити вхідний виклик",
   "Decoder:": "Декодер:",
+<<<<<<< HEAD
+=======
+  "Decoration Applied": "Декорацію застосовано",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Deep voice": "Низький голос",
   "Default": "Типово",
   "Default Keybinds": "Призначення клавіш за умовчанням",
   "Default Permissions": "Дозволи за умовчанням",
   "Default Themes": "Теми за замовчуванням",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "Гучність користувача за замовчуванням",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Default colours (no gradient)": "Кольори за замовчуванням (без градієнта)",
   "Default notifications to only @mentions": "За замовчуванням сповіщати лише про @згадування",
   "Default server settings": "Стандартні налаштування сервера",
@@ -1556,6 +1715,10 @@
   "Delete Template": "Видалити шаблон",
   "Delete Thread": "Видалити гілку",
   "Delete Webhook": "Видалити вебхук",
+<<<<<<< HEAD
+=======
+  "Delete message": "Видалити повідомлення",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Delete preset": "Видалити пресет",
   "Delete this channel for good?": "Видалити цей канал назавжди?",
   "Delete this rule?": "Видалити це правило?",
@@ -1623,6 +1786,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord не відповів на приєднання (немає дозволу або канал переповнений?)",
   "Discord didn't apply the Boost: {e}": "Discord не застосував прискорення: {e}",
   "Discord didn't assign a voice server": "Discord не призначив голосовий сервер",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord не підтвердив ваш обліковий запис",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Discord didn't count that watch time: {e}": "Discord не зарахував цей час перегляду: {e}",
   "Discord didn't disable {title}: {e}": "Discord не вимкнув {title}: {e}",
   "Discord didn't enable {title}: {e}": "Discord не ввімкнув {title}: {e}",
@@ -1634,7 +1801,14 @@
   "Discord ended this session. Log in again.": "Discord завершив цей сеанс. Увійдіть знову.",
   "Discord ended {name}'s session. Log in again.": "Discord завершив сеанс {name}. Увійдіть знову.",
   "Discord ended {name}'s session. Look for an email from Discord: it may want a new password.": "Discord завершив сеанс {name}. Знайдіть лист від Discord: можливо, потрібен новий пароль.",
+<<<<<<< HEAD
   "Discord has signed accounts out right after this step in RustCord. Doing it in Discord's own app is safer.": "Бувало, що Discord завершував сеанси облікових записів одразу після цього кроку в RustCord. Безпечніше зробити це в застосунку Discord.",
+=======
+  "Discord has limited your access to some features. Please check for system messages from Discord with more information.": "Discord обмежив ваш доступ до деяких функцій. Дивіться системні повідомлення від Discord, щоб отримати додаткову інформацію.",
+  "Discord has new password requirements. Please update your password now.": "В Discord змінилися вимоги до паролю. Будь ласка, оновіть свій пароль якомога скоріше.",
+  "Discord has signed accounts out right after this step in RustCord. Doing it in Discord's own app is safer.": "Бувало, що Discord завершував сеанси облікових записів одразу після цього кроку в RustCord. Безпечніше зробити це в застосунку Discord.",
+  "Discord has suspended your access to Quests until {date}.": "Discord призупинив твій доступ до квестів до {date}.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Discord is still getting this server's member list ready. Try again in a moment.": "Discord досі готує список учасників цього сервера. Спробуйте за хвилину.",
   "Discord is still indexing this server's members…": "Discord досі індексує учасників цього сервера…",
   "Discord lists this website as a scam or as harmful in another way. Don't sign in, pay or download anything there.": "Discord вважає цей сайт шахрайським або небезпечним з іншої причини. Не входьте там в облікові записи, не платіть і нічого не завантажуйте.",
@@ -1648,14 +1822,23 @@
   "Discord turned on end-to-end encryption for this Stage; rejoin the call": "Discord увімкнув наскрізне шифрування для цієї трибуни; приєднайся до дзвінка ще раз",
   "Discord waits 10 minutes. 0 never turns it to Idle.": "Discord чекає 10 хвилин. При 0 стан ніколи не змінюється на «Відійшов».",
   "Discord wanted a captcha": "Discord запитав капчу",
+<<<<<<< HEAD
   "Discord wants a captcha for this message, and RustCord couldn't complete it. Try again, or send it once from Discord itself.": "Discord запитує капчу для цього повідомлення, а RustCord не зміг її пройти. Спробуйте знову або надішліть повідомлення один раз із самого Discord.",
   "Discord wants a new password": "Discord вимагає новий пароль",
   "Discord wants a security key or a texted code for this, which RustCord can't do: make this change on discord.com.": "Для цього Discord вимагає ключ безпеки або код із SMS, чого RustCord не підтримує: внесіть цю зміну на discord.com.",
   "Discord wants your two-factor code to change this, which RustCord can't ask for yet. Change it on discord.com. ({e})": "Для цієї зміни Discord вимагає код двофакторної автентифікації, який RustCord поки не може запитати. Змініть це на discord.com. ({e})",
+=======
+  "Discord wants a new password": "Discord вимагає новий пароль",
+  "Discord wants a passkey or security key for this, which RustCord can't use on this device: make this change on discord.com.": "Для цього Discord вимагає ключ доступу або ключ безпеки, які RustCord не може використати на цьому пристрої: внесіть цю зміну на discord.com.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Discord will automatically scan and delete media sent in this server that contains explicit content.": "Discord автоматично сканує та видаляє медіафайли з відвертим вмістом, надіслані на цьому сервері.",
   "Discord will never ask you for your password or account token.": "Discord ніколи не спитає, який в тебе пароль або токен акаунта.",
   "Discord won't let this account log in until its password is changed.": "Discord не дозволяє входити в цей обліковий запис, доки не буде змінено пароль.",
   "Discord's login page didn't load. Check your internet connection, and that discord.com opens in your browser.": "Сторінка входу Discord не завантажилася. Перевір з'єднання з інтернетом і чи відкривається discord.com у твоєму браузері.",
+<<<<<<< HEAD
+=======
+  "Discord's login page is still empty. The version of {engine} on this computer may be too old for it: update it, then start RustCord again.": "Сторінка входу Discord досі порожня. Можливо, версія {engine} на цьому комп'ютері застаріла для неї: онови її й запусти RustCord знову.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Discord's login page is taking a long time to load. If it stays empty, check that discord.com opens in your browser.": "Сторінка входу Discord довго завантажується. Якщо вона лишається порожньою, перевір, чи відкривається discord.com у твоєму браузері.",
   "Discord's login page needs Microsoft's WebView2 Runtime, which isn't on this PC. Install it, then choose Try Again.": "Сторінці входу Discord потрібне середовище WebView2 Runtime від Microsoft, якого немає на цьому комп'ютері. Установи його й вибери «Спробувати знову».",
   "Discord's member search didn't answer ({e}). Showing the members RustCord has seen here instead.": "Пошук учасників Discord не відповів ({e}). Натомість показано учасників, яких RustCord бачив тут.",
@@ -1683,6 +1866,10 @@
   "Do not filter": "Не фільтрувати",
   "Do you want to also end the Stage?": "Хочеш завершити трибуну?",
   "Does not repeat": "Не повторюється",
+<<<<<<< HEAD
+=======
+  "Does the clicking for Quests: \"Watch All\" on the Quests page plays all your video quests one after the other, and finished quests are claimed by themselves. It fakes nothing, because Discord takes Quests away from accounts that do. Discord doesn't allow automating an account, so using this is at your own risk.": "Клацає за тебе у «Квестах»: «Дивитися всі» на сторінці квестів відтворює всі твої відеоквести один за одним, а нагороди за завершені забираються самі. Нічого не підробляється, бо в облікових записів, які це роблять, Discord забирає квести. Discord не дозволяє автоматизувати обліковий запис, тож ти користуєшся цим на власний ризик.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Does the same by itself while this PC runs on its battery.": "Те саме вмикається саме, поки комп'ютер працює від батареї.",
   "Domain": "Домен",
   "Don't Delete Any": "Не видаляй нічого",
@@ -1705,8 +1892,15 @@
   "Double click replies": "Відповідь подвійним кліком",
   "Double clicks do nothing unless Ctrl or Shift is held.": "Подвійні кліки нічого не роблять, якщо не утримувати Ctrl або Shift.",
   "Double ring": "Подвійне кільце",
+<<<<<<< HEAD
   "Double-click a message to reply to it, or to edit it when it's yours. Hold Backspace and click one to delete it.": "Двічі клацніть повідомлення, щоб відповісти на нього або змінити, якщо воно ваше. Утримуйте Backspace і клацніть повідомлення, щоб видалити його.",
   "Double-click someone's message to reply to it.": "Двічі клацніть чуже повідомлення, щоб відповісти на нього.",
+=======
+  "Double-Click for Full Screen": "Подвійне клацання для повного екрана",
+  "Double-click a message to reply to it, or to edit it when it's yours. Hold Backspace and click one to delete it.": "Двічі клацніть повідомлення, щоб відповісти на нього або змінити, якщо воно ваше. Утримуйте Backspace і клацніть повідомлення, щоб видалити його.",
+  "Double-click someone's message to reply to it.": "Двічі клацніть чуже повідомлення, щоб відповісти на нього.",
+  "Double-click the big stream or camera in a call to fill the screen. With this off, a click for Grid View doesn't wait for a second one.": "Двічі клацни велику трансляцію чи камеру у виклику, щоб розгорнути її на весь екран. Коли це вимкнено, клацання для вигляду таблиці не чекає на друге.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Double-click your own message to edit it.": "Двічі клацніть своє повідомлення, щоб змінити його.",
   "Download": "Завантажити",
   "Download ICS file": "Завантажити файл ICS",
@@ -1847,6 +2041,11 @@
   "Enjoy more stickers and other perks by boosting your server to Level 1. Each Level unlocks more sticker slots and new benefits for everyone.": "Користуйтеся більшою кількістю стікерів та іншими превагами, прокачавши свій сервер до рівня 1. Кожний рівень дозволяє відкривати більше переваг та слотів для стікерів.",
   "Enjoy sweet discounts on any—or every!—item at the Shop.": "Насолоджуйтесь приємними знижками на всі товари у крамниці.",
   "Enjoy {orbsCount} Orbs every month, just for having Nitro.": "Отримуй {orbsCount} Orbs щомісяця просто за те, що маєш Nitro.",
+<<<<<<< HEAD
+=======
+  "Enter Discord Auth Code": "Введіть код аутентифікації Discord",
+  "Enter Discord Backup Code": "Введіть резервний код Discord",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Enter a choice": "Введіть варіант",
   "Enter a description... (optional)": "Додати опис… (необов'язково)",
   "Enter a location": "Введіть локацію",
@@ -1877,10 +2076,18 @@
   "Event Topic": "Тема події",
   "Events": "Події",
   "Events Permissions": "Дозволи подій",
+<<<<<<< HEAD
+=======
+  "Every average counts here, also those below 10 MB.": "Тут враховуються всі середні значення, зокрема й менші за 10 МБ.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Every day": "Кожен день",
   "Every other {weekday}": "Через кож. {weekday}",
   "Every role is here already. Type to find members.": "Усі ролі вже тут. Введіть текст, щоб знайти учасників.",
   "Every weekday (Monday to Friday)": "Кожен будній день (з понеділка по п'ятницю)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "Тоді кожен, хто відкриє цю сторінку, побачить:",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Everyone": "Усі",
   "Everyone welcome {who}!": "{who}, усі раді тебе привітати!",
   "Everything in Basic, plus": "Усе з Basic, а також",
@@ -1897,11 +2104,19 @@
   "Expires in 1 hour": "Завершується через 1 год.",
   "Expires in {n} hours": "Завершується через {n} год.",
   "Expires {date}": "Дійсна до: {date}",
+<<<<<<< HEAD
+=======
+  "Expiring Soon": "Термін дії скоро закінчується",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Explore Discoverable Servers": "Дослідіть доступні сервери",
   "Explore Orbs Shop": "Переглянути крамницю Orbs",
   "Explore What's New": "Переглянути новинки",
   "Explore all the ways to personalize your profile including animated avatars, color themes, and per-server profiles.": "Explore всі способи персоналізації вашого профілю, включаючи анімовані аватари, кольорові теми та профілі на сервері.",
   "Explore the Server": "Дослідити сервер",
+<<<<<<< HEAD
+=======
+  "Explore the Shop": "Досліджуйте крамницю",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Export": "Експорт",
   "Export Chat": "Експорт чату",
   "Export Chat…": "Експорт чату…",
@@ -2107,6 +2322,10 @@
   "Get direct updates about new features built for communities from Discord.": "Безпосередньо отримуй оновлення, що стосуються нових функцій для спільнот в Discord.",
   "Get help": "Отримати допомогу",
   "Get it from the releases page.": "Завантажте її зі сторінки релізів.",
+<<<<<<< HEAD
+=======
+  "Get space without letting them know": "Відпочиньте від інших (ніхто не дізнається!)",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Get the RustCord badge: show other RustCord users that you use RustCord, and see theirs.": "Отримайте значок RustCord: покажіть іншим користувачам RustCord, що ви користуєтеся RustCord, і дивіться їхні значки.",
   "Get the party started by uploading a sound": "Розпочніть вечірку, завантаживши звук на сервер",
   "Get this cool badge for being a Nitro subscriber.": "Отримайте цей крутий значок за передплату Nitro.",
@@ -2198,6 +2417,10 @@
   "Health: {n}": "Здоров'я: {n}",
   "Hear your own microphone while you're in a call.": "Чути власний мікрофон під час дзвінка.",
   "Hebrew": "іврит",
+<<<<<<< HEAD
+=======
+  "Hebrew and Arabic.": "Іврит і арабська.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Heck Yeah! Add to Library": "Так! Додати до бібліотеки",
   "Held back first: {held} (rate limits / history pacing)": "Спершу відкладено: {held} (обмеження частоти / темп завантаження історії)",
   "Help": "Довідка",
@@ -2213,6 +2436,10 @@
   "Hexagon": "Шестикутник",
   "Hey {me}! This is where your server can offer members roles and downloads.": "Привіт, {me}! Тут ваш сервер може пропонувати учасникам ролі та завантаження.",
   "Hey, just double-checking that you want to pin this message to {place} for posterity and greatness?": "Ви точно хочете закріпити це повідомлення в {place} для нащадків і заради величі?",
+<<<<<<< HEAD
+=======
+  "Hey, something looks off with your account so we limited your access, but sometimes we make mistakes.": "Привіт! Нам здалося, що з вашим акаунтом щось не так, тому ми наклали на нього обмеження. Але помилки іноді трапляються.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Hidden; Use copy button": "Прихований; скористайся кнопкою копіювання",
   "Hide": "Приховати",
   "Hide After Inactivity": "Ховати після неактивності",
@@ -2237,6 +2464,10 @@
   "Hide message requests count": "Ховати лічильник запитів на листування",
   "Hide messages from users you have ignored as well as blocked users.": "Ховати повідомлення як ігнорованих, так і заблокованих користувачів.",
   "Hide my personal information, such as email, connected accounts and notes": "Приховати мої персональні дані, такі як електронна пошта, підключені акаунти та нотатки",
+<<<<<<< HEAD
+=======
+  "Hide password": "Приховати пароль",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Hide presence if Spotify is running": "Ховати активність, якщо запущено Spotify",
   "Hide presence if you have any other presence": "Ховати активність, якщо є будь-яка інша",
   "Hide stream preview": "Приховати попередній перегляд трансляції",
@@ -2288,8 +2519,15 @@
   "How long they should be timed out for": "На який час видати тимчасовий блок",
   "How long this message took to reach Discord": "Скільки часу це повідомлення йшло до Discord",
   "How long you have to be away from your computer before your phone gets the notifications instead.": "Скільки часу ви маєте бути відсутні за комп'ютером, перш ніж сповіщення почнуть надходити на телефон.",
+<<<<<<< HEAD
   "How loud it speaks, in percent.": "Наскільки гучно він говорить, у відсотках.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Гучність звуків повідомлень, вхідних дзвінків і звуків під час дзвінка. Голоси в дзвінках зберігають власну гучність.",
+=======
+  "How long your microphone stays on after you let go of the shortcut, so the end of a sentence isn't cut off.": "Як довго мікрофон лишається ввімкненим після відпускання клавіші, щоб кінець речення не обрізався.",
+  "How loud it speaks, in percent.": "Наскільки гучно він говорить, у відсотках.",
+  "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Гучність звуків повідомлень, вхідних дзвінків і звуків під час дзвінка. Голоси в дзвінках зберігають власну гучність.",
+  "How loud people in calls are until you change their own User Volume.": "Наскільки гучно чути людей у дзвінках, доки ви не зміните їхню «Гучність користувача».",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "Наскільки гучно звучать звуки, надіслані через ваш мікрофон, у відсотках. Власна гучність звуку та гучність звукової панелі теж враховуються.",
   "How loud the application's audio sent through your mic is, in percent.": "Наскільки гучно звук програми передається через мікрофон, у відсотках.",
   "How many are in the party. Only shown when Playing; set both party fields.": "Скільки людей у групі. Лише в режимі «Грає»; заповніть обидва поля групи.",
@@ -2312,6 +2550,10 @@
   "I agree and understand": "Я розумію та погоджуюся",
   "I have read and agree to the rules": "Я прочитав(-ла) правила і погоджуюся з ними",
   "I'm not ready yet": "Я ще не готовий",
+<<<<<<< HEAD
+=======
+  "I'm sure, use a backup code": "Я впевнений, використайте резервний код",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "IMAGE": "зображення",
   "INACTIVE CHANNEL": "Неактивний канал",
   "INACTIVE TIME-OUT": "Тайм-аут неактивності",
@@ -2333,21 +2575,38 @@
   "If you choose to disable this perk, {title} will be removed from all members.": "Якщо ви вирішите вимкнути цю перевагу, перевагу «{title}» буде видалено від усіх учасників.",
   "If you didn't change your password or log out your devices yourself, Discord may have suspended the account.": "Якщо ви не змінювали пароль і не завершували сеанси на своїх пристроях, можливо, Discord заблокував обліковий запис.",
   "If you discard, you can start a new application from an invite link.": "Якщо вашу заявку було відхиллено, ви можете створити нову за посиланням на запрошення.",
+<<<<<<< HEAD
   "If you need a copy of your personal data from your account's entire history, you can get it here.": "Якщо вам потрібна копія ваших особистих даних за всю історію облікового запису, ви можете отримати її тут.",
   "If you want to claim this gift for yourself, go right ahead. We won't judge :)": "Якщо хочеш отримати подарунок для себе, вперед! Ми не засуджуватимемо! :)",
   "If you want to join in the future, you’ll have to apply again.": "Якщо ти в майбутньому знову захочеш приєднатися до цього сервера, тобі треба буде ще раз подати заявку.",
   "Ignore": "Iгнорувати",
+=======
+  "If you do not have access to any other methods, the button below will activate in {countdown} seconds.": "Якщо ви не маєте доступу до інших методів, кнопка нижче активується через {countdown} сек.",
+  "If you do not have access to any other methods, use the other button below to proceed.": "Якщо ви не маєте доступу до інших методів, скористайтеся іншою кнопкою нижче, щоб продовжити.",
+  "If you have access to any of your other methods, select “Verify with something else” to go back.": "Якщо у вас є доступ до будь-якого з інших методів, виберіть «Підтвердити за допомогою чогось іншого», щоб повернутися назад.",
+  "If you need a copy of your personal data from your account's entire history, you can get it here.": "Якщо вам потрібна копія ваших особистих даних за всю історію облікового запису, ви можете отримати її тут.",
+  "If you want to claim this gift for yourself, go right ahead. We won't judge :)": "Якщо хочеш отримати подарунок для себе, вперед! Ми не засуджуватимемо! :)",
+  "If you want to join in the future, you’ll have to apply again.": "Якщо ти в майбутньому знову захочеш приєднатися до цього сервера, тобі треба буде ще раз подати заявку.",
+  "Ignore": "Ігнорувати",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Ignore & Block": "Ігнорувати й заблокувати",
   "Ignore bots": "Ігнорувати ботів",
   "Ignore my messages": "Не враховувати мої повідомлення",
   "Ignore yourself": "Ігнорувати себе",
+<<<<<<< HEAD
+=======
+  "Ignore {username}": "Ігнорувати {username}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Ignored": "Ігнорується",
   "Ignored accounts": "Проігноровані користувачів",
   "Ignored channels": "Ігноровані канали",
   "Ignored message": "Проігнороване повідомлення",
   "Ignored servers": "Ігноровані сервери",
   "Ignored users": "Ігноровані користувачі",
+<<<<<<< HEAD
   "Image": "Зображення",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Image Copied!": "Зображення скопійовано!",
   "Image Saved": "Зображення збережено",
   "Images": "Зображення",
@@ -2375,6 +2634,10 @@
   "In voice": "У голосовому каналі",
   "In voice: {channel} ({server})": "У голосовому каналі: {channel} ({server})",
   "In your server, go to Server Settings to start customizing {title}": "Перейдіть до налаштувань вашого сервера, щоб налаштувати перевагу «{title}»",
+<<<<<<< HEAD
+=======
+  "In-Game Rewards": "Ігрові нагороди",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Inactive": "Неактивно",
   "Inbox": "Вхідні",
   "Include @everyone mentions": "Включаючи згадування @кожного",
@@ -2418,6 +2681,10 @@
   "Invalid Invite": "Недійсне запрошення",
   "Invalid file type. File must be {types}.": "Недійсний тип файлу. Файл має бути: {types}.",
   "Invalid or overly complex regular expression.": "Неправильний або надто складний регулярний вираз.",
+<<<<<<< HEAD
+=======
+  "Invalid two-factor code": "Невірний двофакторний код",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Invisible": "Невидимий",
   "Invite": "Запросити",
   "Invite Only": "Лише за запрошеннями",
@@ -2478,9 +2745,17 @@
   "Join a Server": "Приєднатися до сервера",
   "Join a voice channel to stream.": "Приєднайтеся до голосового каналу, щоб розпочати трансляцію.",
   "Join a voice channel to use the soundboard.": "Приєднайтеся до голосового каналу, щоб користуватися звуковою панеллю.",
+<<<<<<< HEAD
   "Join group DMs for you": "Приєднатися до приватних повідомлень своєї групи",
   "Join method not available": "Спосіб підключення недоступний",
   "Join servers for you": "Приєднатися до своїх серверів",
+=======
+  "Join and Leave Volume": "Гучність приєднання та виходу",
+  "Join group DMs for you": "Приєднатися до приватних повідомлень своєї групи",
+  "Join method not available": "Спосіб підключення недоступний",
+  "Join servers for you": "Приєднатися до своїх серверів",
+  "Join the RAM Leaderboard?": "Приєднатися до рейтингу за ОЗП?",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Join the RustCord community": "Приєднатися до спільноти RustCord",
   "Join the speakers in {stageChannelHook}": "Приєднуйся до доповідачів у {stageChannelHook}",
   "Join the voice channel to watch.": "Приєднайтеся до голосового каналу, щоб дивитися.",
@@ -2515,6 +2790,10 @@
   "Keep messages after they're deleted.": "Залишати повідомлення після видалення.",
   "Keep pop-up notifications on screen for at least this long. Notifications that already stay longer are unaffected.": "Спливні сповіщення мають залишатися на екрані щонайменше протягом цього часу. Сповіщення, які й так відображаються довше, залишаться без змін.",
   "Keep standalone image and GIF links visible above their previews.": "Лишає окремі посилання на зображення та GIF видимими над попереднім переглядом.",
+<<<<<<< HEAD
+=======
+  "Keep the fun going and check out the game!": "Продовжуйте веселощі та подивіться гру!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Keep the original text and show the translation under it, as Vencord does. Off, the translation takes the text's place, marked as translated, until you show the original again.": "Лишати оригінал і показувати переклад під ним, як у Vencord. Якщо вимкнено, переклад замінює текст і позначений як перекладений, доки ви не покажете оригінал.",
   "Keep the servers in the server list too": "Залишати сервери й у списку серверів",
   "Keep typing indicator dots still without disabling typing indicators.": "Крапки індикатора набору не рухаються, а сам індикатор лишається.",
@@ -2578,6 +2857,10 @@
   "Leave Server": "Залишити сервер",
   "Leave Thread": "Залишити гілку",
   "Leave calls when alone": "Виходити з дзвінків на самоті",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "Покинути рейтинг за ОЗП?",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Leave the Stage": "Залишити трибуну",
   "Leave the names in servers alone.": "Не змінювати імена на серверах.",
   "Leave voice?": "Вийти з голосового каналу?",
@@ -2637,7 +2920,10 @@
   "Loading members…": "Завантаження учасників…",
   "Loading options failed": "Не вдалося завантажити параметри",
   "Loading the theme's wallpaper…": "Завантаження шпалер оформлення…",
+<<<<<<< HEAD
   "Loading the video…": "Завантаження відео…",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Loading your account standing...": "Завантаження стану акаунту...",
   "Loading your playlists…": "Завантаження ваших плейлистів…",
   "Loading {src}…": "Завантаження {src}…",
@@ -2672,6 +2958,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "Шукаєте налаштування для окремих серверів? Відкрийте меню сервера та виберіть «Налаштування приватності».",
   "Looking for text…": "Пошук тексту…",
   "Looks like you already claimed this gift.": "Схоже, ти вже отримав цей подарунок.",
+<<<<<<< HEAD
+=======
+  "Looks like you're in another voice channel. Are you sure you want to switch to {channel}?": "Здається, ви на іншому голосовому каналі. Хочете перейти на {channel}?",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Lottie stickers can't be sent as FakeNitro links.": "Стікери Lottie не можна надіслати як посилання FakeNitro.",
   "Low": "Низький",
   "Luminary": "Світило",
@@ -2762,6 +3052,10 @@
   "Maximum video height": "Максимальна висота відео",
   "May contain sensitive content": "Може містити матеріали делікатного характеру",
   "Measuring ping…": "Вимірювання пінгу…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "Триває вимірювання пам'яті",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Measuring…": "Вимірювання…",
   "Media": "Медіа",
   "Media, Files and Links": "Медіа, файли та посилання",
@@ -2837,6 +3131,10 @@
   "Message user": "Написати користувачу",
   "Message {name}": "Написати {name}",
   "Messages": "Повідомлення",
+<<<<<<< HEAD
+=======
+  "Messages and profiles can be reported from their menus, with Discord's own form.": "На повідомлення й профілі можна поскаржитися з їхнього меню, через форму самого Discord.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Messages in server channels": "Повідомлення на каналах сервера",
   "Messages older than 10 days": "Повідомлення, які старші за 10 днів",
   "Messages or any content": "Повідомлення або будь-який контент",
@@ -2893,7 +3191,13 @@
   "More Options": "Додаткові параметри",
   "More filters": "Більше фільтрів",
   "More than {lines} lines": {"plural": "lines", "one": "Понад {lines} рядок", "few": "Понад {lines} рядки", "many": "Понад {lines} рядків", "other": "Понад {lines} рядка"},
+<<<<<<< HEAD
   "Most Popular": "Найпопулярніше",
+=======
+  "More you can do": "Можна зробити більше",
+  "Most Popular": "Найпопулярніше",
+  "Most Recent": "Останнє",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Most Relevant": "Найбільш відповідне",
   "Most in RAM since it started": "Максимум в ОЗП з моменту запуску",
   "Mouse 4": "Кнопка миші 4",
@@ -2912,6 +3216,10 @@
   "Move to...": "Перемістити до...",
   "Moving Colours": "Рухомі кольори",
   "Multi-Factor Authentication": "Багатофакторна аутентифікація",
+<<<<<<< HEAD
+=======
+  "Multi-factor authentication cancelled": "Багатофакторна аутентифікація скасована",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Multiple Choice": "Вибір декількох варіантів",
   "Music": "Музика",
   "Must also be a member of this server for longer than 10 minutes.": "Також має бути членом цього серверу більше ніж наступна кількість хвилин: 10.",
@@ -2929,10 +3237,20 @@
   "Mute Server": "Заглушити сервер",
   "Mute Soundboard": "Вимкнути звукову панель",
   "Mute Thread": "Заглушити гілку",
+<<<<<<< HEAD
   "Mute duration": "Тривалість заглушення",
   "Mute stream audio": "Заглушити аудіо трансляції",
   "Mute {name}": "Заглушити {name}",
   "Mute, deafen and more": "Вимкнення мікрофона, звуку й інші дії",
+=======
+  "Mute and Deafen Volume": "Гучність вимкнення мікрофона та звуку",
+  "Mute duration": "Тривалість заглушення",
+  "Mute stream audio": "Заглушити аудіо трансляції",
+  "Mute {name}": "Заглушити {name}",
+  "Mute {username}": "Заглушити {username}",
+  "Mute, deafen and more": "Вимкнення мікрофона, звуку й інші дії",
+  "Muted": "Заглушено",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Muted channels too": "Заглушені канали теж",
   "Muted until {when}": "Заглушено до {when}",
   "Muting a server prevents unread indicators and notifications from appearing unless you are mentioned.": "Заглушення сервера прибирає індикатори непрочитаних повідомлень і спливаючі повідомлення, допоки вас не згадають.",
@@ -3126,8 +3444,16 @@
   "No unused Boosts": "Немає невикористаних прискорень",
   "No widgets on screen": "На екрані немає віджетів",
   "No, just disconnect quietly": "Ні, просто тихо відключитися",
+<<<<<<< HEAD
   "Noice!": "Круть!",
   "Noise Suppression": "Поглинання шуму",
+=======
+  "Nobody yet": "Поки що нікого",
+  "Noice!": "Круть!",
+  "Noise Suppression": "Поглинання шуму",
+  "Noise Suppression off": "Поглинання шуму вимкнено",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "Поглинання шуму було вимкнено, тому профіль не вибрано. Звук із мікрофона й далі передається лише вище рівня чутливості введення.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "None": "Пусто",
   "None of your servers has a tag yet.": "Жоден з ваших серверів поки не має тега.",
   "Normal": "Звичайна",
@@ -3214,6 +3540,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "На деяких ПК Windows не може захопити гру в ексклюзивному повноекранному режимі, і твоя трансляція зависає. Тоді RustCord робить вікно гри на один піксель вищим, поки ти її транслюєш, щоб Windows могла її захопити. Це може коштувати грі трохи продуктивності.",
   "On the desktop app": "У програмі на комп'ютері",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "У версії для ПК анімація вмикається під час наведення миші або фокусу. У мобільній версії анімація вмикається довгим натиском.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "«Гучність сповіщень» теж враховується. Початок і кінець трансляції належать до приєднання та виходу, а активація кнопкою — до вимкнення мікрофона та звуку.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "On until you turn it off.": "Увімкнено, доки ви його не вимкнете.",
   "On until {time}.": "Увімкнено до {time}.",
   "Once moderators begin moderating, you can moderate the moderation here.": "Коли модератори почнуть модерувати, ти зможеш модерувати модерацію тут.",
@@ -3326,6 +3656,10 @@
   "Or send an invite link to a friend": "Або надішліть другу посилання-запрошення",
   "Orange": "Помаранчевий",
   "Orange Alt": "Помаранчевий 2",
+<<<<<<< HEAD
+=======
+  "Orbs": "Orbs",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Orbs Eligible": "Відповідні Orbs",
   "Orbs Exclusive": "Тільки за Orbs",
   "Orbs Shop": "Крамниця Orbs",
@@ -3339,6 +3673,10 @@
   "Other options": "Інші параметри",
   "Other requests": "Інші запити",
   "Otherwise click a filtered message to read it.": "Інакше клацніть відфільтроване повідомлення, щоб прочитати його.",
+<<<<<<< HEAD
+=======
+  "Outbound packet loss rate": "Втрата вихідних пакетів",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Outgoing Friend Request": "Вихідний запит на дружбу",
   "Outgoing Ring": "Вихідний дзвінок",
   "Output Device": "Пристрій виведення",
@@ -3350,7 +3688,10 @@
   "Overview": "Огляд",
   "Own Colour": "Свій колір",
   "Own Picture…": "Своє зображення…",
+<<<<<<< HEAD
   "PASSWORD": "Пароль",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "PEOPLE": "Люди",
   "PNG, APNG or GIF, 320x320 px, up to 512 KB.": "PNG, APNG або GIF, 320x320 пікселів, до 512 КБ.",
   "POST GUIDELINES": "Правила публікації",
@@ -3358,6 +3699,10 @@
   "PTT Activate": "Увімкнути активацію кнопкою",
   "PTT Deactivate": "Вимкнути активацію кнопкою",
   "Packet loss (%)": "Втрата пакетів (%)",
+<<<<<<< HEAD
+=======
+  "Paid Services Terms": "Умови надання платних послуг",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Paragraph": "Абзац",
   "Partnered or Verified servers must reach out to the {link} for ownership transfer requests. However, our Partner and Verified Server Programs are currently paused and not able to handle any requests.": "Сервери-партнери або верифіковані сервери мають звертатися до {link} із запитами на передачу права власності. Однак наші програми партнерів і верифікованих серверів наразі призупинено, і запити не обробляються.",
   "Party size": "Розмір групи",
@@ -3464,7 +3809,13 @@
   "Playing {name}": "Користувач грає в {name}",
   "Playlists": "Плейлисти",
   "Plays for messages from here that notify you.": "Лунає для повідомлень звідси, про які ви отримуєте сповіщення.",
+<<<<<<< HEAD
   "Plays through your mic: the others in the call hear it as your voice.": "Відтворюється через ваш мікрофон: інші учасники дзвінка чують це як ваш голос.",
+=======
+  "Plays these quests' videos one after the other": "Відтворює відео цих квестів одне за одним",
+  "Plays through your mic: the others in the call hear it as your voice.": "Відтворюється через ваш мікрофон: інші учасники дзвінка чують це як ваш голос.",
+  "Please check your email and follow the instructions to verify your account.  If you did not receive an email or if it expired, you can resend one.": "Перевір свою електронну скриньку та виконай інструкції з підтвердження акаунта. Якщо ти не отримав електронного листа, або термін його дії закінчився, ти можеш відправити нового листа.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Please confirm you're not a robot.": "Будь ласка, підтвердьте, що ви не робот.",
   "Please make your message of {len} characters shorter. We’ve set the limit at {limit} characters to be courteous to others.": "Скоротіть своє повідомлення зі {len} симв. Для приємного взаємного спілкування ми встановили обмеження у {limit} символів.",
   "Please try again later.": "Спробуй пізніше.",
@@ -3483,6 +3834,10 @@
   "Pop": "Виділення тінню",
   "Pop In": "Закріпити",
   "Pop Out": "Відкріпити",
+<<<<<<< HEAD
+=======
+  "Pop Out Stream": "Відкрити трансляцію окремо",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Popouts, menus and dialogs slide and fade as they open and close, like windows do in Windows.": "Спливні вікна, меню та діалоги плавно з'являються й зникають під час відкриття та закриття, як вікна в Windows.",
   "Popouts, menus and dialogs slide and fade as they open and close. Off while Reduced Motion is on.": "Спливні вікна, меню та діалоги плавно з'являються й зникають під час відкриття та закриття. Вимкнено, поки ввімкнено зменшення руху.",
   "Pops up a preview of your camera every time you turn on video, before anyone else sees it.": "Показує попередній перегляд твоєї камери щоразу, коли ти вмикаєш відео, перш ніж її побачить хтось інший.",
@@ -3510,11 +3865,19 @@
   "Preset": "Пресет",
   "Preset name": "Назва пресета",
   "Press a key combination (Ctrl or Alt with a key, or an F key), or Esc to cancel. Combinations already in use are ignored.": "Натисни сполучення клавіш (Ctrl або Alt із клавішею чи клавішу F) або Esc, щоб скасувати. Сполучення, які вже використовуються, ігноруються.",
+<<<<<<< HEAD
   "Press a key, with or without Shift, Ctrl or Alt, or a side mouse button.": "Натисни клавішу, із Shift, Ctrl чи Alt або без них, або бічну кнопку миші.",
+=======
+  "Press a key, or two together, with or without Shift, Ctrl or Alt, or a side mouse button.": "Натисни клавішу або дві разом, із Shift, Ctrl чи Alt або без них, або бічну кнопку миші.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Press a key…": "Натисни клавішу…",
   "Press play to load the {provider} player": "Натисніть «Відтворити», щоб завантажити програвач {provider}",
   "Press {keybind} to open Discord Overlay": "Щоб відкрити оверлей Discord, натисніть {keybind}",
   "Prevents a member from using text, voice, or other interactions.": "Запобігає учаснику використовувати текстові, голосові чи інші взаємодії.",
+<<<<<<< HEAD
+=======
+  "Prevents others from seeing this message": "Не дозволяє іншим бачити повідомлення",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Prevents sending typing indicators so others don't see when you're typing.": "Не надсилає індикатор набору, щоб інші не бачили, що ви пишете.",
   "Preview": "Попередній перегляд",
   "Preview Message": "Переглянути повідомлення",
@@ -3574,17 +3937,31 @@
   "Push notification inactive timeout": "Час неактивності до push-сповіщень",
   "Push to Mute": "Натисніть для заглушення",
   "Push to Talk": "Активація кнопкою",
+<<<<<<< HEAD
+=======
+  "Push to Talk Release Delay": "Затримка натиснення під час активації кнопкою",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Push to Talk uses this key, so this shortcut is off.": "Цю клавішу використовує активація кнопкою, тому це сполучення вимкнено.",
   "Put a plugin's folder in RustCord's plugins folder, then press Reload.": "Покладіть теку плагіна в теку плагінів RustCord і натисніть «Перезавантажити».",
   "Put back what you wrote": "Повернути написане",
   "Put theme files (.css) in RustCord's themes folder, or drop them onto this page.": "Поклади файли оформлень (.css) у теку оформлень RustCord або перетягни їх на цю сторінку.",
   "QUESTIONS ({n}/{max})": "Питання ({n}/{max})",
   "Quest Accepted": "Квест прийнято",
+<<<<<<< HEAD
   "Quest complete! Claim your reward from the Quests page.": "Квест виконано! Заберіть нагороду на сторінці квестів.",
+=======
+  "Quest Type": "Тип квесту",
+  "Quest completed!": "Квест завершений!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Question": "Запитання",
   "Question {currentQuestion} of {questionCount}": "Запитання {currentQuestion} з {questionCount}",
   "Quests": "Квести",
   "Quests Home": "Головна сторінка квестів",
+<<<<<<< HEAD
+=======
+  "Quests access suspended": "Доступ до квестів заблоковано",
+  "Quests from start to finish.": "Квести від початку до кінця.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Quests you claim will show up here.": "Квести, які ви отримаєте, з'являться тут.",
   "Quick Actions": "Швидкі дії",
   "Quick Mention": "Швидка згадка",
@@ -3594,6 +3971,10 @@
   "Quiet text": "Приглушений текст",
   "Quit RustCord": "Вийти з RustCord",
   "Quote": "Цитувати",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "Рейтинг за ОЗП",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "RAM only RustCord is using. This is the figure {monitor} shows.": "Лише пам'ять RustCord в ОЗП. Це значення показує {monitor}.",
   "RARE": "Рідкісний",
   "REGEX PATTERNS": "ШАБЛОНИ REGEX",
@@ -3619,6 +4000,11 @@
   "Random letters": "Випадкові літери",
   "Random name length": "Довжина випадкової назви",
   "Raw Message Data": "Необроблені дані повідомлення",
+<<<<<<< HEAD
+=======
+  "Re-verify by Email": "Повторно підтвердити за адресою електронної пошти",
+  "Re-verify by Phone": "Повторно підтвердити за номером телефону",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "React to Post": "Реакція на публікацію",
   "React to activity": "Відреагувати на активність",
   "React to avatar": "Відреагувати на аватар",
@@ -3661,6 +4047,10 @@
   "Reconnect": "Повторне підключення",
   "Reconnecting…": "Повторне підключення…",
   "Record Keybind": "Призначити гарячу клавішу",
+<<<<<<< HEAD
+=======
+  "Recorded: {date}": "Записано: {date}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Records every request RustCord sends (to Discord's API, Spotify, and for pictures and media) and lists them live in a window you can keep open while you use RustCord, with how many went out in the last minute. Kept in memory only, never saved, and forgotten when switched off.": "Записує кожен запит RustCord (до API Discord, Spotify, а також за зображеннями та медіа) і показує їх наживо у вікні, яке можна тримати відкритим під час роботи, разом із кількістю запитів за останню хвилину. Зберігається лише в пам'яті, ніде не записується й забувається після вимкнення.",
   "Rectangle": "Прямокутник",
   "Red overlay": "Червона підсвітка",
@@ -3678,6 +4068,10 @@
   "Refresh": "Оновити",
   "Refresh Cameras": "Оновити камери",
   "Refunded": "Компенсовано",
+<<<<<<< HEAD
+=======
+  "Regain access here": "Зняти обмеження можна тут",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Registered Games": "Зареєстровані ігри",
   "Regular": "Звичайний",
   "Regular expressions": "Регулярні вирази",
@@ -3794,8 +4188,17 @@
   "Reply to {username}'s avatar": "Відповісти на аватар користувача {username}",
   "Reply to {username}'s status": "Відповісти на статус користувача {username}",
   "Replying to ": "Відповідь для ",
+<<<<<<< HEAD
   "Report Raid": "Поскаржитися на рейд",
   "Report a Raid": "Поскаржитися на рейд",
+=======
+  "Report Category": "Категорія скарг",
+  "Report Message": "Поскаржитися на повідомлення",
+  "Report Raid": "Поскаржитися на рейд",
+  "Report User Profile": "Поскаржитись на профіль користувача",
+  "Report a Raid": "Поскаржитися на рейд",
+  "Report to Discord.": "Скарги до Discord.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Represent your favorite server, everywhere you go on Discord.": "Представляйте свій улюблений сервер у Discord.",
   "Request": "Надіслати заявку",
   "Request Data": "Запитати дані",
@@ -3812,6 +4215,11 @@
   "Required options": "Обов'язкові параметри",
   "Required options matching {prefix}": "Обов'язкові параметри за запитом {prefix}",
   "Required. Up to 128 characters.": "Обов’язково. До 128 символів.",
+<<<<<<< HEAD
+=======
+  "Resend Email": "Надіслати електронний лист ще раз",
+  "Resend SMS?": "Надіслати СМС ще раз?",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Resend Verification Email": "Надіслати лист підтвердження ще раз",
   "Reserved memory (commit)": "Зарезервована пам'ять (commit)",
   "Reset": "Скинути",
@@ -3856,7 +4264,14 @@
   "Revoke Ban": "Зняти блокування",
   "Revoke invite": "Відкликати запрошення",
   "Reward": "Винагорода",
+<<<<<<< HEAD
   "Reward Your Play. Earn through Quests. Spend in the Shop.": "Отримуйте нагороди в іграх. Заробляйте за проходження квестів. Витрачайте в крамниці.",
+=======
+  "Reward Error": "Помилка винагороди",
+  "Reward Your Play. Earn through Quests. Spend in the Shop.": "Отримуйте нагороди в іграх. Заробляйте за проходження квестів. Витрачайте в крамниці.",
+  "Reward code hidden. Use copy button.": "Код винагороди прихований. Використайте кнопку копіювання.",
+  "Reward: {rewardName}": "Нагорода: {rewardName}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Rich Presence for Last.FM/Listenbrainz": "Rich Presence для Last.FM/Listenbrainz",
   "Rich Presence now: {names}": "Rich Presence зараз: {names}",
   "Right now: {amount}": "Зараз: {amount}",
@@ -3865,7 +4280,13 @@
   "Right-click any message and pick {item}. We'll nudge you here when it's due.": "Клацніть правою кнопкою миші на будь-якому повідомленні та виберіть {item}. Ми нагадаємо вам тут, коли настане час.",
   "Right-click to copy its text": "Правий клік — копіювати текст",
   "Right-click to copy the address.": "Натисніть правою кнопкою миші, щоб скопіювати адресу.",
+<<<<<<< HEAD
   "Ring": "Кільце",
+=======
+  "Right-to-left messages read the right way round, also while you write them.": "Повідомлення, що пишуться справа наліво, читаються правильно, і поки ти їх набираєш, теж.",
+  "Ring": "Кільце",
+  "Ring Volume": "Гучність дзвінка",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Ring with a glow": "Кільце зі світінням",
   "Ripple": "Брижі",
   "Robot": "Робот",
@@ -3879,6 +4300,10 @@
   "Roles need a name.": "Потрібно вказати назву ролі.",
   "Romanian": "румунська",
   "Romanian, Romania": "Румунська, Румунія",
+<<<<<<< HEAD
+=======
+  "Rotate": "Повернути",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Round trip {time}": "Туди й назад: {time}",
   "Rounded Corners": "Заокруглені кути",
   "Row under the pointer": "Рядок під вказівником",
@@ -3892,7 +4317,13 @@
   "RustCord can't edit this picture.": "RustCord не може редагувати це зображення.",
   "RustCord can't hear your microphone. Reconnect it, or choose another input device.": "RustCord не чує ваш мікрофон. Під’єднайте його знову або виберіть інший пристрій введення.",
   "RustCord can't open this link.": "RustCord не може відкрити це посилання.",
+<<<<<<< HEAD
   "RustCord can't play your voice back, because your speakers didn't open. Choose another output device.": "RustCord не може відтворити ваш голос, бо не вдалося відкрити динаміки. Виберіть інший пристрій виведення.",
+=======
+  "RustCord can't play videos on a Mac yet.": "RustCord поки не вміє відтворювати відео на Mac.",
+  "RustCord can't play your voice back, because your speakers didn't open. Choose another output device.": "RustCord не може відтворити ваш голос, бо не вдалося відкрити динаміки. Виберіть інший пристрій виведення.",
+  "RustCord can't show this captcha. Do it on discord.com instead.": "RustCord не може показати цю капчу. Пройдіть її на discord.com.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "RustCord couldn't save your login in the system's credential store, so you'll have to log in again next time.": "RustCord не зміг зберегти ваш вхід у системному сховищі облікових даних, тож наступного разу доведеться увійти знову.",
   "RustCord couldn't save your login, so you'll have to log in again next time. Turn on your desktop's keyring (KDE Wallet or GNOME Keyring) to keep it.": "RustCord не зміг зберегти ваш вхід, тож наступного разу доведеться увійти знову. Увімкніть сховище ключів робочого столу (KDE Wallet або GNOME Keyring), щоб вхід зберігався.",
   "RustCord couldn't write that file.": "RustCord не зміг записати цей файл.",
@@ -3907,6 +4338,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "RustCord вийшов із дзвінка, бо ви були самі 5 хвилин.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord шукає нові версії кожні 5 хвилин і показує зелену кнопку вгорі, коли така виходить. Нічого не завантажується.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord ще не може записувати екран: дозвольте це в «Системні параметри → Приватність і безпека → Запис екрана», а потім перезапустіть RustCord",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "RustCord нічого не вимірює й не надсилає для рейтингу, доки ви не приєднаєтеся.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord тепер пише запити до Discord так, як це робить браузер.",
   "RustCord sends while it hears you speak.": "RustCord передає звук, поки чує, що ти говориш.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "RustCord передає звук, поки ти говориш, вище рівня чутливості введення.",
@@ -4045,6 +4480,10 @@
   "Securing connection…": "Захист з'єднання…",
   "Securing…": "Захист…",
   "Security Actions": "Ізоляція сервера",
+<<<<<<< HEAD
+=======
+  "See Code": "Переглянути код",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "See Details": "Переглянути подробиці",
   "See Thread ›": "Див. гілку ›",
   "See all changes": "Переглянути всі зміни",
@@ -4060,6 +4499,10 @@
   "Select a channel": "Оберіть канал",
   "Select a channel or category…": "Вибрати канал або категорію…",
   "Select a channel to turn on Activity Alerts.": "Виберіть канал, щоб увімкнути сповіщення про активність.",
+<<<<<<< HEAD
+=======
+  "Select an account to log in with or add a new one.": "Оберіть акаунт, в який хочете увійти, або створіть новий.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Select channel": "Вибрати канал",
   "Select emoji": "Вибрати емодзі",
   "Select emoji skin tone, {tone}": "Обрати колір шкіри емодзі, {tone}",
@@ -4071,6 +4514,11 @@
   "Select where you want to share this message.": "Виберіть, де поділитися повідомленням.",
   "Select where you want to share this profile.": "Виберіть, де ви хочете поділитися цим профілем.",
   "Select...": "Обрати...",
+<<<<<<< HEAD
+=======
+  "Selected Message": "Вибране повідомлення",
+  "Selected User": "Обрано користувача",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Selected row": "Вибраний рядок",
   "Selecting a server that isn't in a folder closes every open folder.": "Вибір сервера, який не в папці, закриває всі відкриті папки.",
   "Sell a download or a role": "Продати завантаження або роль",
@@ -4084,6 +4532,10 @@
   "Send Messages Silently": "Надсилати тихо",
   "Send Messages and Create Posts": "Надсилання повідомлень та створення публікацій",
   "Send Messages in Threads and Posts": "Відправляти повідомлення у гілках та публікаціях",
+<<<<<<< HEAD
+=======
+  "Send Reaction": "Надіслати реакцію",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Send Text-to-Speech Messages": "Відправляти повідомлення за допомогою синтезу мовлення",
   "Send Verification Code": "Надіслати код підтвердження",
   "Send Voice Messages": "Надсилати голосові повідомлення",
@@ -4109,7 +4561,13 @@
   "Send your first message": "Надішліть перше повідомлення",
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "Передавати мікрофон лише поки утримується комбінація клавіш (Голос та відео → Режим введення).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Запити в друзі надсилаються по одному, щоб Discord не позначив ваш обліковий запис.",
+<<<<<<< HEAD
   "Sends an alert with the flagged message to a channel.": "Надсилає сповіщення з позначеним повідомленням у канал.",
+=======
+  "Sending...": "Відправка…",
+  "Sends an alert with the flagged message to a channel.": "Надсилає сповіщення з позначеним повідомленням у канал.",
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "Передає все, що вловлює мікрофон, незалежно від чутливості введення.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Sensitive content filters": "Фільтр небажаних матеріалів",
   "Sent": "Надіслано",
   "Sent a sticker: {stickerName}": "Надіслати стікер: {stickerName}",
@@ -4200,6 +4658,10 @@
   "Sexual Content": "Сексуальний вміст",
   "Shake": "Тремтіння",
   "Shape": "Форма",
+<<<<<<< HEAD
+=======
+  "Share All Sound": "Транслювати весь звук",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Share Profile": "Поділитися профілем",
   "Share Screen": "Демонстрація екрану",
   "Share Stream Audio": "Транслювати звук",
@@ -4259,6 +4721,10 @@
   "Show Window Buttons": "Показувати кнопки вікна",
   "Show Windows' own title bar and window frame instead of RustCord's. Some older graphics drivers draw RustCord's out of place (a black bar at the top, clicks landing below the pointer); RustCord switches by itself when it sees that.": "Показувати власний заголовок і рамку вікна Windows замість RustCord. Деякі старі відеодрайвери малюють заголовок RustCord не на місці (чорна смуга вгорі, кліки потрапляють нижче курсора); RustCord сам перемикається, коли помічає це.",
   "Show a button in the message box": "Кнопка в полі повідомлення",
+<<<<<<< HEAD
+=======
+  "Show a confirmation prompt before switching to a different voice channel.": "Перед перемиканням на інший голосовий канал показувати запит на підтвердження.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Show a small avatar beside each name in the Compact chat display (Accessibility → Chat Message Display).": "Показувати невеликий аватар поруч із кожним іменем у компактному режимі чату (Спеціальні можливості → Відображення повідомлень у чаті).",
   "Show album cover": "Обкладинка альбому",
   "Show album cover. Disabling this will display a placeholder. Useful if your music has inappropriate art": "Показувати обкладинку альбому. Якщо вимкнути, буде замінник. Зручно, коли обкладинки вашої музики неприйнятні",
@@ -4304,6 +4770,10 @@
   "Show original": "Показати оригінал",
   "Show originals": "Показати оригінали",
   "Show other users' profile themes": "Показувати теми профілю інших користувачів",
+<<<<<<< HEAD
+=======
+  "Show password": "Показати пароль",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Show personalised messages": "Показувати персоналізовані повідомлення",
   "Show personalised messages on incoming friend requests. If you accept, the message will still appear in your DMs.": "Показувати персоналізовані повідомлення у нових запитах на дружбу. Якщо прийняти запит, повідомлення все ще буде у переліку ваших ПП.",
   "Show platform icons next to author names in chat.": "Показувати значки платформ біля імен авторів у чаті.",
@@ -4321,6 +4791,10 @@
   "Show stream statistics": "Показувати статистику трансляції",
   "Show text in the font picked in your desktop's settings instead of Discord's. A theme that names a font keeps its own.": "Показує текст шрифтом, вибраним у налаштуваннях робочого столу, замість шрифту Discord. Тема, у якій указано шрифт, зберігає свій.",
   "Show that I use RustCord": "Показувати, що я використовую RustCord",
+<<<<<<< HEAD
+=======
+  "Show the actual server owner crown in chat, member lists and profiles, independently of StaffTag.": "Показує корону справжнього власника сервера в чаті, списках учасників і профілях незалежно від StaffTag.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Show the custom activity while this plugin is on.": "Показувати власну активність, поки плагін увімкнено.",
   "Show the delay in milliseconds instead of seconds.": "Показувати затримку в мілісекундах замість секунд.",
   "Show the dots on channels you've muted.": "Показувати крапки на заглушених вами каналах.",
@@ -4384,6 +4858,10 @@
   "Slovak": "словацька",
   "Slovenian": "словенська",
   "Slow": "Повільно",
+<<<<<<< HEAD
+=======
+  "Slow down! Are you sure?": "Повільніше! Ви впевнені?",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Slowest": "Найповільніше",
   "Slowmode": "Повільний режим",
   "Slowmode Immune": "Захист від повільного режиму",
@@ -4437,6 +4915,10 @@
   "Sorts direct messages into groups of your own, with names and colours, above the rest of the list. Right-click a direct message to put it in one.": "Сортує приватні повідомлення у ваші групи з назвами й кольорами над рештою списку. Клацніть правою кнопкою на розмові, щоб додати її до групи.",
   "Sound Name*": "Назва звуку*",
   "Sound Volume": "Гучність звука",
+<<<<<<< HEAD
+=======
+  "Sound of streams.": "Звук трансляцій.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Sound quieter than {db} dB is not sent and doesn't show you as speaking. Raise it if your microphone picks up your headphones or room noise.": "Звук, тихіший за {db} дБ, не надсилається і не показує, що ви говорите. Збільште значення, якщо мікрофон вловлює звук навушників або шум у кімнаті.",
   "Soundboard": "Звукова панель",
   "Soundboard Muted": "Звукову панель вимкнено",
@@ -4497,6 +4979,10 @@
   "Start RustCord minimized": "Запускати RustCord згорнутим",
   "Start Stage": "Почати трибуну",
   "Start Time": "Час початку",
+<<<<<<< HEAD
+=======
+  "Start Verification": "Почати верифікацію",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Start Video Call": "Розпочати відеовиклик",
   "Start Voice Call": "Почати голосовий виклик",
   "Start a Call": "Розпочати дзвінок",
@@ -4511,6 +4997,10 @@
   "Start timestamp (milliseconds)": "Час початку (мілісекунди)",
   "Start watching multiple streams": "Почати дивитися декілька трансляцій",
   "Start with > to run a command.": "Почніть із >, щоб виконати команду.",
+<<<<<<< HEAD
+=======
+  "Started": "Розпочато",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Starting your camera…": "Запуск камери…",
   "State (line 2)": "Стан (рядок 2)",
   "State URL": "URL стану",
@@ -4535,6 +5025,10 @@
   "Stickers must be PNG, APNG or GIF files.": "Стікери мають бути файлами PNG, APNG або GIF.",
   "Stop": "Стоп",
   "Stop Listening Along": "Припинити слухати разом",
+<<<<<<< HEAD
+=======
+  "Stop Ringing": "Зупинити виклик",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Stop Speaking Message": "Зупинити озвучення повідомлення",
   "Stop Streaming": "Припинити трансляцію",
   "Stop Testing": "Припинити перевірку",
@@ -4543,8 +5037,16 @@
   "Stop Watching — {username}": "Припинити перегляд — {username}",
   "Stop notifications and unreads": "Вимкнути сповіщення та непрочитане",
   "Stop posting updates from {name} in {server}?": "Більше не публікувати оновлення з {name} на сервері {server}?",
+<<<<<<< HEAD
   "Stopped watching: {reason}": "Перегляд припинено: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "Зупиняє надсилання повідомлення. Учасники бачать сповіщення в каналі.",
+=======
+  "Stop seeing their message notifications": "Не отримувати сповіщення про повідомлення від цього користувача",
+  "Stop seeing their messages": "Не бачити повідомлення від цього користувача",
+  "Stopped watching: {reason}": "Перегляд припинено: {reason}",
+  "Stops the message from being sent. Members see a notice in the channel.": "Зупиняє надсилання повідомлення. Учасники бачать сповіщення в каналі.",
+  "Stops the ringing here. The caller isn't told.": "Дзвінок стихне на цьому пристрої. Той, хто телефонує, про це не дізнається.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Stopwatch (1:02:03)": "Секундомір (1:02:03)",
   "Strawberry Lemonade": "Полуничний лимонад",
   "Stream Attenuation": "Приглушення трансляції",
@@ -4576,6 +5078,10 @@
   "Streaming quality": "Якість трансляції",
   "Streaming {name}": "Зараз транслює {name}",
   "Streams you watch": "Трансляції, які ви дивитеся",
+<<<<<<< HEAD
+=======
+  "Streams you watch no longer stutter, and sharing a program run as administrator has sound or says why not.": "Трансляції більше не заїкаються, а програма, запущена від імені адміністратора, має звук або пояснюється, чому ні.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Strength": "Насиченість",
   "Strikethrough": "Закреслений",
   "Strong": "Сильне",
@@ -4584,6 +5090,10 @@
   "Study Group": "Навчальна група",
   "Submit": "Надіслати",
   "Submit Data Request": "Надіслати запит даних",
+<<<<<<< HEAD
+=======
+  "Submit Report": "Подати скаргу",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Submit your application to join the server.": "Надішліть заявку на приєднання до сервера.",
   "Submit your application to join {guildName}.": "Надішліть заявку на приєднання до: {guildName}.",
   "Subscribe": "Передплатити",
@@ -4601,6 +5111,10 @@
   "Sunset": "Захід сонця",
   "Super Reactions": "Суперреакції",
   "Super Reactions enabled": "Суперреакції увімкнено",
+<<<<<<< HEAD
+=======
+  "Support": "Підтримка",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Support Article": "статтю довідки",
   "Support Tickets": "Квитки підтримки",
   "Support has arrived!": "Підтримка прибула!",
@@ -4612,7 +5126,14 @@
   "Suspicious or spam account": "Підозрілий чи спамерський акаунт",
   "Swedish": "Шведська",
   "Sweet!": "Чудово!",
+<<<<<<< HEAD
   "Switch Accounts": "Змінити акаунт",
+=======
+  "Switch": "Змінити",
+  "Switch Accounts": "Змінити акаунт",
+  "Switch Channels": "Перемкнути канали",
+  "Switch Voice Channel Warning": "Попередження про зміну голосового каналу",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Switch accounts, sign in, sign out, go wild.": "Змінити акаунт, увійти, вийти, пуститися берега.",
   "Switch channel": "Змінити канал",
   "Switch failed, sorry :(": "Не вдалося змінити, вибачте :(",
@@ -4663,6 +5184,10 @@
   "Temporarily stop new direct messages from being sent between members in your server. Friends can still DM each other, moderators can still DM members and your Apps can still DM members.": "Тимчасово забороняє учасникам вашого серверу обмінюватися приватними повідомленнями. Це обмеження не впливає на переписку між друзями, а також не забороняє модераторам та програмам надсилати ПП учасникам.",
   "Temporarily stop new members from joining this server via invite or vanity links.": "Тимчасово забороняє новим учасникам приєднуватися до цього серверу за запрошеннями або посиланнями.",
   "Terms of Service": "Умови надання послуг",
+<<<<<<< HEAD
+=======
+  "Terms of Service and Policy Updates": "Оновлення Умов надання послуг та Політики",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Test": "Тестувати",
   "Test Video": "Перевірити відео",
   "Test your camera to see how you look.": "Перевірте камеру, щоб побачити, як ви виглядаєте.",
@@ -4691,6 +5216,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": {"plural": "n", "few": "Завдяки одній щедрій людській істоті у тебе тепер є доступ до покращених переваг чату на {n} роки.", "one": "Завдяки одній щедрій людській істоті у тебе тепер є доступ до покращених переваг чату на {n} рік.", "other": "Завдяки одній щедрій людській істоті у тебе тепер є доступ до покращених переваг чату на {n} років."},
   "Thanks!": "Дякую!",
   "That account needs to log in again.": "Цьому обліковому запису потрібно увійти знову.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "Так і вони, і Discord дізнаються, що ви користуєтеся RustCord.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "That code isn't valid. Check it and try again.": "Цей код недійсний. Перевірте його й спробуйте знову.",
   "That code wasn't accepted.": "Цей код не прийнято.",
   "That file has no pinned DMs from Vencord.": "У цьому файлі немає закріплених ПП із Vencord.",
@@ -4700,16 +5229,29 @@
   "That image is too big (the limit is {kb} KB).": "Це зображення завелике (ліміт — {kb} КБ).",
   "That isn't a file.": "Це не файл.",
   "That isn't a gift code.": "Це не код подарунка.",
+<<<<<<< HEAD
   "That time has already passed.": "Цей час уже минув.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "Для стилю ролі «Голографічний» не потрібно вибирати кольори.",
   "The Direct Messages button at the top of the server list closes every open folder.": "Кнопка «Приватні повідомлення» вгорі списку серверів закриває всі відкриті папки.",
+=======
+  "That may help against accounts being suspended for no reason, but it isn't proven.": "Можливо, це допоможе від безпідставних блокувань облікових записів, але це не доведено.",
+  "That time has already passed.": "Цей час уже минув.",
+  "The \"Holographic\" role style doesn't require you to select any colors.": "Для стилю ролі «Голографічний» не потрібно вибирати кольори.",
+  "The Direct Messages button at the top of the server list closes every open folder.": "Кнопка «Приватні повідомлення» вгорі списку серверів закриває всі відкриті папки.",
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "Плагін DoNotTrack увімкнено, тому RustCord не надсилає ваше середнє значення.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "Вибір GIF відкривається на улюблених GIF, а не на сторінці популярних.",
   "The GIFs in it stay in your favourites.": "GIF із неї залишаться в обраному.",
   "The Gifting Badge": "Значок за подарунки",
   "The Rencord plugin DoNotTrack is on, so RustCord doesn't look for games.": "Плагін Rencord DoNotTrack увімкнено, тому RustCord не шукає ігри.",
   "The Server Tag perk is required to unlock Badge Packs.": "Для розблокування наборів значків потрібна перевага «Тег сервера».",
   "The Stage will end immediately.": "Захід на трибуні відразу ж завершиться.",
+<<<<<<< HEAD
   "The application did not respond.": "Програма не відповіла.",
+=======
+  "The application did not respond": "Програма не відповідає",
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "Середнє значення за останні години з відкритим вікном RustCord, пораховане так само, як «Пам'ять» у «Перегляді процесів». Кожна система рахує пам'ять по-своєму, тому в кожної свій список.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "The base url of your ListenBrainz API.": "Базовий URL вашого API ListenBrainz.",
   "The base url of your ListenBrainz instance.": "Базовий URL вашого екземпляра ListenBrainz.",
   "The bugs won. Press Enter to try again.": "Баги перемогли. Натисніть Enter, щоб спробувати ще раз.",
@@ -4775,7 +5317,10 @@
   "The user to kick": "Користувач, якого потрібно вигнати",
   "The user to message": "Користувач, якому потрібно написати",
   "The user to timeout": "Користувач, якому потрібно видати тимчасовий блок",
+<<<<<<< HEAD
   "The video ended before the quest's time; play it again to finish.": "Відео закінчилося раніше за час квесту; відтворіть його знову, щоб завершити.",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Theme": "Оформлення",
   "Theme & Banner": "Оформлення й банери",
   "Theme default": "Як в оформленні",
@@ -4792,7 +5337,13 @@
   "There are no upcoming events.": "Немає запланованих подій.",
   "There are no votes for this answer.": "Немає голосів.",
   "There was an error clearing your incoming friend requests. Please try again later.": "Сталася помилка під час очищення вхідних запитів на дружбу. Спробуйте ще раз пізніше.",
+<<<<<<< HEAD
   "There was no winner": "Жодна відповідь не була переможною.",
+=======
+  "There was an error trying to submit this report. Please try again!": "Сталася помилка під час спроби надіслати цей звіт. Спробуй ще раз!",
+  "There was no winner": "Жодна відповідь не була переможною.",
+  "There's an official message from the Discord team that needs your attention.": "Команда Discord має офіційне повідомлення, яке потребує твоєї уваги.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "There's no folder to keep the language in": "Немає теки, де зберігати мову",
   "There's no model for {language}": "Для мови немає моделі: {language}",
   "There's no older version to go back to": "Немає старішої версії, до якої можна повернутися",
@@ -4815,6 +5366,10 @@
   "Thick": "Товсте",
   "Thickness": "Товщина",
   "Thin": "Тонке",
+<<<<<<< HEAD
+=======
+  "Think you're seeing this by mistake?": "Думаєш, що бачиш це помилково?",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This Website Is Harmful": "Цей сайт небезпечний",
   "This backup was made with RustCord {version}. Your settings are replaced and RustCord restarts.": "Цю копію створено в RustCord {version}. Ваші налаштування буде замінено, і RustCord перезапуститься.",
   "This call has no sound: your speakers couldn't be opened": "У цьому дзвінку немає звуку: не вдалося відкрити твої динаміки",
@@ -4833,6 +5388,10 @@
   "This emoji is from the {appName} app": "Цей емодзі з програми {appName}",
   "This emoji is from this server. Get Nitro to use it everywhere.": "Цей емодзі походить з цього сервера. Отримай Nitro, щоб використовувати його будь-де.",
   "This emoji is from this server. You can use it everywhere.": "Цей емодзі з цього сервера. Ти можеш використовувати його будь-де.",
+<<<<<<< HEAD
+=======
+  "This extra step shows it's really you.": "Цей додатковий крок допомагає зрозуміти, що це дійсно ви.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This field is required.": "Це поле є обов'язковим для заповнення",
   "This folder is empty.": "Ця папка порожня.",
   "This form will be submitted to ": "Ця форма буде надіслана на ",
@@ -4872,6 +5431,10 @@
   "This look is yours now.": "Тепер це ваш вигляд.",
   "This may be someone you don’t know. You don’t share any mutual friends or small mutual servers with them.": "Це може бути хтось незнайомий вам. У вас немає спільних друзів або невеликих спільних серверів.",
   "This name will only appear in your favourites.": "Цю назву буде видно лише в обраному.",
+<<<<<<< HEAD
+=======
+  "This opens discord.com in your browser. RustCord goes on by itself once you're done there.": "У браузері відкриється discord.com. Коли ви там закінчите, RustCord продовжить сам.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This option is required. Specify a value.": "Це обов'язковий параметр. Укажіть значення.",
   "This perk": "Ця перевага",
   "This plugin can read and change messages you send or edit, including private messages. Only enable plugins you trust.": "Цей плагін може читати й змінювати повідомлення, які ти надсилаєш або редагуєш, зокрема приватні. Вмикай лише надійні плагіни.",
@@ -4881,11 +5444,19 @@
   "This server has been removed from Discovery.": "Цей сервер видалено з категорії «Знайомство з серверами».",
   "This server has failed Discovery activity requirements for 1 week. If this server fails for 4 weeks in a row, it will be automatically removed from Discovery.": "Показники активності цього сервера не відповідають вимогам категорії «Знайомство» впродовж 1 тижня. Якщо вимоги щодо активності не буде виконано ще протягом 4 тижнів, сервер буде видалено з цієї категорії.",
   "This server has failed Discovery activity requirements for 3 weeks in a row. If this server fails for 1 more week, it will be removed from Discovery.": "Показники активності цього сервера не відповідають вимогам категорії «Знайомство» впродовж 3 тижнів поспіль. Якщо вимоги щодо активності не буде виконано ще протягом 1 тижня, сервер буде видалено з цієї категорії.",
+<<<<<<< HEAD
+=======
+  "This server has temporarily lost access to some Discord features because it broke Discord's rules for servers. Please see the [Help Center]($link) for more information.": "Цей сервер тимчасово втратив доступ до деяких функцій Discord, оскільки він порушив правила для серверів. Щоб отримати детальнішу інформацію, відвідайте [Центр допомоги]($link).",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This server is currently full.": "Наразі сервер заповнений.",
   "This server is currently full. Please try again later.": "Наразі сервер заповнений. Спробуй пізніше.",
   "This server is eligible for Server Discovery again and has been automatically relisted!": "Цей сервер знову відповідає вимогам для відображення в категорії «Знайомство з серверами, тому його було автоматично повернено до цієї категорії!",
   "This server needs {needed} more Boost to keep these perks: {perks}": {"plural": "needed", "few": "Серверу потрібно: ще {needed} бусти, щоб зберегти наступні переваги: {perks}", "one": "Серверу потрібно: ще {needed} буст, щоб зберегти наступні переваги: {perks}", "other": "Серверу потрібно: ще {needed} бустів, щоб зберегти наступні переваги: {perks}"},
   "This server needs {needed} more Boosts to keep these perks: {perks}": {"plural": "needed", "few": "Серверу потрібно: ще {needed} бусти, щоб зберегти наступні переваги: {perks}", "one": "Серверу потрібно: ще {needed} буст, щоб зберегти наступні переваги: {perks}", "other": "Серверу потрібно: ще {needed} бустів, щоб зберегти наступні переваги: {perks}"},
+<<<<<<< HEAD
+=======
+  "This server's features are limited": "Функції цього сервера обмежені",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This server's requirements have changed. Please close this and try again.": "Вимоги цього сервера змінилися. Будь ласка, закрий це вікно і спробуй знову.",
   "This sticker is from": "Цей стікер із",
   "This sticker is from a server that is either invite-only or unavailable.": "Цей стікер походить з сервера, де вхід лише за запрошенням або недоступного сервера.",
@@ -5168,6 +5739,10 @@
   "Update to RustCord {version}?": "Оновити до RustCord {version}?",
   "Update your connection and metadata for the app": "Оновлення твого з'єднання та метаданих для застосунку",
   "Update your current activity": "Онови свою поточну активність",
+<<<<<<< HEAD
+=======
+  "Update your password": "Оновіть пароль",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Updates": "Оновлення",
   "Updating RustCord while in a voice channel will cause you to leave briefly. You’re probably going to update anyway but, you know, just warning you.": "Оновлення RustCord під час перебування в голосовому каналі призведе до короткочасного виходу з нього. Ви, найімовірніше, все одно оновитеся, але попередження не завадить.",
   "Updating your Server Tag will require all your members to manually reapply the tag to their profile. We do this to prevent abuse. ": "Оновлення тега сервера вимагатиме від усіх ваших учасників заново застосувати тег до свого профілю вручну. Це робиться для запобігання зловживанням. ",
@@ -5207,6 +5782,10 @@
   "Uploading {n} files…": {"plural": "n", "few": "Завантаження {n} файлів…", "many": "Завантаження {n} файлів…", "one": "Завантаження {n} файлу…", "other": "Завантаження {n} файлів…"},
   "Uploading…": "Завантаження...",
   "Urdu": "урду",
+<<<<<<< HEAD
+=======
+  "Urgent Message": "Термінове повідомлення",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Use": "Застосувати",
   "Use 1 to 256 characters.": "Введіть від 1 до 256 символів.",
   "Use Activities": "Використовувати активності",
@@ -5218,12 +5797,22 @@
   "Use External Emoji": "Використовувати сторонні емодзі",
   "Use External Sounds": "Використовувати сторонні звуки",
   "Use External Stickers": "Використовувати сторонні стікери",
+<<<<<<< HEAD
+=======
+  "Use Now": "Використати зараз",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Use Server Default": "Використовувати стандартні налаштування сервера",
   "Use Soundboard": "Використовувати звукову панель",
   "Use System Font": "Використовувати системний шрифт",
   "Use USRBG banners as voice chat backgrounds": "Використовувати банери USRBG як тло голосового чату",
   "Use Voice Activity": "Використовувати голосову активність",
   "Use Windows' Title Bar": "Заголовок вікна Windows",
+<<<<<<< HEAD
+=======
+  "Use a backup code": "Використати резервний код",
+  "Use a code sent to your phone": "Використати код, надісланий на ваш телефон",
+  "Use a passkey or security key": "Використайте ключ доступу або ключ безпеки",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Use a plain folder icon instead of miniature server icons.": "Звичайний значок папки замість мініатюр серверів.",
   "Use album name (falls back to custom status text if song has no album)": "Назва альбому (якщо альбому немає, власний текст статусу)",
   "Use artist name only": "Лише ім’я виконавця",
@@ -5250,6 +5839,11 @@
   "Use the legacy chat input": "Використовувати старе введення повідомлень",
   "Use third-party data to personalise Sponsored Content": "Використовуйте сторонні дані для налаштування контенту від спонсорів",
   "Use this PC": "Використовувати цей комп'ютер",
+<<<<<<< HEAD
+=======
+  "Use your authenticator app": "Скористайтеся програмою-аутентифікатором",
+  "Use your password": "Використати пароль",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Used 1 time. Last synced {synced}.": "Використано 1 раз. Остання синхронізація: {synced}.",
   "Used {uses} times. Last synced {synced}.": {"plural": "uses", "few": "Використано {uses} рази. Остання синхронізація: {synced}.", "many": "Використано {uses} разів. Остання синхронізація: {synced}.", "one": "Використано {uses} раз. Остання синхронізація: {synced}.", "other": "Використано {uses} разів. Остання синхронізація: {synced}."},
   "User DMs": "Приватні чати",
@@ -5283,6 +5877,10 @@
   "Verification Code": "Код підтвердження",
   "Verification Email": "Електронний лист із підтвердженням",
   "Verification Level": "Рівень перевірки",
+<<<<<<< HEAD
+=======
+  "Verification Required": "Необхідна верифікація",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Verification code sent.": "Код підтвердження надіслано.",
   "Verified": "Верифікацію пройдено",
   "Verified & Partnered": "Верифікований та партнерський",
@@ -5291,10 +5889,19 @@
   "Verified email required": "Необхідна підтверджена адреса електронної пошти",
   "Verify": "Перевірити",
   "Verify Phone": "Підтвердити телефон",
+<<<<<<< HEAD
   "Verify it's you": "Підтвердьте, що це ви",
   "Verify ownership of your domain and show it off on your profile!": "Підтвердьте право власності на свій домен та покажіть його у своєму профілі!",
   "Verify using DNS": "Підтвердження через DNS",
   "Verify using HTTPS": "Підтвердження через HTTPS",
+=======
+  "Verify by Email": "Підтвердити за адресою електронної пошти",
+  "Verify by Phone": "Підтвердити за номером телефону",
+  "Verify ownership of your domain and show it off on your profile!": "Підтвердьте право власності на свій домен та покажіть його у своєму профілі!",
+  "Verify using DNS": "Підтвердження через DNS",
+  "Verify using HTTPS": "Підтвердження через HTTPS",
+  "Verify with something else": "Підтвердити за допомогою чогось іншого",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Verify your Bluesky account and show it off on your profile!": "Підтвердьте свій обліковий запис Bluesky та покажіть його в профілі!",
   "Verify your account before claiming this gift.": "Перевір свій акаунт, перш ніж приймати цей подарунок.",
   "Verify your email.": "Підтвердьте свою електронну пошту.",
@@ -5311,11 +5918,16 @@
   "Video backgrounds": "Тло для відеодзвонків",
   "Video player": "Відеоплеєр",
   "Video player (ready)": "Відеоплеєр (готовий)",
+<<<<<<< HEAD
   "Video quest complete! Claim the reward from Quests.": "Відеоквест виконано! Заберіть нагороду на сторінці квестів.",
   "Video quests play on Windows only for now.": "Відеоквести поки відтворюються лише у Windows.",
   "Videos": "Відео",
   "Videos need GStreamer's Good and Libav plugins (gst-plugins-good and gst-libav, or gstreamer1.0-plugins-good and gstreamer1.0-libav).": "Для відео потрібні плагіни GStreamer Good і Libav (gst-plugins-good і gst-libav або gstreamer1.0-plugins-good і gstreamer1.0-libav).",
   "Videos play on Windows only for now.": "Відео поки відтворюються лише у Windows.",
+=======
+  "Videos": "Відео",
+  "Videos need GStreamer's Good and Libav plugins (gst-plugins-good and gst-libav, or gstreamer1.0-plugins-good and gstreamer1.0-libav).": "Для відео потрібні плагіни GStreamer Good і Libav (gst-plugins-good і gst-libav або gstreamer1.0-plugins-good і gstreamer1.0-libav).",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Videos, music and voice messages": "Відео, музика та голосові повідомлення",
   "Vietnamese": "В'єтнамська",
   "View": "Дивитися",
@@ -5340,6 +5952,10 @@
   "View Poll": "Переглянути опитування",
   "View Raw": "Необроблені дані",
   "View Reactions": "Показати реакції",
+<<<<<<< HEAD
+=======
+  "View Reward": "Переглянути винагороди",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "View Server As Role": "Переглянути сервер як роль",
   "View Server Insights": "Дивитися аналітику сервера",
   "View Server Tag": "Переглянути тег сервера",
@@ -5402,10 +6018,17 @@
   "Warnings": "Попередження",
   "Warns you when what you're doing looks like spam or a bot to Discord: sending messages very fast, the same text over and over, lots of friend requests, new DMs or server joins in a short time, heavy use of Discord's API, or Discord answering \"too many requests\". Discord suspends accounts for these patterns. Nothing is sent anywhere; RustCord only watches its own requests.": "Попереджає, коли ваші дії виглядають для Discord як спам або бот: дуже швидке надсилання повідомлень, той самий текст знову і знову, багато запитів у друзі, нових приватних повідомлень або приєднань до серверів за короткий час, інтенсивне використання API Discord або відповідь Discord «забагато запитів». За такі шаблони Discord блокує облікові записи. Нічого нікуди не надсилається; RustCord стежить лише за власними запитами.",
   "Watch": "Дивитися",
+<<<<<<< HEAD
   "Watch Stream": "Дивитися стрім",
   "Watch Video": "Дивитися відео",
   "Watch the video to win {reward}!": "Дивитися це відео, щоб виграти {reward}!",
   "Watched {watched} of {needed}  ·  Picture only, no sound yet": "Переглянуто {watched} із {needed}  ·  Поки лише зображення, без звуку",
+=======
+  "Watch All ({count})": "Дивитися всі ({count})",
+  "Watch Stream": "Дивитися стрім",
+  "Watch Video": "Дивитися відео",
+  "Watch the video to win {reward}!": "Дивитися це відео, щоб виграти {reward}!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Watching": "Дивиться",
   "Watching Stream": "Дивиться трансляцію",
   "Watching {name}": "Дивиться {name}",
@@ -5421,6 +6044,10 @@
   "We have sent you a new verification email to {email}, please check both your inbox and spam folder.": "Ми відправили вам нове повідомлення для підтвердження вашої електронної пошти {email}, будь ласка, перевірте свої папки «Вхідні» і «Спам».",
   "We highly recommend setting this to only @mentions for a Community Server.": "Ми наполегливо рекомендуємо налаштувати цей параметр тільки на згадування @mentions на сервері спільноти.",
   "We made Super Reactions unlimited so you can unleash the chaos in your chats.": "Ми зробили суперреакції необмеженими, тож влаштуйте хаос у своїх чатах.",
+<<<<<<< HEAD
+=======
+  "We need to confirm your identity to ensure your account stays secure. Please verify your account to continue using Discord. [Learn more.]($link)": "Нам необхідно підтвердити вашу особу щоб переконатися, що ваш акаунт у безпеці. Будь ласка, підтвердіть свій акаунт щоб продовжити використовувати Discord. [Дізнатися більше.]($link)",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "We recommend an image of at least 512x512.": "Ми рекомендуємо використовувати зображення розміром щонайменше 512х512.",
   "We recommend an image that’s at least 800px wide and 320px tall.": "Рекомендуємо використовувати зображення розміром не менше 800 пікселів в ширину та 320 пікселів в висоту.",
   "We searched far and wide. Unfortunately, no results were found.": "Ми шукали всюди. Нажаль, жодних результатів не знайдено.",
@@ -5431,10 +6058,18 @@
   "We've hidden {count} results from users you've ignored.": {"plural": "count", "one": "Ми приховали {count} результат від користувачів, яких ви ігнорували.", "few": "Ми приховали {count} результати від користувачів, яких ви ігнорували.", "other": "Ми приховали {count} результатів від користувачів, яких ви ігнорували."},
   "We've noticed a lot of new members joining at once. This may be a raid.": "Помічено, що багато нових учасників приєдналися одночасно. Можливо, це рейд.",
   "We've noticed members of this server sending a lot of DMs. This may be spam.": "Помічено, що учасники цього сервера надсилають багато приватних повідомлень. Можливо, це спам.",
+<<<<<<< HEAD
+=======
+  "We've sent a message to {phoneNumber}.  Please enter the code you received.": "Ми відправили повідомлення на номер {phoneNumber}. Введи отриманий код.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "We've taken action that affects your account.": "Ми вжили заходів до вашого акаунту.",
   "Web": "Веб",
   "Web page (HTML)": "Вебсторінка (HTML)",
   "Web pages need GTK and WebKitGTK (webkit2gtk 4.1), which couldn't be started.": "Для вебсторінок потрібні GTK і WebKitGTK (webkit2gtk 4.1), але запустити їх не вдалося.",
+<<<<<<< HEAD
+=======
+  "Web pages, such as Discord's login page, need XWayland, which isn't running on this desktop. Install it, then start RustCord again.": "Вебсторінкам, як-от сторінці входу Discord, потрібен XWayland, а на цьому робочому столі він не запущений. Установи його й запусти RustCord знову.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "WebView2, which shows Discord's login page, stopped working.": "WebView2, що показує сторінку входу Discord, перестав працювати.",
   "Webhooks": "Вебхуки",
   "Webhooks are a simple way to post messages from other apps and websites into Discord using internet magic.": "Вебхуки — простий спосіб публікувати повідомлення з інших програм і сайтів у Discord за допомогою інтернет-магії.",
@@ -5525,6 +6160,10 @@
   "Which names a message's author shows.": "Які імена показуються в автора повідомлення.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "Поки ввімкнено режим стримера, код кожного посилання-запрошення в чаті відображається крапками.",
   "While a game is open": "Поки відкрита гра",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "У кого RustCord займає найменше пам'яті. Тут лише ті, хто сам приєднався.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Who's talking in your call": "Хто говорить у поточному дзвінку",
   "Whoops...": "Упс...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "Чиїми зображеннями малюються емодзі — тільки для вас: усі інші бачать свої. Windows використовує емодзі Microsoft, Mac та iPhone — Apple, а Android і більшість настільних Linux — Google.",
@@ -5539,9 +6178,19 @@
   "Windows Default": "Windows: за замовчуванням",
   "Windows and cards": "Вікна та картки",
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows не може читати на зображеннях жодну з ваших мов. Додайте для однієї з них «Оптичне розпізнавання символів» у мовних налаштуваннях Windows.",
+<<<<<<< HEAD
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows не дозволяє RustCord користуватися вашим мікрофоном. Увімкніть «Дозволити класичним програмам доступ до мікрофона» в параметрах конфіденційності Windows.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows не дозволяє показати це вікно. Покажіть увесь екран.",
   "Winning answer • {pct}%": "Переможна відповідь • {pct}%",
+=======
+  "Windows doesn't let RustCord record this program. If it runs as administrator, start RustCord as administrator too. Or let your viewers hear everything this PC plays, except the call.": "Windows не дає RustCord записувати цю програму. Якщо вона працює від імені адміністратора, запусти від імені адміністратора й RustCord. Або нехай глядачі чують усе, що відтворює цей комп'ютер, крім дзвінка.",
+  "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows не дозволяє RustCord користуватися вашим мікрофоном. Увімкніть «Дозволити класичним програмам доступ до мікрофона» в параметрах конфіденційності Windows.",
+  "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows не дозволяє показати це вікно. Покажіть увесь екран.",
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Захоплення екрана Windows не відповідає. Перезавантажте комп'ютер і спробуйте знову.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Захоплення екрана Windows не відповідає. Замість вікна покажіть весь екран або перезавантажте комп'ютер.",
+  "Winning answer • {pct}%": "Переможна відповідь • {pct}%",
+  "Wishlist": "Список бажаного",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "За власного порядку «Перемістити вгору» й «Перемістити вниз» є в контекстному меню розмови.",
   "Withdraw": "Скасувати",
   "Withdraw Application": "Відкликати заявку",
@@ -5644,7 +6293,14 @@
   "You have to re-join the community before you can use polls again.": "Перш ніж використати опитування ще раз, вам потрібно знову приєднатися до спільноти.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "Невикористаних прискорень: {n}. Прискорення {name} витратить одне з них.",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "Невикористаних прискорень: {n}. Прискорення {name} витратить одне з них.",
+<<<<<<< HEAD
   "You joined voice on another device.": "Ви приєдналися до голосового каналу на іншому пристрої.",
+=======
+  "You hear everyone in a call, even when your microphone can't be opened.": "У виклику чути всіх, навіть коли твій мікрофон не вдається відкрити.",
+  "You joined the RAM Leaderboard.": "Ви приєдналися до рейтингу за ОЗП.",
+  "You joined voice on another device.": "Ви приєдналися до голосового каналу на іншому пристрої.",
+  "You left the RAM Leaderboard.": "Ви покинули рейтинг за ОЗП.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "You made it through everything!": "Ви пройшли все!",
   "You may lose access to some parts of Discord if you break the rules again.": "У разі повторного порушення ви можете втратити доступ до деяких функцій Discord.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "За затримки 250 мс і вище звук може запізнюватися. Якщо не минає, відключіться та приєднайтеся знову.",
@@ -5713,6 +6369,11 @@
   "You're in demo mode: codes aren't checked.": "Демо-режим: коди не перевіряються.",
   "You're in demo mode: nothing is sent to Discord.": "Демо-режим: нічого не надсилається в Discord.",
   "You're muted. Unmute to play sounds through your mic.": "Ваш мікрофон вимкнено. Увімкніть його, щоб відтворювати звуки через мікрофон.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "Вас немає в рейтингу",
+  "You're on the list within a few minutes.": "Ви з'явитеся в списку протягом кількох хвилин.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "You're server muted, so sounds can't play through your mic.": "Ваш мікрофон заглушено на сервері, тому звуки не можна відтворити через нього.",
   "You've already adopted this server's tag": "Ви вже прийняли тег цього серверу",
   "You've been gifted a game. Accept the gift to add it to your library.": "Тобі подарували гру. Прийми подарунок, щоб додати гру в твою бібліотеку.",
@@ -5731,6 +6392,11 @@
   "You've been invited to join a voice channel": "Тебе запросили до голосового каналу",
   "You've been invited to watch a stream": "Тебе запросили подивитися трансляцію",
   "You've been invited, but": "Вас запросили, але",
+<<<<<<< HEAD
+=======
+  "You've completed this Quest, but something went wrong with pulling up your reward. Refresh your Discord client before trying to claim again.": "Ви завершили цей квест, але щось пішло не так з отриманням вашої нагороди. Оновіть свій клієнт Discord, перш ніж спробувати ще раз.",
+  "You've done a lot of Quests today!": "Ви сьогодні завершили багато квестів!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "You've got a friend link": "Вам надіслано посилання на дружбу",
   "You've maxed out your block list.": "В вашому переліку заблокованих користувачів закінчилось місце.",
   "You've maxed out your friend list. Welcome to the elite 1,000 friends club!": "Твій список друзів повністю заповнений. Вітаємо в клубі елітних користувачів із 1000 друзів!",
@@ -5741,16 +6407,31 @@
   "Your Activity": "Ваші активності",
   "Your Boosts — {n}": "Ваші прискорення — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "Ваше персоналізоване посилання на запрошення припинить працювати негайно, але URL зберігатиметься для вас іще на 30 днів, перш ніж стане недоступним.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "Ваше ім'я та аватар у Discord",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your Discord theme": "Ваше оформлення Discord",
   "Your Favourites stay saved, even if you toggle this off.": "Ваші обрані зберігаються, навіть якщо це вимкнути.",
   "Your Members Play": "Ваші учасники грають у",
   "Your Orbs": "Ваші Orbs",
+<<<<<<< HEAD
+=======
+  "Your Orbs balance is now {orbsBalance}. Great work, let's get spending.": "Ваш баланс Orbs тепер становить {orbsBalance}. Чудова робота, давайте витрачати.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your Own Colours": "Свої кольори",
   "Your Own Entrance Sound": "Свій звук входу",
   "Your Own Sounds": "Свої звуки",
   "Your PC has no decoder for {format} videos.": "На вашому ПК немає декодера для відео {format}.",
   "Your Plugins": "Ваші плагіни",
+<<<<<<< HEAD
   "Your Server Profile is private. Users will not be able to see it from a Server Tag. ": "Ваш профіль сервера приховано. Користувачі не зможуть побачити його через тег сервера. ",
+=======
+  "Your Reward Code": "Ваш код нагороди",
+  "Your Reward Code!": "Ваш код нагороди!",
+  "Your Server Profile is private. Users will not be able to see it from a Server Tag. ": "Ваш профіль сервера приховано. Користувачі не зможуть побачити його через тег сервера. ",
+  "Your Wishlist is private - only you can see it.": "Ваш список бажань приватний — тільки ви можете його побачити.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your account doesn't have any active violations.": "Ваш акаунт не має дійсних порушень.",
   "Your account doesn't have any expired violations.": "На вашому акаунті немає старих порушень.",
   "Your account has limited access": "Ваш акаунт працює з обмеженням",
@@ -5768,6 +6449,11 @@
   "Your application to join the server is awaiting review.": "Ваша заявка на приєднання до сервера очікує розгляду.",
   "Your application to join {guildName} has been denied.": "Твою заявку на приєднання до сервера {guildName} відхилено.",
   "Your application to join {guildName} is awaiting review!": "Очікується розгляд вашої заявки на приєднання до сервера {guildName}!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, when it was recorded, and that you're on {system}": "Ваше середнє використання пам'яті, час запису й те, що у вас {system}",
+  "Your average: {mb}": "Ваше середнє значення: {mb}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "Прогрес вашого значка зростає з новими подарунками. Винятки: подарунок повернено чи виявлено шахрайство.",
   "Your badges": "Ваші значки",
   "Your camera is on in the call.": "Ваша камера ввімкнена в дзвінку.",
@@ -5799,6 +6485,11 @@
   "Your message is too long...": "Твоє повідомлення задовге...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "Ваші повідомлення перекладаються перед надсиланням: Enter поміщає переклад у поле повідомлення, а повторне натискання Enter надсилає його. Клацніть правою кнопкою миші або клацніть із Shift по кнопці перекладу, щоб увімкнути чи вимкнути це.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "Твій мікрофон передається, лише поки ти тримаєш комбінацію клавіш, у будь-якому застосунку.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "Мікрофон залишається відкритим: передається все, що він уловлює.",
+  "Your name, picture and average are deleted from rustcord.app.": "Ваше ім'я, аватар і середнє значення буде видалено з rustcord.app.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your nickname could not be changed on this server.": "Твій нікнейм не може бути змінений на цьому сервері.",
   "Your nickname on this server has been changed to {nickname}.": "Твій нікнейм на цьому сервері було змінено на {nickname}.",
   "Your nickname on this server has been reset.": "Твій нікнейм на цьому сервері скинуто.",
@@ -5819,6 +6510,11 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "Ваш сервер {guildName} порушив правила: [{description}].",
   "Your status stays as it is while you're invisible.": "Поки ви невидимі, статус не змінюється.",
   "Your stream ended: {reason}": "Вашу трансляцію завершено: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound": "Твоя трансляція без звуку",
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "Ваша трансляція йде без звуку: RustCord не зміг записати те, що відтворює цей комп'ютер. Спробуйте його перезавантажити.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your stream stopped: {reason}": "Вашу трансляцію зупинено: {reason}",
   "Your system didn't accept the change.": "Система не прийняла цю зміну.",
   "Your theme decides this itself.": "Це визначає сама твоя тема.",
@@ -5967,6 +6663,10 @@
   "remove the timeout": "зняти тимчасове блокування",
   "rocks are really old": "каміння дуже старе",
   "role": "Роль",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these and your user ID. Nothing else is sent, and leaving deletes it all.": "rustcord.app зберігає ці дані та ваш ID користувача. Більше нічого не надсилається, а якщо покинути рейтинг, усе це видаляється.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "save": "Зберегти",
   "set up Family Centre": "Налаштувати сімейний центр",
   "skip this question": "пропустити це запитання",
@@ -5986,6 +6686,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "у цьому каналі не ввімкнено наскрізне шифрування (хтось у ньому, часто бот, його не підтримує). RustCord приєднується лише до зашифрованих дзвінків.",
   "this conversation": "ця розмова",
   "this server": "цей сервер",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "ця трансляція не захищена наскрізним шифруванням, а RustCord приєднується лише до зашифрованих.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "this user": "цей користувач",
   "threads": "Гілки",
   "time them out": "тимчасово заблокувати",
@@ -6000,11 +6704,19 @@
   "voice channel": "Голосовий канал",
   "woah how did you get that": "ого де ви це взяли",
   "wow, this looks so cool": "вау, виглядає так круто",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "вашому обліковому запису Discord менше 30 днів",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "your mate": "приятеля",
   "your phone number is changed": "ваш номер телефону змінено",
   "your profile frame is changed": "рамку вашого профілю змінено",
   "your system monitor": "ваш системний монітор",
   "{action} · Main language: {language}\nRight-click for channel settings": "{action} · Основна мова: {language}\nПравий клік — налаштування каналу",
+<<<<<<< HEAD
+=======
+  "{applicationName} is thinking...": "Програма {applicationName} замислилася…",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{artists} · on {device}": "{artists} · на {device}",
   "{a} and {b}": "{a} та {b}",
   "{a}, {b} and {c}": "{a}, {b} та {c}",
@@ -6017,12 +6729,20 @@
   "{cost} Boosts": {"plural": "cost", "few": "{cost} бусти", "one": "{cost} буст", "other": "{cost} бустів"},
   "{cost}+ Boost": {"plural": "cost", "few": "{cost} бусти", "one": "{cost} буст", "other": "{cost} бустів"},
   "{cost}+ Boosts": {"plural": "cost", "few": "{cost} бусти", "one": "{cost} буст", "other": "{cost} бустів"},
+<<<<<<< HEAD
+=======
+  "{count} Items": {"plural": "count", "few": "{count} предмети", "many": "{count} предметів", "one": "{count} предмет", "other": "{count} предметів"},
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{count} Messages": {"plural": "count", "few": "{count} повідомлення", "one": "{count} повідомлення", "other": "повідомлень"},
   "{count} New": "{count} нов.",
   "{count} blocked messages": {"plural": "count", "=0": "Немає заблокованих повідомлень ", "one": "{count} заблоковане повідомлення", "few": "{count} заблокованих повідомлення", "other": "{count} заблокованих повідомлень"},
   "{count} ignored messages": {"plural": "count", "=0": "Немає проігнорованих повідомлень", "one": "{count} проігнороване повідомлення", "few": "{count} проігноровані повідомлення", "other": "{count} проігнорованих повідомлень"},
   "{count} joined threads": "Гілок, до яких ти приєднався: {count}",
   "{count} messages removed from a suspended account.": {"plural": "count", "=0": "З призупиненого акаунта не видалено жодного повідомлення.", "one": "З призупиненого акаунта видалено одне повідомлення.", "other": "З призупиненого акаунта видалено деякі повідомлення."},
+<<<<<<< HEAD
+=======
+  "{count} more after this one": "Після цього ще {count}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{count} new messages since {time}": {"plural": "count", "few": "{count} нових повідомлення з {time}", "one": "{count} нове повідомлення з {time}", "other": "{count} нових повідомлень з {time}"},
   "{count} new messages since {time} on {date}": {"plural": "count", "few": "{count} нових повідомлення з {time} {date}", "one": "{count} нове повідомлення з {time} {date}", "other": "{count} нових повідомлень з {time} {date}"},
   "{count} other active threads": "{count} інших активних гілок",
@@ -6035,6 +6755,10 @@
   "{days} days to {nextBadgeName}": {"plural": "days", "one": "{days} день до {nextBadgeName}", "few": "{days} дні до {nextBadgeName}", "many": "{days} днів до {nextBadgeName}", "other": "{days} дня до {nextBadgeName}"},
   "{days}d ago": "{days} дн. тому",
   "{day} at {time}": "{day} о {time}",
+<<<<<<< HEAD
+=======
+  "{decorationName} is now yours FOR-EV-ERRRR! You can use it anytime on your profile page.": "{decorationName} тепер належить вам НАЗАВЖДИ. Ви можете використати прикрасу в будь-який час на сторінці вашого профіля.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{defaultDeviceName} ({deviceName})": "{defaultDeviceName} ({deviceName})",
   "{done} of {total} MB": "{done} з {total} МБ",
   "{d}d ago": "{d} дн. тому",
@@ -6058,6 +6782,10 @@
   "{fps} FPS   {rate} kbps": "{fps} FPS   {rate} кбіт/с",
   "{free} of {slots} slots available": {"plural": "slots", "few": "{free} з {slots} слоти доступно", "one": "{free} з {slots} слот доступно", "other": "{free} з {slots} слотів доступно"},
   "{gift} is now available in your library. Go forth and play!": "{gift} уже в твоїй бібліотеці — вперед у гру!",
+<<<<<<< HEAD
+=======
+  "{guildName} has temporarily lost access to some Discord features because it broke Discord's rules for servers. Please see the [Help Center]($link) for more information.": "Сервер {guildName} тимчасово втратив доступ до деяких функцій Discord, оскільки він порушив правила для серверів. Щоб отримати детальнішу інформацію, відвідайте [Центр допомоги]($link).",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{hours} hours": {"plural": "hours", "one": "{hours} година", "other": "{hours} год."},
   "{hours}h Marathon": "Марафон в {hours}г.",
   "{hours}h ago": "{hours} год. тому",
@@ -6104,6 +6832,10 @@
   "{name} is the new top artist!": "{name} очолює рейтинг музичних виконавців!",
   "{name} is the new top listener!": "{name} очолює рейтинг слухачів!",
   "{name} is the new top song!": "{name} очолює рейтинг музичних композицій!",
+<<<<<<< HEAD
+=======
+  "{name} is yours to show off until {date}.": "{name} у твоєму розпорядженні до {date}.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{name} took 1st Place from {previous} on the leaderboard with {n} game days and {time} of game time.": {"plural": "n", "one": "{name} забирає 1-ше місце у користувача {previous}: {n} день у грі та {time} ігрового часу.", "few": "{name} забирає 1-ше місце у користувача {previous}: {n} дні у грі та {time} ігрового часу.", "many": "{name} забирає 1-ше місце у користувача {previous}: {n} днів у грі та {time} ігрового часу.", "other": "{name} забирає 1-ше місце у користувача {previous}: {n} дня у грі та {time} ігрового часу."},
   "{name} took 1st Place from {previous} on the leaderboard with {n} unique games and {time} of game time.": {"plural": "n", "one": "{name} забирає 1-ше місце у користувача {previous}: зіграно в {n} унікальну гру та проведено {time} у грі.", "few": "{name} забирає 1-ше місце у користувача {previous}: зіграно в {n} унікальні гри та проведено {time} у грі.", "many": "{name} забирає 1-ше місце у користувача {previous}: зіграно в {n} унікальних ігор та проведено {time} у грі.", "other": "{name} забирає 1-ше місце у користувача {previous}: зіграно в {n} унікальної гри та проведено {time} у грі."},
   "{name} took 1st Place from {previous} on the leaderboard with {time} of game time.": "{name} забирає 1-ше місце у користувача {previous} з результатом у {time} ігрового часу.",
@@ -6164,6 +6896,10 @@
   "{n} more friends, groups or servers are gone.": {"plural": "n", "one": "Зник ще {n} друг, група чи сервер.", "few": "Зникли ще {n} друзі, групи чи сервери.", "many": "Зникли ще {n} друзів, груп чи серверів.", "other": "Зникли ще {n} друзів, груп чи серверів."},
   "{n} non-video participant hidden": {"plural": "n", "few": "Приховано {n} учасників без відео", "many": "Приховано {n} учасників без відео", "one": "Приховано {n} учасника без відео", "other": "Приховано {n} учасників без відео"},
   "{n} non-video participants hidden": {"plural": "n", "few": "Приховано {n} учасників без відео", "many": "Приховано {n} учасників без відео", "one": "Приховано {n} учасника без відео", "other": "Приховано {n} учасників без відео"},
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{n} із {all} хв. Відлік триває, поки вікно RustCord відкрите.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{n} online": "{n} у мережі",
   "{n} people are in voice": {"plural": "n", "few": "{n} людини в голосовому каналі", "many": "{n} людей у голосовому каналі", "one": "{n} людина в голосовому каналі", "other": "{n} людей у голосовому каналі"},
   "{n} people are interested": {"plural": "n", "few": "людини", "one": "{n} людина зацікавлена ", "other": "{n} людей зацікавлено"},
@@ -6198,9 +6934,18 @@
   "{partySize}/{maxPartySize} Listening": "Слухають: {partySize}/{maxPartySize}",
   "{partySize}/{maxPartySize} Playing": "Грають: {partySize}/{maxPartySize}",
   "{percent}% complete": "Завершено: {percent}%",
+<<<<<<< HEAD
   "{price}/month": "{price}/міс.",
   "{price}/month billed annually": "{price}/місяць при щорічній оплаті",
   "{provider} player": "Плеєр {provider}",
+=======
+  "{place} of {people} on {system}": "Місце {place} із {people} на {system}",
+  "{price}/month": "{price}/міс.",
+  "{price}/month billed annually": "{price}/місяць при щорічній оплаті",
+  "{provider} player": "Плеєр {provider}",
+  "{questName} Quest": "Квест: {questName}",
+  "{rewardName} is all yours. Check it out in-game!": "Нагорода {rewardName} ваша. Погляньте на неї в грі.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{service}'s script could not be loaded": "Не вдалося завантажити скрипт {service}",
   "{start} — Ends {end}": "{start} — Завершується {end}",
   "{s} s": "{s} с",
@@ -6209,7 +6954,10 @@
   "{time} in 14 days": "{time} за 14 днів",
   "{time} in the last 14 days": "{time} за останні 14 днів",
   "{time} in the last 7 days": "{time} за останні 7 днів",
+<<<<<<< HEAD
   "{title} QUEST": "Квест: {title}",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{title} costs {cost} and this server has {available} available. It needs {missing} more Boost before {title} can be enabled.": "{title} коштує {cost}, а на цьому сервері доступно {available}. Потрібно ще прискорень: {missing}, щоб увімкнути {title}.",
   "{title} costs {cost} and this server has {available} available. It needs {missing} more Boosts before {title} can be enabled.": "{title} коштує {cost}, а на цьому сервері доступно {available}. Потрібно ще прискорень: {missing}, щоб увімкнути {title}.",
   "{title} enabled!": "Перевагу «{title}» увімкнено!",
@@ -6236,7 +6984,10 @@
   "{user} left": "{user} виходить",
   "{user} timed out": "{user} у тимчасовому блоці",
   "{user} used {command}": "{user} використовує {command}",
+<<<<<<< HEAD
   "{watched} / {needed}  ·  Picture only, no sound yet": "{watched} / {needed}  ·  Поки лише зображення, без звуку",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{who} added someone to the group.": "{who} додав кого-небудь до групи.",
   "{who} added the {app} app.": "Користувач {who} додав програму {app}.",
   "{who} added {other} to the group.": "{who} додав {other} до групи.",

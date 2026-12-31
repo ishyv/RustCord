@@ -1,7 +1,11 @@
 //! Keep the players on a mixer of their own. Replacing the device must not
 //! discard the video decoder's one receiver, a paused track or the ringing loop.
 
+<<<<<<< HEAD
 use rodio::{ChannelCount, DeviceSinkBuilder, MixerDeviceSink, SampleRate, Source};
+=======
+use rodio::{ChannelCount, DeviceSinkBuilder, DeviceSinkError, MixerDeviceSink, SampleRate, Source};
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 use rodio::cpal::{self, traits::{DeviceTrait, HostTrait}};
 use rodio::mixer::{Mixer, MixerSource};
 use std::sync::{Arc, Mutex, atomic::{AtomicU64, Ordering}};
@@ -18,6 +22,22 @@ fn default_id() -> Option<String> {
     cpal::default_host().default_output_device()?.id().ok().map(|id| id.to_string())
 }
 
+<<<<<<< HEAD
+=======
+/// The system's default speakers. Where they can't be opened just now (a game
+/// or a music player has them to itself), rodio's own choice is any other
+/// output, say a monitor without speakers, and the sounds of a whole call
+/// would go there. On Windows they wait for the right ones instead. (On Linux
+/// a sound server's "default" may be missing for good.)
+fn open_speakers() -> Result<MixerDeviceSink, DeviceSinkError> {
+    if cfg!(windows) {
+        DeviceSinkBuilder::from_default_device()?.open_sink_or_fallback()
+    } else {
+        DeviceSinkBuilder::open_default_sink()
+    }
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 pub(super) struct Output {
     pub mixer: Mixer,
     source: Arc<Mutex<MixerSource>>,
@@ -26,6 +46,11 @@ pub(super) struct Output {
     reads: Arc<AtomicU64>,
     last_read: Instant,
     check: Instant,
+<<<<<<< HEAD
+=======
+    /// Why the speakers couldn't be opened the last time (said once in the log).
+    trouble: Option<String>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 impl Default for Output {
@@ -34,7 +59,11 @@ impl Default for Output {
         let now = Instant::now();
         Self {
             mixer, source: Arc::new(Mutex::new(source)), device: None, id: None,
+<<<<<<< HEAD
             reads: Arc::default(), last_read: now, check: now,
+=======
+            reads: Arc::default(), last_read: now, check: now, trouble: None,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         }
     }
 }
@@ -61,8 +90,16 @@ impl Output {
             return CHECK;
         }
         self.device = None;
+<<<<<<< HEAD
         match DeviceSinkBuilder::open_default_sink() {
             Ok(mut device) => {
+=======
+        match open_speakers() {
+            Ok(mut device) => {
+                if self.trouble.take().is_some() {
+                    log::info!("audio: the speakers are back");
+                }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 device.log_on_drop(false);
                 self.reads = Arc::default();
                 device.mixer().add(Feed {
@@ -72,7 +109,17 @@ impl Output {
                 self.id = id;
                 self.last_read = now;
             }
+<<<<<<< HEAD
             Err(e) => log::debug!("audio: speakers unavailable: {e}"),
+=======
+            Err(e) => {
+                let why = e.to_string();
+                if self.trouble.as_ref() != Some(&why) {
+                    log::warn!("audio: the speakers can't be opened: {why}");
+                    self.trouble = Some(why);
+                }
+            }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         }
         CHECK
     }

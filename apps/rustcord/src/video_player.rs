@@ -122,10 +122,13 @@ pub struct VideoState {
 
 pub struct VideoPlayer {
     pub url: String,
+<<<<<<< HEAD
     /// Where the bytes really come from. Native attachments use `url` for
     /// both; a local hyv-share card uses a per-message key in `url` so two
     /// messages of the same file never own the same player.
     source: String,
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     shared: Arc<Mutex<Shared>>,
     ctl: Arc<Ctl>,
     pub texture: Option<egui::TextureHandle>,
@@ -417,6 +420,7 @@ impl rodio::Source for StreamSource {
 }
 
 impl VideoPlayer {
+<<<<<<< HEAD
     /// Start playing `url`.
     pub fn start(ctx: &egui::Context, url: String, muted: bool, volume: f32) -> Self {
         let source = url.clone();
@@ -428,12 +432,29 @@ impl VideoPlayer {
     /// native Media Foundation pipeline.
     pub fn start_local(ctx: &egui::Context, key: String, source: String, muted: bool, volume: f32) -> Self {
         Self::launch(ctx, key, source, muted, volume, None, false, None)
+=======
+    /// Whether RustCord plays videos on this system (not on Macs yet).
+    pub const PLAYS: bool = cfg!(any(windows, target_os = "linux"));
+
+    /// Start playing `url`.
+    pub fn start(ctx: &egui::Context, url: String, muted: bool, volume: f32) -> Self {
+        Self::launch(ctx, url, muted, volume, None, false, None)
+    }
+
+    /// Start playing `url` from `at` seconds.
+    pub fn start_at(ctx: &egui::Context, url: String, muted: bool, volume: f32, at: f64) -> Self {
+        Self::launch(ctx, url, muted, volume, (at > 0.0).then_some(at), false, None)
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 
     /// Start playing `url` (from its downloaded copy `local`, if there is
     /// one), from `at` seconds and paused if asked. The position is set
     /// before the threads start, so the sound never begins from the start.
+<<<<<<< HEAD
     fn launch(ctx: &egui::Context, url: String, source: String, muted: bool, volume: f32, at: Option<f64>, paused: bool, local: Option<String>) -> Self {
+=======
+    fn launch(ctx: &egui::Context, url: String, muted: bool, volume: f32, at: Option<f64>, paused: bool, local: Option<String>) -> Self {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let shared = Arc::new(Mutex::new(Shared { loading: true, position: at.unwrap_or(0.0), local: local.clone(), ..Default::default() }));
         let ctl = Arc::new(Ctl::default());
         ctl.paused.store(paused, Ordering::Relaxed);
@@ -442,7 +463,11 @@ impl VideoPlayer {
             *ctl.seek.lock().unwrap_or_else(|e| e.into_inner()) = Some(at);
             *ctl.audio_seek.lock().unwrap_or_else(|e| e.into_inner()) = Some((at, 1));
         }
+<<<<<<< HEAD
         let (sh, c, ctx2, u) = (shared.clone(), ctl.clone(), ctx.clone(), source.clone());
+=======
+        let (sh, c, ctx2, u) = (shared.clone(), ctl.clone(), ctx.clone(), url.clone());
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let _ = std::thread::Builder::new().name("rustcord-video".into()).spawn(move || {
             if let Err(e) = run(&u, local, &sh, &c, &ctx2) {
                 if let Ok(mut s) = sh.lock() {
@@ -452,7 +477,11 @@ impl VideoPlayer {
                 ctx2.request_repaint();
             }
         });
+<<<<<<< HEAD
         Self { url, source, shared, ctl, texture: None, sink: None, audio_started: false, muted, volume: volume.clamp(0.0, 1.0), fullscreen: false, ctx: ctx.clone(), idle_since: None, suspended: None }
+=======
+        Self { url, shared, ctl, texture: None, sink: None, audio_started: false, muted, volume: volume.clamp(0.0, 1.0), fullscreen: false, ctx: ctx.clone(), idle_since: None, suspended: None }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 
     /// Whether it is suspended (nothing running, see [`Self::suspend`]).
@@ -483,12 +512,27 @@ impl VideoPlayer {
     /// A suspended video, running again at `at` (seconds), paused or not,
     /// from the copy it had downloaded if it had to.
     fn resume(&mut self, at: f64, paused: bool, local: Option<String>) {
+<<<<<<< HEAD
         let mut fresh = VideoPlayer::launch(&self.ctx, self.url.clone(), self.source.clone(), self.muted, self.volume, (at > 0.0).then_some(at), paused, local);
+=======
+        let mut fresh = VideoPlayer::launch(&self.ctx, self.url.clone(), self.muted, self.volume, (at > 0.0).then_some(at), paused, local);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         fresh.texture = self.texture.take();
         fresh.fullscreen = self.fullscreen;
         *self = fresh;
     }
 
+<<<<<<< HEAD
+=======
+    /// It played to its end.
+    pub fn finished(&self) -> bool {
+        match &self.suspended {
+            Some((_, finished, _)) => *finished,
+            None => self.shared.lock().unwrap_or_else(|e| e.into_inner()).finished,
+        }
+    }
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     pub fn state(&self) -> VideoState {
         if let Some((st, _, _)) = &self.suspended {
             return VideoState { error: None, ..*st };
@@ -724,7 +768,11 @@ fn download_to_file(url: &str, stop: &AtomicBool) -> Result<String, DownloadErro
     let rt = tokio::runtime::Builder::new_current_thread().enable_all().build().map_err(|e| e.to_string())?;
     // (Errors without the address: attachment links are signed.)
     rt.block_on(async {
+<<<<<<< HEAD
         let r = reqwest::get(url).await.map_err(|e| e.without_url().to_string())?;
+=======
+        let r = discord::trust::get(url).await.map_err(|e| e.without_url().to_string())?;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         if matches!(r.status(), reqwest::StatusCode::NOT_FOUND | reqwest::StatusCode::GONE) {
             return Err(DownloadError::Gone);
         }
@@ -976,7 +1024,11 @@ fn play_once(source: &str, shared: &Arc<Mutex<Shared>>, ctl: &Arc<Ctl>, ctx: &eg
 
 #[cfg(not(any(windows, target_os = "linux")))]
 fn play_once(_: &str, _: &Arc<Mutex<Shared>>, _: &Arc<Ctl>, _: &egui::Context) -> Result<(), String> {
+<<<<<<< HEAD
     Err(crate::i18n::tr("Videos play on Windows only for now.").into())
+=======
+    Err(crate::i18n::tr("RustCord can't play videos on a Mac yet.").into())
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 /// Is this attachment a video Discord would play inline?

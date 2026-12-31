@@ -196,7 +196,11 @@ fn counts(ui: &Ui, at: egui::Pos2, online: u64, members: u64, color: Color32, wi
     18.0
 }
 
+<<<<<<< HEAD
 fn members_text(n: u64) -> String {
+=======
+pub(super) fn members_text(n: u64) -> String {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     crate::i18n::trf("{n} Members", &[("n", &super::popups::group_digits(n))])
 }
 
@@ -363,10 +367,17 @@ impl RustCord {
     /// the body, where the click came from as `X-Context-Properties`
     /// ("Invite Button Embed" / "Desktop Invite Modal"), in web's order.
     pub(super) fn join_invite(&mut self, key: &str, from_card: Option<(Id, Id)>, instance: Option<String>) {
+<<<<<<< HEAD
         let Some(State::Resolved(inv)) = self.invites.resolver.state(key) else { return };
         if self.invites.joining.contains(key) {
             return;
         }
+=======
+        if self.invites.joining.contains(key) || self.limited_first() {
+            return;
+        }
+        let Some(State::Resolved(inv)) = self.invites.resolver.state(key) else { return };
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let event = inv.event.or(invites::key_parts(key).1);
         let mut context: Vec<(String, Value)> = match from_card {
             Some((msg, ch)) => {
@@ -400,7 +411,11 @@ impl RustCord {
         self.invites.joining.insert(key.to_string());
         let request = AddServerRequest::Accept { key: key.to_string(), session: self.gateway_session.clone(), instance, context };
         self.did_risky(super::lock_window::Risky::Join);
+<<<<<<< HEAD
         self.backend.send(Command::AddServer { request, captcha: None });
+=======
+        self.backend.send(Command::AddServer(request));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 
     /// Discord's answer to joining from a card or the window.

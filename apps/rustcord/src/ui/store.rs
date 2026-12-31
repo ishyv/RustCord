@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 //! Home → Nitro Home, Shop and Quests, drawn natively from Discord's own
 //! endpoints (see `discord::commerce`). Buying and claiming still happen on
 //! discord.com (payments and captchas), everything else is in-app.
@@ -10,24 +11,50 @@ use crate::backend::Command;
 use crate::features::StorePage;
 use crate::style::{bold_font, icon, icon_font, overlay, Theme};
 use discord::commerce::{Quest, ShopProduct};
+=======
+//! Home → Nitro Home and Shop, drawn natively from Discord's own endpoints
+//! (see `discord::commerce`), and what these pages share with Quests
+//! (`quests.rs`). Buying still happens on discord.com, everything else is
+//! in-app.
+
+use super::button::{Button, Size};
+use super::nitro::{self, Gate};
+use super::paint_avatar;
+use crate::app::RustCord;
+use crate::features::StorePage;
+use crate::style::{bold_font, icon, icon_font, overlay, Theme};
+use discord::commerce::ShopProduct;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 use eframe::egui::{
     self, pos2, vec2, Align2, CentralPanel, Color32, FontId, Frame, Margin, Rect, Response, RichText, Sense, Stroke,
     TopBottomPanel, Ui,
 };
 
+<<<<<<< HEAD
 const NITRO_PINK: Color32 = Color32::from_rgb(0xff, 0x73, 0xfa);
+=======
+pub(super) const NITRO_PINK: Color32 = Color32::from_rgb(0xff, 0x73, 0xfa);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 
 pub(super) fn parse_time(s: &str) -> Option<chrono::DateTime<chrono::Local>> {
     chrono::DateTime::parse_from_rfc3339(s).ok().map(|d| d.with_timezone(&chrono::Local))
 }
 
 /// A rounded rect filled with a left → right gradient.
+<<<<<<< HEAD
 fn hgradient_rrect(painter: &egui::Painter, rect: Rect, r: f32, left: Color32, right: Color32) {
+=======
+pub(super) fn hgradient_rrect(painter: &egui::Painter, rect: Rect, r: f32, left: Color32, right: Color32) {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     super::gradient::rounded_rect(painter, rect, r, 90.0, &[(0.0, left), (1.0, right)]);
 }
 
 /// The white button on Discord's Nitro and Orbs banners, painted at `rect`.
+<<<<<<< HEAD
 fn button_at(ui: &mut Ui, rect: Rect, id: egui::Id, label: &str, fill: Color32, hover: Color32, fg: Color32) -> Response {
+=======
+pub(super) fn button_at(ui: &mut Ui, rect: Rect, id: egui::Id, label: &str, fill: Color32, hover: Color32, fg: Color32) -> Response {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     let resp = ui.interact(rect, id, Sense::click());
     ui.painter().rect_filled(rect, 8.0, if resp.hovered() { hover } else { fill });
     ui.painter().text(rect.center(), Align2::CENTER_CENTER, crate::i18n::tr(label), bold_font(14.0), fg);
@@ -35,7 +62,11 @@ fn button_at(ui: &mut Ui, rect: Rect, id: egui::Id, label: &str, fill: Color32, 
 }
 
 /// Discord's Orb: a little faceted gem.
+<<<<<<< HEAD
 fn paint_orb(ui: &Ui, center: egui::Pos2, r: f32) {
+=======
+pub(super) fn paint_orb(ui: &Ui, center: egui::Pos2, r: f32) {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     let p = ui.painter();
     p.circle_filled(center, r, Color32::from_rgb(0x8f, 0x96, 0xff));
     p.circle_filled(center - vec2(r * 0.15, r * 0.15), r * 0.72, Color32::from_rgb(0xb7, 0xbc, 0xff));
@@ -45,7 +76,11 @@ fn paint_orb(ui: &Ui, center: egui::Pos2, r: f32) {
 }
 
 /// The 48px page header: icon, title, bottom border. `right` draws on the right.
+<<<<<<< HEAD
 fn page_header(ui: &mut Ui, t: &Theme, id: &str, glyph: &str, title: &str, add: impl FnOnce(&mut Ui)) {
+=======
+pub(super) fn page_header(ui: &mut Ui, t: &Theme, id: &str, glyph: &str, title: &str, add: impl FnOnce(&mut Ui)) {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     TopBottomPanel::top(egui::Id::new(id))
         .exact_height(48.0)
         .frame(Frame::none().fill(t.bg_primary).inner_margin(Margin::symmetric(16.0, 0.0)))
@@ -62,12 +97,20 @@ fn page_header(ui: &mut Ui, t: &Theme, id: &str, glyph: &str, title: &str, add: 
 }
 
 /// "◎ 320" chip (right-aligned in a header).
+<<<<<<< HEAD
 fn orbs_chip(ui: &mut Ui, t: &Theme, orbs: Option<u64>) {
+=======
+pub(super) fn orbs_chip(ui: &mut Ui, t: &Theme, orbs: Option<u64>) {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     let Some(n) = orbs else { return };
     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| orbs_pill(ui, t, n));
 }
 
+<<<<<<< HEAD
 fn loading_or_error<T>(ui: &mut Ui, t: &Theme, state: &Option<Result<T, String>>, what: &str) -> bool {
+=======
+pub(super) fn loading_or_error<T>(ui: &mut Ui, t: &Theme, state: &Option<Result<T, String>>, what: &str) -> bool {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     match state {
         None => {
             ui.add_space(16.0);
@@ -89,28 +132,41 @@ fn loading_or_error<T>(ui: &mut Ui, t: &Theme, state: &Option<Result<T, String>>
 
 enum StoreAction {
     Open(String),
+<<<<<<< HEAD
     Enroll(discord::Id, Option<String>),
     Page(StorePage),
     ClaimedTab(bool),
     Retry(StorePage),
     /// Play a video quest in RustCord.
     Watch(discord::Id),
+=======
+    Page(StorePage),
+    Retry(StorePage),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 impl RustCord {
     fn apply_store_action(&mut self, action: Option<StoreAction>) {
         match action {
             Some(StoreAction::Open(url)) => self.ctx.open_url(egui::OpenUrl::new_tab(url)),
+<<<<<<< HEAD
             Some(StoreAction::Enroll(quest, sealed)) => self.backend.send(Command::EnrollQuest { quest, sealed }),
             Some(StoreAction::Watch(id)) => self.watch_quest(id),
             Some(StoreAction::Page(p)) => self.open_store_page(p),
             Some(StoreAction::ClaimedTab(on)) => self.quests_claimed_tab = on,
+=======
+            Some(StoreAction::Page(p)) => self.open_store_page(p),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             Some(StoreAction::Retry(StorePage::Nitro)) => self.retry_nitro(),
             Some(StoreAction::Retry(p)) => {
                 match p {
                     StorePage::Shop => self.shop = None,
+<<<<<<< HEAD
                     StorePage::Quests => self.quests = None,
                     StorePage::Nitro => {}
+=======
+                    StorePage::Quests | StorePage::Nitro => {}
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 }
                 self.open_store_page(p);
             }
@@ -118,6 +174,7 @@ impl RustCord {
         }
     }
 
+<<<<<<< HEAD
     /// Start a video quest: accept it if needed, then play it here.
     fn watch_quest(&mut self, id: discord::Id) {
         let Some(Ok(list)) = &self.quests else { return };
@@ -266,11 +323,14 @@ impl RustCord {
         }
     }
 
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     pub(crate) fn has_nitro(&self) -> bool {
         self.store.me.as_ref().and_then(|u| u.premium_type).is_some_and(|p| p > 0)
             || matches!(&self.nitro, Some(Ok(subs)) if subs.iter().any(|s| s.kind == 1 && s.status == 1))
     }
 
+<<<<<<< HEAD
     // ---- Quests ---------------------------------------------------------------
 
     pub fn quests_ui(&mut self, ui: &mut Ui) {
@@ -362,6 +422,8 @@ impl RustCord {
         self.apply_store_action(action);
     }
 
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     // ---- Shop -----------------------------------------------------------------
 
     /// The Shop as Discord's: its bar (Featured, Browse, Orbs Shop, the
@@ -622,6 +684,7 @@ fn gift_button(ui: &mut Ui, t: &Theme, r: Rect, id: &str) -> egui::Response {
     resp
 }
 
+<<<<<<< HEAD
 /// The "Introducing Discord Orbs" banner at the top of Quests.
 fn orbs_banner(ui: &mut Ui) -> Option<StoreAction> {
     let mut action = None;
@@ -814,6 +877,8 @@ fn quest_text(q: &Quest, reward: &str) -> String {
     }
 }
 
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 /// Where the Shop is: its tab (0 Featured, 1 Browse, 2 Orbs Shop, 3 a
 /// collection), the search, and Browse's filters (Item Type, as Discord
 /// orders them, and Orbs Eligible).
@@ -834,12 +899,15 @@ fn orb_price(p: &ShopProduct) -> Option<&discord::commerce::Money> {
 /// Browse's Item Type filter: the product kinds, as Discord orders them.
 const ITEM_TYPES: [(u32, &str); 5] = [(0, "Avatar Decorations"), (2, "Nameplates"), (1, "Profile Effects"), (3, "Profile Frames"), (1000, "Bundles")];
 
+<<<<<<< HEAD
 /// Quest tiles per row: Discord's `repeat(auto-fill, minmax(336px, 1fr))`
 /// with 24 px gaps.
 fn quest_cols(w: f32) -> usize {
     (((w + 24.0) / (336.0 + 24.0)).floor() as usize).max(1)
 }
 
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 /// Cards per row and their width: Discord's four at most, 24 px apart.
 fn shop_cols(w: f32) -> (usize, f32) {
     let cols = (((w + 24.0) / (220.0 + 24.0)).floor() as usize).clamp(1, 4);
@@ -896,6 +964,30 @@ fn orbs_pill(ui: &mut Ui, t: &Theme, n: u64) {
     resp.on_hover_text(crate::i18n::tr("Your Orbs"));
 }
 
+<<<<<<< HEAD
+=======
+/// What a shop item of `kind` with the picture `url` looks like on `who`: a
+/// decoration on their avatar, a nameplate behind their name.
+pub(super) fn item_art(ui: &Ui, art: Rect, kind: u8, url: &str, who: &discord::model::User) {
+    match kind {
+        0 => {
+            let s = art.width().min(art.height()) * 0.78;
+            let av = Rect::from_center_size(art.center(), vec2(s, s));
+            paint_avatar(ui, av, Some(who.avatar_or_default(128)), who.display_name());
+            egui::Image::new(url).paint_at(ui, av.expand(s * 0.1));
+        }
+        2 => {
+            let row = Rect::from_center_size(art.center(), vec2(art.width(), 44.0));
+            egui::Image::new(url).rounding(6.0).paint_at(ui, row);
+            let av = Rect::from_center_size(pos2(row.left() + 24.0, row.center().y), vec2(28.0, 28.0));
+            paint_avatar(ui, av, Some(who.avatar_or_default(64)), who.display_name());
+            ui.painter().with_clip_rect(row.shrink(6.0)).text(pos2(av.right() + 8.0, row.center().y), Align2::LEFT_CENTER, crate::streamer::name(who), bold_font(14.0), Color32::WHITE);
+        }
+        _ => egui::Image::new(url).rounding(8.0).maintain_aspect_ratio(true).fit_to_exact_size(art.size()).paint_at(ui, art),
+    }
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 /// One product as Discord's square card: the item on your avatar or name,
 /// its name and price at the foot ("Buy for …" on hover), "ORBS EXCLUSIVE"
 /// when only Orbs buy it. A click opens it on discord.com.
@@ -909,6 +1001,7 @@ fn product_card(ui: &mut Ui, t: &Theme, p: &ShopProduct, w: f32, me: &discord::m
     ui.painter().rect(rect, 8.0, if hovered { t.bg_secondary_alt } else { t.bg_secondary }, Stroke::new(1.0_f32, if hovered { overlay(0.24) } else { overlay(0.1) }));
     let art = Rect::from_min_max(rect.min + vec2(12.0, 12.0), pos2(rect.right() - 12.0, rect.bottom() - 72.0));
     match p.preview() {
+<<<<<<< HEAD
         Some((0, url)) => {
             // Decoration on your avatar.
             let s = art.width().min(art.height()) * 0.78;
@@ -927,6 +1020,9 @@ fn product_card(ui: &mut Ui, t: &Theme, p: &ShopProduct, w: f32, me: &discord::m
         Some((_, url)) => {
             egui::Image::new(url).rounding(8.0).maintain_aspect_ratio(true).fit_to_exact_size(art.size()).paint_at(ui, art);
         }
+=======
+        Some((kind, url)) => item_art(ui, art, kind, &url, me),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         None => {
             ui.painter().text(art.center(), Align2::CENTER_CENTER, icon::SHOP, icon_font(28.0), t.interactive_muted);
         }
@@ -980,8 +1076,11 @@ mod tests {
 
     #[test]
     fn shop_lays_out_four_and_finds_orb_prices() {
+<<<<<<< HEAD
         // Discord's quest grid: three tiles in its 1260 px column, two from 696 px.
         assert_eq!((quest_cols(1260.0), quest_cols(696.0), quest_cols(695.0), quest_cols(300.0)), (3, 2, 1, 1));
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         assert_eq!(shop_cols(1080.0), (4, 252.0));
         assert_eq!(shop_cols(500.0).0, 2);
         let p: ShopProduct = serde_json::from_value(serde_json::json!({ "prices": { "0": { "country_prices": { "prices": [{ "amount": 4100, "currency": "discord_orb", "exponent": 0 }] } } } })).unwrap();

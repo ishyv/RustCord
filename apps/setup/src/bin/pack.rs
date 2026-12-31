@@ -18,7 +18,11 @@ fn main() {
 
 #[cfg(windows)]
 fn main() {
+<<<<<<< HEAD
     use rustcord_setup::{archive, i18n, CROC_CTL, CROC_WORKER, EXE, FONT_FILES, LICENSE_FILE, NOTICES, UNINSTALLER};
+=======
+    use rustcord_setup::{archive, i18n, EXE, FONT_FILES, UNINSTALLER};
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     use std::path::{Path, PathBuf};
     let args: Vec<PathBuf> = std::env::args_os().skip(1).map(PathBuf::from).collect();
     let [setup, out] = &args[..] else {
@@ -50,6 +54,7 @@ fn main() {
         (name, bytes)
     });
     let mut files: Vec<(String, Vec<u8>)> = programs.iter().map(|(name, bytes)| (name.to_string(), bytes.clone())).collect();
+<<<<<<< HEAD
     for extra in [CROC_WORKER, CROC_CTL] {
         let ep = dir.join(extra);
         if ep.is_file() {
@@ -68,6 +73,8 @@ fn main() {
     } else {
         panic!("missing required license file: {}", license.display());
     }
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     let fonts_dir = Path::new("apps/rustcord/fonts/hanken-grotesk");
     if FONT_FILES.iter().all(|f| fonts_dir.join(f).is_file()) {
         files.extend(FONT_FILES.iter().map(|f| (format!("fonts/{f}"), read(&fonts_dir.join(f)))));

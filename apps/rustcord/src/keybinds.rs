@@ -81,6 +81,11 @@ pub type KeybindOverrides = BTreeMap<String, Option<Binding>>;
 
 /// egui memory: the shortcut (`id`) whose combination is being recorded.
 const RECORDING: &str = "settings_keybind_recording";
+<<<<<<< HEAD
+=======
+/// egui memory: Push to Talk's own key is being recorded.
+pub const PUSH_TO_TALK: &str = "settings_ptt_recording";
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 
 /// The shortcut being recorded in Settings, if any.
 pub fn recording(ctx: &egui::Context) -> Option<String> {
@@ -94,7 +99,14 @@ pub fn start_recording(ctx: &egui::Context, id: &str) {
 
 /// Stop recording (the combination was taken, or cancelled).
 pub fn stop_recording(ctx: &egui::Context) {
+<<<<<<< HEAD
     ctx.data_mut(|d| d.remove::<String>(egui::Id::new(RECORDING)));
+=======
+    ctx.data_mut(|d| {
+        d.remove::<String>(egui::Id::new(RECORDING));
+        d.remove::<bool>(egui::Id::new(PUSH_TO_TALK));
+    });
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 #[cfg(test)]

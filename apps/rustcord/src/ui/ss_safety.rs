@@ -51,7 +51,11 @@ fn tag_guild_patch(g: Id) -> String {
 /// PATCH the server with `body`. The answer (the whole server) replaces
 /// the cached GET /guilds/{g}; see [`RustCord::poll_guild_patch`].
 pub(super) fn patch_guild(acts: &mut Vec<Act>, g: Id, body: Value) {
+<<<<<<< HEAD
     acts.push(run(move |app| app.api(&tag_guild_patch(g), Method::PATCH, format!("/guilds/{g}"), Some(body))));
+=======
+    acts.push(run(move |app| app.ss_patch_guild(g, body)));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 /// Is `feature` in a server object's `features`?
@@ -193,6 +197,14 @@ impl RustCord {
         }
     }
 
+<<<<<<< HEAD
+=======
+    /// [`patch_guild`], where the app itself is at hand.
+    pub(super) fn ss_patch_guild(&mut self, g: Id, body: Value) {
+        self.api(&tag_guild_patch(g), Method::PATCH, format!("/guilds/{g}"), Some(body));
+    }
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// A server PATCH from [`patch_guild`] is on its way.
     pub(super) fn guild_saving(&self, g: Id) -> bool {
         self.api_busy(&tag_guild_patch(g))
@@ -365,6 +377,7 @@ impl RustCord {
                 }
             }
             Err(e) => {
+<<<<<<< HEAD
                 let lower = e.to_lowercase();
                 // Discord asks the owner to confirm with their 2FA code (60003),
                 // which only its own client can prompt for.
@@ -373,6 +386,9 @@ impl RustCord {
                 } else {
                     trf("Couldn't change the 2FA requirement: {e}", &[("e", &e)])
                 };
+=======
+                let text = trf("Couldn't change the 2FA requirement: {e}", &[("e", &e)]);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 self.ctx.data_mut(|d| d.insert_temp(mfa_error_id(g), text.clone()));
                 self.toast(text, true);
             }

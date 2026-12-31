@@ -1,6 +1,9 @@
 {
   "  Looking for devices…": "  Etsitään laitteita…",
+<<<<<<< HEAD
   " (Discord wants your two-factor code: delete it on discord.com)": " (Discord haluaa kaksivaiheisen tunnistuskoodisi: poista se osoitteessa discord.com)",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   " / month": " / kuukausi",
   " / year": " / vuosi",
   " Vencord port ": " Vencord-portti ",
@@ -137,6 +140,10 @@
   "...and more!": "...ja paljon muuta!",
   "1 Event": "1 tapahtuma",
   "1 Hour": "1 tunti",
+<<<<<<< HEAD
+=======
+  "1 Item": "1 tuote",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "1 Message": "1 viesti",
   "1 Message ›": "1 viesti ›",
   "1 Month": "1 kuukausi",
@@ -161,6 +168,10 @@
   "1 vote": "1 ääni",
   "1 week": "1 viikko",
   "1.  Sign in to your domain name provider": "1.  Kirjaudu verkkotunnuksesi tarjoajan palveluun",
+<<<<<<< HEAD
+=======
+  "10 MB and up": "10 Mt ja yli",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "10 mins": "10 min",
   "10 minutes": "10 minuuttia",
   "10 seconds": "10 sekuntia",
@@ -220,13 +231,21 @@
   "50MB File Uploads": "50 Mt:n tiedostolataukset",
   "50MB uploads": "50MB:n lataukset",
   "6 hours": "6 tuntia",
+<<<<<<< HEAD
   "6-DIGIT CODE FROM YOUR AUTHENTICATOR APP": "6-NUMEROINEN KOODI TODENTAJASOVELLUKSESTA",
+=======
+  "6-digit authentication code": "Kuusinumeroinen todennuskoodi",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "60 Custom Sticker Slots (+30)": "60 mukautettua tarrapaikkaa (+30)",
   "60 secs": "60 s",
   "7 Boosts": "7 nostatusta",
   "7 days": "7 päivää",
   "8 hours": "8 tuntia",
+<<<<<<< HEAD
   "8-DIGIT BACKUP CODE": "8 numeron pituinen varakoodi",
+=======
+  "8-digit backup code": "8 numeron pituinen varakoodi",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   ">30d ago": "> 30 päivää sitten",
   "? You won't be able to rejoin this group unless you are re-invited.": "? Et voi liittyä takaisin tähän ryhmään, ellei sinua kutsuta uudelleen.",
   "@everyone and other mentions now also work in spoilers and in bold or italic text.": "@everyone ja muut maininnat toimivat nyt myös spoilereissa sekä lihavoidussa tai kursivoidussa tekstissä.",
@@ -423,8 +442,15 @@
   "Affected conversations": "Koskee keskusteluja",
   "Afrikaans": "afrikaans",
   "After": "Jälkeen",
+<<<<<<< HEAD
   "Age Group": "Ikäryhmä",
   "Age-Restricted Channel": "Ikärajoitettu kanava",
+=======
+  "After a quest's video, and when you open Quests.": "Tehtävän videon jälkeen ja kun avaat Tehtävät.",
+  "Age Group": "Ikäryhmä",
+  "Age-Restricted Channel": "Ikärajoitettu kanava",
+  "Agree": "Hyväksy",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Agree to rules": "Hyväksy säännöt",
   "Agreed to Rules": "Hyväksyi säännöt",
   "Albanian": "albania",
@@ -539,6 +565,10 @@
   "Also the bell in the message box.": "Myös viestikentän kello.",
   "Alternative formatting": "Vaihtoehtoinen muotoilu",
   "Always": "Aina",
+<<<<<<< HEAD
+=======
+  "Always Open": "Aina auki",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Always Translate This Channel": "Käännä tämä kanava aina",
   "Always animate": "Animoi aina",
   "Always on": "Aina päällä",
@@ -549,6 +579,10 @@
   "An edited picture is sent as a PNG that doesn't move.": "Muokattu kuva lähetetään PNG-kuvana, joka ei liiku.",
   "An emoji, like 🔥 or :fire:": "Emoji, kuten 🔥 tai :fire:",
   "An error occurred, please try again.": "Tapahtui virhe. Yritä uudelleen.",
+<<<<<<< HEAD
+=======
+  "An error occurred. Please try again.": "Tapahtui virhe. Yritä uudelleen.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "An internal server error has occurred, please try again.": "On ilmennyt sisäinen palvelinvirhe, yritä uudelleen.",
   "An open folder's servers move out of the server list into a column of their own beside it, as in Vencord's BetterFolders.": "Avoimen kansion palvelimet siirtyvät palvelinluettelosta omaan sarakkeeseensa sen viereen, kuten Vencordin BetterFoldersissa.",
   "An unknown error occurred. Maybe check your handle?": "Ilmeni tuntematon virhe. Ehkä tunnuksesi kannattaisi tarkistaa?",
@@ -573,6 +607,10 @@
   "Anonymise by default": "Anonymisoi oletuksena",
   "Anonymise file name: off": "Nimetön tiedostonimi: pois",
   "Anonymise file name: on": "Nimetön tiedostonimi: päällä",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "Toinen samaa tiliä käyttävä tietokone vei paikkasi, tai paikkasi vanhentui kuukauden jälkeen. Liity uudelleen, niin pääset taas listalle.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Another emoji": "Toinen emoji",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "Toinen ohjelma on varannut mikrofonisi vain itselleen. Sulje se ohjelma tai valitse toinen syöttölaite.",
   "Answer a few questions to join {guildName}": "Liity palvelimelle {guildName} vastaamalla muutamaan kysymykseen",
@@ -582,6 +620,10 @@
   "Any content": "Kaikki sisältö",
   "Any font installed on this PC, in place of RustCord's or a theme's.": "Mikä tahansa tälle tietokoneelle asennettu fontti RustCordin tai teeman fontin tilalle.",
   "Any notifications you receive while in game will go here.": "Kaikki pelin aikana saamasi ilmoitukset näkyvät tässä.",
+<<<<<<< HEAD
+=======
+  "Any number": "Kaikki luvut",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Anyone can invite": "Kaikki voivat käyttää kutsuja",
   "Anyone can join this server.": "Kuka tahansa voi liittyä tälle palvelimelle.",
   "Anyone can join your server directly through Server Discovery": "Kuka tahansa voi liittyä palvelimelle suoraan palvelinhaun kautta",
@@ -607,6 +649,10 @@
   "Applies to messages, reactions and the emoji picker.": "Koskee viestejä, reaktioita ja emojivalitsinta.",
   "Applies to servers you join from now on. Each server's own setting is under its Privacy Settings.": "Koskee palvelimia, joihin liityt tästä lähtien. Jokaisen palvelimen oma asetus löytyy sen tietosuoja-asetuksista.",
   "Applies your notification and channel choices once when you join a server in RustCord. These settings sync with Discord.": "Ottaa ilmoitus- ja kanavavalintasi käyttöön kerran, kun liityt palvelimelle RustCordissa. Asetukset synkronoidaan Discordin kanssa.",
+<<<<<<< HEAD
+=======
+  "Apply": "Käytä",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Apply Filters": "Käytä suodattimia",
   "Apply QuickCSS": "Käytä QuickCSS",
   "Apply on edit": "Käytä muokatessa",
@@ -662,7 +708,11 @@
   "Audio Quality": "Äänenlaatu",
   "Audit Log": "Valvontaloki",
   "Aurora": "Revontuli",
+<<<<<<< HEAD
   "Authenticator app code": "Todentajasovelluksen koodi",
+=======
+  "Authenticate with a passkey or security key": "Todenna itsesi pääsykoodilla tai suojausavaimella",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Author Type": "Tekijän tyyppi",
   "Authorised Apps": "Valtuutetut sovellukset",
   "Auto": "Automaattinen",
@@ -701,11 +751,20 @@
   "Available to unlock": "Avattavissa",
   "Available with Nitro": "Saatavana Nitron kanssa",
   "Avatar & Decoration": "Avatar ja koristeet",
+<<<<<<< HEAD
+=======
+  "Avatar Decoration": "Avatarin koristeet",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Avatar Decorations": "Avatar-koristeet",
   "Avatar Size": "Avatarin koko",
   "Avatars, with the name above the message.": "Avatarit, nimi viestin yläpuolella.",
   "Average": "Keskiarvo",
   "Average ping": "Keskimääräinen viive",
+<<<<<<< HEAD
+=======
+  "Averages below 10 MB don't count in this list. Pick “Any number” to see them too.": "Alle 10 Mt:n keskiarvoja ei lasketa tähän listaan. Valitse ”Kaikki luvut”, niin näet myös ne.",
+  "Averages below 10 MB only count under “Any number”.": "Alle 10 Mt:n keskiarvot lasketaan vain kohdassa ”Kaikki luvut”.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Azerbaijani": "azeri",
   "BACK": "Takaisin",
   "BAN REASON": "Porttikiellon syy",
@@ -720,7 +779,11 @@
   "Background check": "Tarkistus taustalla",
   "Backspace and click deletes": "Backspace ja napsautus poistaa",
   "Backup": "Varmuuskopio",
+<<<<<<< HEAD
   "Backup code": "Varakoodi",
+=======
+  "Backup codes can only be used one time each and are for emergency access to your account!": "Varakoodit ovat kertakäyttöisiä ja niitä voi käyttää vain yhden kerrallaan! Ne on tarkoitettu hätätapauksiin, kun et pääse tilillesi muulla tavoin.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Badge is always visible": "Merkki on aina näkyvissä",
   "Badge is always visible and appears first": "Merkki on aina näkyvissä ja näkyy aina ensimmäisenä",
   "Badges": "Merkit",
@@ -775,6 +838,11 @@
   "Block message": "Estä viesti",
   "Block messages with an excessive # of role and user mentions": "Estä viestit, joissa on liian paljon rooli- ja käyttäjämainintoja",
   "Block specific language in your member's usernames.": "Estä tietty kieli jäsentesi käyttäjänimissä.",
+<<<<<<< HEAD
+=======
+  "Block {username}": "Estä {username}",
+  "Blocked": "Estetty",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Blocked accounts": "Estetyt tilit",
   "Blocked message": "Estetty viesti",
   "Blocked — {n}": "Estetty – {n}",
@@ -836,6 +904,10 @@
   "Buying, moving and cancelling Boosts happens on Discord (mind the 7-day cooldown).": "Nostatusten osto, siirto ja peruminen tehdään Discordissa (huomaa 7 päivän odotusaika).",
   "By applying, you give the server admins permission to message you regarding your application.": "Lähettämällä hakemuksen annat palvelimen ylläpitäjille oikeuden lähettää sinulle viestejä hakemukseesi liittyen.",
   "By clicking \"Finish\", you have read and agreed to the Server Rules.": "Valitsemalla Valmis vahvistat, että olet lukenut palvelimen säännöt ja hyväksyt ne.",
+<<<<<<< HEAD
+=======
+  "By clicking Agree, you agree to Discord’s Terms of Service and acknowledge that you have read our Privacy Policy.": "Klikkaamalla Hyväksy hyväksyt Discordin palveluehdot ja ilmoitat lukeneesi tietosuojakäytäntömme.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "By creating a server, you agree to Discord's ": "Luomalla palvelimen hyväksyt Discordin ",
   "By default, searching in DMs...": "Oletuksena yksityisviesteistä haetaan...",
   "By default…": "Oletusarvoisesti…",
@@ -843,6 +915,10 @@
   "By making a category private, only select members and roles will be able to view this category. Linked channels in this category will automatically match to this setting.": "Kun teet luokasta yksityisen, vain valitut jäsenet ja roolit näkevät sen. Luokan synkronoidut kanavat noudattavat automaattisesti tätä asetusta.",
   "By making a category private, only selected members and roles will be able to view this category. Synced channels in this category will automatically match to this setting.": "Kun luokka tehdään yksityiseksi, vain valitut jäsenet ja roolit voivat nähdä sen. Tämän luokan synkronoidut kanavat mukautuvat automaattisesti tähän asetukseen.",
   "By making a channel private, only select members and roles will be able to view this channel.": "Kun teet kanavasta yksityisen, vain valituilla jäsenillä ja rooleilla on oikeus tarkastella kanavaa.",
+<<<<<<< HEAD
+=======
+  "By submitting this report you confirm that it is truthful and made in good faith. Please follow our [Community Guidelines](https://discord.com/guidelines) and do not submit false or duplicate reports.": "Lähettämällä tämän ilmoituksen vahvistat toimivasi vilpittömällä mielellä. Noudata [yhteisösääntöjämme](https://discord.com/guidelines) äläkä lähetä vääriä tai päällekkäisiä ilmiantoja.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "CATEGORY NAME": "Luokan nimi",
   "CHANGE\nAVATAR": "Vaihda avatar",
   "CHANGE\nICON": "Vaihda\nkuvake",
@@ -860,6 +936,10 @@
   "Call duration (mm:ss), 0:00 for a missed call": "Puhelun kesto (mm:ss), 0:00 vastaamattomalle puhelulle",
   "Call minutes ago (0 = right now)": "Kuinka monta minuuttia sitten puhelu oli (0 = juuri nyt)",
   "Calling…": "Soitetaan…",
+<<<<<<< HEAD
+=======
+  "Calls without a microphone.": "Puhelut ilman mikrofonia.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Calls, voice channels and voice messages.": "Puhelut, puhekanavat ja ääniviestit.",
   "Camera": "Kamera",
   "Camera Preview": "Kameran esikatselu",
@@ -898,8 +978,14 @@
   "Change Image": "Vaihda kuva",
   "Change Nameplate": "Vaihda nimikyltti",
   "Change Nickname": "Muuta nimimerkkiä",
+<<<<<<< HEAD
   "Change Server Icon": "Vaihda palvelinkuvake",
   "Change Stream": "Vaihda striimiä",
+=======
+  "Change Password": "Vaihda salasana",
+  "Change Server Icon": "Vaihda palvelinkuvake",
+  "Change Windows": "Vaihda ikkunaa",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Change group name and icon": "Vaihda ryhmän nimi ja kuvake",
   "Change language": "Vaihda kieli",
   "Change nickname on this server.": "Vaihda nimimerkkisi tällä palvelimella.",
@@ -949,6 +1035,10 @@
   "Check for Updates": "Tarkista päivitykset",
   "Check for new sessions in the background and show a notification when one appears.": "Etsi uusia istuntoja taustalla ja näytä ilmoitus, kun sellainen ilmestyy.",
   "Check for new versions": "Etsi uusia versioita",
+<<<<<<< HEAD
+=======
+  "Check it out and discover more!": "Tutustu ja löydä lisää!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Check it over, then create it.": "Tarkista tiedot ja luo se sitten.",
   "Check out Discoverable communities in Server Discovery.": "Tarkista palvelinhaun haettavissa olevat yhteisöt.",
   "Check your current email's inbox and enter the code Discord sent.": "Tarkista nykyisen sähköpostisi saapuneet ja syötä Discordin lähettämä koodi.",
@@ -979,6 +1069,10 @@
   "Choose a server icon": "Valitse palvelimen kuvake",
   "Choose a sound": "Valitse ääni",
   "Choose all that apply.": "Valitse kaikki sopivat.",
+<<<<<<< HEAD
+=======
+  "Choose an account": "Valitse tili",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Choose an avatar": "Valitse avatar",
   "Choose an image": "Valitse kuva",
   "Choose from 20+ color app themes and custom app icons.": "Valitse yli 20 väriteemasta ja mukautetuista sovelluskuvakkeista.",
@@ -999,12 +1093,22 @@
   "Claim": "Lunasta",
   "Claim Account": "Lunasta tili",
   "Claim Reward": "Lunasta palkinto",
+<<<<<<< HEAD
+=======
+  "Claim finished quests": "Lunasta valmiit tehtävät",
+  "Claim reward: {rewardName}": "Lunasta palkinto: {rewardName}",
+  "Claim rewards, codes and Orbs in RustCord. The new plugin QuestHelper plays the videos and claims for you.": "Lunasta palkinnot, koodit ja Orbsit RustCordissa. Uusi lisäosa QuestHelper toistaa videot ja lunastaa puolestasi.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Claim {discountPercent}% off at Logitech G each month, plus one-time discounts on PRO Series sim racing gear and new products. Terms apply.": "Saat {discountPercent} % alennuksen Logitech G:ltä joka kuukausi sekä kertaluonteisia alennuksia PRO Series -simulaattoriajovarusteista ja uusista tuotteista. Ehdot ovat voimassa.",
   "Claim {reward}": "Lunasta {reward}",
   "Claimed": "Lunastettu",
   "Claimed Quests": "Lunastetut tehtävät",
   "Claimed Quests – {count}": "Lunastetut tehtävät – {count}",
+<<<<<<< HEAD
   "Claiming opens on discord.com": "Lunastus avautuu osoitteessa discord.com",
+=======
+  "Claimed: {reward}": "Lunastettu: {reward}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Claims every gift in the chat you have open, as soon as it shows up. Your own gifts and ones that are already claimed are left alone. Discord doesn't allow automating an account, so using this is at your own risk.": "Lunastaa jokaisen avoinna olevan keskustelun lahjan heti, kun se ilmestyy. Omiin lahjoihisi ja jo lunastettuihin ei kosketa. Discord ei salli tilin automatisointia, joten käytät tätä omalla vastuullasi.",
   "Classic": "Klassinen",
   "Clean edited messages": "Siivoa muokatut viestit",
@@ -1035,6 +1139,11 @@
   "Click a shortcut's keys to change them, or × to remove them; Reset puts the built-in ones back.": "Vaihda pikanäppäin napsauttamalla sen näppäimiä tai poista se painamalla ×; Palauta tuo alkuperäiset takaisin.",
   "Click again to block": "Napsauta uudelleen estääksesi",
   "Click again to confirm": "Napsauta uudelleen vahvistaaksesi",
+<<<<<<< HEAD
+=======
+  "Click for Grid View": "Napsautus avaa ruudukkonäkymän",
+  "Click the big stream or camera in a call to go back to Grid View.": "Palaa ruudukkonäkymään napsauttamalla puhelun isoa striimiä tai kameraa.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Click to add a note": "Lisää muistiinpano klikkaamalla",
   "Click to change this keybind": "Vaihda tämä näppäinkomento napsauttamalla",
   "Click to disable pinging the original author.": "Poista ping-ilmoitukset alkuperäiselle kirjoittajalle käytöstä napsauttamalla.",
@@ -1072,6 +1181,10 @@
   "Close your account": "Sulje tilisi",
   "Cmd + Enter sends and Enter starts a new line, so the Enter that confirms an IME candidate never sends.": "Cmd + Enter lähettää ja Enter aloittaa uuden rivin, joten IME-ehdotuksen vahvistava Enter ei koskaan lähetä viestiä.",
   "Code": "Koodi",
+<<<<<<< HEAD
+=======
+  "Code Claim Instructions": "Koodin lunastusohjeet",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Collapse": "Kutista",
   "Collapse All Categories": "Kutista kaikki luokat",
   "Collapse Category": "Kutista luokka",
@@ -1087,6 +1200,10 @@
   "Colour effects": "Väritehosteet",
   "Colour the names in the member list as well.": "Väritä nimet myös jäsenluettelossa.",
   "Colours": "Värit",
+<<<<<<< HEAD
+=======
+  "Come back in {countdownString} to do more!": "Palaa takaisin {countdownString} kuluttua, niin voit tehdä enemmän!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Commands": "Komennot",
   "Commands matching {prefix}": "Komennot, jotka vastaavat hakua {prefix}",
   "Communication Emails": "Viestintäsähköpostit",
@@ -1110,7 +1227,11 @@
   "Complete": "Valmis",
   "Complete on mobile": "Suorita mobiilissa",
   "Complete the quest in {game} and win {reward}.": "Suorita tehtävä pelissä {game} ja voita {reward}.",
+<<<<<<< HEAD
   "Completed!": "Valmis!",
+=======
+  "Complete the video to unlock and claim!": "Katso video loppuun, jotta saat avattua lunastusoikeuden!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Compress to fit": "Pakkaa rajaan",
   "Compressing…": "Pakataan…",
   "Compressing… {percent}%": "Pakataan… {percent} %",
@@ -1122,6 +1243,11 @@
   "Confirm": "Vahvista",
   "Confirm your age group on discord.com to see this.": "Vahvista ikäryhmäsi osoitteessa discord.com nähdäksesi tämän.",
   "Congrats! Your server now has full access to all of the {title} perks.": "Onnittelut! Palvelimellasi on nyt käytössä kaikki edut, jotka {title} antaa.",
+<<<<<<< HEAD
+=======
+  "Congratulations!": "Onneksi olkoon!",
+  "Congratulations! Be sure to follow the [claim instructions] to get your reward.": "Hienoa! Muista toimia [lunastusohjeiden] mukaan, jotta saat palkintosi.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Connect": "Yhdistä",
   "Connect to a voice channel to see a list of users here.": "Yhdistä puhekanava, niin näet käyttäjäluettelon tässä.",
   "Connect to voice for you": "Yhdistä puheeseen puolestasi",
@@ -1140,6 +1266,10 @@
   "Connecting…": "Yhdistetään...",
   "Connection failed": "Yhteys epäonnistui",
   "Connections": "Yhteydet",
+<<<<<<< HEAD
+=======
+  "Connects like today's browsers.": "Yhdistää kuten nykyiset selaimet.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Content": "Sisältö",
   "Content Filters": "Sisältösuodattimet",
   "Continue Boosting this server to unlock new perks for everyone! ": "Jatka tämän palvelimen nostattamista avataksesi uusia etuja kaikille! ",
@@ -1182,6 +1312,10 @@
   "Copy Message Link": "Kopioi viestilinkki",
   "Copy Message Timestamp": "Kopioi viestin aikaleima",
   "Copy Profile Link": "Kopioi profiilin linkki",
+<<<<<<< HEAD
+=======
+  "Copy Quest Link": "Kopioi tehtävälinkki",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Copy Role ID": "Kopioi roolin tunniste",
   "Copy Server Banner Image Link": "Kopioi palvelimen bannerin kuvalinkki",
   "Copy Server ID": "Kopioi palvelimen tunniste",
@@ -1220,7 +1354,10 @@
   "Could not find that user.": "Käyttäjää ei löytynyt.",
   "Couldn't accept the friend request: {error}": "Kaveripyynnön hyväksyminen epäonnistui: {error}",
   "Couldn't accept the quest: {e}": "Tehtävän hyväksyminen epäonnistui: {e}",
+<<<<<<< HEAD
   "Couldn't add friend: {error}": "Kaverin lisääminen epäonnistui: {error}",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Couldn't add the app here ({e}); opening Discord's page for it.": "Sovellusta ei voitu lisätä tänne ({e}); avataan sen Discord-sivu.",
   "Couldn't add the role or member": "Roolin tai jäsenen lisääminen epäonnistui",
   "Couldn't add them to the group: {e}": "Heidän lisäämisensä ryhmään epäonnistui: {e}",
@@ -1267,7 +1404,10 @@
   "Couldn't download RustCord {version} ({e})": "RustCordin {version} lataaminen epäonnistui ({e})",
   "Couldn't download the file: {e}": "Tiedoston lataaminen epäonnistui: {e}",
   "Couldn't download the language ({e})": "Kielen lataaminen epäonnistui ({e})",
+<<<<<<< HEAD
   "Couldn't download the video: {e}": "Videon lataaminen epäonnistui: {e}",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Couldn't edit message: {e}": "Viestin muokkaaminen epäonnistui: {e}",
   "Couldn't find a DM called \"{name}\".": "DM-viestiä nimeltä “{name}” ei löytynyt.",
   "Couldn't find a DM called \"{v}\".": "Yksityisviestiä nimeltä \"{v}\" ei löytynyt.",
@@ -1276,8 +1416,15 @@
   "Couldn't find that message (it may have been deleted).": "Viestiä ei löytynyt (se on voitu poistaa).",
   "Couldn't finish linking that account: {e}": "Tilin yhdistäminen ei onnistunut loppuun: {e}",
   "Couldn't generate the template": "Mallin luominen epäonnistui",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "Puheyhteyteen liittyminen epäonnistui: {why}",
   "Couldn't leave the group: {e}": "Ryhmästä poistuminen epäonnistui: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "Tulostaulukkoon liittyminen epäonnistui: {error}",
+  "Couldn't join voice: {why}": "Puheyhteyteen liittyminen epäonnistui: {why}",
+  "Couldn't leave the group: {e}": "Ryhmästä poistuminen epäonnistui: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "Tulostaulukosta poistuminen epäonnistui. Yritä myöhemmin uudelleen.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Couldn't leave the server: {e}": "Palvelimelta poistuminen epäonnistui: {e}",
   "Couldn't load commands: {error}": "Komentojen lataaminen epäonnistui: {error}",
   "Couldn't load messages: {error}": "Viestien lataaminen epäonnistui: {error}",
@@ -1290,6 +1437,10 @@
   "Couldn't load the first message in this thread.": "Tämän ketjun ensimmäistä viestiä ei voitu ladata.",
   "Couldn't load the full profile: {error}": "Koko profiilin lataaminen epäonnistui: {error}",
   "Couldn't load the language ({e})": "Kielen avaaminen epäonnistui ({e})",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "Tulostaulukon lataaminen epäonnistui.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Couldn't load the members: {error}": "Jäseniä ei voitu ladata: {error}",
   "Couldn't load the members: {e}": "Jäsenten lataaminen epäonnistui: {e}",
   "Couldn't load the posts: {e}": "Julkaisujen lataaminen epäonnistui: {e}",
@@ -1523,11 +1674,19 @@
   "Decline": "Hylkää",
   "Decline incoming call": "Hylkää puhelu",
   "Decoder:": "Dekooderi:",
+<<<<<<< HEAD
+=======
+  "Decoration Applied": "Koriste otettu käyttöön",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Deep voice": "Matala ääni",
   "Default": "Oletus",
   "Default Keybinds": "Oletusnäppäinkomennot",
   "Default Permissions": "Oletusoikeudet",
   "Default Themes": "Oletusteemat",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "Käyttäjän oletusäänenvoimakkuus",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Default colours (no gradient)": "Oletusvärit (ei liukuväriä)",
   "Default notifications to only @mentions": "Oletusilmoituksiksi vain @maininnat",
   "Default server settings": "Palvelimen oletusasetukset",
@@ -1554,6 +1713,10 @@
   "Delete Template": "Poista malli",
   "Delete Thread": "Poista ketju",
   "Delete Webhook": "Webhookin poisto",
+<<<<<<< HEAD
+=======
+  "Delete message": "Poista viesti",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Delete preset": "Poista esiasetus",
   "Delete this channel for good?": "Poistetaanko tämä kanava pysyvästi?",
   "Delete this rule?": "Poistetaanko tämä sääntö?",
@@ -1621,6 +1784,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discord ei vastannut liittymiseen (ei käyttöoikeutta vai onko kanava täynnä?)",
   "Discord didn't apply the Boost: {e}": "Discord ei ottanut nostatusta käyttöön: {e}",
   "Discord didn't assign a voice server": "Discord ei määrittänyt puhepalvelinta",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discord ei vahvistanut tiliäsi",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Discord didn't count that watch time: {e}": "Discord ei laskenut tuota katseluaikaa: {e}",
   "Discord didn't disable {title}: {e}": "Discord ei poistanut käytöstä kohdetta {title}: {e}",
   "Discord didn't enable {title}: {e}": "Discord ei ottanut käyttöön kohdetta {title}: {e}",
@@ -1632,7 +1799,14 @@
   "Discord ended this session. Log in again.": "Discord päätti tämän istunnon. Kirjaudu sisään uudelleen.",
   "Discord ended {name}'s session. Log in again.": "Discord päätti käyttäjän {name} istunnon. Kirjaudu sisään uudelleen.",
   "Discord ended {name}'s session. Look for an email from Discord: it may want a new password.": "Discord päätti käyttäjän {name} istunnon. Etsi sähköpostia Discordilta: se saattaa haluta uuden salasanan.",
+<<<<<<< HEAD
   "Discord has signed accounts out right after this step in RustCord. Doing it in Discord's own app is safer.": "Discord on kirjannut tilejä ulos heti tämän vaiheen jälkeen RustCordissa. Se on turvallisempaa tehdä Discordin omassa sovelluksessa.",
+=======
+  "Discord has limited your access to some features. Please check for system messages from Discord with more information.": "Discord on rajoittanut joidenkin ominaisuuksien käyttöäsi. Katso lisätietoja Discordin järjestelmäviesteistä.",
+  "Discord has new password requirements. Please update your password now.": "Discordin salasanavaatimukset ovat uudistuneet. Päivitä salasanasi nyt.",
+  "Discord has signed accounts out right after this step in RustCord. Doing it in Discord's own app is safer.": "Discord on kirjannut tilejä ulos heti tämän vaiheen jälkeen RustCordissa. Se on turvallisempaa tehdä Discordin omassa sovelluksessa.",
+  "Discord has suspended your access to Quests until {date}.": "Discord on estänyt pääsysi tehtäviin {date} asti.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Discord is still getting this server's member list ready. Try again in a moment.": "Discord valmistelee vielä tämän palvelimen jäsenluetteloa. Yritä hetken kuluttua uudelleen.",
   "Discord is still indexing this server's members…": "Discord indeksoi vielä tämän palvelimen jäseniä…",
   "Discord lists this website as a scam or as harmful in another way. Don't sign in, pay or download anything there.": "Discord on listannut tämän sivuston huijaukseksi tai muuten haitalliseksi. Älä kirjaudu, maksa tai lataa siellä mitään.",
@@ -1646,14 +1820,23 @@
   "Discord turned on end-to-end encryption for this Stage; rejoin the call": "Discord otti päästä päähän -salauksen käyttöön tällä esityskanavalla; liity puheluun uudelleen",
   "Discord waits 10 minutes. 0 never turns it to Idle.": "Discord odottaa 10 minuuttia. 0 ei koskaan vaihda tilaksi Toimeton.",
   "Discord wanted a captcha": "Discord vaati captchan",
+<<<<<<< HEAD
   "Discord wants a captcha for this message, and RustCord couldn't complete it. Try again, or send it once from Discord itself.": "Discord vaatii captchan tälle viestille, eikä RustCord pystynyt suorittamaan sitä. Yritä uudelleen tai lähetä viesti kerran Discordista itsestään.",
   "Discord wants a new password": "Discord haluaa uuden salasanan",
   "Discord wants a security key or a texted code for this, which RustCord can't do: make this change on discord.com.": "Discord vaatii tähän suojausavaimen tai tekstiviestikoodin, mitä RustCord ei osaa: tee tämä muutos osoitteessa discord.com.",
   "Discord wants your two-factor code to change this, which RustCord can't ask for yet. Change it on discord.com. ({e})": "Discord vaatii kaksivaiheisen tunnistuskoodisi tämän muuttamiseen, mitä RustCord ei vielä osaa kysyä. Muuta se osoitteessa discord.com. ({e})",
+=======
+  "Discord wants a new password": "Discord haluaa uuden salasanan",
+  "Discord wants a passkey or security key for this, which RustCord can't use on this device: make this change on discord.com.": "Discord vaatii tähän pääsyavaimen tai suojausavaimen, jota RustCord ei voi käyttää tällä laitteella: tee tämä muutos osoitteessa discord.com.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Discord will automatically scan and delete media sent in this server that contains explicit content.": "Discord skannaa ja poistaa automaattisesti tällä palvelimella lähetetyn median, joka sisältää selvästi aikuisille tarkoitettua sisältöä.",
   "Discord will never ask you for your password or account token.": "Discord ei koskaan kysy salasanaasi tai tilisi tunnusta.",
   "Discord won't let this account log in until its password is changed.": "Discord ei salli kirjautumista tälle tilille, ennen kuin sen salasana vaihdetaan.",
   "Discord's login page didn't load. Check your internet connection, and that discord.com opens in your browser.": "Discordin kirjautumissivu ei latautunut. Tarkista internetyhteytesi ja että discord.com avautuu selaimessasi.",
+<<<<<<< HEAD
+=======
+  "Discord's login page is still empty. The version of {engine} on this computer may be too old for it: update it, then start RustCord again.": "Discordin kirjautumissivu on yhä tyhjä. Tämän tietokoneen {engine}-versio voi olla sille liian vanha: päivitä se ja käynnistä RustCord uudelleen.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Discord's login page is taking a long time to load. If it stays empty, check that discord.com opens in your browser.": "Discordin kirjautumissivun lataaminen kestää kauan. Jos se jää tyhjäksi, tarkista, että discord.com avautuu selaimessasi.",
   "Discord's login page needs Microsoft's WebView2 Runtime, which isn't on this PC. Install it, then choose Try Again.": "Discordin kirjautumissivu tarvitsee Microsoftin WebView2 Runtimen, jota tässä tietokoneessa ei ole. Asenna se ja valitse sitten Yritä uudelleen.",
   "Discord's member search didn't answer ({e}). Showing the members RustCord has seen here instead.": "Discordin jäsenhaku ei vastannut ({e}). Näytetään sen sijaan jäsenet, jotka RustCord on nähnyt täällä.",
@@ -1681,6 +1864,10 @@
   "Do not filter": "Älä suodata",
   "Do you want to also end the Stage?": "Haluatko myös päättää esityksen?",
   "Does not repeat": "Ei toistu",
+<<<<<<< HEAD
+=======
+  "Does the clicking for Quests: \"Watch All\" on the Quests page plays all your video quests one after the other, and finished quests are claimed by themselves. It fakes nothing, because Discord takes Quests away from accounts that do. Discord doesn't allow automating an account, so using this is at your own risk.": "Hoitaa tehtävien napsauttelut: Tehtävät-sivun ”Katso kaikki” toistaa kaikki videotehtäväsi yksi kerrallaan, ja valmiit tehtävät lunastetaan itsestään. Se ei huijaa mitään, sillä Discord vie tehtävät tileiltä, jotka huijaavat. Discord ei salli tilin automatisointia, joten käytät tätä omalla vastuullasi.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Does the same by itself while this PC runs on its battery.": "Tekee saman itsestään, kun tämä tietokone toimii akulla.",
   "Domain": "Toimialue",
   "Don't Delete Any": "Älä poista mitään",
@@ -1703,8 +1890,15 @@
   "Double click replies": "Kaksoisnapsautus vastaa",
   "Double clicks do nothing unless Ctrl or Shift is held.": "Kaksoisnapsautus ei tee mitään, ellei Ctrl tai Shift ole pohjassa.",
   "Double ring": "Kaksoisrengas",
+<<<<<<< HEAD
   "Double-click a message to reply to it, or to edit it when it's yours. Hold Backspace and click one to delete it.": "Kaksoisnapsauta viestiä vastataksesi siihen tai muokataksesi sitä, jos se on omasi. Poista viesti pitämällä Backspace pohjassa ja napsauttamalla sitä.",
   "Double-click someone's message to reply to it.": "Vastaa toisen viestiin kaksoisnapsauttamalla sitä.",
+=======
+  "Double-Click for Full Screen": "Kaksoisnapsautus avaa koko ruudun",
+  "Double-click a message to reply to it, or to edit it when it's yours. Hold Backspace and click one to delete it.": "Kaksoisnapsauta viestiä vastataksesi siihen tai muokataksesi sitä, jos se on omasi. Poista viesti pitämällä Backspace pohjassa ja napsauttamalla sitä.",
+  "Double-click someone's message to reply to it.": "Vastaa toisen viestiin kaksoisnapsauttamalla sitä.",
+  "Double-click the big stream or camera in a call to fill the screen. With this off, a click for Grid View doesn't wait for a second one.": "Kaksoisnapsauta puhelun isoa striimiä tai kameraa, niin se täyttää näytön. Kun tämä on pois päältä, napsautus ruudukkonäkymään ei odota toista napsautusta.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Double-click your own message to edit it.": "Muokkaa omaa viestiäsi kaksoisnapsauttamalla sitä.",
   "Download": "Lataa",
   "Download ICS file": "Lataa ICS-tiedosto",
@@ -1845,6 +2039,11 @@
   "Enjoy more stickers and other perks by boosting your server to Level 1. Each Level unlocks more sticker slots and new benefits for everyone.": "Avaa lisää tarroja (ja muita etuja) käyttöön nostattamalla palvelimesi tasolle 1. Jokainen taso avaa käyttöön lisää tarrapaikkoja ja uusia etuja kaikille.",
   "Enjoy sweet discounts on any—or every!—item at the Shop.": "Hyödynnä makeat alennukset kaikista kaupan tuotteista.",
   "Enjoy {orbsCount} Orbs every month, just for having Nitro.": "Saat joka kuukausi {orbsCount} Orbsia pelkästään siitä, että sinulla on Nitro.",
+<<<<<<< HEAD
+=======
+  "Enter Discord Auth Code": "Syötä Discordin todennuskoodi",
+  "Enter Discord Backup Code": "Syötä Discordin varakoodi",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Enter a choice": "Kirjoita vaihtoehto",
   "Enter a description... (optional)": "Kirjoita kuvaus... (valinnainen)",
   "Enter a location": "Anna sijainti",
@@ -1875,10 +2074,18 @@
   "Event Topic": "Tapahtuman aihe",
   "Events": "Tapahtumat",
   "Events Permissions": "Tapahtuman käyttöoikeudet",
+<<<<<<< HEAD
+=======
+  "Every average counts here, also those below 10 MB.": "Tässä lasketaan jokainen keskiarvo, myös alle 10 Mt:n.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Every day": "Joka päivä",
   "Every other {weekday}": "Joka toinen {weekday}",
   "Every role is here already. Type to find members.": "Kaikki roolit ovat jo täällä. Kirjoita etsiäksesi jäseniä.",
   "Every weekday (Monday to Friday)": "Joka arkipäivä (maanantaista perjantaihin)",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "Kaikki, jotka avaavat tämän sivun, näkevät silloin:",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Everyone": "Kaikki",
   "Everyone welcome {who}!": "Toivotetaan {who} tervetulleeksi!",
   "Everything in Basic, plus": "Kaikki Basicin edut sekä",
@@ -1895,11 +2102,19 @@
   "Expires in 1 hour": "Vanhenee 1 tunnin kuluttua",
   "Expires in {n} hours": "Vanhenee {n} tunnin kuluttua",
   "Expires {date}": "Päättyy {date}",
+<<<<<<< HEAD
+=======
+  "Expiring Soon": "Vanhenee pian",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Explore Discoverable Servers": "Selaa löydettäviä palvelimia",
   "Explore Orbs Shop": "Tutustu Orbs-kauppaan",
   "Explore What's New": "Tutustu uuteen tarjontaan",
   "Explore all the ways to personalize your profile including animated avatars, color themes, and per-server profiles.": "Tutustu tapoihin tehdä profiilistasi yksilöllinen esimerkiksi animoidulla avatarilla, väriteemoilla ja palvelinkohtaisilla profiileilla.",
   "Explore the Server": "Tutustu palvelimeen",
+<<<<<<< HEAD
+=======
+  "Explore the Shop": "Tutustu kauppaan",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Export": "Vie",
   "Export Chat": "Vie keskustelu",
   "Export Chat…": "Vie keskustelu…",
@@ -2105,6 +2320,10 @@
   "Get direct updates about new features built for communities from Discord.": "Tilaa Discordilta tuoreet tiedotteet uusista yhteisöille suunnatuista toiminnoista.",
   "Get help": "Avaa ohjeet",
   "Get it from the releases page.": "Lataa se julkaisusivulta.",
+<<<<<<< HEAD
+=======
+  "Get space without letting them know": "Ota välimatkaa ilman, että käyttäjä saa tietää siitä",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Get the RustCord badge: show other RustCord users that you use RustCord, and see theirs.": "Hanki RustCord-merkki: näytä muille RustCordin käyttäjille, että käytät RustCordia, ja katso heidän merkkinsä.",
   "Get the party started by uploading a sound": "Aloita bileet lataamalla äänitallenne palvelimelle",
   "Get this cool badge for being a Nitro subscriber.": "Saat tämän siistin merkin Nitro-tilaajana.",
@@ -2194,6 +2413,10 @@
   "Health: {n}": "Terveys: {n}",
   "Hear your own microphone while you're in a call.": "Kuule oma mikrofonisi puhelussa ollessasi.",
   "Hebrew": "heprea",
+<<<<<<< HEAD
+=======
+  "Hebrew and Arabic.": "Heprea ja arabia.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Heck Yeah! Add to Library": "Ilman muuta! Lisää kirjastoon",
   "Held back first: {held} (rate limits / history pacing)": "Pidätetty ensin: {held} (nopeusrajoitukset / historian rytmitys)",
   "Help": "Ohjeet",
@@ -2209,6 +2432,10 @@
   "Hexagon": "Kuusikulmio",
   "Hey {me}! This is where your server can offer members roles and downloads.": "Hei {me}! Täällä palvelimesi voi tarjota jäsenille rooleja ja latauksia.",
   "Hey, just double-checking that you want to pin this message to {place} for posterity and greatness?": "Haluatko varmasti kiinnittää tämän viestin paikkaan {place} jälkipolville ja suuruudelle?",
+<<<<<<< HEAD
+=======
+  "Hey, something looks off with your account so we limited your access, but sometimes we make mistakes.": "Hei, tililläsi näyttäisi tapahtuvan jotakin hämärää, joten olemme rajoittaneet tilisi käyttöä. Tässä voi toki olla kyse meidänkin virheestä.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Hidden; Use copy button": "Piilotettu; Käytä kopioi-painiketta",
   "Hide": "Piilota",
   "Hide After Inactivity": "Piilota passiivisuuden jälkeen",
@@ -2233,6 +2460,10 @@
   "Hide message requests count": "Piilota viestipyyntöjen määrä",
   "Hide messages from users you have ignored as well as blocked users.": "Piilota estettyjen lisäksi myös hylkäämiesi käyttäjien viestit.",
   "Hide my personal information, such as email, connected accounts and notes": "Piilota henkilötietoni, kuten sähköposti, yhdistetyt tilit ja muistiinpanot",
+<<<<<<< HEAD
+=======
+  "Hide password": "Piilota salasana",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Hide presence if Spotify is running": "Piilota tilatieto, jos Spotify on käynnissä",
   "Hide presence if you have any other presence": "Piilota tilatieto, jos sinulla on mikä tahansa muu",
   "Hide stream preview": "Piilota striimin esikatselu",
@@ -2284,8 +2515,15 @@
   "How long they should be timed out for": "Kuinka pitkäksi aikaa heidät asetetaan jäähylle",
   "How long this message took to reach Discord": "Kuinka kauan tällä viestillä kesti saapua Discordiin",
   "How long you have to be away from your computer before your phone gets the notifications instead.": "Kuinka kauan sinun on oltava poissa tietokoneelta, ennen kuin puhelimesi saa ilmoitukset sen sijaan.",
+<<<<<<< HEAD
   "How loud it speaks, in percent.": "Kuinka kovaa se puhuu, prosentteina.",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Kuinka kovaa viestiäänet, saapuvat puhelut ja puheluäänet soivat. Puheluiden äänet pitävät oman äänenvoimakkuutensa.",
+=======
+  "How long your microphone stays on after you let go of the shortcut, so the end of a sentence isn't cut off.": "Kuinka kauan mikrofoni pysyy päällä, kun päästät pikanäppäimen, jotta lauseen loppu ei katkea.",
+  "How loud it speaks, in percent.": "Kuinka kovaa se puhuu, prosentteina.",
+  "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "Kuinka kovaa viestiäänet, saapuvat puhelut ja puheluäänet soivat. Puheluiden äänet pitävät oman äänenvoimakkuutensa.",
+  "How loud people in calls are until you change their own User Volume.": "Kuinka kovaa ihmiset kuuluvat puheluissa, kunnes muutat yksittäisen käyttäjän äänenvoimakkuutta.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "Kuinka kovaa mikrofonisi kautta lähetetyt äänet soivat, prosentteina. Myös äänen oma voimakkuus ja Äänipankin äänenvoimakkuus vaikuttavat.",
   "How loud the application's audio sent through your mic is, in percent.": "Kuinka kovaa mikrofonisi kautta lähetetty sovelluksen ääni kuuluu, prosentteina.",
   "How many are in the party. Only shown when Playing; set both party fields.": "Kuinka monta ryhmässä on. Näkyy vain tyypillä Pelaa; täytä molemmat ryhmäkentät.",
@@ -2308,6 +2546,10 @@
   "I agree and understand": "Ymmärrän ja hyväksyn",
   "I have read and agree to the rules": "Olen lukenut säännöt ja hyväksyn ne",
   "I'm not ready yet": "En ole vielä valmis",
+<<<<<<< HEAD
+=======
+  "I'm sure, use a backup code": "Olen varma, käytä varakoodi",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "IMAGE": "kuva",
   "INACTIVE CHANNEL": "Poissa olevien kanava",
   "INACTIVE TIME-OUT": "Poissaolon aikakatkaisu",
@@ -2329,21 +2571,38 @@
   "If you choose to disable this perk, {title} will be removed from all members.": "Jos valitset tämän edun poistettavaksi käytöstä, {title} poistetaan kaikilta jäseniltä.",
   "If you didn't change your password or log out your devices yourself, Discord may have suspended the account.": "Jos et itse vaihtanut salasanaasi tai kirjannut laitteitasi ulos, Discord on ehkä jäädyttänyt tilin.",
   "If you discard, you can start a new application from an invite link.": "Jos hylkäät, voit aloittaa hakemuksen täyttämisen uudelleen kutsulinkin kautta.",
+<<<<<<< HEAD
   "If you need a copy of your personal data from your account's entire history, you can get it here.": "Jos tarvitset kopion henkilötiedoistasi tilisi koko historiasta, voit hankkia sen täältä.",
   "If you want to claim this gift for yourself, go right ahead. We won't judge :)": "Jos haluat lunastaa tämän itsellesi, anna mennä! Me emme tuomitse :)",
   "If you want to join in the future, you’ll have to apply again.": "Sinun on lähetettävä hakemus uudelleen, jos haluat liittyä myöhemmin.",
   "Ignore": "Hylkää",
+=======
+  "If you do not have access to any other methods, the button below will activate in {countdown} seconds.": "Mikäli et voi käyttää mitään muuta menetelmää, alla oleva painike aktivoituu {countdown} s kuluttua.",
+  "If you do not have access to any other methods, use the other button below to proceed.": "Mikäli et voi käyttää mitään muuta menetelmää, jatka alla olevaa painiketta käyttämällä.",
+  "If you have access to any of your other methods, select “Verify with something else” to go back.": "Jos voit käyttää jotakin muuta todennusmenetelmää, siirry takaisin valitsemalla Todenna jollakin muulla.",
+  "If you need a copy of your personal data from your account's entire history, you can get it here.": "Jos tarvitset kopion henkilötiedoistasi tilisi koko historiasta, voit hankkia sen täältä.",
+  "If you want to claim this gift for yourself, go right ahead. We won't judge :)": "Jos haluat lunastaa tämän itsellesi, anna mennä! Me emme tuomitse :)",
+  "If you want to join in the future, you’ll have to apply again.": "Sinun on lähetettävä hakemus uudelleen, jos haluat liittyä myöhemmin.",
+  "Ignore": "Ohita",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Ignore & Block": "Ohita ja estä",
   "Ignore bots": "Ohita botit",
   "Ignore my messages": "Ohita omat viestini",
   "Ignore yourself": "Ohita itsesi",
+<<<<<<< HEAD
+=======
+  "Ignore {username}": "Ohita {username}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Ignored": "Ohitettu",
   "Ignored accounts": "Ohitetut tilit",
   "Ignored channels": "Ohitetut kanavat",
   "Ignored message": "Hylätty viesti",
   "Ignored servers": "Ohitetut palvelimet",
   "Ignored users": "Ohitetut käyttäjät",
+<<<<<<< HEAD
   "Image": "Kuva",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Image Copied!": "Kuva kopioitu!",
   "Image Saved": "Kuva tallennettu",
   "Images": "Kuvat",
@@ -2371,6 +2630,10 @@
   "In voice": "Puhekanavalla",
   "In voice: {channel} ({server})": "Puhekanavalla: {channel} ({server})",
   "In your server, go to Server Settings to start customizing {title}": "Aloita edun {title} mukauttaminen siirtymällä palvelimesi palvelinasetuksiin",
+<<<<<<< HEAD
+=======
+  "In-Game Rewards": "Pelinsisäiset palkinnot",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Inactive": "Ei käytössä",
   "Inbox": "Saapuneet",
   "Include @everyone mentions": "Sisällytä @everyone-maininnat",
@@ -2414,6 +2677,10 @@
   "Invalid Invite": "Virheellinen kutsu",
   "Invalid file type. File must be {types}.": "Virheellinen tiedostotyyppi. Tiedoston on oltava {types}.",
   "Invalid or overly complex regular expression.": "Virheellinen tai liian monimutkainen säännöllinen lauseke.",
+<<<<<<< HEAD
+=======
+  "Invalid two-factor code": "Virheellinen kaksivaiheinen koodi",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Invisible": "Näkymätön",
   "Invite": "Kutsu",
   "Invite Only": "Vain kutsusta",
@@ -2474,9 +2741,17 @@
   "Join a Server": "Liity palvelimelle",
   "Join a voice channel to stream.": "Liity puhekanavalle striimataksesi.",
   "Join a voice channel to use the soundboard.": "Liity puhekanavalle käyttääksesi äänipankkia.",
+<<<<<<< HEAD
   "Join group DMs for you": "Liittyminen ryhmäkeskusteluihin puolestasi",
   "Join method not available": "Liittymismenetelmä ei käytettävissä",
   "Join servers for you": "Liittyminen palvelimille puolestasi",
+=======
+  "Join and Leave Volume": "Liittymisen ja poistumisen äänenvoimakkuus",
+  "Join group DMs for you": "Liittyminen ryhmäkeskusteluihin puolestasi",
+  "Join method not available": "Liittymismenetelmä ei käytettävissä",
+  "Join servers for you": "Liittyminen palvelimille puolestasi",
+  "Join the RAM Leaderboard?": "Liitytäänkö RAM-tulostaulukkoon?",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Join the RustCord community": "Liity RustCordin yhteisöön",
   "Join the speakers in {stageChannelHook}": "Liity puhujien joukkoon kanavalla {stageChannelHook}",
   "Join the voice channel to watch.": "Liity puhekanavalle katsoaksesi.",
@@ -2510,6 +2785,10 @@
   "Keep messages after they're deleted.": "Säilytä viestit poistamisen jälkeen.",
   "Keep pop-up notifications on screen for at least this long. Notifications that already stay longer are unaffected.": "Pidä ponnahdusilmoitukset ruudulla vähintään näin pitkään. Tämä ei vaikuta pidempään näkyviin ilmoituksiin.",
   "Keep standalone image and GIF links visible above their previews.": "Pidä erilliset kuva- ja GIF-linkit näkyvissä esikatselujen yläpuolella.",
+<<<<<<< HEAD
+=======
+  "Keep the fun going and check out the game!": "Pidä hauskanpito käynnissä ja tutustu peliin!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Keep the original text and show the translation under it, as Vencord does. Off, the translation takes the text's place, marked as translated, until you show the original again.": "Säilytä alkuperäinen teksti ja näytä käännös sen alla, kuten Vencord. Pois päältä käännös tulee tekstin tilalle käännetyksi merkittynä, kunnes näytät alkuperäisen uudelleen.",
   "Keep the servers in the server list too": "Pidä palvelimet myös palvelinluettelossa",
   "Keep typing indicator dots still without disabling typing indicators.": "Pidä kirjoitusilmaisimen pisteet paikallaan poistamatta ilmaisinta käytöstä.",
@@ -2573,6 +2852,10 @@
   "Leave Server": "Poistu palvelimelta",
   "Leave Thread": "Poistu ketjusta",
   "Leave calls when alone": "Poistu puheluista yksin jäädessä",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "Poistutaanko RAM-tulostaulukosta?",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Leave the Stage": "Poistu esityksestä",
   "Leave the names in servers alone.": "Jätä palvelinten nimet ennalleen.",
   "Leave voice?": "Poistutaanko puhekanavalta?",
@@ -2633,7 +2916,10 @@
   "Loading members…": "Ladataan jäseniä…",
   "Loading options failed": "Vaihtoehtojen lataaminen epäonnistui",
   "Loading the theme's wallpaper…": "Ladataan teeman taustakuvaa…",
+<<<<<<< HEAD
   "Loading the video…": "Ladataan videota…",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Loading your account standing...": "Ladataan tilisi asemaa...",
   "Loading your playlists…": "Ladataan soittolistojasi…",
   "Loading {src}…": "Ladataan: {src}…",
@@ -2668,6 +2954,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "Etsitkö palvelinkohtaisia asetuksia? Avaa palvelimen valikko ja valitse Tietosuoja-asetukset.",
   "Looking for text…": "Etsitään tekstiä…",
   "Looks like you already claimed this gift.": "Olet nähtävästi jo lunastanut tämän lahjan.",
+<<<<<<< HEAD
+=======
+  "Looks like you're in another voice channel. Are you sure you want to switch to {channel}?": "Olet toisella puhekanavalla. Haluatko varmasti vaihtaa kanavalle {channel}?",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Lottie stickers can't be sent as FakeNitro links.": "Lottie-tarroja ei voi lähettää FakeNitro-linkkeinä.",
   "Low": "Matala",
   "Luminary": "Valopää",
@@ -2757,6 +3047,10 @@
   "Maximum video height": "Videon enimmäiskorkeus",
   "May contain sensitive content": "Saattaa sisältää arkaluonteista sisältöä",
   "Measuring ping…": "Mitataan viivettä…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "Muistinkäyttöäsi mitataan",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Measuring…": "Mitataan…",
   "Media": "Media",
   "Media, Files and Links": "Media, tiedostot ja linkit",
@@ -2831,6 +3125,10 @@
   "Message user": "Lähetä käyttäjälle viesti",
   "Message {name}": "Lähetä viesti: {name}",
   "Messages": "Viestit",
+<<<<<<< HEAD
+=======
+  "Messages and profiles can be reported from their menus, with Discord's own form.": "Viestejä ja profiileja voi ilmoittaa niiden valikosta Discordin omalla lomakkeella.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Messages in server channels": "Palvelimen kanavien viestit",
   "Messages older than 10 days": "Yli 10 päivää vanhat viestit",
   "Messages or any content": "Viestit tai muu sisältö",
@@ -2887,7 +3185,13 @@
   "More Options": "Lisää asetuksia",
   "More filters": "Lisää suodattimia",
   "More than {lines} lines": "Yli {lines} riviä",
+<<<<<<< HEAD
   "Most Popular": "Suosituin",
+=======
+  "More you can do": "Lisää mahdollisuuksia",
+  "Most Popular": "Suosituin",
+  "Most Recent": "Uusimmat",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Most Relevant": "Osuvimmat",
   "Most in RAM since it started": "Eniten RAM-muistissa käynnistyksen jälkeen",
   "Mouse 4": "Hiiri 4",
@@ -2906,6 +3210,10 @@
   "Move to...": "Siirrä...",
   "Moving Colours": "Liikkuvat värit",
   "Multi-Factor Authentication": "Monivaiheinen todennus",
+<<<<<<< HEAD
+=======
+  "Multi-factor authentication cancelled": "Monivaiheinen todennus peruutettu",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Multiple Choice": "Monivalinta",
   "Music": "Musiikki",
   "Must also be a member of this server for longer than 10 minutes.": "Käyttäjän on lisäksi oltava ollut palvelimen jäsen pitempään kuin 10 minuuttia.",
@@ -2923,10 +3231,20 @@
   "Mute Server": "Mykistä palvelin",
   "Mute Soundboard": "Mykistä äänitaulu",
   "Mute Thread": "Mykistä ketju",
+<<<<<<< HEAD
   "Mute duration": "Mykistyksen kesto",
   "Mute stream audio": "Mykistä striimin äänet",
   "Mute {name}": "Mykistä {name}",
   "Mute, deafen and more": "Mykistys, hiljennys ja paljon muuta",
+=======
+  "Mute and Deafen Volume": "Mykistyksen ja hiljennyksen äänenvoimakkuus",
+  "Mute duration": "Mykistyksen kesto",
+  "Mute stream audio": "Mykistä striimin äänet",
+  "Mute {name}": "Mykistä {name}",
+  "Mute {username}": "Mykistä {username}",
+  "Mute, deafen and more": "Mykistys, hiljennys ja paljon muuta",
+  "Muted": "Mykistetty",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Muted channels too": "Myös mykistetyt kanavat",
   "Muted until {when}": "Mykistetty {when} asti",
   "Muting a server prevents unread indicators and notifications from appearing unless you are mentioned.": "Palvelimen mykistys estää ilmoitukset lukemattomista viesteistä ja huomautuksista, joissa sinua ei mainita.",
@@ -3120,8 +3438,16 @@
   "No unused Boosts": "Ei käyttämättömiä nostatuksia",
   "No widgets on screen": "Ei pienoisohjelmia ruudulla",
   "No, just disconnect quietly": "Ei, katkaise yhteys hiljaa",
+<<<<<<< HEAD
   "Noice!": "Siistiä!",
   "Noise Suppression": "Kohinanvaimennus",
+=======
+  "Nobody yet": "Ei vielä ketään",
+  "Noice!": "Siistiä!",
+  "Noise Suppression": "Kohinanvaimennus",
+  "Noise Suppression off": "Kohinanvaimennus pois päältä",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "Kohinanvaimennus poistettiin käytöstä, joten profiilia ei ole valittu. Mikrofonisi ääni lähetetään edelleen vain, kun se ylittää syötön herkkyyden tason.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "None": "Ei mitään",
   "None of your servers has a tag yet.": "Millään palvelimellasi ei ole vielä tunnistetta.",
   "Normal": "Normaali",
@@ -3208,6 +3534,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "Joillakin tietokoneilla Windows ei pysty kaappaamaan peliä yksinomaisessa koko näytön tilassa, ja striimisi jäätyy. Silloin RustCord tekee pelin ikkunasta yhden pikselin korkeamman striimauksen ajaksi, jotta Windows voi kaapata sen. Tämä voi viedä peliltä hieman suorituskykyä.",
   "On the desktop app": "Työpöytäsovelluksessa",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "Tarra-animaatiot näytetään työpöytäsovelluksessa, kun osoitinta pidetään tarran kohdalla tai tarra valitaan. Mobiilisovelluksessa tarra-animaatiot näytetään, kun tarraa painetaan pitkään.",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "Vaikuttaa ilmoitusten äänenvoimakkuuden lisäksi. Striimien alkaminen ja päättyminen lasketaan liittymiseksi ja poistumiseksi, radiopuhelintila mykistykseksi ja hiljennykseksi.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "On until you turn it off.": "Päällä, kunnes kytket sen pois.",
   "On until {time}.": "Päällä {time} asti.",
   "Once moderators begin moderating, you can moderate the moderation here.": "Kun valvojat aloittavat valvomisen, voit valvoa heidän valvomistaan täällä.",
@@ -3320,6 +3650,10 @@
   "Or send an invite link to a friend": "Tai lähetä kutsulinkki kaverille",
   "Orange": "Oranssi",
   "Orange Alt": "Oranssi 2",
+<<<<<<< HEAD
+=======
+  "Orbs": "Orbs",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Orbs Eligible": "Orbseilla hankittava",
   "Orbs Exclusive": "Vain Orbseilla",
   "Orbs Shop": "Orbs-kauppa",
@@ -3333,6 +3667,10 @@
   "Other options": "Muut vaihtoehdot",
   "Other requests": "Muut pyynnöt",
   "Otherwise click a filtered message to read it.": "Muuten voit lukea suodatetun viestin napsauttamalla sitä.",
+<<<<<<< HEAD
+=======
+  "Outbound packet loss rate": "Lähtevien pakettien hävikkiaste",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Outgoing Friend Request": "Lähtevä kaveripyyntö",
   "Outgoing Ring": "Lähtevä puhelu",
   "Output Device": "Ulostulolaite",
@@ -3344,7 +3682,10 @@
   "Overview": "Yleiskatsaus",
   "Own Colour": "Oma väri",
   "Own Picture…": "Oma kuva…",
+<<<<<<< HEAD
   "PASSWORD": "Salasana",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "PEOPLE": "Ihmiset",
   "PNG, APNG or GIF, 320x320 px, up to 512 KB.": "PNG, APNG tai GIF, 320x320 px, enintään 512 kt.",
   "POST GUIDELINES": "Julkaisusäännöt",
@@ -3352,6 +3693,10 @@
   "PTT Activate": "Radiopuhelintilan aktivointi",
   "PTT Deactivate": "Radiopuhelintilan peruutus",
   "Packet loss (%)": "Pakettihävikki (%)",
+<<<<<<< HEAD
+=======
+  "Paid Services Terms": "Maksullisten palvelujen ehdot",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Paragraph": "Kappale",
   "Partnered or Verified servers must reach out to the {link} for ownership transfer requests. However, our Partner and Verified Server Programs are currently paused and not able to handle any requests.": "Kumppani- tai vahvistettujen palvelinten on otettava yhteyttä {link} omistajuuden siirtopyynnöissä. Kumppani- ja vahvistettujen palvelinten ohjelmat ovat kuitenkin tällä hetkellä tauolla, eikä pyyntöjä voida käsitellä.",
   "Party size": "Ryhmän koko",
@@ -3458,7 +3803,13 @@
   "Playing {name}": "Pelaa: {name}",
   "Playlists": "Soittolistat",
   "Plays for messages from here that notify you.": "Soi täältä tulevista viesteistä, joista saat ilmoituksen.",
+<<<<<<< HEAD
   "Plays through your mic: the others in the call hear it as your voice.": "Soitetaan mikrofonisi kautta: muut puhelussa kuulevat sen sinun äänenäsi.",
+=======
+  "Plays these quests' videos one after the other": "Toistaa näiden tehtävien videot yksi kerrallaan",
+  "Plays through your mic: the others in the call hear it as your voice.": "Soitetaan mikrofonisi kautta: muut puhelussa kuulevat sen sinun äänenäsi.",
+  "Please check your email and follow the instructions to verify your account.  If you did not receive an email or if it expired, you can resend one.": "Ole hyvä ja tarkista sähköpostisi. Vahvista tilisi sitten toimimalla saamiesi ohjeiden mukaan. Jos et ole saanut sähköpostiviestiä tai se on vanhentunut, voimme lähettää uuden viestin.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Please confirm you're not a robot.": "Vahvistat, ettet olet robotti.",
   "Please make your message of {len} characters shorter. We’ve set the limit at {limit} characters to be courteous to others.": "Yritä lyhentää viestiäsi, se on nyt {len} merkin pituinen. Olemme asettaneet viestien pituusrajan {limit} merkkiin, jotta keskustelu pysyisi ystävällisenä.",
   "Please try again later.": "Yritä myöhemmin uudelleen.",
@@ -3476,6 +3827,10 @@
   "Poll closed": "Kysely suljettu",
   "Pop In": "Palauta",
   "Pop Out": "Irrota",
+<<<<<<< HEAD
+=======
+  "Pop Out Stream": "Siirrä striimi ponnahdusruutuun",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Popouts, menus and dialogs slide and fade as they open and close, like windows do in Windows.": "Ponnahdusikkunat, valikot ja dialogit liukuvat ja häipyvät avautuessaan ja sulkeutuessaan, kuten ikkunat Windowsissa.",
   "Popouts, menus and dialogs slide and fade as they open and close. Off while Reduced Motion is on.": "Ponnahdusikkunat, valikot ja dialogit liukuvat ja häipyvät avautuessaan ja sulkeutuessaan. Pois päältä, kun Vähennetty liike on päällä.",
   "Pops up a preview of your camera every time you turn on video, before anyone else sees it.": "Näyttää esikatselun kamerastasi aina, kun otat videon käyttöön, ennen kuin kukaan muu näkee sen.",
@@ -3503,11 +3858,19 @@
   "Preset": "Esiasetus",
   "Preset name": "Esiasetuksen nimi",
   "Press a key combination (Ctrl or Alt with a key, or an F key), or Esc to cancel. Combinations already in use are ignored.": "Paina näppäinyhdistelmää (Ctrl tai Alt ja jokin näppäin, tai F-näppäin) tai peruuta painamalla Esc. Jo käytössä olevat yhdistelmät ohitetaan.",
+<<<<<<< HEAD
   "Press a key, with or without Shift, Ctrl or Alt, or a side mouse button.": "Paina näppäintä yksin tai yhdessä Shift-, Ctrl- tai Alt-näppäimen kanssa, tai hiiren sivupainiketta.",
+=======
+  "Press a key, or two together, with or without Shift, Ctrl or Alt, or a side mouse button.": "Paina yhtä tai kahta näppäintä yhtä aikaa, Shift-, Ctrl- tai Alt-näppäimen kanssa tai ilman, tai hiiren sivupainiketta.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Press a key…": "Paina näppäintä…",
   "Press play to load the {provider} player": "Lataa {provider}-soitin painamalla toistoa",
   "Press {keybind} to open Discord Overlay": "Avaa Discordin peitetaso painamalla {keybind}",
   "Prevents a member from using text, voice, or other interactions.": "Estää jäsentä käyttämästä teksti- tai puhekeskusteluja tai muita vuorovaikutustoimintoja.",
+<<<<<<< HEAD
+=======
+  "Prevents others from seeing this message": "Estää muita näkemästä tätä viestiä",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Prevents sending typing indicators so others don't see when you're typing.": "Estää kirjoitusilmaisimien lähettämisen, jotta muut eivät näe, kun kirjoitat.",
   "Preview": "Esikatselu",
   "Preview Message": "Esikatsele viesti",
@@ -3567,17 +3930,31 @@
   "Push notification inactive timeout": "Push-ilmoitusten toimettomuusaika",
   "Push to Mute": "Mykistysnäppäin",
   "Push to Talk": "Radiopuhelintila",
+<<<<<<< HEAD
+=======
+  "Push to Talk Release Delay": "Radiopuhelintilan vapautusviive",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Push to Talk uses this key, so this shortcut is off.": "Radiopuhelintila käyttää tätä näppäintä, joten tämä pikanäppäin on pois päältä.",
   "Put a plugin's folder in RustCord's plugins folder, then press Reload.": "Laita lisäosan kansio RustCordin lisäosakansioon ja paina ”Lataa uudelleen”.",
   "Put back what you wrote": "Palauta kirjoittamasi",
   "Put theme files (.css) in RustCord's themes folder, or drop them onto this page.": "Laita teematiedostot (.css) RustCordin teemakansioon tai pudota ne tälle sivulle.",
   "QUESTIONS ({n}/{max})": "Kysymykset ({n}/{max})",
   "Quest Accepted": "Tehtävä hyväksytty",
+<<<<<<< HEAD
   "Quest complete! Claim your reward from the Quests page.": "Tehtävä suoritettu! Lunasta palkintosi Tehtävät-sivulta.",
+=======
+  "Quest Type": "Tehtävätyyppi",
+  "Quest completed!": "Tehtävä suoritettu!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Question": "Kysymys",
   "Question {currentQuestion} of {questionCount}": "Kysymys {currentQuestion}/{questionCount}",
   "Quests": "Tehtävät",
   "Quests Home": "Tehtävien aloitussivu",
+<<<<<<< HEAD
+=======
+  "Quests access suspended": "Pääsy tehtäviin estetty",
+  "Quests from start to finish.": "Tehtävät alusta loppuun.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Quests you claim will show up here.": "Lunastamasi tehtävät näkyvät täällä.",
   "Quick Actions": "Pikatoiminnot",
   "Quick Mention": "Pikamaininta",
@@ -3587,6 +3964,10 @@
   "Quiet text": "Himmeä teksti",
   "Quit RustCord": "Lopeta RustCord",
   "Quote": "Lainaa",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "RAM-tulostaulukko",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "RAM only RustCord is using. This is the figure {monitor} shows.": "Vain RustCordin käyttämä RAM. Tämän luvun {monitor} näyttää.",
   "RARE": "Harvinainen",
   "REGEX PATTERNS": "REGEX-KUVIOT",
@@ -3612,6 +3993,11 @@
   "Random letters": "Satunnaiset kirjaimet",
   "Random name length": "Satunnaisen nimen pituus",
   "Raw Message Data": "Viestin raakatiedot",
+<<<<<<< HEAD
+=======
+  "Re-verify by Email": "Vahvista uudelleen sähköpostilla",
+  "Re-verify by Phone": "Vahvista uudelleen puhelinnumerolla",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "React to Post": "Reagoi foorumiviestiin",
   "React to activity": "Reagoi toimintaan",
   "React to avatar": "Reagoi avatariin",
@@ -3654,6 +4040,10 @@
   "Reconnect": "Yhdistä uudelleen",
   "Reconnecting…": "Yhdistetään uudelleen…",
   "Record Keybind": "Tallenna näppäinkomento",
+<<<<<<< HEAD
+=======
+  "Recorded: {date}": "Kirjattu: {date}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Records every request RustCord sends (to Discord's API, Spotify, and for pictures and media) and lists them live in a window you can keep open while you use RustCord, with how many went out in the last minute. Kept in memory only, never saved, and forgotten when switched off.": "Tallentaa jokaisen RustCordin lähettämän pyynnön (Discordin API:in, Spotifyyn sekä kuville ja medialle) ja listaa ne reaaliajassa ikkunassa, jonka voit pitää auki RustCordia käyttäessäsi, sekä kuinka monta lähti viimeisen minuutin aikana. Säilytetään vain muistissa, ei koskaan tallenneta, ja unohdetaan, kun se kytketään pois päältä.",
   "Rectangle": "Suorakulmio",
   "Red overlay": "Punainen peite",
@@ -3671,6 +4061,10 @@
   "Refresh": "Virkistä",
   "Refresh Cameras": "Virkistä kamerat",
   "Refunded": "Hyvitetty",
+<<<<<<< HEAD
+=======
+  "Regain access here": "Palauta tili käyttöön täällä",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Registered Games": "Rekisteröidyt pelit",
   "Regular": "Tavallinen",
   "Regular expressions": "Säännölliset lausekkeet",
@@ -3787,8 +4181,17 @@
   "Reply to {username}'s avatar": "Vastaa käyttäjän {username} avatariin",
   "Reply to {username}'s status": "Vastaa käyttäjän {username} tilaan",
   "Replying to ": "Vastataan käyttäjälle ",
+<<<<<<< HEAD
   "Report Raid": "Ilmoita hyökkäyksestä",
   "Report a Raid": "Ilmoita hyökkäyksestä",
+=======
+  "Report Category": "Ilmoitusluokka",
+  "Report Message": "Ilmianna viesti",
+  "Report Raid": "Ilmoita hyökkäyksestä",
+  "Report User Profile": "Ilmianna käyttäjäprofiili",
+  "Report a Raid": "Ilmoita hyökkäyksestä",
+  "Report to Discord.": "Ilmoita Discordille.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Represent your favorite server, everywhere you go on Discord.": "Edusta suosikkipalvelintasi kaikkialla Discordissa.",
   "Request": "Tee pyyntö",
   "Request Data": "Pyydä tiedot",
@@ -3805,6 +4208,11 @@
   "Required options": "Pakolliset vaihtoehdot",
   "Required options matching {prefix}": "Pakolliset vaihtoehdot, jotka vastaavat hakua {prefix}",
   "Required. Up to 128 characters.": "Pakollinen. Enintään 128 merkkiä.",
+<<<<<<< HEAD
+=======
+  "Resend Email": "Lähetä sähköposti uudelleen",
+  "Resend SMS?": "Lähetetäänkö tekstiviesti uudestaan?",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Resend Verification Email": "Lähetä vahvistussähköposti uudelleen",
   "Reserved memory (commit)": "Varattu muisti (commit)",
   "Reset": "Palauta",
@@ -3849,7 +4257,14 @@
   "Revoke Ban": "Kumoa porttikielto",
   "Revoke invite": "Mitätöi kutsu",
   "Reward": "Palkinto",
+<<<<<<< HEAD
   "Reward Your Play. Earn through Quests. Spend in the Shop.": "Pelaa palkitsevasti. Ansaitse tehtävistä. Käytä kaupassa.",
+=======
+  "Reward Error": "Palkintovirhe",
+  "Reward Your Play. Earn through Quests. Spend in the Shop.": "Pelaa palkitsevasti. Ansaitse tehtävistä. Käytä kaupassa.",
+  "Reward code hidden. Use copy button.": "Palkintokoodi piilotettu. Käytä kopioi-painiketta.",
+  "Reward: {rewardName}": "Palkinto: {rewardName}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Rich Presence for Last.FM/Listenbrainz": "Rich Presence Last.FM:lle/Listenbrainzille",
   "Rich Presence now: {names}": "Rich Presence nyt: {names}",
   "Right now: {amount}": "Juuri nyt: {amount}",
@@ -3858,7 +4273,13 @@
   "Right-click any message and pick {item}. We'll nudge you here when it's due.": "Napsauta mitä tahansa viestiä hiiren kakkospainikkeella ja valitse {item}. Saat tänne muistutuksen, kun aika koittaa.",
   "Right-click to copy its text": "Kopioi teksti napsauttamalla oikealla",
   "Right-click to copy the address.": "Kopioi osoite napsauttamalla hiiren kakkospainikkeella.",
+<<<<<<< HEAD
   "Ring": "Rengas",
+=======
+  "Right-to-left messages read the right way round, also while you write them.": "Oikealta vasemmalle kirjoitetut viestit näkyvät oikein päin, myös kun kirjoitat niitä.",
+  "Ring": "Rengas",
+  "Ring Volume": "Soittoäänen voimakkuus",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Ring with a glow": "Hehkuva rengas",
   "Ripple": "Väre",
   "Robot": "Robotti",
@@ -3872,6 +4293,10 @@
   "Roles need a name.": "Roolille on annettava nimi.",
   "Romanian": "romania",
   "Romanian, Romania": "romania, Romania",
+<<<<<<< HEAD
+=======
+  "Rotate": "Kierrä",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Round trip {time}": "Edestakainen viive {time}",
   "Rounded Corners": "Pyöristetyt kulmat",
   "Row under the pointer": "Rivi osoittimen alla",
@@ -3885,7 +4310,13 @@
   "RustCord can't edit this picture.": "RustCord ei voi muokata tätä kuvaa.",
   "RustCord can't hear your microphone. Reconnect it, or choose another input device.": "RustCord ei kuule mikrofoniasi. Liitä se uudelleen tai valitse toinen syöttölaite.",
   "RustCord can't open this link.": "RustCord ei voi avata tätä linkkiä.",
+<<<<<<< HEAD
   "RustCord can't play your voice back, because your speakers didn't open. Choose another output device.": "RustCord ei voi toistaa ääntäsi, koska kaiuttimien avaaminen ei onnistunut. Valitse toinen ulostulolaite.",
+=======
+  "RustCord can't play videos on a Mac yet.": "RustCord ei osaa vielä toistaa videoita Macilla.",
+  "RustCord can't play your voice back, because your speakers didn't open. Choose another output device.": "RustCord ei voi toistaa ääntäsi, koska kaiuttimien avaaminen ei onnistunut. Valitse toinen ulostulolaite.",
+  "RustCord can't show this captcha. Do it on discord.com instead.": "RustCord ei voi näyttää tätä captchaa. Tee se sen sijaan osoitteessa discord.com.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "RustCord couldn't save your login in the system's credential store, so you'll have to log in again next time.": "RustCord ei voinut tallentaa kirjautumistasi järjestelmän tunnistetietovarastoon, joten joudut kirjautumaan uudelleen ensi kerralla.",
   "RustCord couldn't save your login, so you'll have to log in again next time. Turn on your desktop's keyring (KDE Wallet or GNOME Keyring) to keep it.": "RustCord ei voinut tallentaa kirjautumistasi, joten joudut kirjautumaan uudelleen ensi kerralla. Ota työpöydän avainrengas (KDE Wallet tai GNOME Keyring) käyttöön säilyttääksesi sen.",
   "RustCord couldn't write that file.": "RustCord ei voinut kirjoittaa tiedostoa.",
@@ -3900,6 +4331,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "RustCord poistui puhelusta, koska olit yksin 5 minuuttia.",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord etsii uusia versioita 5 minuutin välein ja näyttää ylhäällä vihreän painikkeen, kun sellainen on julkaistu. Mitään ei ladata.",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCord ei saa vielä tallentaa näyttöä: salli se kohdassa Järjestelmäasetukset → Tietosuoja ja turvallisuus → Näytön tallennus ja käynnistä RustCord uudelleen",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "RustCord ei mittaa eikä lähetä tätä varten mitään, ennen kuin liityt.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "RustCord now writes its requests to Discord the way a browser does.": "RustCord kirjoittaa nyt pyyntönsä Discordille samalla tavalla kuin selain.",
   "RustCord sends while it hears you speak.": "RustCord lähettää, kun se kuulee sinun puhuvan.",
   "RustCord sends while you speak, above the Input Sensitivity level.": "RustCord lähettää, kun puhut, syötön herkkyyden tason yläpuolella.",
@@ -4038,6 +4473,10 @@
   "Securing connection…": "Suojataan yhteyttä…",
   "Securing…": "Suojataan…",
   "Security Actions": "Turvallisuustoiminnot",
+<<<<<<< HEAD
+=======
+  "See Code": "Katso koodi",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "See Details": "Näytä tiedot",
   "See Thread ›": "Näytä ketju ›",
   "See all changes": "Näytä kaikki muutokset",
@@ -4053,6 +4492,10 @@
   "Select a channel": "Valitse kanava",
   "Select a channel or category…": "Valitse kanava tai luokka...",
   "Select a channel to turn on Activity Alerts.": "Valitse kanava, jolla haluat ottaa toimintohälytykset käyttöön.",
+<<<<<<< HEAD
+=======
+  "Select an account to log in with or add a new one.": "Valitse tili, jolle haluat kirjautua, tai lisää uusi tili.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Select channel": "Valitse kanava",
   "Select emoji": "Valitse emoji",
   "Select emoji skin tone, {tone}": "Valitse emojin ihonsävy, {tone}",
@@ -4064,6 +4507,11 @@
   "Select where you want to share this message.": "Valitse, mihin haluat jakaa tämän viestin.",
   "Select where you want to share this profile.": "Valitse, mihin haluat jakaa tämän profiilin.",
   "Select...": "Valitse...",
+<<<<<<< HEAD
+=======
+  "Selected Message": "Valittu viesti",
+  "Selected User": "Valittu käyttäjä",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Selected row": "Valittu rivi",
   "Selecting a server that isn't in a folder closes every open folder.": "Kun valitset palvelimen, joka ei ole kansiossa, kaikki avoimet kansiot suljetaan.",
   "Sell a download or a role": "Myy lataus tai rooli",
@@ -4077,6 +4525,10 @@
   "Send Messages Silently": "Lähetä viestit hiljaa",
   "Send Messages and Create Posts": "Lähetä viestejä ja luo foorumiviestejä",
   "Send Messages in Threads and Posts": "Lähetä viestejä ketjuihin ja foorumiviesteihin",
+<<<<<<< HEAD
+=======
+  "Send Reaction": "Lähetä reaktio",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Send Text-to-Speech Messages": "Lähetä tekstistä puheeksi ‑viestejä",
   "Send Verification Code": "Lähetä vahvistuskoodi",
   "Send Voice Messages": "Lähetä ääniviestejä",
@@ -4102,7 +4554,13 @@
   "Send your first message": "Lähetä ensimmäinen viestisi",
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "Lähetä mikrofonisi vain, kun pikanäppäintä pidetään painettuna (Puhe ja video → Syöttötila).",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Kaveripyynnöt lähetetään yksi kerrallaan, jotta Discord ei liputa tiliäsi.",
+<<<<<<< HEAD
   "Sends an alert with the flagged message to a channel.": "Lähettää kanavalle hälytyksen liputetun viestin kanssa.",
+=======
+  "Sending...": "Lähetetään…",
+  "Sends an alert with the flagged message to a channel.": "Lähettää kanavalle hälytyksen liputetun viestin kanssa.",
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "Lähettää kaiken, minkä mikrofonisi poimii, syötön herkkyydestä riippumatta.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Sensitive content filters": "Arkaluonteisen sisällön suodattimet",
   "Sent": "Lähetetty",
   "Sent a sticker: {stickerName}": "Tarra lähetetty: {stickerName}",
@@ -4195,6 +4653,10 @@
   "Sexual Content": "Seksuaalista sisältöä",
   "Shake": "Tärinä",
   "Shape": "Muoto",
+<<<<<<< HEAD
+=======
+  "Share All Sound": "Jaa kaikki äänet",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Share Profile": "Jaa profiili",
   "Share Screen": "Jaa näyttö",
   "Share Stream Audio": "Jaa striimin ääni",
@@ -4254,6 +4716,10 @@
   "Show Window Buttons": "Näytä ikkunapainikkeet",
   "Show Windows' own title bar and window frame instead of RustCord's. Some older graphics drivers draw RustCord's out of place (a black bar at the top, clicks landing below the pointer); RustCord switches by itself when it sees that.": "Näytä Windowsin oma otsikkopalkki ja ikkunan kehys RustCordin omien sijaan. Jotkin vanhemmat näytönohjaimen ajurit piirtävät RustCordin omat väärään paikkaan (musta palkki ylhäällä, napsautukset osuvat osoittimen alapuolelle); RustCord vaihtaa itse, kun huomaa sen.",
   "Show a button in the message box": "Näytä painike viestikentässä",
+<<<<<<< HEAD
+=======
+  "Show a confirmation prompt before switching to a different voice channel.": "Näytä vahvistuskehote ennen toiselle puhekanavalle vaihtamista.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Show a small avatar beside each name in the Compact chat display (Accessibility → Chat Message Display).": "Näytä pieni avatar kunkin nimen vieressä Tiivis-chat-näkymässä (Helppokäyttöisyys → Chat-viestien näyttö).",
   "Show album cover": "Näytä albumin kansi",
   "Show album cover. Disabling this will display a placeholder. Useful if your music has inappropriate art": "Näytä albumin kansi. Jos poistat käytöstä, näytetään paikanpidike. Hyödyllinen, jos musiikissasi on sopimattomia kansia",
@@ -4299,6 +4765,10 @@
   "Show original": "Näytä alkuperäinen",
   "Show originals": "Näytä alkuperäiset",
   "Show other users' profile themes": "Näytä muiden käyttäjien profiiliteemat",
+<<<<<<< HEAD
+=======
+  "Show password": "Näytä salasana",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Show personalised messages": "Näytä mukautetut viestit",
   "Show personalised messages on incoming friend requests. If you accept, the message will still appear in your DMs.": "Näytä mukautetut viestit saapuvissa kaveripyynnöissä. Jos hyväksyt, viesti näkyy edelleen yksityisviesteissäsi.",
   "Show platform icons next to author names in chat.": "Näytä alustakuvakkeet kirjoittajien nimien vieressä keskustelussa.",
@@ -4316,6 +4786,10 @@
   "Show stream statistics": "Näytä striimin tilastot",
   "Show text in the font picked in your desktop's settings instead of Discord's. A theme that names a font keeps its own.": "Näyttää tekstin työpöydän asetuksissa valitulla fontilla Discordin fontin sijaan. Teema, joka nimeää fontin, säilyttää omansa.",
   "Show that I use RustCord": "Näytä, että käytän RustCordia",
+<<<<<<< HEAD
+=======
+  "Show the actual server owner crown in chat, member lists and profiles, independently of StaffTag.": "Näyttää palvelimen todellisen omistajan kruunun chatissa, jäsenluetteloissa ja profiileissa StaffTagista riippumatta.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Show the custom activity while this plugin is on.": "Näytä mukautettu toiminta, kun tämä lisäosa on käytössä.",
   "Show the delay in milliseconds instead of seconds.": "Näytä viive millisekunteina sekuntien sijaan.",
   "Show the dots on channels you've muted.": "Näytä pisteet mykistämilläsi kanavilla.",
@@ -4379,6 +4853,10 @@
   "Slovak": "slovakki",
   "Slovenian": "sloveeni",
   "Slow": "Hidas",
+<<<<<<< HEAD
+=======
+  "Slow down! Are you sure?": "Ota rauhassa! Oletko varma?",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Slowest": "Hitain",
   "Slowmode": "Hidastettu tila",
   "Slowmode Immune": "Immuuni hidastetulle tilalle",
@@ -4432,6 +4910,10 @@
   "Sorts direct messages into groups of your own, with names and colours, above the rest of the list. Right-click a direct message to put it in one.": "Lajittelee yksityisviestit omiin ryhmiisi, joilla on nimet ja värit, muun luettelon yläpuolelle. Napsauta yksityisviestiä hiiren kakkospainikkeella lisätäksesi sen ryhmään.",
   "Sound Name*": "Äänen nimi*",
   "Sound Volume": "Äänen äänenvoimakkuus",
+<<<<<<< HEAD
+=======
+  "Sound of streams.": "Striimien ääni.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Sound quieter than {db} dB is not sent and doesn't show you as speaking. Raise it if your microphone picks up your headphones or room noise.": "Hiljaisempaa ääntä kuin {db} dB ei lähetetä, eikä se näytä sinua puhumassa. Nosta arvoa, jos mikrofonisi poimii kuulokkeesi tai huoneen melun.",
   "Soundboard": "Äänipankki",
   "Soundboard Muted": "Äänitaulu mykistetty",
@@ -4492,6 +4974,10 @@
   "Start RustCord minimized": "Käynnistä RustCord pienennettynä",
   "Start Stage": "Aloita esitys",
   "Start Time": "Alkamisaika",
+<<<<<<< HEAD
+=======
+  "Start Verification": "Aloita vahvistus",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Start Video Call": "Aloita videopuhelu",
   "Start Voice Call": "Aloita äänipuhelu",
   "Start a Call": "Aloita puhelu",
@@ -4506,6 +4992,10 @@
   "Start timestamp (milliseconds)": "Alkuaikaleima (millisekunteina)",
   "Start watching multiple streams": "Aloita usean striimin katselu",
   "Start with > to run a command.": "Suorita komento aloittamalla merkillä >.",
+<<<<<<< HEAD
+=======
+  "Started": "Aloitetut",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Starting your camera…": "Käynnistetään kameraasi…",
   "State (line 2)": "Tilanne (rivi 2)",
   "State URL": "Tilanteen URL",
@@ -4530,6 +5020,10 @@
   "Stickers must be PNG, APNG or GIF files.": "Tarrojen on oltava PNG-, APNG- tai GIF-tiedostoja.",
   "Stop": "Lopeta",
   "Stop Listening Along": "Lopeta yhteiskuuntelu",
+<<<<<<< HEAD
+=======
+  "Stop Ringing": "Lopeta soittaminen",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Stop Speaking Message": "Lopeta viestin lukeminen",
   "Stop Streaming": "Lopeta striimaus",
   "Stop Testing": "Lopeta testi",
@@ -4538,8 +5032,16 @@
   "Stop Watching — {username}": "Lopeta katselu – {username}",
   "Stop notifications and unreads": "Lopeta ilmoitukset ja lukemattomat",
   "Stop posting updates from {name} in {server}?": "Lopetetaanko käyttäjän {name} päivitysten julkaiseminen palvelimella {server}?",
+<<<<<<< HEAD
   "Stopped watching: {reason}": "Katselu lopetettu: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "Estää viestin lähettämisen. Jäsenet näkevät kanavalla ilmoituksen.",
+=======
+  "Stop seeing their message notifications": "Et näe enää ilmoituksia käyttäjän viesteistä",
+  "Stop seeing their messages": "Et näe enää käyttäjän viestejä",
+  "Stopped watching: {reason}": "Katselu lopetettu: {reason}",
+  "Stops the message from being sent. Members see a notice in the channel.": "Estää viestin lähettämisen. Jäsenet näkevät kanavalla ilmoituksen.",
+  "Stops the ringing here. The caller isn't told.": "Puhelu lakkaa soimasta tällä laitteella. Soittajalle ei kerrota siitä.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Stopwatch (1:02:03)": "Sekuntikello (1:02:03)",
   "Strawberry Lemonade": "Mansikkalimonadi",
   "Stream Attenuation": "Striimauksen vaimennus",
@@ -4571,6 +5073,10 @@
   "Streaming quality": "Striimauslaatu",
   "Streaming {name}": "Striimaa: {name}",
   "Streams you watch": "Katsomasi striimit",
+<<<<<<< HEAD
+=======
+  "Streams you watch no longer stutter, and sharing a program run as administrator has sound or says why not.": "Katsomasi striimit eivät enää pätki, ja järjestelmänvalvojana ajettavalla ohjelmalla on ääni tai kerrotaan, miksi ei ole.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Strength": "Voimakkuus",
   "Strikethrough": "Yliviivaus",
   "Strong": "Voimakas",
@@ -4578,6 +5084,10 @@
   "Study Group": "Opintopiiri",
   "Submit": "Lähetä",
   "Submit Data Request": "Lähetä tietopyyntö",
+<<<<<<< HEAD
+=======
+  "Submit Report": "Lähetä ilmoitus",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Submit your application to join the server.": "Lähetä hakemus palvelimelle liittymisestä.",
   "Submit your application to join {guildName}.": "Lähetä hakemus palvelimelle {guildName} liittymisestä.",
   "Subscribe": "Tilaa",
@@ -4595,6 +5105,10 @@
   "Sunset": "Auringonlasku",
   "Super Reactions": "Superreaktiot",
   "Super Reactions enabled": "Superreaktiot käytössä",
+<<<<<<< HEAD
+=======
+  "Support": "Tuki",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Support Article": "tukiartikkeli",
   "Support Tickets": "Tukipyynnöt",
   "Support has arrived!": "Tukijoukot ovat paikalla!",
@@ -4606,7 +5120,14 @@
   "Suspicious or spam account": "Epäilyttävä tai roskaviestittävä tili",
   "Swedish": "ruotsi",
   "Sweet!": "Siistiä!",
+<<<<<<< HEAD
   "Switch Accounts": "Vaihda tilejä",
+=======
+  "Switch": "Vaihda",
+  "Switch Accounts": "Vaihda tilejä",
+  "Switch Channels": "Vaihda kanavia",
+  "Switch Voice Channel Warning": "Puhekanavan vaihtovaroitus",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Switch accounts, sign in, sign out, go wild.": "Vaihda tilejä, kirjaudu sisään, kirjaudu ulos ja tee, mitä on tarpeen.",
   "Switch channel": "Vaihda kanavaa",
   "Switch failed, sorry :(": "Vaihto epäonnistui, pahoittelut",
@@ -4657,6 +5178,10 @@
   "Temporarily stop new direct messages from being sent between members in your server. Friends can still DM each other, moderators can still DM members and your Apps can still DM members.": "Estä tilapäisesti uusien yksityisviestien lähettäminen palvelimesi jäsenten välillä. Kaverit voivat edelleen lähettää yksityisviestejä toisilleen, valvojat voivat edelleen lähettää yksityisviestejä jäsenille, ja sovellukset voivat edelleen lähettää yksityisviestejä jäsenille.",
   "Temporarily stop new members from joining this server via invite or vanity links.": "Estä tilapäisesti uusia jäseniä liittymästä tälle palvelimelle kutsua tai personoitua linkkiä käyttämällä.",
   "Terms of Service": "Palveluehdot",
+<<<<<<< HEAD
+=======
+  "Terms of Service and Policy Updates": "Palveluehtojen ja käytäntöjen päivitykset",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Test": "Testi",
   "Test Video": "Kokeile videota",
   "Test your camera to see how you look.": "Testaa kameraasi nähdäksesi, miltä näytät.",
@@ -4685,6 +5210,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": {"plural": "n", "one": "Kiitos toisen anteliaan ihmisen sinulla on nyt laajennetut keskusteluedut käytössäsi {n} vuoden.", "other": "Kiitos toisen anteliaan ihmisen sinulla on nyt laajennetut keskusteluedut käytössäsi {n} vuotta."},
   "Thanks!": "Kiitos!",
   "That account needs to log in again.": "Tilin täytyy kirjautua uudelleen.",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "Samalla he ja Discord näkevät, että käytät RustCordia.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "That code isn't valid. Check it and try again.": "Koodi ei kelpaa. Tarkista se ja yritä uudelleen.",
   "That code wasn't accepted.": "Koodia ei hyväksytty.",
   "That file has no pinned DMs from Vencord.": "Tiedostossa ei ole Vencordin kiinnitettyjä yksityisviestejä.",
@@ -4694,16 +5223,29 @@
   "That image is too big (the limit is {kb} KB).": "Kuva on liian suuri (raja on {kb} kt).",
   "That isn't a file.": "Se ei ole tiedosto.",
   "That isn't a gift code.": "Se ei ole lahjakoodi.",
+<<<<<<< HEAD
   "That time has already passed.": "Kyseinen aika on jo mennyt.",
   "The \"Holographic\" role style doesn't require you to select any colors.": "Roolityyli ”Holografinen” ei vaadi värien valitsemista.",
   "The Direct Messages button at the top of the server list closes every open folder.": "Palvelinluettelon yläosan Yksityisviestit-painike sulkee kaikki avoimet kansiot.",
+=======
+  "That may help against accounts being suspended for no reason, but it isn't proven.": "Tämä voi auttaa tilien aiheettomia jäädytyksiä vastaan, mutta sitä ei ole todistettu.",
+  "That time has already passed.": "Kyseinen aika on jo mennyt.",
+  "The \"Holographic\" role style doesn't require you to select any colors.": "Roolityyli ”Holografinen” ei vaadi värien valitsemista.",
+  "The Direct Messages button at the top of the server list closes every open folder.": "Palvelinluettelon yläosan Yksityisviestit-painike sulkee kaikki avoimet kansiot.",
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "Lisäosa DoNotTrack on päällä, joten RustCord ei lähetä keskiarvoasi.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "GIF-valitsin avautuu suosikki-GIFeihisi suosittujen sivun sijaan.",
   "The GIFs in it stay in your favourites.": "Sen GIFit pysyvät suosikeissasi.",
   "The Gifting Badge": "Lahjanantomerkki",
   "The Rencord plugin DoNotTrack is on, so RustCord doesn't look for games.": "Rencordin lisäosa DoNotTrack on päällä, joten RustCord ei etsi pelejä.",
   "The Server Tag perk is required to unlock Badge Packs.": "Merkkipakkausten edun avaaminen edellyttää, että palvelimen tunnisteen etu on avattu.",
   "The Stage will end immediately.": "Esitys päättyy välittömästi.",
+<<<<<<< HEAD
   "The application did not respond.": "Sovellus ei vastannut.",
+=======
+  "The application did not respond": "Sovellus ei vastannut",
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "Viime tuntien keskiarvo ajalta, jolloin RustCordin ikkuna on ollut auki, laskettuna samoin kuin Muisti Prosessitarkastelussa. Järjestelmät laskevat muistin eri tavoin, joten kullakin on oma listansa.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "The base url of your ListenBrainz API.": "ListenBrainz-API:si perus-URL.",
   "The base url of your ListenBrainz instance.": "ListenBrainz-instanssisi perus-URL.",
   "The bugs won. Press Enter to try again.": "Bugit voittivat. Yritä uudelleen painamalla Enter.",
@@ -4769,7 +5311,10 @@
   "The user to kick": "Erotettava käyttäjä",
   "The user to message": "Käyttäjä, jolle viesti lähetetään",
   "The user to timeout": "Jäähylle asetettava käyttäjä",
+<<<<<<< HEAD
   "The video ended before the quest's time; play it again to finish.": "Video päättyi ennen tehtävän aikaa; toista se uudelleen suorittaaksesi sen loppuun.",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Theme": "Teema",
   "Theme & Banner": "Teema ja banneri",
   "Theme default": "Teeman oletus",
@@ -4786,7 +5331,13 @@
   "There are no upcoming events.": "Tulevia tapahtumia ei ole.",
   "There are no votes for this answer.": "Tämä vastaus ei ole saanut ääniä.",
   "There was an error clearing your incoming friend requests. Please try again later.": "Saapuneita kaveripyyntöjäsi tyhjennettäessä ilmeni virhe. Yritä uudelleen myöhemmin!",
+<<<<<<< HEAD
   "There was no winner": "Voittajaa ei löytynyt",
+=======
+  "There was an error trying to submit this report. Please try again!": "Tätä ilmiantoa lähetettäessä ilmeni virhe. Yritä uudelleen!",
+  "There was no winner": "Voittajaa ei löytynyt",
+  "There's an official message from the Discord team that needs your attention.": "Olet saanut huomiotasi vaativan virallisen viestin Discordilta.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "There's no folder to keep the language in": "Kielen tallentamiseen ei ole kansiota",
   "There's no model for {language}": "Kielelle {language} ei ole mallia",
   "There's no older version to go back to": "Vanhempaa versiota, johon palata, ei ole",
@@ -4809,6 +5360,10 @@
   "Thick": "Paksu",
   "Thickness": "Paksuus",
   "Thin": "Ohut",
+<<<<<<< HEAD
+=======
+  "Think you're seeing this by mistake?": "Onko tämä mielestäsi virhe?",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This Website Is Harmful": "Tämä sivusto on haitallinen",
   "This backup was made with RustCord {version}. Your settings are replaced and RustCord restarts.": "Tämä varmuuskopio on tehty RustCordin versiolla {version}. Asetuksesi korvataan ja RustCord käynnistyy uudelleen.",
   "This call has no sound: your speakers couldn't be opened": "Tässä puhelussa ei ole ääntä: kaiuttimiasi ei voitu avata",
@@ -4827,6 +5382,10 @@
   "This emoji is from the {appName} app": "Emoji on peräisin sovelluksesta {appName}",
   "This emoji is from this server. Get Nitro to use it everywhere.": "Emoji on peräisin tältä palvelimelta. Voit käyttää sitä kaikkialla hankkimalla Nitro-tilauksen.",
   "This emoji is from this server. You can use it everywhere.": "Emoji on peräisin tältä palvelimelta. Voit käyttää sitä kaikkialla.",
+<<<<<<< HEAD
+=======
+  "This extra step shows it's really you.": "Tämä lisävaihe varmentaa henkilöllisyytesi.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This field is required.": "Tämä kenttä on pakollinen.",
   "This folder is empty.": "Tämä kansio on tyhjä.",
   "This form will be submitted to ": "Tämä lomake lähetetään osoitteeseen ",
@@ -4866,6 +5425,10 @@
   "This look is yours now.": "Tämä ulkoasu on nyt sinun.",
   "This may be someone you don’t know. You don’t share any mutual friends or small mutual servers with them.": "Tämä voi olla joku sinulle tuntematon. Teillä ei ole yhteisiä kavereita tai pieniä yhteisiä palvelimia.",
   "This name will only appear in your favourites.": "Tämä nimi näkyy vain omissa suosikeissasi.",
+<<<<<<< HEAD
+=======
+  "This opens discord.com in your browser. RustCord goes on by itself once you're done there.": "Tämä avaa discord.comin selaimessasi. RustCord jatkaa itsestään, kun olet siellä valmis.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This option is required. Specify a value.": "Tämä vaihtoehto on pakollinen. Anna arvo.",
   "This perk": "Tämä etu",
   "This plugin can read and change messages you send or edit, including private messages. Only enable plugins you trust.": "Tämä lisäosa voi lukea ja muuttaa lähettämiäsi tai muokkaamiasi viestejä, myös yksityisviestejä. Ota käyttöön vain luotettavia lisäosia.",
@@ -4875,11 +5438,19 @@
   "This server has been removed from Discovery.": "Tämä palvelin on poistettu palvelinhausta.",
   "This server has failed Discovery activity requirements for 1 week. If this server fails for 4 weeks in a row, it will be automatically removed from Discovery.": "Tämä palvelin ei ole täyttänyt palvelinhaun aktiivisuusvaatimuksia yhtenä viikkona. Jos palvelin ei täytä vaatimuksia neljänä viikkona peräkkäin, se poistetaan palvelinhausta automaattisesti.",
   "This server has failed Discovery activity requirements for 3 weeks in a row. If this server fails for 1 more week, it will be removed from Discovery.": "Tämä palvelin ei ole täyttänyt palvelinhaun aktiivisuusvaatimuksia kolmena viikkona peräkkäin. Jos vaatimukset jäävät täyttymättä vielä yhtenä viikkona, palvelin poistetaan palvelinhausta.",
+<<<<<<< HEAD
+=======
+  "This server has temporarily lost access to some Discord features because it broke Discord's rules for servers. Please see the [Help Center]($link) for more information.": "Tämä palvelin on menettänyt tilapäisesti joidenkin Discordin ominaisuuksien käyttöoikeuden, koska palvelimella on rikottu Discordin palvelimia koskevia sääntöjä. Lisätietoja on [ohjekeskuksessamme]($link).",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This server is currently full.": "Tämä palvelin on tällä hetkellä täynnä.",
   "This server is currently full. Please try again later.": "Tämä palvelin on tällä hetkellä täynnä. Yritä myöhemmin uudelleen.",
   "This server is eligible for Server Discovery again and has been automatically relisted!": "Tämä palvelin on jälleen palvelinhakukelpoinen, joten se on lisätty palvelinhakuun uudelleen automaattisesti!",
   "This server needs {needed} more Boost to keep these perks: {perks}": {"plural": "needed", "one": "Tämä palvelin tarvitsee {needed} nostauksen lisää seuraavien etujen säilyttämiseen: {perks}", "other": "Tämä palvelin tarvitsee {needed} nostatusta lisää seuraavien etujen säilyttämiseen: {perks}"},
   "This server needs {needed} more Boosts to keep these perks: {perks}": {"plural": "needed", "one": "Tämä palvelin tarvitsee {needed} nostauksen lisää seuraavien etujen säilyttämiseen: {perks}", "other": "Tämä palvelin tarvitsee {needed} nostatusta lisää seuraavien etujen säilyttämiseen: {perks}"},
+<<<<<<< HEAD
+=======
+  "This server's features are limited": "Tämän palvelimen ominaisuuksia on rajoitettu",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This server's requirements have changed. Please close this and try again.": "Tämän palvelimen vaatimukset ovat muuttunut. Sulje tämä ja yritä uudelleen.",
   "This sticker is from": "Tarra on peräisin täältä:",
   "This sticker is from a server that is either invite-only or unavailable.": "Tarra on peräisin palvelimelta, johon voi liittyä vain kutsusta tai joka ei ole käytettävissä.",
@@ -5162,6 +5733,10 @@
   "Update to RustCord {version}?": "Päivitetäänkö versioon RustCord {version}?",
   "Update your connection and metadata for the app": "Päivitä yhteytesi ja sovelluksen metatiedot",
   "Update your current activity": "Päivitä nykyinen toimintasi",
+<<<<<<< HEAD
+=======
+  "Update your password": "Päivitä salasanasi",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Updates": "Päivitykset",
   "Updating RustCord while in a voice channel will cause you to leave briefly. You’re probably going to update anyway but, you know, just warning you.": "RustCordin päivittäminen puhekanavalla ollessasi saa sinut poistumaan hetkeksi. Päivität luultavasti joka tapauksessa, mutta halusimme vain varoittaa.",
   "Updating your Server Tag will require all your members to manually reapply the tag to their profile. We do this to prevent abuse. ": "Palvelintunnisteen päivittäminen vaatii, että kaikki jäsenesi lisäävät tunnisteen uudelleen profiiliinsa käsin. Teemme näin väärinkäytösten estämiseksi. ",
@@ -5201,6 +5776,10 @@
   "Uploading {n} files…": "Ladataan {n} tiedostoa…",
   "Uploading…": "Ladataan...",
   "Urdu": "urdu",
+<<<<<<< HEAD
+=======
+  "Urgent Message": "Kiireinen viesti",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Use": "Käytä",
   "Use 1 to 256 characters.": "Käytä 1–256 merkkiä.",
   "Use Activities": "Käytä toimintoja",
@@ -5212,12 +5791,22 @@
   "Use External Emoji": "Käytä ulkoisia emojeja",
   "Use External Sounds": "Käytä ulkoisia ääniä",
   "Use External Stickers": "Käytä ulkoisia tarroja",
+<<<<<<< HEAD
+=======
+  "Use Now": "Käytä nyt",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Use Server Default": "Käytä palvelimen oletusasetuksia",
   "Use Soundboard": "Käytä äänipankkia",
   "Use System Font": "Käytä järjestelmän fonttia",
   "Use USRBG banners as voice chat backgrounds": "Käytä USRBG-bannereita puhekeskustelun taustoina",
   "Use Voice Activity": "Käytä puheentunnistusta",
   "Use Windows' Title Bar": "Käytä Windowsin otsikkopalkkia",
+<<<<<<< HEAD
+=======
+  "Use a backup code": "Käytä varakoodia",
+  "Use a code sent to your phone": "Käytä puhelimeesi lähetettyä koodia",
+  "Use a passkey or security key": "Käytä pääsykoodia tai suojausavainta",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Use a plain folder icon instead of miniature server icons.": "Käytä tavallista kansiokuvaketta pienten palvelinkuvakkeiden sijaan.",
   "Use album name (falls back to custom status text if song has no album)": "Käytä albumin nimeä (jos kappaleella ei ole albumia, mukautettua tilatekstiä)",
   "Use artist name only": "Vain artistin nimi",
@@ -5244,6 +5833,11 @@
   "Use the legacy chat input": "Käytä vanhanmallista keskustelusyötettä",
   "Use third-party data to personalise Sponsored Content": "Kolmansien osapuolten tietojen käyttö sponsoroidun sisällön mukauttamiseen",
   "Use this PC": "Käytä tätä tietokonetta",
+<<<<<<< HEAD
+=======
+  "Use your authenticator app": "Käytä todennussovellusta",
+  "Use your password": "Käytä salasanaasi",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Used 1 time. Last synced {synced}.": "Käytetty 1 kerran. Viimeksi synkronoitu {synced}.",
   "Used {uses} times. Last synced {synced}.": "Käytetty {uses} kertaa. Viimeksi synkronoitu {synced}.",
   "User DMs": "Käyttäjien yksityisviestit",
@@ -5277,6 +5871,10 @@
   "Verification Code": "Vahvistuskoodi",
   "Verification Email": "Vahvistussähköposti",
   "Verification Level": "Vahvistustaso",
+<<<<<<< HEAD
+=======
+  "Verification Required": "Vahvistamista edellytetään",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Verification code sent.": "Vahvistuskoodi lähetetty.",
   "Verified": "Vahvistettu",
   "Verified & Partnered": "Vahvistettu ja kumppani",
@@ -5285,10 +5883,19 @@
   "Verified email required": "Vahvistettu sähköpostiosoite vaaditaan",
   "Verify": "Vahvista",
   "Verify Phone": "Vahvista puhelinnumero",
+<<<<<<< HEAD
   "Verify it's you": "Vahvista, että se olet sinä",
   "Verify ownership of your domain and show it off on your profile!": "Vahvista toimialueesi omistajuus, niin voit esitellä sen profiilissasi!",
   "Verify using DNS": "Vahvista DNS-protokollaa käyttämällä",
   "Verify using HTTPS": "Vahvista HTTPS-protokollaa käyttämällä",
+=======
+  "Verify by Email": "Vahvista sähköpostilla",
+  "Verify by Phone": "Vahvista puhelinnumerolla",
+  "Verify ownership of your domain and show it off on your profile!": "Vahvista toimialueesi omistajuus, niin voit esitellä sen profiilissasi!",
+  "Verify using DNS": "Vahvista DNS-protokollaa käyttämällä",
+  "Verify using HTTPS": "Vahvista HTTPS-protokollaa käyttämällä",
+  "Verify with something else": "Todenna jollakin muulla",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Verify your Bluesky account and show it off on your profile!": "Vahvista Bluesky-tilisi ja esittele se profiilissasi!",
   "Verify your account before claiming this gift.": "Vahvista tilisi ennen tämän lahjan lunastamista.",
   "Verify your email.": "Vahvista sähköpostiosoitteesi.",
@@ -5304,11 +5911,16 @@
   "Video backgrounds": "Videokuvan taustat",
   "Video player": "Videosoitin",
   "Video player (ready)": "Videosoitin (valmiina)",
+<<<<<<< HEAD
   "Video quest complete! Claim the reward from Quests.": "Videotehtävä suoritettu! Lunasta palkinto Tehtävät-sivulta.",
   "Video quests play on Windows only for now.": "Videotehtävät toistuvat toistaiseksi vain Windowsissa.",
   "Videos": "Videot",
   "Videos need GStreamer's Good and Libav plugins (gst-plugins-good and gst-libav, or gstreamer1.0-plugins-good and gstreamer1.0-libav).": "Videot vaativat GStreamerin Good- ja Libav-lisäosat (gst-plugins-good ja gst-libav tai gstreamer1.0-plugins-good ja gstreamer1.0-libav).",
   "Videos play on Windows only for now.": "Videot toistuvat toistaiseksi vain Windowsissa.",
+=======
+  "Videos": "Videot",
+  "Videos need GStreamer's Good and Libav plugins (gst-plugins-good and gst-libav, or gstreamer1.0-plugins-good and gstreamer1.0-libav).": "Videot vaativat GStreamerin Good- ja Libav-lisäosat (gst-plugins-good ja gst-libav tai gstreamer1.0-plugins-good ja gstreamer1.0-libav).",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Videos, music and voice messages": "Videot, musiikki ja ääniviestit",
   "Vietnamese": "Vietnam",
   "View": "Näytä",
@@ -5333,6 +5945,10 @@
   "View Poll": "Näytä äänestys",
   "View Raw": "Näytä raakatiedot",
   "View Reactions": "Näytä reaktiot",
+<<<<<<< HEAD
+=======
+  "View Reward": "Näytä palkinto",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "View Server As Role": "Näytä palvelin roolina",
   "View Server Insights": "Näytä palvelinanalyysit",
   "View Server Tag": "Näytä palvelintunniste",
@@ -5395,10 +6011,17 @@
   "Warnings": "Varoitukset",
   "Warns you when what you're doing looks like spam or a bot to Discord: sending messages very fast, the same text over and over, lots of friend requests, new DMs or server joins in a short time, heavy use of Discord's API, or Discord answering \"too many requests\". Discord suspends accounts for these patterns. Nothing is sent anywhere; RustCord only watches its own requests.": "Varoittaa, kun toimintasi näyttää Discordin mielestä roskaviestiltä tai botilta: viestien lähettäminen erittäin nopeasti, saman tekstin toistaminen, paljon kaveripyyntöjä, uusia yksityisviestejä tai palvelimiin liittymisiä lyhyessä ajassa, Discordin API:n raskas käyttö tai Discordin vastaus \"liian monta pyyntöä\". Discord jäädyttää tilejä näiden kuvioiden vuoksi. Mitään ei lähetetä minnekään; RustCord tarkkailee vain omia pyyntöjään.",
   "Watch": "Katsele",
+<<<<<<< HEAD
   "Watch Stream": "Katso striimiä",
   "Watch Video": "Katso video",
   "Watch the video to win {reward}!": "{reward} tarjolla videon katselusta!",
   "Watched {watched} of {needed}  ·  Picture only, no sound yet": "Katsottu {watched}/{needed}  ·  Vain kuva, ei vielä ääntä",
+=======
+  "Watch All ({count})": "Katso kaikki ({count})",
+  "Watch Stream": "Katso striimiä",
+  "Watch Video": "Katso video",
+  "Watch the video to win {reward}!": "{reward} tarjolla videon katselusta!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Watching": "Katsojat",
   "Watching Stream": "Striimin katseleminen",
   "Watching {name}": "Katsoo tätä: {name}",
@@ -5414,6 +6037,10 @@
   "We have sent you a new verification email to {email}, please check both your inbox and spam folder.": "Olemme lähettäneet sinulle uuden vahvistussähköpostin osoitteeseen {email}, tarkista sekä saapuneet viestisi että roskaposti-kansiosi.",
   "We highly recommend setting this to only @mentions for a Community Server.": "Suosittelemme vahvasti pitämään tämän asetuksen yhteisöpalvelimissa vain @maininnoissa.",
   "We made Super Reactions unlimited so you can unleash the chaos in your chats.": "Teimme superreaktioista rajattomia, jotta voit päästää kaaoksen valloilleen keskusteluissa.",
+<<<<<<< HEAD
+=======
+  "We need to confirm your identity to ensure your account stays secure. Please verify your account to continue using Discord. [Learn more.]($link)": "Meidän on vahvistettava henkilöllisyytesi, jotta tilisi pystyy varmasti turvassa. Vahvista tilisi, jotta voit jatkaa Discordin käyttämistä. [Lue lisää.]($link)",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "We recommend an image of at least 512x512.": "Suosittelemme kuvaa, jonka koko on vähintään 512 x 512.",
   "We recommend an image that’s at least 800px wide and 320px tall.": "Suositus on vähintään 800 kuvapistettä leveä ja 320 kuvapistettä korkea kuva.",
   "We searched far and wide. Unfortunately, no results were found.": "Haimme parhaamme mukaan. Valitettavasti mitään ei löytynyt.",
@@ -5424,10 +6051,18 @@
   "We've hidden {count} results from users you've ignored.": {"plural": "count", "one": "Tuloksista on piilotettu {count} tulos ohittamiltasi käyttäjiltä.", "other": "Tuloksista on piilotettu {count} tulosta ohittamiltasi käyttäjiltä."},
   "We've noticed a lot of new members joining at once. This may be a raid.": "Olemme huomanneet, että paljon uusia jäseniä liittyy kerralla. Tämä voi olla hyökkäys.",
   "We've noticed members of this server sending a lot of DMs. This may be spam.": "Olemme huomanneet, että tämän palvelimen jäsenet lähettävät paljon yksityisviestejä. Tämä voi olla roskaviestintää.",
+<<<<<<< HEAD
+=======
+  "We've sent a message to {phoneNumber}.  Please enter the code you received.": "Olemme lähettäneet tekstiviestin numeroon {phoneNumber}. Syötä saamasi koodi.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "We've taken action that affects your account.": "Olemme ryhtyneet tiliisi vaikuttaviin toimiin.",
   "Web": "Verkko",
   "Web page (HTML)": "Verkkosivu (HTML)",
   "Web pages need GTK and WebKitGTK (webkit2gtk 4.1), which couldn't be started.": "Verkkosivut vaativat GTK:n ja WebKitGTK:n (webkit2gtk 4.1), jota ei voitu käynnistää.",
+<<<<<<< HEAD
+=======
+  "Web pages, such as Discord's login page, need XWayland, which isn't running on this desktop. Install it, then start RustCord again.": "Verkkosivut, kuten Discordin kirjautumissivu, tarvitsevat XWaylandin, joka ei ole käynnissä tällä työpöydällä. Asenna se ja käynnistä RustCord uudelleen.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "WebView2, which shows Discord's login page, stopped working.": "WebView2, joka näyttää Discordin kirjautumissivun, lakkasi toimimasta.",
   "Webhooks": "Webhookit",
   "Webhooks are a simple way to post messages from other apps and websites into Discord using internet magic.": "Webhookit ovat yksinkertainen tapa lähettää viestejä muista sovelluksista ja verkkosivustoilta Discordiin internetin taikuuden avulla.",
@@ -5518,6 +6153,10 @@
   "Which names a message's author shows.": "Mitkä nimet viestin kirjoittajasta näytetään.",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "Kun Striimaajatila on päällä, jokaisen chatin kutsulinkin koodi näytetään pisteinä.",
   "While a game is open": "Kun peli on auki",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "Täältä näet, kenellä RustCord käyttää vähiten muistia. Mukana ovat vain ne, jotka ovat liittyneet.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Who's talking in your call": "Puhelussa äänessä",
   "Whoops...": "Hupsis...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "Kenen kuvilla emojit piirretään, vain sinulle: muut näkevät omansa. Windows käyttää Microsoftin, Macit ja iPhonet Applen sekä Android ja useimmat Linux-työpöydät Googlen kuvia.",
@@ -5532,9 +6171,19 @@
   "Windows Default": "Windows-oletusasetus",
   "Windows and cards": "Ikkunat ja kortit",
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windows ei osaa lukea mitään kieltäsi kuvista. Lisää jollekin niistä ”Optinen merkintunnistus” Windowsin kieliasetuksissa.",
+<<<<<<< HEAD
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows ei anna RustCordin käyttää mikrofoniasi. Ota Windowsin tietosuoja-asetuksista käyttöön ”Salli työpöytäsovellusten käyttää mikrofonia”.",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows ei anna jakaa tätä ikkunaa. Jaa sen sijaan koko näyttösi.",
   "Winning answer • {pct}%": "Voittanut vastaus • {pct} %",
+=======
+  "Windows doesn't let RustCord record this program. If it runs as administrator, start RustCord as administrator too. Or let your viewers hear everything this PC plays, except the call.": "Windows ei anna RustCordin tallentaa tätä ohjelmaa. Jos se on käynnissä järjestelmänvalvojana, käynnistä myös RustCord järjestelmänvalvojana. Tai anna katsojiesi kuulla kaikki, mitä tämä tietokone toistaa, puhelua lukuun ottamatta.",
+  "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "Windows ei anna RustCordin käyttää mikrofoniasi. Ota Windowsin tietosuoja-asetuksista käyttöön ”Salli työpöytäsovellusten käyttää mikrofonia”.",
+  "Windows doesn't let this window be shared. Share your whole screen instead.": "Windows ei anna jakaa tätä ikkunaa. Jaa sen sijaan koko näyttösi.",
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Windowsin näytönkaappaus ei vastaa. Käynnistä tietokoneesi uudelleen ja yritä sitten uudestaan.",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Windowsin näytönkaappaus ei vastaa. Jaa sen sijaan koko näyttösi tai käynnistä tietokoneesi uudelleen.",
+  "Winning answer • {pct}%": "Voittanut vastaus • {pct} %",
+  "Wishlist": "Toivelista",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "Omalla järjestyksellä Siirrä ylös ja Siirrä alas ovat yksityisviestin kakkospainikevalikossa.",
   "Withdraw": "Peru",
   "Withdraw Application": "Peruuta hakemus",
@@ -5637,7 +6286,14 @@
   "You have to re-join the community before you can use polls again.": "Sinun on liityttävä uudelleen yhteisöön, jotta voit käyttää kyselyjä jälleen.",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "Sinulla on {n} käyttämätön nostatus. Palvelimen {name} nostattaminen kuluttaa yhden niistä.",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "Sinulla on {n} käyttämätöntä nostatusta. Palvelimen {name} nostattaminen kuluttaa yhden niistä.",
+<<<<<<< HEAD
   "You joined voice on another device.": "Liityit puhekanavalle toisella laitteella.",
+=======
+  "You hear everyone in a call, even when your microphone can't be opened.": "Kuulet puhelussa kaikki, vaikka mikrofoniasi ei voitaisi avata.",
+  "You joined the RAM Leaderboard.": "Liityit RAM-tulostaulukkoon.",
+  "You joined voice on another device.": "Liityit puhekanavalle toisella laitteella.",
+  "You left the RAM Leaderboard.": "Poistuit RAM-tulostaulukosta.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "You made it through everything!": "Kävit kaiken läpi!",
   "You may lose access to some parts of Discord if you break the rules again.": "Saatat menettää pääsyyn osaan Discordin toiminnoista, jos rikot sääntöjä uudelleen.",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "Saatat huomata viivästyneen äänen 250 ms:n tai sitä suuremmalla viiveellä. Jos se ei tasaannu, katkaise yhteys ja liity uudelleen.",
@@ -5706,6 +6362,11 @@
   "You're in demo mode: codes aren't checked.": "Olet demotilassa: koodeja ei tarkisteta.",
   "You're in demo mode: nothing is sent to Discord.": "Olet demotilassa: mitään ei lähetetä Discordiin.",
   "You're muted. Unmute to play sounds through your mic.": "Olet mykistetty. Poista mykistys soittaaksesi ääniä mikrofonisi kautta.",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "Et ole tulostaulukossa",
+  "You're on the list within a few minutes.": "Pääset listalle muutaman minuutin kuluessa.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "You're server muted, so sounds can't play through your mic.": "Sinut on mykistetty palvelimella, joten ääniä ei voi soittaa mikrofonisi kautta.",
   "You've already adopted this server's tag": "Olet jo ottanut tämän palvelimen tunnisteen käyttöön",
   "You've been gifted a game. Accept the gift to add it to your library.": "Olet saanut lahjaksi pelin. Lisää se kirjastoosi hyväksymällä lahja.",
@@ -5724,6 +6385,11 @@
   "You've been invited to join a voice channel": "Sinut on kutsuttu puhekanavalle",
   "You've been invited to watch a stream": "Sinut on kutsuttu katsomaan striimiä",
   "You've been invited, but": "Sinut on kutsuttu, mutta",
+<<<<<<< HEAD
+=======
+  "You've completed this Quest, but something went wrong with pulling up your reward. Refresh your Discord client before trying to claim again.": "Olet suorittanut tämän tehtävän, mutta jokin on mennyt vikaan palkintosi lunastuksessa. Päivitä Discord-asiakassovelluksesi näkymä ennen kuin yrität lunastusta uudelleen.",
+  "You've done a lot of Quests today!": "Olet suorittanut tehtäviä paljon tänään!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "You've got a friend link": "Sait kaverilinkin",
   "You've maxed out your block list.": "Olet saavuttanut estoluettelon enimmäismäärän.",
   "You've maxed out your friend list. Welcome to the elite 1,000 friends club!": "Kaveriluettelosi on maksimaalisen suuri. Tervetuloa 1 000 kaverin omaajien eliittijoukkoon!",
@@ -5734,16 +6400,31 @@
   "Your Activity": "Oma toimintasi",
   "Your Boosts — {n}": "Nostatuksesi — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "Mukautettu kutsulinkkisi lakkaa toimimasta heti, mutta URL-osoite pysyy varattuna sinulle 30 päivän ajan ennen sen vapauttamista.",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "Discord-nimesi ja profiilikuvasi",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your Discord theme": "Discord-teemasi",
   "Your Favourites stay saved, even if you toggle this off.": "Suosikkisi pysyvät tallessa, vaikka kytkisit tämän pois päältä.",
   "Your Members Play": "Jäsentesi pelaaminen",
   "Your Orbs": "Orbisi",
+<<<<<<< HEAD
+=======
+  "Your Orbs balance is now {orbsBalance}. Great work, let's get spending.": "Orbs-saldosi on nyt {orbsBalance}. Hienoa, nyt voit alkaa käyttää niitä.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your Own Colours": "Omat värisi",
   "Your Own Entrance Sound": "Oma sisääntuloäänesi",
   "Your Own Sounds": "Omat äänesi",
   "Your PC has no decoder for {format} videos.": "Tietokoneessasi ei ole purkajaa {format}-videoille.",
   "Your Plugins": "Omat lisäosasi",
+<<<<<<< HEAD
   "Your Server Profile is private. Users will not be able to see it from a Server Tag. ": "Palvelinprofiilisi on yksityinen. Käyttäjät eivät näe sitä palvelintunnisteesta. ",
+=======
+  "Your Reward Code": "Palkintokoodisi",
+  "Your Reward Code!": "Palkintokoodisi!",
+  "Your Server Profile is private. Users will not be able to see it from a Server Tag. ": "Palvelinprofiilisi on yksityinen. Käyttäjät eivät näe sitä palvelintunnisteesta. ",
+  "Your Wishlist is private - only you can see it.": "Toivelistasi on yksityinen – vain sinä näet sen.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your account doesn't have any active violations.": "Tililläsi ei ole yhtään aktiivista rikkomusta.",
   "Your account doesn't have any expired violations.": "Tililläsi ei ole yhtään vanhentuneita rikkomuksia!",
   "Your account has limited access": "Tilisi käyttöä on rajoitettu",
@@ -5761,6 +6442,11 @@
   "Your application to join the server is awaiting review.": "Hakemuksesi palvelimelle liittymisestä odottaa tarkistusta.",
   "Your application to join {guildName} has been denied.": "Hakemuksesi palvelimelle {guildName} liittymisestä on hylätty.",
   "Your application to join {guildName} is awaiting review!": "Hakemuksesi palvelimelle {guildName} liittymisestä odottaa tarkistusta!",
+<<<<<<< HEAD
+=======
+  "Your average memory use, when it was recorded, and that you're on {system}": "Keskimääräisen muistinkäyttösi, sen kirjausajan ja sen, että käytät {system}-järjestelmää",
+  "Your average: {mb}": "Keskiarvosi: {mb}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "Merkkisi edistyy aina, kun annat lahjan. Lahjojen maksunpalautukset ja havaitut petokset eivät edistä merkkiä.",
   "Your badges": "Merkkisi",
   "Your camera is on in the call.": "Kamerasi on päällä puhelussa.",
@@ -5792,6 +6478,11 @@
   "Your message is too long...": "Viestisi on liian pitkä...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "Viestisi käännetään ennen lähettämistä: Enter siirtää käännöksen viestikenttään ja toinen Enter lähettää sen. Napsauta käännöspainiketta hiiren kakkospainikkeella tai Shift+napsautuksella, niin voit ottaa tämän käyttöön tai poistaa sen käytöstä.",
   "Your microphone is sent only while you hold the shortcut, in any app.": "Mikrofonisi lähetetään vain, kun pidät pikanäppäintä painettuna, missä tahansa sovelluksessa.",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "Mikrofonisi pysyy auki: kaikki, minkä se poimii, lähetetään.",
+  "Your name, picture and average are deleted from rustcord.app.": "Nimesi, kuvasi ja keskiarvosi poistetaan rustcord.app-palvelusta.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your nickname could not be changed on this server.": "Nimimerkkiäsi ei voitu muuttaa tällä palvelimella.",
   "Your nickname on this server has been changed to {nickname}.": "Uusi nimimerkkisi tällä palvelimella on {nickname}.",
   "Your nickname on this server has been reset.": "Nimimerkkisi tällä palvelimella on palautettu alkuperäiseksi.",
@@ -5812,6 +6503,11 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "Palvelimesi {guildName} on rikkonut Discordin sääntöjä liittyen aiheeseen [{description}].",
   "Your status stays as it is while you're invisible.": "Tilasi pysyy ennallaan, kun olet näkymätön.",
   "Your stream ended: {reason}": "Striimisi päättyi: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound": "Striimissäsi ei ole ääntä",
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "Striimisi on äänetön: RustCord ei pystynyt tallentamaan tämän tietokoneen toistamaa ääntä. Tietokoneen uudelleenkäynnistys voi auttaa.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your stream stopped: {reason}": "Striimisi pysähtyi: {reason}",
   "Your system didn't accept the change.": "Järjestelmäsi ei hyväksynyt muutosta.",
   "Your theme decides this itself.": "Teemasi päättää tästä itse.",
@@ -5960,6 +6656,10 @@
   "remove the timeout": "poistaa jäähyn",
   "rocks are really old": "kivet ovat todella vanhoja",
   "role": "Rooli",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these and your user ID. Nothing else is sent, and leaving deletes it all.": "rustcord.app säilyttää nämä ja käyttäjätunnuksesi. Mitään muuta ei lähetetä, ja kun poistut, kaikki poistetaan.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "save": "Tallenna",
   "set up Family Centre": "Määritä perhekeskus",
   "skip this question": "ohita tämä kysymys",
@@ -5979,6 +6679,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "tällä kanavalla ei ole käytössä päästä päähän -salausta (joku siinä, usein botti, ei tue sitä). RustCord liittyy vain salattuihin puheluihin.",
   "this conversation": "tämä keskustelu",
   "this server": "tällä palvelimella",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "tämä striimi ei ole päästä päähän salattu, ja RustCord liittyy vain salattuihin striimeihin.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "this user": "tämä käyttäjä",
   "threads": "Ketjut",
   "time them out": "asettaa heidät jäähylle",
@@ -5993,11 +6697,19 @@
   "voice channel": "Puhekanava",
   "woah how did you get that": "vau, mistä sait sen?",
   "wow, this looks so cool": "Vau, tämä näyttää siistiltä",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "Discord-tilisi on alle 30 päivää vanha",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "your mate": "kaverisi",
   "your phone number is changed": "puhelinnumerosi vaihdetaan",
   "your profile frame is changed": "profiilikehyksesi vaihdetaan",
   "your system monitor": "järjestelmän valvonta",
   "{action} · Main language: {language}\nRight-click for channel settings": "{action} · Pääkieli: {language}\nAvaa kanavan asetukset hiiren kakkospainikkeella",
+<<<<<<< HEAD
+=======
+  "{applicationName} is thinking...": "{applicationName} pohtii…",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{artists} · on {device}": "{artists} · laitteella {device}",
   "{a} and {b}": "{a} ja {b}",
   "{a}, {b} and {c}": "{a}, {b} ja {c}",
@@ -6010,12 +6722,20 @@
   "{cost} Boosts": {"plural": "cost", "one": "{cost} nostatus", "other": "{cost} nostatusta"},
   "{cost}+ Boost": {"plural": "cost", "one": "Yli {cost} nostatus", "other": "Yli {cost} nostatusta"},
   "{cost}+ Boosts": {"plural": "cost", "one": "Yli {cost} nostatus", "other": "Yli {cost} nostatusta"},
+<<<<<<< HEAD
+=======
+  "{count} Items": {"plural": "count", "one": "{count} tuote", "other": "{count} tuotetta"},
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{count} Messages": {"plural": "count", "one": "{count} viesti", "other": "{count} viestiä"},
   "{count} New": "{count} uutta",
   "{count} blocked messages": {"plural": "count", "=0": "Ei estettyjä viestejä", "one": "{count} estetty viesti", "other": "{count} estettyä viestiä"},
   "{count} ignored messages": {"plural": "count", "=0": "Ei ohitettuja viestejä", "one": "{count} ohitettu viesti", "other": "{count} ohitettua viestiä"},
   "{count} joined threads": "Mukana {count} ketjussa",
   "{count} messages removed from a suspended account.": {"plural": "count", "=0": "Yhtään estetyn tilin viestiä ei poistettu.", "one": "Yksi estetyn tilin viesti poistettiin.", "other": "Joitakin estetyn tilin viestejä poistettiin."},
+<<<<<<< HEAD
+=======
+  "{count} more after this one": "Tämän jälkeen vielä {count}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{count} new messages since {time}": {"plural": "count", "one": "{count} uusi viesti klo {time} lähtien", "other": "{count} uutta viestiä klo {time} lähtien"},
   "{count} new messages since {time} on {date}": {"plural": "count", "one": "{count} uusi viesti {date}, klo {time} lähtien", "other": "{count} uutta viestiä {date}, klo {time} lähtien"},
   "{count} other active threads": "{count} muuta aktiivista ketjua",
@@ -6028,6 +6748,10 @@
   "{days} days to {nextBadgeName}": {"plural": "days", "one": "{days} päivä tavoitteeseen {nextBadgeName}", "other": "{days} päivää tavoitteeseen {nextBadgeName}"},
   "{days}d ago": "{days} pv sitten",
   "{day} at {time}": "{day} klo {time}",
+<<<<<<< HEAD
+=======
+  "{decorationName} is now yours FOR-EV-ERRRR! You can use it anytime on your profile page.": "{decorationName} on nyt sinun ikuisesti! Voit ottaa sen käyttöön milloin tahansa profiilisivullasi.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{defaultDeviceName} ({deviceName})": "{defaultDeviceName} ({deviceName})",
   "{done} of {total} MB": "{done}/{total} Mt",
   "{d}d ago": "{d} pv sitten",
@@ -6051,6 +6775,10 @@
   "{fps} FPS   {rate} kbps": "{fps} FPS   {rate} kbps",
   "{free} of {slots} slots available": "{free}/{slots} paikkaa vapaana",
   "{gift} is now available in your library. Go forth and play!": "{gift} on nyt tarjolla kirjastossasi. Eikun pelaamaan!",
+<<<<<<< HEAD
+=======
+  "{guildName} has temporarily lost access to some Discord features because it broke Discord's rules for servers. Please see the [Help Center]($link) for more information.": "{guildName} on menettänyt tilapäisesti joidenkin Discordin ominaisuuksien käyttöoikeuden, koska palvelimella on rikottu Discordin palvelimia koskevia sääntöjä. Lisätietoja on [ohjekeskuksessamme]($link).",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{hours} hours": {"plural": "hours", "one": "{hours} tunti", "other": "{hours} tuntia"},
   "{hours}h Marathon": "{hours} t:n maraton",
   "{hours}h ago": "{hours} t sitten",
@@ -6095,6 +6823,10 @@
   "{name} is the new top artist!": "{name} on uusi suosituin artisti!",
   "{name} is the new top listener!": "{name} on uusi ahkerin kuuntelija!",
   "{name} is the new top song!": "{name} on uusi suosituin kappale!",
+<<<<<<< HEAD
+=======
+  "{name} is yours to show off until {date}.": "{name} on käytössäsi {date} asti.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{name} took 1st Place from {previous} on the leaderboard with {n} game days and {time} of game time.": "{name} vei tulostaulukon ykkössijan pelaajalta {previous} {n} pelipäivällä. Hän käytti pelaamiseen {time}.",
   "{name} took 1st Place from {previous} on the leaderboard with {n} unique games and {time} of game time.": {"plural": "n", "one": "{name} vei tulostaulukon ykkössijan pelaajalta {previous} pelaamalla {n} peliä. Hän käytti pelaamiseen {time}.", "other": "{name} vei tulostaulukon ykkössijan pelaajalta {previous} pelaamalla {n} eri peliä. Hän käytti pelaamiseen {time}."},
   "{name} took 1st Place from {previous} on the leaderboard with {time} of game time.": "{name} vei tulostaulukon ykkössijan pelaajalta {previous} pelaamalla {time}.",
@@ -6156,6 +6888,10 @@
   "{n} more friends, groups or servers are gone.": {"plural": "n", "one": "Vielä {n} kaveri, ryhmä tai palvelin on poissa.", "other": "Vielä {n} kaveria, ryhmää tai palvelinta on poissa."},
   "{n} non-video participant hidden": "{n} ei-videoosallistuja piilotettu",
   "{n} non-video participants hidden": "{n} ei-videoosallistujaa piilotettu",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{n}/{all} minuuttia. Aikaa kertyy, kun RustCordin ikkuna on auki.",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{n} online": "{n} paikalla",
   "{n} people are in voice": {"plural": "n", "one": "{n} henkilö on puhekanavalla", "other": "{n} henkilöä on puhekanavalla"},
   "{n} people are interested": {"plural": "n", "one": "{n} henkilö on kiinnostunut", "other": "{n} henkilöä on kiinnostunut"},
@@ -6190,9 +6926,18 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}/{maxPartySize} kuuntelee",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize} pelaa",
   "{percent}% complete": "{percent} % valmis",
+<<<<<<< HEAD
   "{price}/month": "{price}/kk",
   "{price}/month billed annually": "{price} / kk, vuosimaksu",
   "{provider} player": "{provider}-soitin",
+=======
+  "{place} of {people} on {system}": "{place}/{people} {system}-järjestelmässä",
+  "{price}/month": "{price}/kk",
+  "{price}/month billed annually": "{price} / kk, vuosimaksu",
+  "{provider} player": "{provider}-soitin",
+  "{questName} Quest": "Tehtävä: {questName}",
+  "{rewardName} is all yours. Check it out in-game!": "{rewardName} on sinun. Löydät sen pelistä!",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{service}'s script could not be loaded": "Palvelun {service} skriptiä ei voitu ladata",
   "{start} — Ends {end}": "{start} – päättyy {end}",
   "{time} ago": "{time} sitten",
@@ -6200,7 +6945,10 @@
   "{time} in 14 days": "{time} 14 päivän aikana",
   "{time} in the last 14 days": "{time} viimeisten 14 päivän aikana",
   "{time} in the last 7 days": "{time} viimeisten 7 päivän aikana",
+<<<<<<< HEAD
   "{title} QUEST": "Tehtävä: {title}",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{title} costs {cost} and this server has {available} available. It needs {missing} more Boost before {title} can be enabled.": "{title} maksaa {cost}, ja tällä palvelimella on {available} käytettävissä. Tarvitaan vielä {missing} nostatus, ennen kuin {title} voidaan ottaa käyttöön.",
   "{title} costs {cost} and this server has {available} available. It needs {missing} more Boosts before {title} can be enabled.": "{title} maksaa {cost}, ja tällä palvelimella on {available} käytettävissä. Tarvitaan vielä {missing} nostatusta, ennen kuin {title} voidaan ottaa käyttöön.",
   "{title} enabled!": "{title} otettu käyttöön!",
@@ -6227,7 +6975,10 @@
   "{user} left": "{user} poistui",
   "{user} timed out": "{user} asetettu jäähylle",
   "{user} used {command}": "{user} käytti komentoa {command}",
+<<<<<<< HEAD
   "{watched} / {needed}  ·  Picture only, no sound yet": "{watched} / {needed}  ·  Vain kuva, ei vielä ääntä",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{who} added someone to the group.": "{who} lisäsi jonkun ryhmään.",
   "{who} added the {app} app.": "{who} lisäsi sovelluksen {app}.",
   "{who} added {other} to the group.": "{who} lisäsi käyttäjän {other} ryhmään.",

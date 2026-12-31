@@ -48,8 +48,15 @@ impl RustCord {
         }
     }
 
+<<<<<<< HEAD
     pub fn game_mode_ui(&mut self, ctx: &egui::Context) {
         if self.hibernate.view() == View::Text && self.screen == Screen::Main {
+=======
+    /// `held`: Discord wants something done before the account goes on, which RustCord's own
+    /// window shows.
+    pub fn game_mode_ui(&mut self, ctx: &egui::Context, held: bool) {
+        if self.hibernate.view() == View::Text && self.screen == Screen::Main && !held {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             self.title_bar(ctx);
             self.text_chat_ui(ctx);
             return;

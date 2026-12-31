@@ -66,6 +66,14 @@ fn memory(p: &ProcessInfo) -> u64 {
     p.private_working_set.unwrap_or(p.working_set)
 }
 
+<<<<<<< HEAD
+=======
+/// What RustCord and its helpers use together, in MB: the page's "Memory".
+pub(crate) fn memory_now() -> f32 {
+    crate::diagnostics::process_tree().iter().map(memory).sum::<u64>() as f32 / (1024.0 * 1024.0)
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 fn mb(bytes: u64) -> String {
     let v = bytes as f64 / (1024.0 * 1024.0);
     if v >= 100.0 {
@@ -280,7 +288,11 @@ impl RustCord {
         });
         let page = if self.login_view.is_some() {
             Some(crate::i18n::tr("Login page").into())
+<<<<<<< HEAD
         } else if self.captcha.as_ref().is_some_and(|c| c.view.is_some()) {
+=======
+        } else if self.checks.page_open() {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             Some(crate::i18n::tr("Captcha").into())
         } else {
             None

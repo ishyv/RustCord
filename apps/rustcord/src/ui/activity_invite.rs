@@ -522,7 +522,11 @@ fn line(ui: &Ui, s: impl Into<String>, font: FontId, color: Color32, width: f32)
 }
 
 /// Up to `rows` lines, the last cut with "…".
+<<<<<<< HEAD
 fn lines(ui: &Ui, s: impl Into<String>, font: FontId, color: Color32, width: f32, rows: usize) -> Arc<Galley> {
+=======
+pub(super) fn lines(ui: &Ui, s: impl Into<String>, font: FontId, color: Color32, width: f32, rows: usize) -> Arc<Galley> {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     let mut job = egui::text::LayoutJob::simple(s.into(), font, color, width.max(1.0));
     job.wrap = egui::text::TextWrapping { max_width: width.max(1.0), max_rows: rows, break_anywhere: rows == 1, overflow_character: Some('…') };
     ui.fonts(|f| f.layout_job(job))

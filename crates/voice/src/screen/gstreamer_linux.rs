@@ -176,7 +176,11 @@ impl Capture {
         if !settings.valid() {
             return Err(INVALID);
         }
+<<<<<<< HEAD
         let bitrate = bitrate.clamp(250_000, settings.bit_rate());
+=======
+        let bitrate = bitrate.clamp(crate::screen::MIN_BIT_RATE, settings.bit_rate());
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let keyframe_interval = settings.fps * KEYFRAME_SECONDS;
         // A fixed rate keeps the GL mixer from fixating a rate from another tee branch.
         let size = format!(

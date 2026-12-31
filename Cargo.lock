@@ -328,8 +328,11 @@ checksum = "fb5dfbc6d8d2675589ccbe4d0fd61df2419075625f8c1a62325e718e2b0049f9"
 [[package]]
 name = "arboard"
 version = "3.7.0"
+<<<<<<< HEAD
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "aeb9553e62312c8756a5979254fc6d7da8bbeb5986a1e17037fab932f7037917"
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 dependencies = [
  "clipboard-win",
  "image",
@@ -865,8 +868,12 @@ dependencies = [
 [[package]]
 name = "btls"
 version = "0.5.6"
+<<<<<<< HEAD
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2c5e60b8c8d282c86360cab651ded04ab0335a7b5390c8d34145cbeab8cacf5f"
+=======
+source = "git+https://github.com/0x676e67/btls?rev=129887582a538b8f4dcf371d15c953335312ca37#129887582a538b8f4dcf371d15c953335312ca37"
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 dependencies = [
  "bitflags 2.13.2",
  "btls-sys",
@@ -878,8 +885,12 @@ dependencies = [
 [[package]]
 name = "btls-sys"
 version = "0.5.6"
+<<<<<<< HEAD
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9b1b8638a2e1c38a5ae4efa90ae57e643baec35a30d03fc5b399b893adc4954b"
+=======
+source = "git+https://github.com/0x676e67/btls?rev=129887582a538b8f4dcf371d15c953335312ca37#129887582a538b8f4dcf371d15c953335312ca37"
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 dependencies = [
  "bindgen",
  "cmake",
@@ -1378,6 +1389,10 @@ dependencies = [
  "block2 0.6.2",
  "coreaudio-rs",
  "dasp_sample",
+<<<<<<< HEAD
+=======
+ "futures",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
  "jni 0.22.4",
  "js-sys",
  "libc",
@@ -1393,6 +1408,11 @@ dependencies = [
  "objc2-core-audio-types",
  "objc2-core-foundation",
  "objc2-foundation 0.3.2",
+<<<<<<< HEAD
+=======
+ "portable-atomic",
+ "pulseaudio",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
  "web-sys",
  "windows 0.62.2",
  "windows-core 0.62.2",
@@ -1787,7 +1807,11 @@ dependencies = [
 
 [[package]]
 name = "discord"
+<<<<<<< HEAD
 version = "0.4.63"
+=======
+version = "0.4.66"
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 dependencies = [
  "anyhow",
  "base64 0.22.1",
@@ -1795,13 +1819,27 @@ dependencies = [
  "chrono",
  "flate2",
  "futures-util",
+<<<<<<< HEAD
  "log",
  "rand 0.8.8",
  "reqwest",
+=======
+ "http",
+ "http2",
+ "log",
+ "rand 0.8.8",
+ "reqwest",
+ "rustls",
+ "rustls-native-certs",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
  "serde",
  "serde_json",
  "tokio",
  "tokio-tungstenite 0.29.0",
+<<<<<<< HEAD
+=======
+ "webpki-root-certs",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
  "wreq",
  "wreq-util",
 ]
@@ -2011,7 +2049,11 @@ dependencies = [
 
 [[package]]
 name = "egui-d3d11"
+<<<<<<< HEAD
 version = "0.4.63"
+=======
+version = "0.4.66"
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 dependencies = [
  "bytemuck",
  "egui",
@@ -2178,6 +2220,20 @@ dependencies = [
 ]
 
 [[package]]
+<<<<<<< HEAD
+=======
+name = "enum-primitive-derive"
+version = "0.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ba7795da175654fe16979af73f81f26a8ea27638d8d9823d317016888a63dc4c"
+dependencies = [
+ "num-traits",
+ "quote",
+ "syn 2.0.119",
+]
+
+[[package]]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 name = "enumflags2"
 version = "0.7.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2445,12 +2501,34 @@ dependencies = [
 ]
 
 [[package]]
+<<<<<<< HEAD
+=======
+name = "futures"
+version = "0.3.34"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9a31d2a3fbaaeb2af2368bbdd904aa8e812d3c04a1ee10d3171f52d556e5d0a3"
+dependencies = [
+ "futures-channel",
+ "futures-core",
+ "futures-executor",
+ "futures-io",
+ "futures-sink",
+ "futures-task",
+ "futures-util",
+]
+
+[[package]]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 name = "futures-channel"
 version = "0.3.34"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b1f9e3d69d39e4862ffed03ed071a76f9a13ba1d9109d355b0f0aa6b15e393c4"
 dependencies = [
  "futures-core",
+<<<<<<< HEAD
+=======
+ "futures-sink",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 ]
 
 [[package]]
@@ -2518,6 +2596,10 @@ version = "0.3.34"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc"
 dependencies = [
+<<<<<<< HEAD
+=======
+ "futures-channel",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
  "futures-core",
  "futures-io",
  "futures-macro",
@@ -4301,6 +4383,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1788edb87fdc09c7e26304471e2f5be8cdefb1b6930d6e3985fc02ff53bf86ee"
 dependencies = [
  "libc",
+<<<<<<< HEAD
+=======
+ "log",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
  "wasi",
  "windows-sys 0.61.2",
 ]
@@ -4443,7 +4529,11 @@ dependencies = [
 
 [[package]]
 name = "nowplaying"
+<<<<<<< HEAD
 version = "0.4.63"
+=======
+version = "0.4.66"
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 dependencies = [
  "base64 0.22.1",
  "log",
@@ -4457,7 +4547,11 @@ dependencies = [
 
 [[package]]
 name = "nowplaying-mac-helper"
+<<<<<<< HEAD
 version = "0.4.63"
+=======
+version = "0.4.66"
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 dependencies = [
  "base64 0.22.1",
  "block2 0.6.2",
@@ -5143,6 +5237,15 @@ dependencies = [
 ]
 
 [[package]]
+<<<<<<< HEAD
+=======
+name = "openssl-probe"
+version = "0.2.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7e036b411754132fd6b74e94b74e9a13c5cf606fa93d1885c35860d3060820b1"
+
+[[package]]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 name = "option-ext"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -5677,6 +5780,25 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3d595e54a326bc53c1c197b32d295e14b169e3cfeaa8dc82b529f947fba6bcf5"
 
 [[package]]
+<<<<<<< HEAD
+=======
+name = "pulseaudio"
+version = "0.3.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9ba79a4c6904c987cc31fa50e9b750539404511c2dbd9ce95e5e58444177a21e"
+dependencies = [
+ "bitflags 2.13.2",
+ "byteorder",
+ "enum-primitive-derive",
+ "futures",
+ "log",
+ "mio",
+ "num-traits",
+ "thiserror 1.0.69",
+]
+
+[[package]]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 name = "pxfm"
 version = "0.1.30"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -6003,7 +6125,11 @@ checksum = "d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4"
 
 [[package]]
 name = "rencord"
+<<<<<<< HEAD
 version = "0.4.63"
+=======
+version = "0.4.66"
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 dependencies = [
  "chrono",
  "discord",
@@ -6192,9 +6318,16 @@ dependencies = [
 
 [[package]]
 name = "rustcord"
+<<<<<<< HEAD
 version = "0.4.63"
 dependencies = [
  "ab_glyph",
+=======
+version = "0.4.66"
+dependencies = [
+ "ab_glyph",
+ "anyhow",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
  "arboard",
  "base64 0.22.1",
  "block2 0.6.2",
@@ -6268,7 +6401,11 @@ dependencies = [
 
 [[package]]
 name = "rustcord-setup"
+<<<<<<< HEAD
 version = "0.4.63"
+=======
+version = "0.4.66"
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 dependencies = [
  "ed25519-dalek",
  "embed-resource",
@@ -6334,6 +6471,21 @@ dependencies = [
 ]
 
 [[package]]
+<<<<<<< HEAD
+=======
+name = "rustls-native-certs"
+version = "0.8.5"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4a073f5dc7469f984c52ad2752b63b0807745133b6de880b7b64c1ac4c48aec4"
+dependencies = [
+ "openssl-probe",
+ "rustls-pki-types",
+ "schannel",
+ "security-framework 3.7.0",
+]
+
+[[package]]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 name = "rustls-pki-types"
 version = "1.15.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -6412,6 +6564,15 @@ dependencies = [
 ]
 
 [[package]]
+<<<<<<< HEAD
+=======
+name = "schannel"
+version = "0.1.31"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9d6a5ee0111f29595ffb95fc780133e0761a4482075b081b45b35a75aa526078"
+
+[[package]]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 name = "scoped-tls"
 version = "1.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -7617,8 +7778,12 @@ dependencies = [
 [[package]]
 name = "tokio-btls"
 version = "0.5.6"
+<<<<<<< HEAD
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2e1fd638ec35427faf3b8f412e0fdd6fae76591d79dba40f38fa667d22bc44dd"
+=======
+source = "git+https://github.com/0x676e67/btls?rev=129887582a538b8f4dcf371d15c953335312ca37#129887582a538b8f4dcf371d15c953335312ca37"
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 dependencies = [
  "btls",
  "tokio",
@@ -8188,6 +8353,10 @@ dependencies = [
  "objc2-foundation 0.3.2",
  "objc2-video-toolbox",
  "openh264",
+<<<<<<< HEAD
+=======
+ "openh264-sys2",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
  "openmls",
  "openmls_basic_credential",
  "openmls_rust_crypto",
@@ -9581,8 +9750,11 @@ checksum = "1ebf944e87a7c253233ad6766e082e3cd714b5d03812acc24c318f549614536e"
 [[package]]
 name = "wreq"
 version = "0.16.5"
+<<<<<<< HEAD
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9bd7407ff4feea0ca2f386fb3e0187314fd93692230487e10ef67933af3e7f57"
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 dependencies = [
  "btls",
  "btls-sys",

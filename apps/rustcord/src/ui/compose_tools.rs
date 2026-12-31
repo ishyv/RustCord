@@ -901,7 +901,10 @@ impl RustCord {
         };
         enum Pick {
             Upload,
+<<<<<<< HEAD
             Folder,
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             TextFile,
             Thread,
             Poll,
@@ -937,6 +940,7 @@ impl RustCord {
                             if r.clicked() {
                                 pick = Some(Pick::Upload);
                             }
+<<<<<<< HEAD
                             if self.rencord.enabled(rencord::plugins::crocshare::ID).is_some()
                                 && self.crocshare.store.active_peer(ch.0).is_some()
                             {
@@ -946,6 +950,8 @@ impl RustCord {
                                     pick = Some(Pick::Folder);
                                 }
                             }
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                             // (Discord: only with something typed.)
                             if self.drafts.get(&ch).is_some_and(|d| !d.is_empty()) {
                                 let r = menu_row(ui, &t, Some(GLYPH_UPLOAD), "Upload your message as a file", false, W);
@@ -1047,7 +1053,10 @@ impl RustCord {
         ctx.data_mut(|d| d.insert_temp(sub_id, sub_open));
         match pick {
             Some(Pick::Upload) => self.pick_files(ch),
+<<<<<<< HEAD
             Some(Pick::Folder) => self.pick_folder(ch),
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             Some(Pick::TextFile) => {
                 let text = self.drafts.get(&ch).cloned().unwrap_or_default();
                 let (name, content, rest) = text_as_file(&text);
@@ -1081,7 +1090,11 @@ impl RustCord {
         let t = self.theme.clone();
         let mut clear = false;
         Frame::none()
+<<<<<<< HEAD
             .fill(t.bg_secondary)
+=======
+            .fill(super::box_bar(&t, t.bg_secondary))
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             .rounding(egui::Rounding { nw: 8.0, ne: 8.0, sw: 0.0, se: 0.0 })
             .inner_margin(Margin::symmetric(14.0, 7.0))
             .show(ui, |ui| {

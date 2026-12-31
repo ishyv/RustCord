@@ -223,6 +223,12 @@ pub struct ComposeTools {
     /// You clicked away from this channel's message box: it stays without the
     /// cursor until you click it again, type, or change channel.
     pub blurred: Option<Id>,
+<<<<<<< HEAD
+=======
+    /// Nothing had the keyboard as the last frame ended (egui lets go of a
+    /// text box on Escape before anything can ask whose key it was).
+    pub keys_free: bool,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Discord's "Your message is too long." alert: (the message's length,
     /// the limit, and the channel whose message "Upload as File" turns into
     /// message.txt, offered without Nitro where files may be attached).
@@ -573,7 +579,11 @@ pub enum ServerDialog {
     DeleteChannel { channel: Id, category: bool },
 }
 
+<<<<<<< HEAD
 /// What "Add a Server" asks Discord for (kept to send again after a captcha).
+=======
+/// What "Add a Server" asks Discord for.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 #[derive(Clone, Debug)]
 pub enum AddServerRequest {
     /// `POST /guilds` with this body.
@@ -691,6 +701,7 @@ pub struct AccountEdit {
     pub device_name: String,
     /// Which request the answer in flight belongs to.
     pub step: u8,
+<<<<<<< HEAD
     /// Discord asked to verify it's you: (ticket, the ways it accepts).
     pub mfa: Option<(String, Vec<String>)>,
     pub mfa_kind: String,
@@ -698,6 +709,9 @@ pub struct AccountEdit {
     pub error: Option<String>,
     /// The request to send again once verified.
     pub pending: Option<(reqwest::Method, String, Option<serde_json::Value>)>,
+=======
+    pub error: Option<String>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 /// RustCord-only preferences (Discord keeps these per device too).
@@ -784,6 +798,11 @@ pub struct LocalPrefs {
     /// The one-time notice offering the RustCord badge (`share_rustcord`)
     /// was answered: turned on, or dismissed.
     pub badge_offered: bool,
+<<<<<<< HEAD
+=======
+    /// Settings → RAM Leaderboard: the accounts that joined it on this PC.
+    pub ram_board: Vec<crate::ram_board::Own>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// The Christmas 2026 greeting was closed (`ui::christmas`).
     pub christmas_2026_seen: bool,
     /// "Show what's new after an update" (Settings → About), and the version
@@ -840,6 +859,10 @@ pub struct LocalPrefs {
     /// Sounds: a new DM or mention, one in the channel you're reading, an incoming call.
     pub sound_message: bool,
     pub sound_current_channel: bool,
+<<<<<<< HEAD
+=======
+    pub expression_picker_width: f32,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     pub sound_ring: bool,
     /// "Disable All Notification Sounds" (voice chimes included).
     pub sounds_off: bool,
@@ -1091,6 +1114,10 @@ impl Default for LocalPrefs {
             // Off until switched on: it contacts RustCord's own server.
             share_rustcord: false,
             badge_offered: false,
+<<<<<<< HEAD
+=======
+            ram_board: Default::default(),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             christmas_2026_seen: false,
             show_whats_new: true,
             whats_new_seen: String::new(),
@@ -1114,6 +1141,10 @@ impl Default for LocalPrefs {
             quiet: Default::default(),
             sound_message: true,
             sound_current_channel: false,
+<<<<<<< HEAD
+=======
+            expression_picker_width: 498.0,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             sound_ring: true,
             sounds_off: false,
             notification_volume: 100.0,
@@ -1748,16 +1779,26 @@ impl RustCord {
                 .map(|e| crate::emoji::in_chosen_tone(&e).into_owned())
         };
         let mut out = String::with_capacity(text.len());
+<<<<<<< HEAD
         let mut in_code = false;
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let mut rest = text;
         while let Some(i) = rest.find([':', '`', '<']) {
             out.push_str(&rest[..i]);
             let c = rest.as_bytes()[i];
             rest = &rest[i..];
             if c == b'`' {
+<<<<<<< HEAD
                 in_code = !in_code;
                 out.push('`');
                 rest = &rest[1..];
+=======
+                // (Backticks that open no code are text like any other.)
+                let len = crate::markdown::code_len(rest).unwrap_or_else(|| rest.len() - rest.trim_start_matches('`').len());
+                out.push_str(&rest[..len]);
+                rest = &rest[len..];
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 continue;
             }
             if c == b'<' {
@@ -1778,7 +1819,11 @@ impl RustCord {
             let after = &rest[1..];
             let len = after.find(':').filter(|&l| (2..=32).contains(&l));
             match len {
+<<<<<<< HEAD
                 Some(l) if !in_code && after[..l].chars().all(|ch| ch.is_ascii_alphanumeric() || ch == '_' || ch == '-') => {
+=======
+                Some(l) if after[..l].chars().all(|ch| ch.is_ascii_alphanumeric() || ch == '_' || ch == '-') => {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     match lookup(&after[..l]) {
                         Some(rep) => {
                             out.push_str(&rep);
@@ -1857,10 +1902,14 @@ impl RustCord {
             let name = path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_else(|| "file".into());
             // Pictures are read for their preview; anything else is read
             // while it's sent.
+<<<<<<< HEAD
             let is_dir = std::fs::metadata(&path).is_ok_and(|m| m.is_dir());
             let read = if is_dir {
                 std::fs::metadata(&path).map(|_| (crate::crocshare::store::folder_size_bytes(&path), discord::model::UploadData::Disk(path.clone())))
             } else if is_image_name(&name) {
+=======
+            let read = if is_image_name(&name) {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 std::fs::read(&path).map(|b| (b.len() as u64, discord::model::UploadData::Memory(b.into())))
             } else {
                 std::fs::metadata(&path).map(|m| (m.len(), discord::model::UploadData::Disk(path.clone())))
@@ -1876,6 +1925,7 @@ impl RustCord {
     pub fn pick_files(&mut self, channel: Id) {
         if let Some(paths) = crate::file_dialog::new().set_title(crate::i18n::tr("Upload a file")).pick_files() {
             self.add_upload_paths(channel, paths);
+<<<<<<< HEAD
             self.compose.focus_composer = true;
         }
     }
@@ -1885,6 +1935,8 @@ impl RustCord {
         if let Some(path) = crate::file_dialog::new().set_title("Send a folder with hyv-share").pick_folder() {
             self.add_upload_paths(channel, vec![path]);
             self.compose.focus_composer = true;
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         }
     }
 

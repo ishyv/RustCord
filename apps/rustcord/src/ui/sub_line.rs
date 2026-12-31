@@ -82,6 +82,7 @@ impl Size {
 const GAP: f32 = 4.0;
 const TIGHT: f32 = 1.0;
 
+<<<<<<< HEAD
 /// What `a` says for itself.
 fn said(a: &Activity) -> String {
     let some = |s: &Option<String>| s.clone().filter(|s| !s.is_empty());
@@ -91,6 +92,23 @@ fn said(a: &Activity) -> String {
         _ => None,
     }
     .unwrap_or_else(|| a.name.clone())
+=======
+/// What `a` says for itself: the line its app picked, else the artists on
+/// Spotify, a stream's title and any other activity's name.
+fn said(a: &Activity) -> String {
+    let some = |s: &Option<String>| s.clone().filter(|s| !s.is_empty());
+    let line = a.picked_line().map(str::to_string).or_else(|| match a.kind {
+        2 if a.name == "Spotify" => some(&a.state),
+        1 => some(&a.details),
+        _ => None,
+    });
+    match line {
+        // (Spotify sends "A; B" for two artists.)
+        Some(line) if a.name == "Spotify" => line.replace("; ", ", "),
+        Some(line) => line,
+        None => a.name.clone(),
+    }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 /// The icon before an activity: an app played inside a call (flag 256), or
@@ -355,6 +373,30 @@ mod tests {
         assert_eq!(own, Some(line(vec![does(icon::MUSIC, "David Lee Roth, Steve Vai")], None)));
     }
 
+<<<<<<< HEAD
+=======
+    /// An app says which of its lines goes under a name (#692): its name, its
+    /// state or its details. Without a word on it, or with that line empty,
+    /// nothing changes.
+    #[test]
+    fn an_app_picks_the_line_shown() {
+        let text = |json: serde_json::Value| said(&serde_json::from_value(json).unwrap());
+        let song = |kind: u8, shown: serde_json::Value| serde_json::json!({ "type": kind, "name": "The Cosmos", "details": "Starlight", "state": "Muse", "status_display_type": shown });
+        assert_eq!(text(song(2, 2.into())), "Starlight");
+        assert_eq!(text(song(2, 1.into())), "Muse");
+        assert_eq!(text(song(0, 2.into())), "Starlight");
+        for unsaid in [serde_json::Value::Null, 0.into(), 9.into(), "odd".into()] {
+            assert_eq!(text(song(2, unsaid)), "The Cosmos");
+        }
+        assert_eq!(text(serde_json::json!({ "type": 2, "name": "The Cosmos", "details": "", "status_display_type": 2 })), "The Cosmos");
+        // Spotify: the artists, as before, or the song when it asks for it.
+        let spotify = |shown: serde_json::Value| serde_json::json!({ "type": 2, "name": "Spotify", "details": "Yankee Rose", "state": "David Lee Roth; Steve Vai", "status_display_type": shown });
+        assert_eq!(text(spotify(serde_json::Value::Null)), "David Lee Roth, Steve Vai");
+        assert_eq!(text(spotify(1.into())), "David Lee Roth, Steve Vai");
+        assert_eq!(text(spotify(2.into())), "Yankee Rose");
+    }
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Your custom status follows the activity, as it does in the member
     /// list: its text without the spaces around it, or its emoji alone.
     #[test]

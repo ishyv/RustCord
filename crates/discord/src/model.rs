@@ -169,6 +169,13 @@ pub struct Activity {
     /// The session it comes from (an invite to it names it).
     #[serde(skip_serializing_if = "Option::is_none")]
     pub session_id: Option<String>,
+<<<<<<< HEAD
+=======
+    /// Which line its app wants under your name in lists: 0 the name,
+    /// 1 `state`, 2 `details` (see [`Activity::picked_line`]).
+    #[serde(deserialize_with = "lenient_u8", skip_serializing_if = "Option::is_none")]
+    pub status_display_type: Option<u8>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 #[derive(Clone, Debug, Default, PartialEq, Deserialize, Serialize)]
@@ -344,6 +351,14 @@ fn lenient_u64<'de, D: Deserializer<'de>>(d: D) -> Result<Option<u64>, D::Error>
     })
 }
 
+<<<<<<< HEAD
+=======
+/// A small number; anything else is left out rather than costing the activity.
+fn lenient_u8<'de, D: Deserializer<'de>>(d: D) -> Result<Option<u8>, D::Error> {
+    Ok(lenient_u64(d)?.and_then(|n| n.try_into().ok()))
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 #[derive(Clone, Debug, Default, PartialEq, Deserialize, Serialize)]
 #[serde(default)]
 pub struct ActivityAssets {
@@ -357,6 +372,20 @@ pub struct ActivityAssets {
 }
 
 impl Activity {
+<<<<<<< HEAD
+=======
+    /// The state or details its app picked to show under a name, if it did
+    /// and there is one. None: the usual text for its kind.
+    pub fn picked_line(&self) -> Option<&str> {
+        match self.status_display_type? {
+            1 => self.state.as_deref(),
+            2 => self.details.as_deref(),
+            _ => None,
+        }
+        .filter(|s| !s.is_empty())
+    }
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// URL for a rich-presence asset key: an app asset ID, an `mp:` media
     /// proxy path, or one of the platforms Discord knows by prefix (Spotify
     /// album art, a Twitch stream's preview, a YouTube thumbnail). Never a
@@ -648,9 +677,23 @@ impl User {
 
     /// Still image of the user's nameplate, if they have one.
     pub fn nameplate_url(&self) -> Option<String> {
+<<<<<<< HEAD
         let np = self.collectibles.as_ref()?.nameplate.as_ref().filter(|n| !n.asset.is_empty())?;
         let asset = if np.asset.ends_with('/') { np.asset.clone() } else { format!("{}/", np.asset) };
         Some(format!("https://cdn.discordapp.com/assets/collectibles/{asset}static.png"))
+=======
+        self.nameplate_file("static.png")
+    }
+
+    /// The nameplate as it moves: an animated PNG.
+    pub fn nameplate_animated_url(&self) -> Option<String> {
+        self.nameplate_file("img.png")
+    }
+
+    fn nameplate_file(&self, name: &str) -> Option<String> {
+        let np = self.collectibles.as_ref()?.nameplate.as_ref().filter(|n| !n.asset.is_empty())?;
+        Some(format!("https://cdn.discordapp.com/assets/collectibles/{}/{name}", np.asset.trim_end_matches('/')))
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 
     /// The nameplate's palette colour (Discord's dark-theme background, 0xRRGGBB):
@@ -820,6 +863,13 @@ pub struct UserProfile {
     pub connected_accounts: Vec<ConnectedAccount>,
     /// Profile widgets (favourite / current / played games: "Game Collection").
     pub widgets: Vec<ProfileWidget>,
+<<<<<<< HEAD
+=======
+    #[serde(skip_serializing_if = "Value::is_null")]
+    pub wishlist_settings: Value,
+    #[serde(default)]
+    pub private: Option<bool>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 #[derive(Clone, Debug, Default, Deserialize, Serialize)]
@@ -1296,6 +1346,11 @@ pub struct Guild {
     pub verification_role_id: Option<Id>,
     /// Server Guide links to this channel from "Read the rules".
     pub rules_channel_id: Option<Id>,
+<<<<<<< HEAD
+=======
+    /// The voice channel inactive members are moved to.
+    pub afk_channel_id: Option<Id>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Which messages Discord posts about the server (bits of what's off;
     /// 8: "Wave to say hi" under a join message).
     pub system_channel_flags: u64,
@@ -1349,6 +1404,12 @@ impl Guild {
         if v.get("rules_channel_id").is_some() {
             self.rules_channel_id = Id::from_value(&v["rules_channel_id"]);
         }
+<<<<<<< HEAD
+=======
+        if v.get("afk_channel_id").is_some() {
+            self.afk_channel_id = Id::from_value(&v["afk_channel_id"]);
+        }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         if v.get("verification_role_id").is_some() {
             self.verification_role_id = Id::from_value(&v["verification_role_id"]);
         }
@@ -1735,6 +1796,38 @@ impl UnfurledMedia {
     pub fn best_url(&self) -> String {
         self.proxy_url.clone().filter(|u| !u.is_empty()).unwrap_or_else(|| self.url.clone())
     }
+<<<<<<< HEAD
+=======
+
+    /// Whether this component media is a video (by its `content_type`, or by
+    /// file extension when Discord omitted it).
+    pub fn is_video(&self) -> bool {
+        if let Some(ct) = self.content_type.as_deref() {
+            let mime = ct.split(';').next().unwrap_or(ct).trim().to_ascii_lowercase();
+            if mime.starts_with("video/") {
+                return true;
+            }
+            if mime.starts_with("image/") {
+                return false;
+            }
+        }
+        let has_video_ext = |u: &str| {
+            let path = u.split(['?', '#']).next().unwrap_or(u).to_ascii_lowercase();
+            [".mp4", ".mov", ".webm", ".m4v"].iter().any(|ext| path.ends_with(ext))
+        };
+        has_video_ext(&self.url) || self.proxy_url.as_deref().is_some_and(has_video_ext)
+    }
+
+    /// The address to play a video component from: Discord's own CDN file for
+    /// attachments, otherwise Discord's media proxy (or `url` if unproxied).
+    pub fn playback_url(&self) -> String {
+        if self.url.starts_with("https://cdn.discordapp.com/") {
+            self.url.clone()
+        } else {
+            self.best_url()
+        }
+    }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 #[derive(Clone, Debug, Default, Deserialize, Serialize)]
@@ -1782,6 +1875,7 @@ pub struct Embed {
     pub components: Vec<Component>,
 }
 
+<<<<<<< HEAD
 impl Embed {
     /// A moving picture among the embed's media, if there is one: a GIF file,
     /// or the WebP a GIF from Klipy comes with beside its clip (Discord's
@@ -1795,6 +1889,44 @@ impl Embed {
             }
             let webp = self.kind.as_deref() == Some("gifv") && path.ends_with(".webp");
             proxied.filter(|_| webp).map(|p| format!("{p}{}animated=true", if p.contains('?') { '&' } else { '?' }))
+=======
+fn has_extension(url: &str, extension: &str) -> bool {
+    url.split(['?', '#']).next().is_some_and(|p| p.to_ascii_lowercase().ends_with(&format!(".{extension}")))
+}
+
+/// A GIF file among an embed's media: its proxy copy, else its own link.
+fn gif_file(m: &EmbedMedia) -> Option<String> {
+    let proxied = m.proxy_url.as_ref().filter(|p| !p.is_empty());
+    (has_extension(&m.url, "gif") || proxied.is_some_and(|p| has_extension(p, "gif"))).then(|| proxied.unwrap_or(&m.url).clone())
+}
+
+/// Asks Discord's image proxy for all the frames of an animated WebP, once.
+fn animated_webp(url: &str) -> String {
+    let already = url.split(['?', '#']).nth(1).is_some_and(|q| q.split('&').any(|p| p.eq_ignore_ascii_case("animated=true")));
+    if already {
+        url.to_string()
+    } else {
+        format!("{url}{}animated=true", if url.contains('?') { '&' } else { '?' })
+    }
+}
+
+impl Embed {
+    /// A moving picture among the embed's media, if there is one: a GIF file,
+    /// or the WebP a GIF from Klipy comes with beside its clip (Discord's
+    /// proxy only sends all of its frames when asked to). A GIF file wins
+    /// over a WebP poster that may be still (issue #659).
+    pub fn gif_url(&self) -> Option<String> {
+        let media = [self.image.as_ref(), self.thumbnail.as_ref()];
+        if let Some(gif) = media.iter().flatten().find_map(|m| gif_file(m)) {
+            return Some(gif);
+        }
+        if self.kind.as_deref() != Some("gifv") {
+            return None;
+        }
+        media.iter().flatten().find_map(|m| {
+            let proxied = m.proxy_url.as_ref().filter(|p| !p.is_empty())?;
+            (has_extension(&m.url, "webp") || has_extension(proxied, "webp")).then(|| animated_webp(proxied))
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         })
     }
 
@@ -1898,6 +2030,10 @@ pub struct PastEdit {
 /// plugins write to it and the UI renders it.
 #[derive(Clone, Debug, Default)]
 pub struct LocalMeta {
+<<<<<<< HEAD
+=======
+    pub command_failed: bool,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     pub deleted: bool,
     pub deleted_style: DeletedStyle,
     pub edit_history: Vec<PastEdit>,
@@ -2220,6 +2356,10 @@ impl Poll {
 #[derive(Clone, Debug, Default, Deserialize, Serialize)]
 #[serde(default)]
 pub struct InteractionMetadata {
+<<<<<<< HEAD
+=======
+    pub id: Option<Id>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// 2 = slash command, 3 = component.
     #[serde(rename = "type")]
     pub kind: u8,
@@ -2317,6 +2457,14 @@ impl Message {
         !self.meta.pending && !self.meta.failed && !self.meta.fake && !self.is_ephemeral()
     }
 
+<<<<<<< HEAD
+=======
+    /// An answer an app has announced and still works on ("… is thinking").
+    pub fn loading(&self) -> bool {
+        self.flags & (1 << 7) != 0
+    }
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     pub fn nonce_string(&self) -> Option<String> {
         match self.nonce.as_ref()? {
             Value::String(s) => Some(s.clone()),
@@ -2480,9 +2628,12 @@ pub struct OutgoingMessage {
     /// own).
     #[serde(skip)]
     pub stickers: Vec<Id>,
+<<<<<<< HEAD
     /// The answer to a captcha Discord demanded for this message, solved by the person.
     #[serde(skip)]
     pub captcha: Option<CaptchaAnswer>,
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// An invite to your game or Spotify: `{type, session_id, party_id}`.
     #[serde(skip_serializing_if = "Option::is_none")]
     pub activity: Option<Value>,
@@ -2521,6 +2672,7 @@ pub struct VoiceMessageMeta {
     pub waveform: String,
 }
 
+<<<<<<< HEAD
 /// A solved captcha, sent back with the request that Discord challenged.
 #[derive(Clone, Debug, Default)]
 pub struct CaptchaAnswer {
@@ -2531,6 +2683,8 @@ pub struct CaptchaAnswer {
     pub session_id: Option<String>,
 }
 
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 fn is_zero(v: &u64) -> bool {
     *v == 0
 }
@@ -2628,6 +2782,23 @@ mod poll_tests {
     use super::*;
 
     #[test]
+<<<<<<< HEAD
+=======
+    fn a_nameplate_has_a_still_and_a_moving_picture() {
+        let mut user: User = serde_json::from_value(serde_json::json!({
+            "id": "1", "username": "ferris",
+            "collectibles": { "nameplate": { "asset": "nameplates/nameplates/cityscape/", "palette": "violet" } }
+        }))
+        .unwrap();
+        let file = |name: &str| Some(format!("https://cdn.discordapp.com/assets/collectibles/nameplates/nameplates/cityscape/{name}"));
+        assert_eq!(user.nameplate_url(), file("static.png"));
+        assert_eq!(user.nameplate_animated_url(), file("img.png"));
+        user.collectibles = None;
+        assert_eq!(user.nameplate_animated_url(), None);
+    }
+
+    #[test]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fn own_vote_echo_counts_once() {
         let mut p = Poll::default();
         p.apply_vote(1, true, true); // optimistic
@@ -2852,3 +3023,99 @@ mod guild_image_tests {
         assert_eq!(image_extension("123"), "png");
     }
 }
+<<<<<<< HEAD
+=======
+
+#[cfg(test)]
+mod unfurled_media_tests {
+    use super::*;
+
+    #[test]
+    fn unfurled_media_distinguishes_videos_from_images() {
+        // Explicit video MIME type, even with an extensionless proxy URL (e.g. Instagram Reels).
+        let reel: UnfurledMedia = serde_json::from_value(serde_json::json!({
+            "url": "https://scontent.cdninstagram.com/o1/v/t16/f2/m86/reel",
+            "proxy_url": "https://images-ext-1.discordapp.net/external/abc/https/scontent.cdninstagram.com/o1/v/t16/f2/m86/reel",
+            "content_type": "video/mp4",
+            "width": 720,
+            "height": 1280
+        }))
+        .unwrap();
+        assert!(reel.is_video());
+
+        // MIME type with parameters and uppercase.
+        let webm = UnfurledMedia { content_type: Some("VIDEO/WEBM; codecs=vp9".into()), ..Default::default() };
+        assert!(webm.is_video());
+
+        // Missing content_type falls back to URL path extension (ignoring query/fragment).
+        let signed_mp4 = UnfurledMedia {
+            url: "https://cdn.discordapp.com/attachments/1/2/clip.mp4?ex=1&is=2&hm=3".into(),
+            ..Default::default()
+        };
+        assert!(signed_mp4.is_video());
+
+        let mov_frag = UnfurledMedia {
+            proxy_url: Some("https://media.discordapp.net/attachments/1/2/clip.MOV#t=1".into()),
+            ..Default::default()
+        };
+        assert!(mov_frag.is_video());
+
+        // Explicit image MIME type is never treated as a video, even with .mp4 in the URL.
+        let poster = UnfurledMedia {
+            url: "https://media.discordapp.net/attachments/1/2/clip.mp4?format=webp".into(),
+            content_type: Some("image/webp".into()),
+            ..Default::default()
+        };
+        assert!(!poster.is_video());
+
+        let photo = UnfurledMedia {
+            url: "https://cdn.discordapp.com/attachments/1/2/photo.jpg?ex=1".into(),
+            ..Default::default()
+        };
+        assert!(!photo.is_video());
+    }
+
+    #[test]
+    fn unfurled_media_playback_url_uses_cdn_for_attachments_and_proxy_for_external() {
+        let attachment = UnfurledMedia {
+            url: "https://cdn.discordapp.com/attachments/1/2/reel.mp4?ex=1".into(),
+            proxy_url: Some("https://media.discordapp.net/attachments/1/2/reel.mp4?ex=1".into()),
+            ..Default::default()
+        };
+        assert_eq!(attachment.playback_url(), "https://cdn.discordapp.com/attachments/1/2/reel.mp4?ex=1");
+
+        let external = UnfurledMedia {
+            url: "https://scontent.cdninstagram.com/reel.mp4".into(),
+            proxy_url: Some("https://images-ext-1.discordapp.net/external/h/https/scontent.cdninstagram.com/reel.mp4".into()),
+            ..Default::default()
+        };
+        assert_eq!(external.playback_url(), "https://images-ext-1.discordapp.net/external/h/https/scontent.cdninstagram.com/reel.mp4");
+
+        let unproxied = UnfurledMedia {
+            url: "https://cdn.example.com/reel.mp4".into(),
+            proxy_url: Some(String::new()),
+            ..Default::default()
+        };
+        assert_eq!(unproxied.playback_url(), "https://cdn.example.com/reel.mp4");
+    }
+
+    #[test]
+    fn unfurled_media_deserializes_placeholder_and_flags() {
+        let m: UnfurledMedia = serde_json::from_value(serde_json::json!({
+            "url": "https://cdn.discordapp.com/attachments/1/2/anim.webp",
+            "placeholder": "dGVzdA==",
+            "flags": 32
+        }))
+        .unwrap();
+        assert_eq!(m.placeholder.as_deref(), Some("dGVzdA=="));
+        assert_eq!(m.flags, 32);
+
+        let null_flags: UnfurledMedia = serde_json::from_value(serde_json::json!({
+            "url": "https://example.com/a.png",
+            "flags": null
+        }))
+        .unwrap();
+        assert_eq!(null_flags.flags, 0);
+    }
+}
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4

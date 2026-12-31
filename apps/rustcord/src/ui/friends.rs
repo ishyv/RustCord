@@ -176,6 +176,10 @@ enum FriendAct {
     Message,
     /// Start a call in your DM with them: with the camera on, or voice only.
     Call(bool),
+<<<<<<< HEAD
+=======
+    Ring(Id),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     AddNote,
     FakeMessage,
     Nickname,
@@ -812,6 +816,10 @@ impl RustCord {
                 }
             }
             FriendAct::Message => self.open_dm_with(user, String::new()),
+<<<<<<< HEAD
+=======
+            FriendAct::Ring(channel) => self.ring_person(channel, user),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             FriendAct::Call(video) => self.call_friend(user, video),
             // The full profile holds the note, as the other user menus' Add Note.
             FriendAct::AddNote => {
@@ -867,7 +875,11 @@ impl RustCord {
         let mut rows = vec![
             item(None, "Profile", FriendAct::Profile),
             item(None, "Message", FriendAct::Message),
+<<<<<<< HEAD
             item(None, "Start a Call", FriendAct::Call(false)),
+=======
+            self.ring_action(user).map_or_else(|| item(None, "Start a Call", FriendAct::Call(false)), |(ch, label)| item(None, label, FriendAct::Ring(ch))),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             Row::Item { glyph: None, label: "Add Note".into(), sub: Some("Only visible to you".into()), act: FriendAct::AddNote, danger: false, enabled: true },
         ];
         if self.rencord.enabled(rencord::plugins::fake_message::ID).is_some() {
@@ -1326,7 +1338,11 @@ impl RustCord {
         if send && !name.is_empty() {
             let note = request_note(&self.add_friend_note);
             self.did_risky(super::lock_window::Risky::FriendRequest);
+<<<<<<< HEAD
             self.backend.send(crate::backend::Command::SendFriendRequest { name, note, captcha: None });
+=======
+            self.backend.send(crate::backend::Command::SendFriendRequest { name, note });
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         }
     }
 
