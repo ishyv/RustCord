@@ -484,7 +484,11 @@ impl RustCord {
     /// Join `g` (from a preview or an emoji's popout); Discord web's
     /// `joinGuild` sends an empty context without a source.
     pub fn join_server(&mut self, g: Id, source: Option<&str>) {
+<<<<<<< HEAD
         if self.api_busy(JOIN_TAG) {
+=======
+        if self.api_busy(JOIN_TAG) || self.limited_first() {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             return;
         }
         self.joining_server("discover:join");

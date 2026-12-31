@@ -12,7 +12,12 @@ use crate::{
     video_receive::Encoded,
 };
 use std::{collections::VecDeque, time::Instant};
+<<<<<<< HEAD
 const MAX_FRAMES: usize = 64;
+=======
+/// Two seconds at 60 fps: what can wait for one late packet, and a little more.
+const MAX_FRAMES: usize = 128;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 const MAX_BYTES: usize = 8 * 1024 * 1024;
 pub(crate) struct Timed {
     pub frame: Encoded,

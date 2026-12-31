@@ -160,6 +160,24 @@ impl Command {
     }
 }
 
+<<<<<<< HEAD
+=======
+/// Why Spotify refused to be controlled (a 403), from its answer. Free
+/// accounts get one, but so does a Premium account whose active device takes
+/// no orders from other apps.
+fn refused(answer: Option<&Value>) -> String {
+    let error = answer.map(|v| &v["error"]);
+    let text = |key: &str| error.and_then(|e| e[key].as_str()).unwrap_or_default();
+    let (reason, message) = (text("reason"), text("message"));
+    log::info!("spotify: refused to be controlled (reason {reason:?}, message {message:?})");
+    if reason == "PREMIUM_REQUIRED" || message.to_ascii_lowercase().contains("premium") {
+        return "Spotify only lets Premium accounts be controlled from other apps.".into();
+    }
+    let why = if message.is_empty() { String::new() } else { format!(" ({message})") };
+    format!("Spotify doesn't let other apps control the device you're listening on{why}. Try with the Spotify app.")
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 impl Http {
     /// Your linked accounts, as READY lists them (where Discord web has them
     /// from). `None`: they changed (USER_CONNECTIONS_UPDATE), so they are
@@ -291,11 +309,19 @@ impl Http {
     /// on your active Spotify device.
     pub async fn spotify_play(&self, track: &str, position_ms: u64) -> Result<()> {
         let body = json!({ "uris": [format!("spotify:track:{track}")], "position_ms": position_ms });
+<<<<<<< HEAD
         let (status, _) = self.spotify_call(Method::PUT, &format!("{API}/me/player/play"), Some(&body)).await?;
         match status {
             200..=299 => Ok(()),
             404 => Err(anyhow!("Open Spotify on one of your devices first, then try again.")),
             403 => Err(anyhow!("Listen Along needs Spotify Premium.")),
+=======
+        let (status, answer) = self.spotify_call(Method::PUT, &format!("{API}/me/player/play"), Some(&body)).await?;
+        match status {
+            200..=299 => Ok(()),
+            404 => Err(anyhow!("Open Spotify on one of your devices first, then try again.")),
+            403 => Err(anyhow!(refused(answer.as_ref()))),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             s => Err(anyhow!("Spotify returned {s}")),
         }
     }
@@ -386,11 +412,19 @@ impl Http {
     /// Do `cmd` on your Spotify.
     pub async fn spotify_command(&self, cmd: &Command) -> Result<()> {
         let (method, path, body) = cmd.request();
+<<<<<<< HEAD
         let (status, _) = self.spotify_call(method, &format!("{API}/me/player{path}"), body.as_ref()).await?;
         match status {
             200..=299 => Ok(()),
             404 => Err(anyhow!("Spotify isn't open on any of your devices. Open the Spotify app on your PC, then try again.")),
             403 => Err(anyhow!("Spotify only lets Premium accounts be controlled from other apps.")),
+=======
+        let (status, answer) = self.spotify_call(method, &format!("{API}/me/player{path}"), body.as_ref()).await?;
+        match status {
+            200..=299 => Ok(()),
+            404 => Err(anyhow!("Spotify isn't open on any of your devices. Open the Spotify app on your PC, then try again.")),
+            403 => Err(anyhow!(refused(answer.as_ref()))),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             429 => Err(anyhow!("Spotify asked RustCord to slow down. Try again in a moment.")),
             s => Err(anyhow!("Spotify returned {s}")),
         }
@@ -515,6 +549,20 @@ mod tests {
     }
 
     #[test]
+<<<<<<< HEAD
+=======
+    fn a_refusal_blames_premium_only_when_spotify_does() {
+        let answer = |reason: &str, message: &str| json!({ "error": { "status": 403, "message": message, "reason": reason } });
+        let free = refused(Some(&answer("PREMIUM_REQUIRED", "Player command failed: Premium required")));
+        assert!(free.contains("Premium"), "{free}");
+        let device = refused(Some(&answer("UNKNOWN", "Player command failed: Restriction violated")));
+        assert!(!device.contains("Premium") && device.contains("Restriction violated"), "{device}");
+        // (Its answer isn't always JSON.)
+        assert!(!refused(None).contains("Premium"));
+    }
+
+    #[test]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fn reads_spotifys_player_answer() {
         let v = json!({
             "is_playing": true, "progress_ms": 61000, "shuffle_state": true, "repeat_state": "context",

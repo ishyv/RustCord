@@ -11,6 +11,23 @@ use super::{
 use crate::{Color32, FontId, Mesh, Stroke};
 use emath::{pos2, vec2, Align, NumExt, OrderedFloat, Pos2, Rect, Vec2};
 
+<<<<<<< HEAD
+=======
+/// RustCord: Discord uses the first strong letter of each paragraph for
+/// messages and the message box. Other widgets keep their usual direction.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Hash)]
+#[cfg_attr(feature = "serde", derive(serde::Deserialize, serde::Serialize))]
+pub enum BidiMode {
+    /// Always start with a left-to-right paragraph.
+    #[default]
+    LeftToRight,
+    /// Like CSS unicode-bidi: plaintext, keeping the usual alignment.
+    Plaintext,
+    /// Also align right-to-left paragraphs to the end of the wrap width.
+    Start,
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 /// Describes the task of laying out text.
 ///
 /// This supports mixing different fonts, color and formats (underline etc).
@@ -75,6 +92,13 @@ pub struct LayoutJob {
     /// How to horizontally align the text (`Align::LEFT`, `Align::Center`, `Align::RIGHT`).
     pub halign: Align,
 
+<<<<<<< HEAD
+=======
+    /// RustCord: how to choose the paragraph direction.
+    #[cfg_attr(feature = "serde", serde(default))]
+    pub bidi: BidiMode,
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Justify text so that word-wrapped rows fill the whole [`TextWrapping::max_width`].
     pub justify: bool,
 
@@ -93,6 +117,10 @@ impl Default for LayoutJob {
             first_row_min_height: 0.0,
             break_on_newline: true,
             halign: Align::LEFT,
+<<<<<<< HEAD
+=======
+            bidi: BidiMode::default(),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             justify: false,
             round_output_size_to_nearest_ui_point: true,
         }
@@ -199,6 +227,10 @@ impl std::hash::Hash for LayoutJob {
             first_row_min_height,
             break_on_newline,
             halign,
+<<<<<<< HEAD
+=======
+            bidi,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             justify,
             round_output_size_to_nearest_ui_point,
         } = self;
@@ -209,6 +241,10 @@ impl std::hash::Hash for LayoutJob {
         emath::OrderedFloat(*first_row_min_height).hash(state);
         break_on_newline.hash(state);
         halign.hash(state);
+<<<<<<< HEAD
+=======
+        bidi.hash(state);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         justify.hash(state);
         round_output_size_to_nearest_ui_point.hash(state);
     }
@@ -293,6 +329,13 @@ pub struct TextFormat {
     /// first character is as wide as the picture and the others have no
     /// width, as with emoji (see [`crate::emoji`]). 0 (the default): text.
     pub picture: f32,
+<<<<<<< HEAD
+=======
+
+    /// RustCord: a mention takes its own direction, like an FSI…PDI pair.
+    #[cfg_attr(feature = "serde", serde(default))]
+    pub isolate: bool,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 impl Default for TextFormat {
@@ -309,6 +352,10 @@ impl Default for TextFormat {
             strikethrough: Stroke::NONE,
             valign: Align::BOTTOM,
             picture: 0.0,
+<<<<<<< HEAD
+=======
+            isolate: false,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         }
     }
 }
@@ -327,6 +374,10 @@ impl std::hash::Hash for TextFormat {
             strikethrough,
             valign,
             picture,
+<<<<<<< HEAD
+=======
+            isolate,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         } = self;
         font_id.hash(state);
         emath::OrderedFloat(*extra_letter_spacing).hash(state);
@@ -340,6 +391,10 @@ impl std::hash::Hash for TextFormat {
         strikethrough.hash(state);
         valign.hash(state);
         emath::OrderedFloat(*picture).hash(state);
+<<<<<<< HEAD
+=======
+        isolate.hash(state);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 }
 
@@ -570,6 +625,13 @@ pub struct Row {
     /// so that text that ends with `\n` has an empty [`Row`] last.
     /// This also implies that the last [`Row`] in a [`Galley`] always has `ends_with_newline == false`.
     pub ends_with_newline: bool,
+<<<<<<< HEAD
+=======
+
+    /// RustCord: the paragraph direction, even on a row of just English words.
+    #[cfg_attr(feature = "serde", serde(default))]
+    pub paragraph_rtl: bool,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 /// The tessellated output of a row.
@@ -767,6 +829,10 @@ impl Row {
             Some(glyph) => glyph.pos.x,
             None => match self.glyphs.last() {
                 Some(last) if last.is_rtl() => last.pos.x,
+<<<<<<< HEAD
+=======
+                Some(last) if self.paragraph_rtl => last.max_x(),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 _ => self.rect.right(),
             },
         }
@@ -820,7 +886,11 @@ impl Galley {
     /// Zero-width rect past the last character.
     fn end_pos(&self) -> Rect {
         if let Some(row) = self.rows.last() {
+<<<<<<< HEAD
             let x = row.rect.right();
+=======
+            let x = row.x_offset(row.glyphs.len());
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             Rect::from_min_max(pos2(x, row.min_y()), pos2(x, row.max_y()))
         } else {
             // Empty galley

@@ -173,6 +173,11 @@ pub struct ProfileEditor {
     drawn: u64,
     /// The open tile's popup: which, where, and the pass it opened in.
     picker: Option<(Tile, egui::Pos2, u64)>,
+<<<<<<< HEAD
+=======
+    crop: Option<super::crop::Crop>,
+    crop_avatar: bool,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Which of [`BIO_PROMPTS`] the bio box shows.
     prompt: usize,
     /// The collectibles you own, read once per opening of Settings.
@@ -188,13 +193,21 @@ pub struct ProfileEditor {
 
 impl ProfileEditor {
     pub fn popup_open(&self) -> bool {
+<<<<<<< HEAD
         self.picker.is_some()
+=======
+        self.picker.is_some() || self.crop.is_some()
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 
     /// Settings closed: the popup goes, and the collectibles are read again
     /// next time.
     pub fn closed(&mut self) {
         self.picker = None;
+<<<<<<< HEAD
+=======
+        self.crop = None;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         self.owned = None;
     }
 
@@ -443,6 +456,7 @@ fn product_thumbnail(product: &Value) -> Option<String> {
     product["items"].as_array()?.iter().find_map(|i| i["thumbnailPreviewSrc"].as_str()).map(str::to_string)
 }
 
+<<<<<<< HEAD
 /// Ask for an image file and keep it for the preview and the save.
 pub(super) fn pick_picture(ctx: &egui::Context) -> Option<Picture> {
     let path = crate::file_dialog::new().add_filter("Image", &["png", "jpg", "jpeg", "gif", "webp"]).pick_file()?;
@@ -461,6 +475,22 @@ pub(super) fn pick_picture(ctx: &egui::Context) -> Option<Picture> {
     let uri = format!("bytes://profile-draft/{}", ctx.cumulative_pass_nr());
     ctx.include_bytes(uri.clone(), bytes);
     Some(Picture { data: data.into(), uri, animated: ext == "gif" })
+=======
+pub(super) fn pick_picture(aspect: f32) -> Option<super::crop::Crop> {
+    // (A test window has its file named, `RUSTCORD_DEV_FILE`: nobody sees a dialog there.)
+    let path = match crate::diagnostics::dev_var_os("RUSTCORD_DEV_FILE") {
+        Some(file) => file.into(),
+        None => crate::file_dialog::new().add_filter(crate::i18n::tr("Images"), &["png", "jpg", "jpeg", "gif", "webp"]).pick_file()?,
+    };
+    Some(super::crop::Crop::new(std::fs::read(path).ok()?.into(), aspect))
+}
+
+pub(super) fn preview_picture(ctx: &egui::Context, upload: super::crop::Upload) -> Picture {
+    let uri = format!("bytes://profile-draft/{}", ctx.cumulative_pass_nr());
+    let animated = upload.bytes.starts_with(b"GIF8");
+    ctx.include_bytes(uri.clone(), egui::load::Bytes::Shared(upload.bytes));
+    Picture { data: upload.data_uri.into(), uri, animated }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 /// A tile's heading, with Discord's Nitro mark on the ones that need it.
@@ -886,6 +916,20 @@ impl RustCord {
 
     /// The popup of the tile that was clicked.
     fn profile_picker_ui(&mut self, ctx: &egui::Context, t: &Theme) {
+<<<<<<< HEAD
+=======
+        if let Some(upload) = super::crop::Crop::show(&mut self.profile_editor.crop, ctx, t) {
+            let picture = preview_picture(ctx, upload);
+            self.profile_editor.pictures.push(picture.uri.clone());
+            if picture.animated && !self.full_nitro() {
+                self.toast(crate::i18n::tr("You need Nitro to change this."), true);
+            } else {
+                let d = &mut self.profile_editor.draft;
+                *if self.profile_editor.crop_avatar { &mut d.avatar } else { &mut d.banner } = Some(Some(picture));
+            }
+            self.forget_unused_pictures();
+        }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let Some((which, at, opened)) = self.profile_editor.picker else { return };
         let collectible = matches!(which, Tile::Decoration | Tile::Effect | Tile::Nameplate);
         // The collectibles you own: asked for once, read once.
@@ -938,6 +982,7 @@ impl RustCord {
         if !change && !remove {
             return false;
         }
+<<<<<<< HEAD
         let new = if change {
             let Some(p) = pick_picture(ui.ctx()) else { return true };
             self.profile_editor.pictures.push(p.uri.clone());
@@ -954,6 +999,15 @@ impl RustCord {
             let d = &mut self.profile_editor.draft;
             *if avatar { &mut d.avatar } else { &mut d.banner } = value;
         }
+=======
+        if change {
+            self.profile_editor.crop_avatar = avatar;
+            self.profile_editor.crop = pick_picture(if avatar { 1.0 } else { 2.5 });
+            return true;
+        }
+        let d = &mut self.profile_editor.draft;
+        *if avatar { &mut d.avatar } else { &mut d.banner } = saved.then_some(None);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         self.forget_unused_pictures();
         true
     }

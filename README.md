@@ -188,9 +188,17 @@ A copy from a package manager is updated by the package manager instead of by Ru
   ```
 
 - **What works:** chat, voice and video calls, Go Live and nearly everything else. Keybinds that
+<<<<<<< HEAD
   work in other apps and video quests are Windows-only for now. The game
   overlay is new on Linux: it shows over games under X11 or XWayland while a compositor runs (turn
   it on in **Settings → Game Overlay**). On a Wayland desktop RustCord runs through XWayland.
+=======
+  work in other apps are Windows-only for now. The game
+  overlay is new on Linux: it shows over games under X11 or XWayland while a compositor runs (turn
+  it on in **Settings → Game Overlay**). On a Wayland desktop RustCord runs through XWayland.
+  Without it RustCord starts as a Wayland window, but Discord's login page and web players need
+  XWayland.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 - **Spell checking** uses the system's Hunspell dictionaries (for example `hunspell-fr`,
   `hunspell-en_us`), found for your system language plus English; words added with "Add to
   Dictionary" are kept in RustCord's config folder (`dictionary.txt`).
@@ -532,6 +540,11 @@ Still stuck? [Report it](https://github.com/VRonGitHub/RustCord/issues/new?templ
 - Emoji drawn as Discord, Apple, Google, Microsoft or Facebook draw them (Settings → Appearance)
 - Discord's message menu and hover toolbar (hold Shift for its extra buttons and a Delete that
   doesn't ask), the red NEW line and the "new messages since…" bar
+<<<<<<< HEAD
+=======
+- Messages and profiles reported to Discord, with Discord's own form
+- Hebrew, Arabic and other right-to-left messages read from right to left, also while you write them
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 - Inbox (Ctrl + I): Unreads, Mentions, Bookmarks, Reminders and Scheduled messages
 - Videos play in the chat; Discord's media viewer, text-file previews and sensitive-media filters
 - Search with Discord's Filters window, sort, history and DM search, kept for each server and DM
@@ -581,6 +594,11 @@ Still stuck? [Report it](https://github.com/VRonGitHub/RustCord/issues/new?templ
   Voice playback adapts its delay to a jittery connection and rebuilds lost packets from the
   next one when the sender includes a copy (Opus FEC)
 - Per-person volume (0–200 %) and local mute, plus server mute, deafen and disconnect with permissions
+<<<<<<< HEAD
+=======
+- Emoji reactions in calls, Ring and Stop Ringing for single people, and a question before you
+  switch calls (which can be turned off)
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 - An audio mixer, Microphone Boost, a ring of your own around whoever talks, and a sound of your
   own when you join. Graphs of ping, jitter and packet loss, and a comparison of the voice regions
 - A DM call you're alone in ends after five minutes
@@ -599,7 +617,12 @@ Still stuck? [Report it](https://github.com/VRonGitHub/RustCord/issues/new?templ
 - Soundboard: every server's sounds and Discord's, and you hear the ones others play
 - On Windows: Push to Talk and Push to Mute (with Discord's sounds), and Toggle Mute / Toggle
   Deafen / Toggle Screen Share / Toggle Streamer Mode keybinds that work in any app, also on
+<<<<<<< HEAD
   Mouse 4, Mouse 5 or the middle button
+=======
+  Mouse 4, Mouse 5 or the middle button, and with two keys together. Push to Talk can keep the
+  microphone open for a moment after you let go
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 - A game overlay like Discord's desktop app's: voice, chat, notifications and quick actions over
   your game, in see-through windows of RustCord's own, nothing added to the game (Windows; new on
   Linux and macOS)
@@ -624,6 +647,11 @@ Still stuck? [Report it](https://github.com/VRonGitHub/RustCord/issues/new?templ
   Privacy)
 - Streamer Mode as in Discord: names cut to their first letter, personal information hidden,
   and on by itself while OBS, XSplit and the like run
+<<<<<<< HEAD
+=======
+- Quests, from accepting one to its reward: videos (on Windows and Linux), codes, Orbs and
+  decorations. Quests to play or stream a game only count in Discord's desktop app
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 - Profile editor for your main and server profiles (Settings → Profiles); Settings → Account →
   Account Standing; Settings → Nitro
 
@@ -657,6 +685,11 @@ Still stuck? [Report it](https://github.com/VRonGitHub/RustCord/issues/new?templ
   stickers move only while you point at them); Battery Saver does so while a laptop runs on its
   battery. The Process Viewer shows what RustCord uses of the memory, the processor and the
   graphics card
+<<<<<<< HEAD
+=======
+- RAM Leaderboard (Settings → RAM Leaderboard): who runs RustCord with the least memory, the first
+  three in gold, silver and bronze, from 10 MB on or with any number. You're only on it if you join
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 - Settings backed up to a file, without logins or keys, and restored from it (Settings → System)
 - Safe Mode: hold Shift while RustCord starts (or start it with `--safe-mode`) to leave out
   plugins, themes and see-through windows once, when something isn't working
@@ -764,6 +797,10 @@ native hooks at the same points instead, and popular plugins are ported to them 
 | OnePingPerDM | OnePingPerDM | Play only one notification sound per unread DM or group DM, with optional mention exceptions. |
 | StreamerModeOnStream | StreamerModeOnStream | Automatically enable Streamer Mode while sharing your own screen in a Discord call. |
 | AutoClaimGifts | (none) | Claims every gift in the chat you have open. Discord doesn't allow automating an account, so using it is at your own risk. |
+<<<<<<< HEAD
+=======
+| QuestHelper | (none) | "Watch All" on the Quests page plays all your video quests one after the other, and finished quests are claimed by themselves. It fakes nothing: videos count while they really play in front of you. Discord doesn't allow automating an account, so using it is at your own risk. |
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 | DoNotTrack | (none) | One switch for no activity at all: no game detection, no local Rich Presence connections, nothing shared about what you play or listen to, and no RustCord badge. |
 | BetterSessions | BetterSessions | Enhances the sessions (devices) menu: exact last-used timestamps, custom names saved on your PC, NEW badges for sessions first seen, and optional background checks with a desktop notification for new sessions. |
 | CustomRPC | CustomRPC | Named Rich Presence profiles you write yourself: type, application name and ID, lines and links, images, buttons, party size and timestamps, in a grouped settings form. |
@@ -844,9 +881,18 @@ hover bar with `hover_bar`), `start` and `stop`. Settings are declared with
   its own connection, so the session token goes straight to RustCord and never to the page.
   RustCord keeps it in Windows Credential Manager, your Linux desktop's keyring or the macOS
   Keychain, and only ever sends it to discord.com.
+<<<<<<< HEAD
 - **No telemetry:** RustCord sends none and doesn't call Discord's tracking endpoints.
 - **Blending in:** it presents itself to Discord as Discord's own web client, and paces its
   requests like it, because clients that stand out risk being flagged by Discord's anti-spam.
+=======
+- **No telemetry:** RustCord sends none and doesn't call Discord's tracking endpoints. The one
+  number it can send, your average memory use for the RAM leaderboard, only goes out if you join
+  that.
+- **Blending in:** it presents itself to Discord as Discord's own web client, opens its
+  connections as a current browser does, and paces its requests like it, because clients that
+  stand out risk being flagged by Discord's anti-spam.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   That includes your PC's language and time zone, which Discord's login page sends anyway: a
   login that changes them a second after sign-in is one Discord ends.
 - **Local data:** so your account opens instantly, a snapshot of it (servers, channels, DMs,
@@ -866,7 +912,13 @@ hover bar with `hover_bar`), `start` and `stop`. Settings are declared with
   aren't supported by these connections. Windows bypass rules have limited
   support (no `<local>`), and the API and gateway ignore the macOS bypass list.
   The login browser uses its own system settings, so its route may differ.
+<<<<<<< HEAD
   Voice sockets and UDP traffic connect directly.
+=======
+  Voice sockets and UDP traffic connect directly. As in a browser, a certificate authority that
+  your system trusts is trusted here too: an antivirus or a company's proxy that looks into
+  encrypted traffic adds one
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 - Discord's voice latency test, as Discord's desktop app runs it: 1–31 s after RustCord connects
   and every 6 hours, it asks latency.discord.media for the nearest voice regions and pings the
   test servers listed there (a few dozen small UDP packets), so calls start in the region that
@@ -900,6 +952,17 @@ hover bar with `hover_bar`), `start` and `stop`. Settings are declared with
   your user ID, which is what the RustCord badge is made from, and asks about the profiles you
   open in the same form. The registry stores no IDs, but anyone who already knows an ID can ask
   whether that person uses RustCord and when they were last seen.
+<<<<<<< HEAD
+=======
+- rustcord.app, for the RAM leaderboard (Settings → RAM Leaderboard), **only when you open that
+  page**, which reads the list, and **only if you join it** beyond that. Joining authorises
+  RustCord's Discord application (scope `identify`, nothing more), so your name and picture come
+  from Discord. RustCord then sends its average memory use at most every six hours, with a random
+  secret and nothing else. The site keeps your user ID, name, picture's hash, system, average and
+  when it came, and shows them to everybody. **Leave** deletes them at once. What comes
+  back is checked in RustCord before it's shown: names are plain text, pictures only load from
+  Discord's own server, and nothing in it is a link ([how that works](apps/rustcord/src/ram_board.rs)).
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 - GitHub (api.github.com and its release downloads), for automatic updates: an installed
   RustCord (from the Windows installer, Linux's `install.sh`, or in Applications on a Mac) asks
   for the latest release (with Get beta updates on, the list of releases, betas included) a
@@ -913,8 +976,14 @@ hover bar with `hover_bar`), `start` and `stop`. Settings are declared with
   your account; Cloudflare, which hosts the site, sees your IP address, as any web host does.
   The file can also hold a short message from the RustCord team, such as news of an outage, shown
   in an orange bar at the top (**Show RustCord team messages** in Settings → About turns that off).
+<<<<<<< HEAD
   It is plain text without links, and RustCord shows it only with the signature of a key that
   isn't on GitHub or the website ([how that works](apps/rustcord/src/team_message.rs)).
+=======
+  It is plain text without links; at most it has a button to a Discord server, which asks before
+  you join. RustCord shows it only with the signature of a key that isn't on GitHub or the website
+  ([how that works](apps/rustcord/src/team_message.rs)).
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 - Mozilla's download server (firefox-settings-attachments.cdn.mozilla.net), **only if you turn on**
   the Translate plugin, the first time you translate from or into a language: it downloads that
   language's Firefox Translations model (and, once, Firefox's 0.9 MB language identification
@@ -971,7 +1040,11 @@ rustcord-uninstall.exe /S [--delete-data]
 | `crates/rencord` | Plugin API, built-in plugins and the theme translator |
 | `crates/nowplaying`, `crates/nowplaying-mac-helper` | What plays in other apps, for the SoundCloud status; the helper is what reads it on macOS |
 | `crates/egui-d3d11` | Draws the windows with Direct3D 11 on Windows (Linux and macOS draw them with OpenGL) |
+<<<<<<< HEAD
 | `crates/vendor` | egui with its window loop, renderer and text engine, patched so text looks as it does in Chrome and a frame that changes nothing isn't drawn, and cpal (microphone and speakers) with fixes for virtual microphones and unplugged devices |
+=======
+| `crates/vendor` | egui with its window loop, renderer and text engine, patched so text looks as it does in Chrome and a frame that changes nothing isn't drawn, cpal (microphone and speakers) with fixes for virtual microphones and unplugged devices, and PulseAudio on Linux, wreq (the connection to Discord) with what Chrome's newest handshake needs, and arboard (the clipboard) with a fix for pasting into Wayland programs |
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 | `server` | The optional registry behind the RustCord badge (a Cloudflare Worker) |
 | `website` | [rustcord.app](https://rustcord.app), which deploys itself with every release |
 
@@ -983,7 +1056,12 @@ rustcord-uninstall.exe /S [--delete-data]
 
 Any third-party client is against Discord's Terms of Service, so it's possible. RustCord does
 what it can to look like Discord's own web client: the same identity, the same request pacing
+<<<<<<< HEAD
 and no automation. It can't make guarantees, though, and Discord has suspended accounts that were
+=======
+and no automation (two plugins, AutoClaimGifts and QuestHelper, do some; both are off until you
+turn them on). It can't make guarantees, though, and Discord has suspended accounts that were
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 used with it. If losing an account would hurt, don't use it with RustCord.
 
 </details>
@@ -1027,7 +1105,11 @@ ever sees it.
 <summary><b>Does it run on macOS or Linux?</b></summary>
 
 Both, as experimental builds (see [Downloads](#downloads)), macOS on Apple Silicon and Intel. On
+<<<<<<< HEAD
 macOS, video attachments and desktop notifications are still missing, and the camera is an
+=======
+macOS, videos don't play yet, desktop notifications are new, and the camera is an
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 experiment (Settings → Experimental → Cameras on macOS).
 
 </details>

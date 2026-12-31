@@ -146,7 +146,11 @@ fn download(url: &str, path: &std::path::Path) -> Result<(), String> {
     let rt = tokio::runtime::Builder::new_current_thread().enable_all().build().map_err(|e| e.to_string())?;
     // (Errors without the address: attachment links are signed.)
     rt.block_on(async {
+<<<<<<< HEAD
         let mut r = reqwest::get(url).await.and_then(|r| r.error_for_status()).map_err(|e| e.without_url().to_string())?;
+=======
+        let mut r = discord::trust::get(url).await.and_then(|r| r.error_for_status()).map_err(|e| e.without_url().to_string())?;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let mut file = std::io::BufWriter::new(std::fs::File::create(path).map_err(|e| e.to_string())?);
         while let Some(piece) = r.chunk().await.map_err(|e| e.without_url().to_string())? {
             file.write_all(&piece).map_err(|e| e.to_string())?;

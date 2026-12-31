@@ -1,6 +1,9 @@
 {
   "  Looking for devices…": "  デバイスを検索中…",
+<<<<<<< HEAD
   " (Discord wants your two-factor code: delete it on discord.com)": " （Discordが二要素認証コードを求めています。discord.comで削除してください）",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   " / month": " / 月",
   " / year": " / 年",
   " Vencord port ": " Vencordポート ",
@@ -137,6 +140,10 @@
   "...and more!": "……他にもいろいろ！",
   "1 Event": "1 件のイベント",
   "1 Hour": "1 時間",
+<<<<<<< HEAD
+=======
+  "1 Item": "1個のアイテム",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "1 Message": "1 件のメッセージ",
   "1 Message ›": "1 件のメッセージ ›",
   "1 Month": "1月",
@@ -162,6 +169,10 @@
   "1 webhook": "1 件のウェブフック",
   "1 week": "1 週間",
   "1.  Sign in to your domain name provider": "1.  ドメイン名プロバイダーにサインインします",
+<<<<<<< HEAD
+=======
+  "10 MB and up": "10 MB以上",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "10 mins": "10分",
   "10 minutes": "10分",
   "10 seconds": "10秒",
@@ -221,13 +232,21 @@
   "50MB File Uploads": "50MBのファイルアップロード",
   "50MB uploads": "50MBのアップロード",
   "6 hours": "6時間",
+<<<<<<< HEAD
   "6-DIGIT CODE FROM YOUR AUTHENTICATOR APP": "認証アプリの6桁のコード",
+=======
+  "6-digit authentication code": "6桁の認証コード",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "60 Custom Sticker Slots (+30)": "カスタムスタンプスロット60個（+30）",
   "60 secs": "60 秒",
   "7 Boosts": "7 ブースト",
   "7 days": "7日",
   "8 hours": "8時間",
+<<<<<<< HEAD
   "8-DIGIT BACKUP CODE": "8桁のバックアップコード",
+=======
+  "8-digit backup code": "8桁のバックアップコード",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   ">30d ago": ">30 日前",
   "? You won't be able to rejoin this group unless you are re-invited.": "？再度招待されない限り、このグループに再参加することはできません。",
   "@everyone and other mentions now also work in spoilers and in bold or italic text.": "@everyoneなどのメンションが、ネタバレや太字、イタリックの中でも機能するようになりました。",
@@ -424,8 +443,15 @@
   "Affected conversations": "対象の会話",
   "Afrikaans": "アフリカーンス語",
   "After": "後",
+<<<<<<< HEAD
   "Age Group": "年齢層",
   "Age-Restricted Channel": "年齢制限のあるチャンネル",
+=======
+  "After a quest's video, and when you open Quests.": "クエストの動画のあとと、クエストを開いたときに受け取ります。",
+  "Age Group": "年齢層",
+  "Age-Restricted Channel": "年齢制限のあるチャンネル",
+  "Agree": "同意する",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Agree to rules": "ルールに同意する",
   "Agreed to Rules": "ルールに同意済み",
   "Albanian": "アルバニア語",
@@ -540,6 +566,10 @@
   "Also the bell in the message box.": "メッセージ欄のベルでも切り替えられます。",
   "Alternative formatting": "別の表示形式",
   "Always": "常に表示",
+<<<<<<< HEAD
+=======
+  "Always Open": "マイクを常にオン",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Always Translate This Channel": "このチャンネルを常に翻訳",
   "Always animate": "常にアニメーションを再生",
   "Always on": "常にオン",
@@ -550,6 +580,10 @@
   "An edited picture is sent as a PNG that doesn't move.": "編集した画像は、動かないPNGとして送信されます。",
   "An emoji, like 🔥 or :fire:": "🔥や:fire:のような絵文字",
   "An error occurred, please try again.": "エラーが発生しました。もう一度お試しください。",
+<<<<<<< HEAD
+=======
+  "An error occurred. Please try again.": "エラーが発生しました。もう一度お試しください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "An internal server error has occurred, please try again.": "サーバーで内部エラーが発生しました。もう一度お試しください。",
   "An open folder's servers move out of the server list into a column of their own beside it, as in Vencord's BetterFolders.": "VencordのBetterFoldersのように、開いたフォルダーのサーバーをサーバーリストから横の専用の列に移します。",
   "An unknown error occurred. Maybe check your handle?": "不明なエラーが発生しました。ハンドルをチェックしてみてください。",
@@ -574,6 +608,10 @@
   "Anonymise by default": "デフォルトで匿名化",
   "Anonymise file name: off": "ファイル名の匿名化：オフ",
   "Anonymise file name: on": "ファイル名の匿名化：オン",
+<<<<<<< HEAD
+=======
+  "Another PC with this account took your place, or it ran out after a month. Join again to be on the list.": "同じアカウントの別のPCに入れ替わったか、1か月が過ぎて期限切れになりました。リストに載るには、もう一度参加してください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Another emoji": "別の絵文字",
   "Another program has your microphone to itself. Close that program, or choose another input device.": "別のプログラムがマイクを占有しています。そのプログラムを閉じるか、別の入力デバイスを選んでください。",
   "Answer a few questions to join {guildName}": "いくつかの質問に回答して{guildName}に参加しよう",
@@ -583,6 +621,10 @@
   "Any content": "全コンテンツ",
   "Any font installed on this PC, in place of RustCord's or a theme's.": "このPCにインストールされたフォントを、RustCordやテーマのフォントの代わりに使います。",
   "Any notifications you receive while in game will go here.": "ゲーム中に受け取った通知はここに表示されます。",
+<<<<<<< HEAD
+=======
+  "Any number": "すべての数値",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Anyone can invite": "誰でも招待可能",
   "Anyone can join this server.": "このサーバーには誰でも参加できます。",
   "Anyone can join your server directly through Server Discovery": "サーバーディスカバリーから、誰でも直接サーバーに参加できます",
@@ -608,6 +650,10 @@
   "Applies to messages, reactions and the emoji picker.": "メッセージ、リアクション、絵文字ピッカーに適用されます。",
   "Applies to servers you join from now on. Each server's own setting is under its Privacy Settings.": "今後参加するサーバーに適用されます。各サーバーの設定は、そのサーバーのプライバシー設定にあります。",
   "Applies your notification and channel choices once when you join a server in RustCord. These settings sync with Discord.": "RustCordでサーバーに参加したとき、通知とチャンネルの設定を一度だけ適用します。この設定はDiscordと同期されます。",
+<<<<<<< HEAD
+=======
+  "Apply": "適用",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Apply Filters": "フィルターを適用",
   "Apply QuickCSS": "QuickCSSを適用",
   "Apply on edit": "編集時に適用",
@@ -663,7 +709,11 @@
   "Audio Quality": "音質",
   "Audit Log": "監査ログ",
   "Aurora": "オーロラ",
+<<<<<<< HEAD
   "Authenticator app code": "認証アプリのコード",
+=======
+  "Authenticate with a passkey or security key": "パスキーまたはセキュリティキーで認証",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Author Type": "作成者タイプ",
   "Authorised Apps": "連携済アプリケーション",
   "Auto": "自動",
@@ -703,11 +753,20 @@
   "Available with Nitro": "Nitroで利用可能",
   "Avatar": "アバター",
   "Avatar & Decoration": "アバターとデコレーション",
+<<<<<<< HEAD
+=======
+  "Avatar Decoration": "アバターデコレーション",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Avatar Decorations": "アバターデコレーション",
   "Avatar Size": "アバターのサイズ",
   "Avatars, with the name above the message.": "アバター表示。名前はメッセージの上に表示されます。",
   "Average": "平均",
   "Average ping": "平均ping",
+<<<<<<< HEAD
+=======
+  "Averages below 10 MB don't count in this list. Pick “Any number” to see them too.": "10 MB未満の平均値はこのリストの対象外です。「すべての数値」を選ぶと、それらも表示されます。",
+  "Averages below 10 MB only count under “Any number”.": "10 MB未満の平均値は「すべての数値」でのみ対象になります。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Azerbaijani": "アゼルバイジャン語",
   "BACK": "戻る",
   "BAN REASON": "BANされた理由",
@@ -722,7 +781,11 @@
   "Background check": "バックグラウンド確認",
   "Backspace and click deletes": "Backspace＋クリックで削除",
   "Backup": "バックアップ",
+<<<<<<< HEAD
   "Backup code": "バックアップコード",
+=======
+  "Backup codes can only be used one time each and are for emergency access to your account!": "バックアップコードはアカウントへの緊急アクセス用で、使用できるのは1回のみです！",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Badge is always visible": "バッジは常に表示されます",
   "Badge is always visible and appears first": "バッジは常に表示され、先頭に表示されます",
   "Badges": "バッジ",
@@ -777,6 +840,11 @@
   "Block message": "メッセージをブロック",
   "Block messages with an excessive # of role and user mentions": "過剰な数のロールまたはユーザーへのメンションのある投稿をブロック",
   "Block specific language in your member's usernames.": "メンバーのユーザー名に含まれる特定の言葉をブロックします。",
+<<<<<<< HEAD
+=======
+  "Block {username}": "{username}をブロック",
+  "Blocked": "ブロック中",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Blocked accounts": "ブロックしたアカウント",
   "Blocked message": "メッセージがブロックされました",
   "Blocked — {n}": "ブロック中 — {n}",
@@ -838,6 +906,10 @@
   "Buying, moving and cancelling Boosts happens on Discord (mind the 7-day cooldown).": "ブーストの購入、移動、キャンセルはDiscordで行います（7日間のクールダウンにご注意ください）。",
   "By applying, you give the server admins permission to message you regarding your application.": "適用すると、申請に関してあなたにメッセージできる権限をサーバー管理者に付与します。",
   "By clicking \"Finish\", you have read and agreed to the Server Rules.": "「完了」をクリックすることで、サーバールールを読み終え、同意したことになります。",
+<<<<<<< HEAD
+=======
+  "By clicking Agree, you agree to Discord’s Terms of Service and acknowledge that you have read our Privacy Policy.": "「同意する」をクリックすると、Discordのサービス利用規約に同意し、弊社のプライバシーポリシーをお読みになったとみなされます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "By creating a server, you agree to Discord's ": "サーバーを作成すると、Discordの次の内容に同意したことになります: ",
   "By default, searching in DMs...": "デフォルトでは、DMの検索は...",
   "By default…": "デフォルト…",
@@ -845,6 +917,10 @@
   "By making a category private, only select members and roles will be able to view this category. Linked channels in this category will automatically match to this setting.": "カテゴリーをプライベートにすると、選択したメンバーとロールだけがこのカテゴリーを表示できます。このカテゴリー内の同期されたチャンネルは、自動的にこの設定に合わせられます。",
   "By making a category private, only selected members and roles will be able to view this category. Synced channels in this category will automatically match to this setting.": "カテゴリーを非公開にすると、選択したメンバーとロールだけがこのカテゴリーを見られます。このカテゴリー内の同期済みチャンネルは、自動的にこの設定に合わせられます。",
   "By making a channel private, only select members and roles will be able to view this channel.": "チャンネルを「プライベート」に設定すると、選択したメンバーおよびロールの人のみに、当該チャンネルの閲覧が許可されます。",
+<<<<<<< HEAD
+=======
+  "By submitting this report you confirm that it is truthful and made in good faith. Please follow our [Community Guidelines](https://discord.com/guidelines) and do not submit false or duplicate reports.": "あなたはこの通報を行うことで、通報内容が真実であり、善意に基づいて行われていることを確認します。[Discordコミュニティガイドライン](https://discord.com/guidelines)に従い、虚偽の通報や重複した通報を行わないでください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "CATEGORY NAME": "カテゴリー名",
   "CHANGE\nAVATAR": "アバターを変更",
   "CHANGE\nICON": "アイコン\nを変更",
@@ -862,6 +938,10 @@
   "Call duration (mm:ss), 0:00 for a missed call": "通話時間（mm:ss）、不在着信は0:00",
   "Call minutes ago (0 = right now)": "通話は何分前か（0 = 今）",
   "Calling…": "通話中…",
+<<<<<<< HEAD
+=======
+  "Calls without a microphone.": "マイクなしの通話。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Calls, voice channels and voice messages.": "通話、ボイスチャンネル、ボイスメッセージ。",
   "Camera": "カメラ",
   "Camera Preview": "カメラのプレビュー",
@@ -900,8 +980,14 @@
   "Change Image": "画像を変更",
   "Change Nameplate": "ネームプレートを変更",
   "Change Nickname": "ニックネームの変更",
+<<<<<<< HEAD
   "Change Server Icon": "サーバーアイコンを変更",
   "Change Stream": "配信を変更",
+=======
+  "Change Password": "パスワードを変更",
+  "Change Server Icon": "サーバーアイコンを変更",
+  "Change Windows": "ウィンドウを変更",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Change group name and icon": "グループの名前とアイコンを変更",
   "Change language": "言語を変更",
   "Change nickname on this server.": "このサーバーでのニックネームを変更します。",
@@ -951,6 +1037,10 @@
   "Check for Updates": "アップデートを確認",
   "Check for new sessions in the background and show a notification when one appears.": "バックグラウンドで新しいセッションを確認し、見つかったら通知を表示します。",
   "Check for new versions": "新しいバージョンを確認",
+<<<<<<< HEAD
+=======
+  "Check it out and discover more!": "チェックしてもっと探してみよう！",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Check it over, then create it.": "内容を確認してから作成してください。",
   "Check out Discoverable communities in Server Discovery.": "サーバーディスカバリーのディスカバリー掲載コミュニティをチェックしましょう。",
   "Check your current email's inbox and enter the code Discord sent.": "現在のメールアドレスの受信トレイを確認し、Discordが送信したコードを入力してください。",
@@ -981,6 +1071,10 @@
   "Choose a server icon": "サーバーアイコンを選択",
   "Choose a sound": "サウンドを選択",
   "Choose all that apply.": "可能のものすべてを選択してください。",
+<<<<<<< HEAD
+=======
+  "Choose an account": "アカウントを選択",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Choose an avatar": "アバターを選択",
   "Choose an image": "画像を選択",
   "Choose from 20+ color app themes and custom app icons.": "20種類以上のカラーアプリテーマとカスタムアプリアイコンから選べます。",
@@ -1001,12 +1095,22 @@
   "Claim": "入手",
   "Claim Account": "アカウントを引き継ぐ",
   "Claim Reward": "報酬を受け取る",
+<<<<<<< HEAD
+=======
+  "Claim finished quests": "完了したクエストを受け取る",
+  "Claim reward: {rewardName}": "報酬を獲得：{rewardName}",
+  "Claim rewards, codes and Orbs in RustCord. The new plugin QuestHelper plays the videos and claims for you.": "報酬、コード、OrbsをRustCordで受け取れます。新しいプラグインQuestHelperが動画の再生と受け取りを代わりに行います。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Claim {discountPercent}% off at Logitech G each month, plus one-time discounts on PRO Series sim racing gear and new products. Terms apply.": "毎月Logitech Gが{discountPercent}%オフになります。さらに、PRO Seriesのシムレーシングギアや新製品の1回限りの割引も。利用規約が適用されます。",
   "Claim {reward}": "{reward}を入手",
   "Claimed": "求めた",
   "Claimed Quests": "報酬獲得済クエスト",
   "Claimed Quests – {count}": "受け取り済みクエスト – {count}",
+<<<<<<< HEAD
   "Claiming opens on discord.com": "受け取りはdiscord.comで開きます",
+=======
+  "Claimed: {reward}": "受け取り済み：{reward}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Claims every gift in the chat you have open, as soon as it shows up. Your own gifts and ones that are already claimed are left alone. Discord doesn't allow automating an account, so using this is at your own risk.": "開いているチャットのギフトを、表示されるとすぐに受け取ります。自分が贈ったギフトと、すでに受け取り済みのギフトには何もしません。Discordはアカウントの自動操作を認めていないため、自己責任でご利用ください。",
   "Classic": "クラシック",
   "Clean edited messages": "編集したメッセージもクリーンにする",
@@ -1037,6 +1141,11 @@
   "Click a shortcut's keys to change them, or × to remove them; Reset puts the built-in ones back.": "ショートカットのキーをクリックすると変更、×で削除できます。「リセット」で元に戻ります。",
   "Click again to block": "もう一度クリックしてブロック",
   "Click again to confirm": "もう一度クリックして確定",
+<<<<<<< HEAD
+=======
+  "Click for Grid View": "クリックでグリッド表示",
+  "Click the big stream or camera in a call to go back to Grid View.": "通話中の大きな配信やカメラをクリックすると、グリッド表示に戻ります。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Click to add a note": "クリックしてメモを追加",
   "Click to change this keybind": "クリックしてこのキー割り当てを変更",
   "Click to disable pinging the original author.": "クリックすると元の投稿者への通知が無効になります。",
@@ -1074,6 +1183,10 @@
   "Close your account": "アカウントを閉鎖",
   "Cmd + Enter sends and Enter starts a new line, so the Enter that confirms an IME candidate never sends.": "Cmd + Enterで送信、Enterで改行します。IMEの変換を確定するEnterで送信されることはありません。",
   "Code": "コード",
+<<<<<<< HEAD
+=======
+  "Code Claim Instructions": "コード獲得手順",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Collapse": "折りたたみ",
   "Collapse All Categories": "全てのカテゴリーを折りたたむ",
   "Collapse Category": "カテゴリーを折りたたむ",
@@ -1089,6 +1202,10 @@
   "Colour effects": "色の効果",
   "Colour the names in the member list as well.": "メンバーリストの名前にも色を付けます。",
   "Colours": "色",
+<<<<<<< HEAD
+=======
+  "Come back in {countdownString} to do more!": "{countdownString}後に戻って、さらに楽しみましょう！",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Commands": "コマンド",
   "Commands matching {prefix}": "{prefix}に一致するコマンド",
   "Communication Emails": "連絡メール",
@@ -1112,7 +1229,11 @@
   "Complete": "完了",
   "Complete on mobile": "モバイルで完了",
   "Complete the quest in {game} and win {reward}.": "{game}でクエストを完了して{reward}を獲得しましょう。",
+<<<<<<< HEAD
   "Completed!": "完了！",
+=======
+  "Complete the video to unlock and claim!": "動画を最後まで視聴し、アンロックして獲得しよう！",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Compress to fit": "上限まで圧縮",
   "Compressing…": "圧縮中…",
   "Compressing… {percent}%": "圧縮中… {percent}%",
@@ -1124,6 +1245,11 @@
   "Confirm": "確認",
   "Confirm your age group on discord.com to see this.": "これを表示するには、discord.comで年齢層を確認してください。",
   "Congrats! Your server now has full access to all of the {title} perks.": "おめでとう！サーバーが{title}特典の全てを利用できるようになりました。",
+<<<<<<< HEAD
+=======
+  "Congratulations!": "おめでとうございます！",
+  "Congratulations! Be sure to follow the [claim instructions] to get your reward.": "おめでとうございます！[獲得手順]に従って、報酬をゲットしましょう。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Connect": "接続",
   "Connect to a voice channel to see a list of users here.": "ボイスチャンネルに接続すると、ここにユーザーのリストが表示されます。",
   "Connect to voice for you": "あなたに代わってボイスに接続",
@@ -1142,6 +1268,10 @@
   "Connecting…": "接続中…",
   "Connection failed": "接続に失敗しました",
   "Connections": "接続",
+<<<<<<< HEAD
+=======
+  "Connects like today's browsers.": "今のブラウザと同じように接続します。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Content": "コンテンツ",
   "Content Filters": "コンテンツフィルター",
   "Continue Boosting this server to unlock new perks for everyone! ": "このサーバーのブーストを続けて、全員に新しい特典を解放しましょう！ ",
@@ -1184,6 +1314,10 @@
   "Copy Message Link": "メッセージリンクをコピー",
   "Copy Message Timestamp": "メッセージのタイムスタンプをコピー",
   "Copy Profile Link": "プロフィールリンクをコピー",
+<<<<<<< HEAD
+=======
+  "Copy Quest Link": "クエストリンクをコピー",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Copy Role ID": "ロールIDをコピー",
   "Copy Server Banner Image Link": "サーバーバナー画像のリンクをコピー",
   "Copy Server ID": "サーバーIDをコピー",
@@ -1222,7 +1356,10 @@
   "Could not find that user.": "そのユーザーが見つかりませんでした。",
   "Couldn't accept the friend request: {error}": "フレンドリクエストを承認できませんでした: {error}",
   "Couldn't accept the quest: {e}": "クエストを受けられませんでした: {e}",
+<<<<<<< HEAD
   "Couldn't add friend: {error}": "フレンドを追加できませんでした: {error}",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Couldn't add the app here ({e}); opening Discord's page for it.": "ここではアプリを追加できませんでした（{e}）。Discordのページを開きます。",
   "Couldn't add the role or member": "ロールまたはメンバーを追加できませんでした",
   "Couldn't add them to the group: {e}": "グループに追加できませんでした: {e}",
@@ -1269,7 +1406,10 @@
   "Couldn't download RustCord {version} ({e})": "RustCord {version}をダウンロードできませんでした（{e}）",
   "Couldn't download the file: {e}": "ファイルをダウンロードできませんでした: {e}",
   "Couldn't download the language ({e})": "言語をダウンロードできませんでした（{e}）",
+<<<<<<< HEAD
   "Couldn't download the video: {e}": "動画をダウンロードできませんでした: {e}",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Couldn't edit message: {e}": "メッセージを編集できませんでした: {e}",
   "Couldn't find a DM called \"{name}\".": "「{name}」というDMが見つかりませんでした。",
   "Couldn't find a DM called \"{v}\".": "「{v}」というDMが見つかりませんでした。",
@@ -1278,8 +1418,15 @@
   "Couldn't find that message (it may have been deleted).": "そのメッセージが見つかりませんでした（削除された可能性があります）。",
   "Couldn't finish linking that account: {e}": "そのアカウントの連携を完了できませんでした: {e}",
   "Couldn't generate the template": "テンプレートを生成できませんでした",
+<<<<<<< HEAD
   "Couldn't join voice: {why}": "ボイスに参加できませんでした: {why}",
   "Couldn't leave the group: {e}": "グループから退出できませんでした: {e}",
+=======
+  "Couldn't join the leaderboard: {error}": "リーダーボードに参加できませんでした: {error}",
+  "Couldn't join voice: {why}": "ボイスに参加できませんでした: {why}",
+  "Couldn't leave the group: {e}": "グループから退出できませんでした: {e}",
+  "Couldn't leave the leaderboard. Try again later.": "リーダーボードから退出できませんでした。後でもう一度お試しください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Couldn't leave the server: {e}": "サーバーから脱退できませんでした: {e}",
   "Couldn't load commands: {error}": "コマンドを読み込めませんでした: {error}",
   "Couldn't load messages: {error}": "メッセージを読み込めませんでした: {error}",
@@ -1292,6 +1439,10 @@
   "Couldn't load the first message in this thread.": "このスレッドの最初のメッセージを読み込めませんでした。",
   "Couldn't load the full profile: {error}": "完全なプロフィールを読み込めませんでした: {error}",
   "Couldn't load the language ({e})": "言語を読み込めませんでした（{e}）",
+<<<<<<< HEAD
+=======
+  "Couldn't load the leaderboard.": "リーダーボードを読み込めませんでした。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Couldn't load the members: {error}": "メンバーを読み込めませんでした: {error}",
   "Couldn't load the members: {e}": "メンバーを読み込めませんでした: {e}",
   "Couldn't load the posts: {e}": "投稿を読み込めませんでした: {e}",
@@ -1525,11 +1676,19 @@
   "Decline": "拒否",
   "Decline incoming call": "着信を拒否",
   "Decoder:": "デコーダー:",
+<<<<<<< HEAD
+=======
+  "Decoration Applied": "デコレーションが適用されました",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Deep voice": "低い声",
   "Default": "デフォルト",
   "Default Keybinds": "デフォルトのキー割り当て",
   "Default Permissions": "デフォルトの権限",
   "Default Themes": "デフォルトテーマ",
+<<<<<<< HEAD
+=======
+  "Default User Volume": "ユーザーの音量の初期値",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Default colours (no gradient)": "デフォルトの色（グラデーションなし）",
   "Default notifications to only @mentions": "既定の通知を@メンションのみにする",
   "Default server settings": "既定のサーバー設定",
@@ -1556,6 +1715,10 @@
   "Delete Template": "テンプレートの削除",
   "Delete Thread": "スレッドを削除",
   "Delete Webhook": "ウェブフックを削除",
+<<<<<<< HEAD
+=======
+  "Delete message": "メッセージを削除",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Delete preset": "プリセットを削除",
   "Delete this channel for good?": "このチャンネルを完全に削除しますか？",
   "Delete this rule?": "このルールを削除しますか？",
@@ -1623,6 +1786,10 @@
   "Discord didn't answer the join (no permission, or the channel is full?)": "Discordが参加に応答しませんでした（権限がないか、チャンネルが満員の可能性があります）",
   "Discord didn't apply the Boost: {e}": "Discordがブーストを適用しませんでした: {e}",
   "Discord didn't assign a voice server": "Discordがボイスサーバーを割り当てませんでした",
+<<<<<<< HEAD
+=======
+  "Discord didn't confirm your account": "Discordからアカウントの確認が取れませんでした",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Discord didn't count that watch time: {e}": "Discordがその視聴時間をカウントしませんでした: {e}",
   "Discord didn't disable {title}: {e}": "Discordが{title}を無効にしませんでした: {e}",
   "Discord didn't enable {title}: {e}": "Discordが{title}を有効にしませんでした: {e}",
@@ -1634,7 +1801,14 @@
   "Discord ended this session. Log in again.": "Discordがこのセッションを終了しました。もう一度ログインしてください。",
   "Discord ended {name}'s session. Log in again.": "Discordが{name}のセッションを終了しました。もう一度ログインしてください。",
   "Discord ended {name}'s session. Look for an email from Discord: it may want a new password.": "Discordが{name}のセッションを終了しました。Discordからのメールを探してください。新しいパスワードを求められている可能性があります。",
+<<<<<<< HEAD
   "Discord has signed accounts out right after this step in RustCord. Doing it in Discord's own app is safer.": "RustCordでこの操作をした直後に、Discordがアカウントをログアウトさせた例があります。Discordの公式アプリで行うほうが安全です。",
+=======
+  "Discord has limited your access to some features. Please check for system messages from Discord with more information.": "Discordでは一部の機能に利用制限を設けました。詳しくはDiscordからのシステムメッセージをご覧ください。",
+  "Discord has new password requirements. Please update your password now.": "Discord のパスワード要件が新しくなりました。今すぐパスワードをアップデートしてください。",
+  "Discord has signed accounts out right after this step in RustCord. Doing it in Discord's own app is safer.": "RustCordでこの操作をした直後に、Discordがアカウントをログアウトさせた例があります。Discordの公式アプリで行うほうが安全です。",
+  "Discord has suspended your access to Quests until {date}.": "Discordにより、{date}までクエストを利用できません。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Discord is still getting this server's member list ready. Try again in a moment.": "Discordはまだこのサーバーのメンバーリストを準備中です。しばらくしてからもう一度お試しください。",
   "Discord is still indexing this server's members…": "Discordはまだこのサーバーのメンバーをインデックス中です…",
   "Discord lists this website as a scam or as harmful in another way. Don't sign in, pay or download anything there.": "Discordはこのウェブサイトを、詐欺またはその他の有害なサイトとして登録しています。このサイトでは、サインイン、支払い、ダウンロードをしないでください。",
@@ -1648,14 +1822,23 @@
   "Discord turned on end-to-end encryption for this Stage; rejoin the call": "Discordがこのステージでエンドツーエンド暗号化を有効にしました。通話に再参加してください",
   "Discord waits 10 minutes. 0 never turns it to Idle.": "Discordでは10分です。0にすると退席中になりません。",
   "Discord wanted a captcha": "DiscordがCAPTCHAを求めました",
+<<<<<<< HEAD
   "Discord wants a captcha for this message, and RustCord couldn't complete it. Try again, or send it once from Discord itself.": "Discordがこのメッセージの送信にCAPTCHAを求めましたが、RustCordでは完了できませんでした。もう一度お試しいただくか、Discordから一度送信してください。",
   "Discord wants a new password": "Discordが新しいパスワードを求めています",
   "Discord wants a security key or a texted code for this, which RustCord can't do: make this change on discord.com.": "Discordがこの操作にセキュリティキーまたはSMSコードを求めていますが、RustCordでは対応できません。discord.comでこの変更を行ってください。",
   "Discord wants your two-factor code to change this, which RustCord can't ask for yet. Change it on discord.com. ({e})": "Discordがこの変更に二要素認証コードを求めていますが、RustCordはまだ入力を求められません。discord.comで変更してください。（{e}）",
+=======
+  "Discord wants a new password": "Discordが新しいパスワードを求めています",
+  "Discord wants a passkey or security key for this, which RustCord can't use on this device: make this change on discord.com.": "Discordがこの操作にパスキーまたはセキュリティキーを求めていますが、この端末のRustCordでは使用できません。discord.comでこの変更を行ってください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Discord will automatically scan and delete media sent in this server that contains explicit content.": "このサーバーで送信された、露骨な内容を含むメディアをDiscordが自動でスキャンして削除します。",
   "Discord will never ask you for your password or account token.": "Discordがあなたのパスワードやアカウントトークンを要求することは決してありません。",
   "Discord won't let this account log in until its password is changed.": "パスワードが変更されるまで、Discordはこのアカウントへのログインを許可しません。",
   "Discord's login page didn't load. Check your internet connection, and that discord.com opens in your browser.": "Discordのログインページが読み込まれませんでした。インターネット接続と、ブラウザでdiscord.comが開けるかを確認してください。",
+<<<<<<< HEAD
+=======
+  "Discord's login page is still empty. The version of {engine} on this computer may be too old for it: update it, then start RustCord again.": "Discordのログインページがまだ空白です。このコンピューターの{engine}のバージョンが古すぎる可能性があります。更新してから、RustCordをもう一度起動してください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Discord's login page is taking a long time to load. If it stays empty, check that discord.com opens in your browser.": "Discordのログインページの読み込みに時間がかかっています。空白のままの場合は、ブラウザでdiscord.comが開けるかを確認してください。",
   "Discord's login page needs Microsoft's WebView2 Runtime, which isn't on this PC. Install it, then choose Try Again.": "DiscordのログインページにはMicrosoftのWebView2 Runtimeが必要ですが、このPCにはありません。インストールしてから「やり直す」を選んでください。",
   "Discord's member search didn't answer ({e}). Showing the members RustCord has seen here instead.": "Discordのメンバー検索が応答しませんでした（{e}）。代わりに、RustCordがここで確認したメンバーを表示しています。",
@@ -1683,6 +1866,10 @@
   "Do not filter": "フィルターしない",
   "Do you want to also end the Stage?": "ステージを終了しますか？",
   "Does not repeat": "繰り返さない",
+<<<<<<< HEAD
+=======
+  "Does the clicking for Quests: \"Watch All\" on the Quests page plays all your video quests one after the other, and finished quests are claimed by themselves. It fakes nothing, because Discord takes Quests away from accounts that do. Discord doesn't allow automating an account, so using this is at your own risk.": "クエストのクリックを代わりに行います。クエストページの「すべて視聴」で、動画クエストをすべて順番に再生し、完了したクエストは自動で受け取ります。偽装は一切しません。Discordは、偽装するアカウントからクエストを取り上げるからです。Discordはアカウントの自動化を認めていないため、自己責任で使ってください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Does the same by itself while this PC runs on its battery.": "このPCがバッテリーで動作している間は、自動で同じようになります。",
   "Domain": "ドメイン",
   "Don't Delete Any": "削除しない",
@@ -1705,8 +1892,15 @@
   "Double click replies": "ダブルクリックで返信",
   "Double clicks do nothing unless Ctrl or Shift is held.": "CtrlかShiftを押していないと、ダブルクリックしても何も起こりません。",
   "Double ring": "二重リング",
+<<<<<<< HEAD
   "Double-click a message to reply to it, or to edit it when it's yours. Hold Backspace and click one to delete it.": "メッセージをダブルクリックすると返信、自分のメッセージなら編集します。Backspaceを押しながらクリックすると削除します。",
   "Double-click someone's message to reply to it.": "相手のメッセージをダブルクリックすると返信します。",
+=======
+  "Double-Click for Full Screen": "ダブルクリックでフルスクリーン",
+  "Double-click a message to reply to it, or to edit it when it's yours. Hold Backspace and click one to delete it.": "メッセージをダブルクリックすると返信、自分のメッセージなら編集します。Backspaceを押しながらクリックすると削除します。",
+  "Double-click someone's message to reply to it.": "相手のメッセージをダブルクリックすると返信します。",
+  "Double-click the big stream or camera in a call to fill the screen. With this off, a click for Grid View doesn't wait for a second one.": "通話中の大きな配信やカメラをダブルクリックすると、画面いっぱいに表示されます。オフにすると、グリッド表示へのクリックが2回目のクリックを待たなくなります。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Double-click your own message to edit it.": "自分のメッセージをダブルクリックすると編集します。",
   "Download": "ダウンロード",
   "Download ICS file": "ICS ファイルをダウンロード",
@@ -1847,6 +2041,11 @@
   "Enjoy more stickers and other perks by boosting your server to Level 1. Each Level unlocks more sticker slots and new benefits for everyone.": "サーバーをレベル 1 にブーストして、さらにスタンプ（＋その他の特典）をゲットしよう。レベルが上がるたびに、新たな特典と拡張スタンプスロットがメンバー全員にもらえます。",
   "Enjoy sweet discounts on any—or every!—item at the Shop.": "ショップでいろんな（または全部！）アイテムを割引でどうぞ。",
   "Enjoy {orbsCount} Orbs every month, just for having Nitro.": "Nitroを持っているだけで、毎月{orbsCount} Orbsがもらえます。",
+<<<<<<< HEAD
+=======
+  "Enter Discord Auth Code": "Discordの認証コードを入力してください",
+  "Enter Discord Backup Code": "Discordのバックアップコードを入力してください",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Enter a choice": "選択肢を入力",
   "Enter a description... (optional)": "説明を入力…（任意）",
   "Enter a location": "場所を入力してください",
@@ -1877,10 +2076,18 @@
   "Event Topic": "イベントのトピック",
   "Events": "イベント",
   "Events Permissions": "イベントの権限",
+<<<<<<< HEAD
+=======
+  "Every average counts here, also those below 10 MB.": "ここでは、10 MB未満も含めてすべての平均値が対象です。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Every day": "毎日",
   "Every other {weekday}": "隔週{weekday}",
   "Every role is here already. Type to find members.": "すべてのロールがすでに追加されています。入力してメンバーを検索できます。",
   "Every weekday (Monday to Friday)": "平日すべて（月曜日から金曜日）",
+<<<<<<< HEAD
+=======
+  "Everybody who opens this page then sees:": "参加すると、このページを開いた人全員に次の情報が表示されます:",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Everyone": "全員",
   "Everyone welcome {who}!": "{who}にご挨拶しな！",
   "Everything in Basic, plus": "Basicのすべてに加えて",
@@ -1897,11 +2104,19 @@
   "Expires in 1 hour": "期限切れまであと1時間",
   "Expires in {n} hours": "期限切れまであと{n}時間",
   "Expires {date}": "有効期限：{date}",
+<<<<<<< HEAD
+=======
+  "Expiring Soon": "まもなく期限切れ",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Explore Discoverable Servers": "発見対象のサーバーを見てみる",
   "Explore Orbs Shop": "Orbsショップを見てみる",
   "Explore What's New": "最新特典をチェック",
   "Explore all the ways to personalize your profile including animated avatars, color themes, and per-server profiles.": "アニメアバター、カラーテーマ、サーバーごとのプロフィールなど、プロフィールのカスタマイズ方法をすべて見てみよう。",
   "Explore the Server": "サーバーを探索",
+<<<<<<< HEAD
+=======
+  "Explore the Shop": "ショップを見てみる",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Export": "エクスポート",
   "Export Chat": "チャットをエクスポート",
   "Export Chat…": "チャットをエクスポート…",
@@ -2107,6 +2322,10 @@
   "Get direct updates about new features built for communities from Discord.": "コミュニティ用の新機能について、最新情報をDiscordから直接受け取れます。",
   "Get help": "ヘルプを見る",
   "Get it from the releases page.": "リリースページから入手してください。",
+<<<<<<< HEAD
+=======
+  "Get space without letting them know": "気づかれずに距離を置く",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Get the RustCord badge: show other RustCord users that you use RustCord, and see theirs.": "RustCordバッジを入手しよう：RustCordを使っていることを他のRustCordユーザーに見せて、相手のバッジも見られます。",
   "Get the party started by uploading a sound": "サウンドをアップロードして盛り上がろう",
   "Get this cool badge for being a Nitro subscriber.": "Nitro登録者だけのかっこいいバッジを手に入れましょう。",
@@ -2198,6 +2417,10 @@
   "Health: {n}": "体力: {n}",
   "Hear your own microphone while you're in a call.": "通話中に自分のマイクの音を聞きます。",
   "Hebrew": "ヘブライ語",
+<<<<<<< HEAD
+=======
+  "Hebrew and Arabic.": "ヘブライ語とアラビア語。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Heck Yeah! Add to Library": "そうだよ！ライブラリに追加だ",
   "Held back first: {held} (rate limits / history pacing)": "先に保留: {held}（レート制限 / 履歴のペース調整）",
   "Help": "ヘルプ",
@@ -2213,6 +2436,10 @@
   "Hexagon": "六角形",
   "Hey {me}! This is where your server can offer members roles and downloads.": "こんにちは、{me}さん！ここではサーバーがメンバーにロールやダウンロードを提供できます。",
   "Hey, just double-checking that you want to pin this message to {place} for posterity and greatness?": "このメッセージを{place}にピン留めして、後世に残してもよろしいですか？",
+<<<<<<< HEAD
+=======
+  "Hey, something looks off with your account so we limited your access, but sometimes we make mistakes.": "アカウントに問題がある可能性があるため、お客様のアクセスは制限されています。とはいえ、Discordはたまにミスをします。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Hidden; Use copy button": "非表示; コピーボタンを使用",
   "Hide": "非表示",
   "Hide After Inactivity": "非アクティブ後に非表示",
@@ -2237,6 +2464,10 @@
   "Hide message requests count": "メッセージ・リクエストの数を非表示",
   "Hide messages from users you have ignored as well as blocked users.": "ブロックしたユーザーに加え、無視したユーザーのメッセージも非表示にします。",
   "Hide my personal information, such as email, connected accounts and notes": "メールアドレス、接続済みのアカウント、メモなど、自分の個人情報を非表示にする",
+<<<<<<< HEAD
+=======
+  "Hide password": "パスワードを非表示",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Hide presence if Spotify is running": "Spotifyの実行中はプレゼンスを非表示にします",
   "Hide presence if you have any other presence": "他のプレゼンスがある場合はプレゼンスを非表示にします",
   "Hide stream preview": "配信プレビューを非表示",
@@ -2288,8 +2519,15 @@
   "How long they should be timed out for": "タイムアウトにする期間",
   "How long this message took to reach Discord": "このメッセージがDiscordに届くまでにかかった時間",
   "How long you have to be away from your computer before your phone gets the notifications instead.": "携帯電話に通知が届くようになるまで、パソコンから離れている必要がある時間です。",
+<<<<<<< HEAD
   "How loud it speaks, in percent.": "読み上げの音量（%）です。",
   "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "メッセージ音、着信音、通話中の効果音の音量です。通話中の声の音量は変わりません。",
+=======
+  "How long your microphone stays on after you let go of the shortcut, so the end of a sentence isn't cut off.": "文の終わりが切れないように、ショートカットを離したあともマイクをオンにしておく時間です。",
+  "How loud it speaks, in percent.": "読み上げの音量（%）です。",
+  "How loud message sounds, incoming rings and call sounds are. Voices in calls keep their own volume.": "メッセージ音、着信音、通話中の効果音の音量です。通話中の声の音量は変わりません。",
+  "How loud people in calls are until you change their own User Volume.": "通話中の相手の音量です。相手ごとに「ユーザーの音量」を変更するまで、この値が使われます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "How loud sounds sent through your mic are, in percent. The sound's own volume and your Soundboard Volume apply too.": "マイク経由で送るサウンドの音量（パーセント）。サウンド自体の音量とサウンドボードの音量も適用されます。",
   "How loud the application's audio sent through your mic is, in percent.": "マイクから送るアプリケーション音声の大きさ（パーセント）です。",
   "How many are in the party. Only shown when Playing; set both party fields.": "パーティーにいる人数です。プレイ中の場合のみ表示されます。パーティーの項目は両方設定してください。",
@@ -2312,6 +2550,10 @@
   "I agree and understand": "これを理解した上で同意します",
   "I have read and agree to the rules": "ルールを読み、これに同意します",
   "I'm not ready yet": "まだ心の準備ができてないや",
+<<<<<<< HEAD
+=======
+  "I'm sure, use a backup code": "了承し、バックアップコードを使用",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "IMAGE": "画像を検索",
   "INACTIVE CHANNEL": "休止チャンネル",
   "INACTIVE TIME-OUT": "非アクティブタイムアウト時間",
@@ -2333,6 +2575,12 @@
   "If you choose to disable this perk, {title} will be removed from all members.": "この特典を無効にすると、{title}が全てのメンバーから削除されます。",
   "If you didn't change your password or log out your devices yourself, Discord may have suspended the account.": "自分でパスワードを変更したりデバイスをログアウトしたりしていない場合、Discordがアカウントを停止した可能性があります。",
   "If you discard, you can start a new application from an invite link.": "破棄する場合は、招待リンクから新しい申請を開始できます。",
+<<<<<<< HEAD
+=======
+  "If you do not have access to any other methods, the button below will activate in {countdown} seconds.": "他の方法を利用できない場合、下のボタンが{countdown}秒後に有効になります。",
+  "If you do not have access to any other methods, use the other button below to proceed.": "他の方法を利用できない場合は、下のもう片方のボタンで続行してください。",
+  "If you have access to any of your other methods, select “Verify with something else” to go back.": "他の方法を利用できる場合は、「他の手段で認証」を選択して戻ってください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "If you need a copy of your personal data from your account's entire history, you can get it here.": "アカウントの全履歴にわたる個人データのコピーが必要な場合は、ここから入手できます。",
   "If you want to claim this gift for yourself, go right ahead. We won't judge :)": "この贈り物を自分にほしい場合は、すぐに行ってください。私たちが決めることではありません:)",
   "If you want to join in the future, you’ll have to apply again.": "今後参加を希望する場合は、改めて申請を行ってください。",
@@ -2341,13 +2589,20 @@
   "Ignore bots": "ボットを無視",
   "Ignore my messages": "自分のメッセージを無視",
   "Ignore yourself": "自分を無視",
+<<<<<<< HEAD
+=======
+  "Ignore {username}": "{username}を無視設定",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Ignored": "無視設定済み",
   "Ignored accounts": "無視設定したアカウント",
   "Ignored channels": "無視するチャンネル",
   "Ignored message": "無視したメッセージ",
   "Ignored servers": "無視するサーバー",
   "Ignored users": "無視するユーザー",
+<<<<<<< HEAD
   "Image": "画像",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Image Copied!": "画像をコピー！",
   "Image Saved": "イメージを保存しました",
   "Images": "画像",
@@ -2375,6 +2630,10 @@
   "In voice": "会話中",
   "In voice: {channel} ({server})": "通話中: {channel}（{server}）",
   "In your server, go to Server Settings to start customizing {title}": "サーバーでサーバー設定に移動して{title}のカスタマイズを開始",
+<<<<<<< HEAD
+=======
+  "In-Game Rewards": "ゲーム内報酬",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Inactive": "非アクティブ",
   "Inbox": "受信ボックス",
   "Include @everyone mentions": "@everyoneのメンションを含む",
@@ -2418,6 +2677,10 @@
   "Invalid Invite": "無効な招待",
   "Invalid file type. File must be {types}.": "無効なファイル形式です。ファイルは{types}にしてください。",
   "Invalid or overly complex regular expression.": "正規表現が無効か、複雑すぎます。",
+<<<<<<< HEAD
+=======
+  "Invalid two-factor code": "二要素コードが無効です",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Invisible": "オンライン状態を隠す",
   "Invite": "招待",
   "Invite Only": "招待制",
@@ -2478,9 +2741,17 @@
   "Join a Server": "サーバーに参加",
   "Join a voice channel to stream.": "配信するにはボイスチャンネルに参加してください。",
   "Join a voice channel to use the soundboard.": "サウンドボードを使うにはボイスチャンネルに参加してください。",
+<<<<<<< HEAD
   "Join group DMs for you": "あなたの代わりにグループDMに参加します",
   "Join method not available": "この参加方法は利用できません",
   "Join servers for you": "サーバーに参加します",
+=======
+  "Join and Leave Volume": "参加・退出音の音量",
+  "Join group DMs for you": "あなたの代わりにグループDMに参加します",
+  "Join method not available": "この参加方法は利用できません",
+  "Join servers for you": "サーバーに参加します",
+  "Join the RAM Leaderboard?": "RAMリーダーボードに参加しますか？",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Join the RustCord community": "RustCord コミュニティに参加",
   "Join the speakers in {stageChannelHook}": "{stageChannelHook}でスピーカーに参加",
   "Join the voice channel to watch.": "視聴するにはボイスチャンネルに参加してください。",
@@ -2515,6 +2786,10 @@
   "Keep messages after they're deleted.": "削除された後もメッセージを残します。",
   "Keep pop-up notifications on screen for at least this long. Notifications that already stay longer are unaffected.": "ポップアップ通知を少なくともこの長さは画面に表示します。すでにこれよりも長く表示される通知には影響しません。",
   "Keep standalone image and GIF links visible above their previews.": "単独の画像やGIFのリンクを、プレビューの上に表示したままにします。",
+<<<<<<< HEAD
+=======
+  "Keep the fun going and check out the game!": "このまま進めて、楽しいゲームをチェックしてみよう！",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Keep the original text and show the translation under it, as Vencord does. Off, the translation takes the text's place, marked as translated, until you show the original again.": "Vencordのように、元のテキストを残してその下に翻訳を表示します。オフの場合は、元の文を表示するまで、翻訳が「翻訳済み」の印付きでテキストに置き換わります。",
   "Keep the servers in the server list too": "サーバーリストにもサーバーを残す",
   "Keep typing indicator dots still without disabling typing indicators.": "入力中インジケーターを無効にせず、点の動きを止めます。",
@@ -2578,6 +2853,10 @@
   "Leave Server": "サーバーから脱退",
   "Leave Thread": "スレッドから退出",
   "Leave calls when alone": "ひとりになったら通話を退出",
+<<<<<<< HEAD
+=======
+  "Leave the RAM Leaderboard?": "RAMリーダーボードから退出しますか？",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Leave the Stage": "ステージから退出",
   "Leave the names in servers alone.": "サーバー内の名前は変更しません。",
   "Leave voice?": "ボイスチャンネルを退出しますか？",
@@ -2638,7 +2917,10 @@
   "Loading members…": "メンバーを読み込み中…",
   "Loading options failed": "オプションの読み込みに失敗しました",
   "Loading the theme's wallpaper…": "テーマの壁紙を読み込んでいます…",
+<<<<<<< HEAD
   "Loading the video…": "動画を読み込み中…",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Loading your account standing...": "アカウントの状態を読み込んでいます...",
   "Loading your playlists…": "プレイリストを読み込み中…",
   "Loading {src}…": "{src}を読み込み中…",
@@ -2673,6 +2955,10 @@
   "Looking for per-server controls? Open the server's menu and choose Privacy Settings.": "サーバーごとの設定をお探しですか？サーバーのメニューを開き、プライバシー設定を選択してください。",
   "Looking for text…": "テキストを探しています…",
   "Looks like you already claimed this gift.": "このギフトを求めたことがあるようです。",
+<<<<<<< HEAD
+=======
+  "Looks like you're in another voice channel. Are you sure you want to switch to {channel}?": "別のボイスチャンネルに参加中のようです。本当に{channel}に切り替えてもよろしいですか？",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Lottie stickers can't be sent as FakeNitro links.": "LottieスタンプはFakeNitroのリンクとして送信できません。",
   "Low": "低",
   "Luminary": "ルミナリー",
@@ -2763,6 +3049,10 @@
   "Maximum video height": "動画の最大の高さ",
   "May contain sensitive content": "センシティブなコンテンツを含む可能性があります",
   "Measuring ping…": "pingを測定中…",
+<<<<<<< HEAD
+=======
+  "Measuring your memory": "メモリ使用量を計測中",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Measuring…": "測定中…",
   "Media": "メディア",
   "Media, Files and Links": "メディア、ファイル、リンク",
@@ -2838,6 +3128,10 @@
   "Message user": "ユーザーにメッセージを送信",
   "Message {name}": "{name}へメッセージを送信",
   "Messages": "メッセージ",
+<<<<<<< HEAD
+=======
+  "Messages and profiles can be reported from their menus, with Discord's own form.": "メッセージやプロフィールを、メニューからDiscord公式のフォームで報告できます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Messages in server channels": "サーバーチャンネル内のメッセージ",
   "Messages older than 10 days": "10日以上前のメッセージ",
   "Messages or any content": "メッセージまたはあらゆるコンテンツ",
@@ -2893,7 +3187,13 @@
   "More Options": "他のオプション",
   "More filters": "その他のフィルター",
   "More than {lines} lines": "{lines}行以上",
+<<<<<<< HEAD
   "Most Popular": "人気トップ",
+=======
+  "More you can do": "さらにできること",
+  "Most Popular": "人気トップ",
+  "Most Recent": "新しい順",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Most Relevant": "最も関連性が高い順",
   "Most in RAM since it started": "起動後のRAM使用量の最大値",
   "Mouse 4": "マウス4",
@@ -2912,6 +3212,10 @@
   "Move to...": "移動先...",
   "Moving Colours": "動く色",
   "Multi-Factor Authentication": "多要素認証",
+<<<<<<< HEAD
+=======
+  "Multi-factor authentication cancelled": "多要素認証がキャンセルされました",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Multiple Choice": "選択式",
   "Music": "音楽",
   "Must also be a member of this server for longer than 10 minutes.": "このサーバーのメンバーとなってから10分以上経過したメンバーのみ",
@@ -2929,10 +3233,20 @@
   "Mute Server": "サーバーを通知オフ",
   "Mute Soundboard": "サウンドボードをミュート",
   "Mute Thread": "スレッドをミュート",
+<<<<<<< HEAD
   "Mute duration": "通知オフ期間",
   "Mute stream audio": "配信音声をミュート",
   "Mute {name}": "{name}を通知オフ",
   "Mute, deafen and more": "ミュート、スピーカーミュートなど",
+=======
+  "Mute and Deafen Volume": "ミュート・スピーカーミュート音の音量",
+  "Mute duration": "通知オフ期間",
+  "Mute stream audio": "配信音声をミュート",
+  "Mute {name}": "{name}を通知オフ",
+  "Mute {username}": "{username}を通知オフ",
+  "Mute, deafen and more": "ミュート、スピーカーミュートなど",
+  "Muted": "通知オフ",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Muted channels too": "ミュートしたチャンネルにも",
   "Muted until {when}": "{when}まで通知オフ",
   "Muting a server prevents unread indicators and notifications from appearing unless you are mentioned.": "サーバーを通知オフにすると、自分がメンションされた場合を除き、未読メッセージ表示や通知がされなくなります。",
@@ -3126,8 +3440,16 @@
   "No unused Boosts": "未使用のブーストなし",
   "No widgets on screen": "画面上にウィジェットがありません",
   "No, just disconnect quietly": "いいえ、静かに切断するだけ",
+<<<<<<< HEAD
   "Noice!": "注意！",
   "Noise Suppression": "ノイズ抑制",
+=======
+  "Nobody yet": "まだ誰もいません",
+  "Noice!": "注意！",
+  "Noise Suppression": "ノイズ抑制",
+  "Noise Suppression off": "ノイズ抑制オフ",
+  "Noise Suppression was turned off, so no profile is chosen. Your microphone is still sent only above the Input Sensitivity level.": "ノイズ抑制がオフになったため、プロファイルは選択されていません。マイクの音声は、引き続き入力感度のレベルを超えたときだけ送信されます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "None": "設定しない",
   "None of your servers has a tag yet.": "タグを持つサーバーはまだありません。",
   "Normal": "標準",
@@ -3214,6 +3536,10 @@
   "On some PCs, Windows can't capture a game in exclusive fullscreen, and your stream freezes. RustCord then makes the game's window one pixel taller while you stream it, so Windows can capture it. This can cost the game a little performance.": "一部のPCでは、排他的フルスクリーンのゲームをWindowsがキャプチャできず、配信が止まってしまいます。その場合、RustCordは配信中だけゲームのウィンドウを1ピクセル高くし、Windowsがキャプチャできるようにします。ゲームのパフォーマンスが少し下がることがあります。",
   "On the desktop app": "デスクトップアプリ",
   "On the desktop client, stickers will animate on hover or focus. On mobile clients, stickers will animate on long-press.": "デスクトップ版では、スタンプにカーソルを重ねたりフォーカスしたりすると再生されます。モバイル版では、長押しで再生されます。",
+<<<<<<< HEAD
+=======
+  "On top of Notification Volume. Streams starting and stopping count as Join and Leave, Push to Talk as Mute and Deafen.": "「通知音の音量」に加えて適用されます。配信の開始と停止は「参加・退出音」、プッシュトゥトークは「ミュート・スピーカーミュート音」に含まれます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "On until you turn it off.": "オフにするまでオンです。",
   "On until {time}.": "{time}までオンです。",
   "Once moderators begin moderating, you can moderate the moderation here.": "モデレーターが管理を開始すると、ここで議論の管理をすることができます。",
@@ -3326,6 +3652,10 @@
   "Or send an invite link to a friend": "または、フレンドに招待リンクを送信",
   "Orange": "オレンジ",
   "Orange Alt": "オレンジ 2",
+<<<<<<< HEAD
+=======
+  "Orbs": "Orbs",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Orbs Eligible": "Orbs対象",
   "Orbs Exclusive": "Orbs限定",
   "Orbs Shop": "Orbsショップ",
@@ -3339,6 +3669,10 @@
   "Other options": "その他のオプション",
   "Other requests": "他の申請",
   "Otherwise click a filtered message to read it.": "オフの場合は、フィルターされたメッセージをクリックすると読めます。",
+<<<<<<< HEAD
+=======
+  "Outbound packet loss rate": "アウトバウンド・パケットロス率",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Outgoing Friend Request": "フレンド申請を送信済み",
   "Outgoing Ring": "発信音",
   "Output Device": "出力デバイス",
@@ -3350,7 +3684,10 @@
   "Overview": "概要",
   "Own Colour": "自分の色",
   "Own Picture…": "自分の画像…",
+<<<<<<< HEAD
   "PASSWORD": "パスワード",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "PEOPLE": "人物",
   "PNG, APNG or GIF, 320x320 px, up to 512 KB.": "PNG、APNG、またはGIF、320x320 px、512 KB以下。",
   "POST GUIDELINES": "投稿ガイドライン",
@@ -3358,6 +3695,10 @@
   "PTT Activate": "プッシュツートーク ON",
   "PTT Deactivate": "プッシュツートーク OFF",
   "Packet loss (%)": "パケットロス（%）",
+<<<<<<< HEAD
+=======
+  "Paid Services Terms": "有料サービス利用規約",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Paragraph": "長文回答",
   "Partnered or Verified servers must reach out to the {link} for ownership transfer requests. However, our Partner and Verified Server Programs are currently paused and not able to handle any requests.": "パートナーまたは認証済みサーバーは、所有権の譲渡リクエストについて{link}に連絡する必要があります。ただし、現在パートナープログラムと認証済みサーバープログラムは一時停止中のため、リクエストには対応できません。",
   "Party size": "パーティー人数",
@@ -3464,7 +3805,13 @@
   "Playing {name}": "{name}をプレイ中",
   "Playlists": "プレイリスト",
   "Plays for messages from here that notify you.": "ここからのメッセージで通知が届くときに再生されます。",
+<<<<<<< HEAD
   "Plays through your mic: the others in the call hear it as your voice.": "マイクから流れます：通話中の他の人にはあなたの声として聞こえます。",
+=======
+  "Plays these quests' videos one after the other": "これらのクエストの動画を順番に再生します",
+  "Plays through your mic: the others in the call hear it as your voice.": "マイクから流れます：通話中の他の人にはあなたの声として聞こえます。",
+  "Please check your email and follow the instructions to verify your account.  If you did not receive an email or if it expired, you can resend one.": "あなたのアカウントを認証するためメールをチェックして、その説明に従ってください。もしメールが届いていなかったり期限切れになったりした場合、再度メールを送信することができます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Please confirm you're not a robot.": "あなたがロボットではないことを確認させてください。",
   "Please make your message of {len} characters shorter. We’ve set the limit at {limit} characters to be courteous to others.": "メッセージが{len}文字あります。マナーを考慮して最大文字数を{limit}に設定していますので、少し短くしてみてください。",
   "Please try again later.": "後でもう一度お試しください。",
@@ -3483,6 +3830,10 @@
   "Pop": "ポップ",
   "Pop In": "ポップイン",
   "Pop Out": "ポップアウト",
+<<<<<<< HEAD
+=======
+  "Pop Out Stream": "配信をポップアウト",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Popouts, menus and dialogs slide and fade as they open and close, like windows do in Windows.": "ポップアウト、メニュー、ダイアログは、Windowsのウィンドウのように、開閉時にスライドしてフェードします。",
   "Popouts, menus and dialogs slide and fade as they open and close. Off while Reduced Motion is on.": "ポップアウト、メニュー、ダイアログは、開閉時にスライドしてフェードします。視覚効果の軽減がオンの間はオフになります。",
   "Pops up a preview of your camera every time you turn on video, before anyone else sees it.": "ビデオをオンにするたびに、他の人に見える前にカメラのプレビューを表示します。",
@@ -3510,11 +3861,19 @@
   "Preset": "プリセット",
   "Preset name": "プリセット名",
   "Press a key combination (Ctrl or Alt with a key, or an F key), or Esc to cancel. Combinations already in use are ignored.": "キーの組み合わせ（CtrlまたはAltとキー、もしくはFキー）を押してください。Escでキャンセルします。使用中の組み合わせは無視されます。",
+<<<<<<< HEAD
   "Press a key, with or without Shift, Ctrl or Alt, or a side mouse button.": "キーを押してください（Shift、Ctrl、Altは任意）。マウスのサイドボタンも使えます。",
+=======
+  "Press a key, or two together, with or without Shift, Ctrl or Alt, or a side mouse button.": "キーを1つ、または2つ同時に押してください（Shift、Ctrl、Altは任意）。マウスのサイドボタンも使えます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Press a key…": "キーを押してください…",
   "Press play to load the {provider} player": "再生を押して{provider}プレイヤーを読み込みます",
   "Press {keybind} to open Discord Overlay": "{keybind}を押してDiscordオーバーレイを開く",
   "Prevents a member from using text, voice, or other interactions.": "メンバーがテキストや音声、その他のインタラクションを利用できないようにする。",
+<<<<<<< HEAD
+=======
+  "Prevents others from seeing this message": "他のユーザーはこのメッセージを表示できなくなります",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Prevents sending typing indicators so others don't see when you're typing.": "入力中インジケーターの送信を止め、入力中であることが他の人に見えないようにします。",
   "Preview": "プレビュー",
   "Preview Message": "メッセージをプレビュー",
@@ -3574,17 +3933,31 @@
   "Push notification inactive timeout": "プッシュ通知の非アクティブタイムアウト",
   "Push to Mute": "ボタンを押してミュート",
   "Push to Talk": "プッシュトゥトーク",
+<<<<<<< HEAD
+=======
+  "Push to Talk Release Delay": "プッシュトゥトークボタンを離した際の遅延",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Push to Talk uses this key, so this shortcut is off.": "このキーはプッシュトゥトークで使われているため、このショートカットはオフです。",
   "Put a plugin's folder in RustCord's plugins folder, then press Reload.": "プラグインのフォルダーを RustCord のプラグインフォルダーに入れてから、「再読み込み」を押してください。",
   "Put back what you wrote": "書いた内容に戻す",
   "Put theme files (.css) in RustCord's themes folder, or drop them onto this page.": "テーマファイル（.css）をRustCordのテーマフォルダーに入れるか、このページにドロップしてください。",
   "QUESTIONS ({n}/{max})": "質問（{n}/{max}）",
   "Quest Accepted": "受注したクエスト",
+<<<<<<< HEAD
   "Quest complete! Claim your reward from the Quests page.": "クエスト完了！クエストページから報酬を受け取りましょう。",
+=======
+  "Quest Type": "クエストタイプ",
+  "Quest completed!": "クエスト完了！",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Question": "質問",
   "Question {currentQuestion} of {questionCount}": "{currentQuestion}／{questionCount}の質問",
   "Quests": "クエスト",
   "Quests Home": "クエストホーム",
+<<<<<<< HEAD
+=======
+  "Quests access suspended": "クエストへのアクセスが停止されました",
+  "Quests from start to finish.": "クエストを最初から最後まで。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Quests you claim will show up here.": "受け取ったクエストがここに表示されます。",
   "Quick Actions": "クイック操作",
   "Quick Mention": "クイックメンション",
@@ -3594,6 +3967,10 @@
   "Quiet text": "控えめな文字",
   "Quit RustCord": "RustCordを終了",
   "Quote": "引用",
+<<<<<<< HEAD
+=======
+  "RAM Leaderboard": "RAMリーダーボード",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "RAM only RustCord is using. This is the figure {monitor} shows.": "RustCordだけが使っているRAM。{monitor}に表示される値です。",
   "RARE": "レア",
   "REGEX PATTERNS": "正規表現パターン",
@@ -3619,6 +3996,11 @@
   "Random letters": "ランダムな文字",
   "Random name length": "ランダムな名前の長さ",
   "Raw Message Data": "メッセージの生データ",
+<<<<<<< HEAD
+=======
+  "Re-verify by Email": "メールで再認証",
+  "Re-verify by Phone": "電話で再認証",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "React to Post": "投稿にリアクション",
   "React to activity": "アクティビティにリアクション",
   "React to avatar": "アバターにリアクション",
@@ -3661,6 +4043,10 @@
   "Reconnect": "再接続",
   "Reconnecting…": "再接続中…",
   "Record Keybind": "キー割り当てを記録",
+<<<<<<< HEAD
+=======
+  "Recorded: {date}": "記録日時：{date}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Records every request RustCord sends (to Discord's API, Spotify, and for pictures and media) and lists them live in a window you can keep open while you use RustCord, with how many went out in the last minute. Kept in memory only, never saved, and forgotten when switched off.": "RustCordが送信するすべてのリクエスト（DiscordのAPI、Spotify、画像やメディア）を記録し、RustCordの使用中も開いておけるウィンドウにリアルタイムで一覧表示します。直近1分間に送信された数も確認できます。メモリ上にのみ保持され、保存されることはなく、オフにすると消去されます。",
   "Rectangle": "長方形",
   "Red overlay": "赤いオーバーレイ",
@@ -3678,6 +4064,10 @@
   "Refresh": "更新",
   "Refresh Cameras": "カメラを更新",
   "Refunded": "返金済み",
+<<<<<<< HEAD
+=======
+  "Regain access here": "アクセスの復元はこちら",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Registered Games": "登録済みのゲーム",
   "Regular": "標準",
   "Regular expressions": "正規表現",
@@ -3794,8 +4184,17 @@
   "Reply to {username}'s avatar": "{username}のアバターに返信",
   "Reply to {username}'s status": "{username}のステータスに返信",
   "Replying to ": "返信先: ",
+<<<<<<< HEAD
   "Report Raid": "レイドを通報",
   "Report a Raid": "レイドを通報",
+=======
+  "Report Category": "通報カテゴリー",
+  "Report Message": "メッセージの通報",
+  "Report Raid": "レイドを通報",
+  "Report User Profile": "ユーザープロフィールを通報",
+  "Report a Raid": "レイドを通報",
+  "Report to Discord.": "Discordへの報告。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Represent your favorite server, everywhere you go on Discord.": "Discord上のどこに行っても、お気に入りサーバーへの所属をアピールできます。",
   "Request": "リクエスト",
   "Request Data": "データをリクエストする",
@@ -3812,6 +4211,11 @@
   "Required options": "必須オプション",
   "Required options matching {prefix}": "{prefix}に一致する必須オプション",
   "Required. Up to 128 characters.": "必須。128文字まで。",
+<<<<<<< HEAD
+=======
+  "Resend Email": "メールを再送信",
+  "Resend SMS?": "SMSを再送信しますか？",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Resend Verification Email": "認証メールを再送信",
   "Reserved memory (commit)": "予約済みメモリ（コミット）",
   "Reset": "リセット",
@@ -3856,7 +4260,14 @@
   "Revoke Ban": "BANを取り消す",
   "Revoke invite": "招待を取り消す",
   "Reward": "報酬",
+<<<<<<< HEAD
   "Reward Your Play. Earn through Quests. Spend in the Shop.": "プレイしてゲット。クエストで獲得。ショップで使用。",
+=======
+  "Reward Error": "報酬エラー",
+  "Reward Your Play. Earn through Quests. Spend in the Shop.": "プレイしてゲット。クエストで獲得。ショップで使用。",
+  "Reward code hidden. Use copy button.": "報酬コードが非表示です。コピーボタンを使用してください。",
+  "Reward: {rewardName}": "報酬: {rewardName}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Rich Presence for Last.FM/Listenbrainz": "Last.FM／Listenbrainz向けのRich Presence",
   "Rich Presence now: {names}": "現在のリッチプレゼンス: {names}",
   "Right now: {amount}": "現在: {amount}",
@@ -3865,7 +4276,13 @@
   "Right-click any message and pick {item}. We'll nudge you here when it's due.": "メッセージを右クリックして「{item}」を選択してください。期限になったらここでお知らせします。",
   "Right-click to copy its text": "右クリックでテキストをコピー",
   "Right-click to copy the address.": "右クリックでアドレスをコピーします。",
+<<<<<<< HEAD
   "Ring": "リング",
+=======
+  "Right-to-left messages read the right way round, also while you write them.": "右から左に書くメッセージが、入力中も含めて正しい向きで読めます。",
+  "Ring": "リング",
+  "Ring Volume": "着信・発信音の音量",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Ring with a glow": "光るリング",
   "Ripple": "リップル",
   "Robot": "ロボット",
@@ -3879,6 +4296,10 @@
   "Roles need a name.": "ロールには名前が必要です。",
   "Romanian": "ルーマニア語",
   "Romanian, Romania": "ルーマニア語",
+<<<<<<< HEAD
+=======
+  "Rotate": "回転",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Round trip {time}": "往復時間 {time}",
   "Rounded Corners": "角の丸み",
   "Row under the pointer": "ポインター下の行",
@@ -3892,7 +4313,13 @@
   "RustCord can't edit this picture.": "RustCordはこの画像を編集できません。",
   "RustCord can't hear your microphone. Reconnect it, or choose another input device.": "RustCordはマイクの音を拾えません。マイクを接続し直すか、別の入力デバイスを選んでください。",
   "RustCord can't open this link.": "RustCordはこのリンクを開けません。",
+<<<<<<< HEAD
   "RustCord can't play your voice back, because your speakers didn't open. Choose another output device.": "スピーカーを開けなかったため、RustCordは声を再生できません。別の出力デバイスを選んでください。",
+=======
+  "RustCord can't play videos on a Mac yet.": "RustCordは、まだMacで動画を再生できません。",
+  "RustCord can't play your voice back, because your speakers didn't open. Choose another output device.": "スピーカーを開けなかったため、RustCordは声を再生できません。別の出力デバイスを選んでください。",
+  "RustCord can't show this captcha. Do it on discord.com instead.": "RustCordではこのCAPTCHAを表示できません。代わりにdiscord.comで行ってください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "RustCord couldn't save your login in the system's credential store, so you'll have to log in again next time.": "RustCordはシステムの資格情報ストアにログイン情報を保存できなかったため、次回もう一度ログインする必要があります。",
   "RustCord couldn't save your login, so you'll have to log in again next time. Turn on your desktop's keyring (KDE Wallet or GNOME Keyring) to keep it.": "RustCordはログイン情報を保存できなかったため、次回もう一度ログインする必要があります。保存するには、デスクトップのキーリング（KDE WalletまたはGNOME Keyring）をオンにしてください。",
   "RustCord couldn't write that file.": "RustCordはそのファイルに書き込めませんでした。",
@@ -3907,6 +4334,10 @@
   "RustCord left the call because you were alone for 5 minutes.": "5分間ひとりだったため、RustCordは通話から退出しました。",
   "RustCord looks for new versions every 5 minutes, and shows the green button at the top when one is out. Nothing is downloaded.": "RustCord は5分ごとに新しいバージョンを確認し、出ていれば上部に緑のボタンを表示します。何もダウンロードされません。",
   "RustCord may not record the screen yet: allow it in System Settings → Privacy & Security → Screen Recording, then restart RustCord": "RustCordはまだ画面を収録できません。システム設定 → プライバシーとセキュリティ → 画面収録で許可してから、RustCordを再起動してください",
+<<<<<<< HEAD
+=======
+  "RustCord measures and sends nothing for this until you join.": "参加するまで、RustCordがこのために計測や送信を行うことはありません。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "RustCord now writes its requests to Discord the way a browser does.": "RustCordからDiscordへのリクエストが、ブラウザーと同じ書き方になりました。",
   "RustCord sends while it hears you speak.": "話している声が聞こえている間、RustCordが音声を送信します。",
   "RustCord sends while you speak, above the Input Sensitivity level.": "入力感度のレベルを超える声を出している間、RustCordが音声を送信します。",
@@ -4045,6 +4476,10 @@
   "Securing connection…": "接続を保護中…",
   "Securing…": "保護中…",
   "Security Actions": "セキュリティ措置",
+<<<<<<< HEAD
+=======
+  "See Code": "コードを表示",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "See Details": "詳細を見る",
   "See Thread ›": "スレッドを見る ›",
   "See all changes": "すべての変更を見る",
@@ -4060,6 +4495,10 @@
   "Select a channel": "チャンネルを選択",
   "Select a channel or category…": "チャンネルまたはカテゴリーを選択…",
   "Select a channel to turn on Activity Alerts.": "アクティビティアラートをオンにするチャンネルを選択してください。",
+<<<<<<< HEAD
+=======
+  "Select an account to log in with or add a new one.": "ログインするアカウントを選択するか、新しいアカウントを追加してください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Select channel": "チャンネルを選択",
   "Select emoji": "絵文字を選択",
   "Select emoji skin tone, {tone}": "絵文字の肌の色を選択、{tone}",
@@ -4071,6 +4510,11 @@
   "Select where you want to share this message.": "このメッセージを共有する場所を選択してください。",
   "Select where you want to share this profile.": "このプロフィールを共有する場所を選択してください。",
   "Select...": "選択...",
+<<<<<<< HEAD
+=======
+  "Selected Message": "選択したメッセージ",
+  "Selected User": "選択されたユーザー",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Selected row": "選択中の行",
   "Selecting a server that isn't in a folder closes every open folder.": "フォルダーに入っていないサーバーを選択すると、開いているフォルダーをすべて閉じます。",
   "Sell a download or a role": "ダウンロードまたはロールを販売",
@@ -4084,6 +4528,10 @@
   "Send Messages Silently": "メッセージをサイレントで送信",
   "Send Messages and Create Posts": "メッセージの送信と投稿の作成",
   "Send Messages in Threads and Posts": "スレッドと投稿でメッセージを送信",
+<<<<<<< HEAD
+=======
+  "Send Reaction": "リアクションを送信",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Send Text-to-Speech Messages": "テキスト読み上げメッセージを送信する",
   "Send Verification Code": "認証コードを送信",
   "Send Voice Messages": "ボイスメッセージを送信",
@@ -4109,7 +4557,13 @@
   "Send your first message": "最初のメッセージを送ろう",
   "Send your microphone only while the shortcut is held (Voice & Video → Input Mode).": "ショートカットを押している間だけマイクを送信します（ボイスとビデオ → 入力モード）。",
   "Sending friend requests one at a time, so Discord doesn't flag your account.": "Discordにアカウントをフラグ付けされないよう、フレンドリクエストを1件ずつ送信しています。",
+<<<<<<< HEAD
   "Sends an alert with the flagged message to a channel.": "フラグが付いたメッセージを含むアラートをチャンネルに送信します。",
+=======
+  "Sending...": "送信中…",
+  "Sends an alert with the flagged message to a channel.": "フラグが付いたメッセージを含むアラートをチャンネルに送信します。",
+  "Sends everything your microphone picks up, whatever the Input Sensitivity.": "入力感度に関係なく、マイクが拾った音をすべて送信します。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Sensitive content filters": "センシティブなコンテンツに対するフィルター",
   "Sent": "送信済み",
   "Sent a sticker: {stickerName}": "スタンプを送りました：{stickerName}",
@@ -4202,6 +4656,10 @@
   "Sexual Content": "性行為を連想させる描写",
   "Shake": "シェイク",
   "Shape": "形",
+<<<<<<< HEAD
+=======
+  "Share All Sound": "すべての音声を共有",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Share Profile": "プロフィールを共有",
   "Share Screen": "画面を共有",
   "Share Stream Audio": "配信の音声を共有",
@@ -4261,6 +4719,10 @@
   "Show Window Buttons": "ウィンドウボタンを表示",
   "Show Windows' own title bar and window frame instead of RustCord's. Some older graphics drivers draw RustCord's out of place (a black bar at the top, clicks landing below the pointer); RustCord switches by itself when it sees that.": "RustCordのものではなく、Windows標準のタイトルバーとウィンドウ枠を表示します。一部の古いグラフィックドライバーではRustCordの枠の位置がずれることがあります（上部に黒い帯が出て、クリックがポインターより下に反応します）。RustCordはそれを検出すると自動で切り替えます。",
   "Show a button in the message box": "メッセージ欄にボタンを表示",
+<<<<<<< HEAD
+=======
+  "Show a confirmation prompt before switching to a different voice channel.": "別のボイスチャンネルに切り替える前に、確認プロンプトを表示します。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Show a small avatar beside each name in the Compact chat display (Accessibility → Chat Message Display).": "コンパクト表示（ユーザー補助 → チャットメッセージの表示）で、各名前の横に小さなアバターを表示します。",
   "Show album cover": "アルバムカバーを表示",
   "Show album cover. Disabling this will display a placeholder. Useful if your music has inappropriate art": "アルバムカバーを表示します。オフにすると代替画像が表示されます。聴いている音楽のアートが不適切な場合に便利です",
@@ -4306,6 +4768,10 @@
   "Show original": "原文を表示",
   "Show originals": "原文を表示",
   "Show other users' profile themes": "他のユーザーのプロフィールテーマを表示",
+<<<<<<< HEAD
+=======
+  "Show password": "パスワードを表示",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Show personalised messages": "パーソナライズ済みメッセージを表示",
   "Show personalised messages on incoming friend requests. If you accept, the message will still appear in your DMs.": "受信したフレンド申請にパーソナライズ済みメッセージを表示します。承諾すると、メッセージは引き続きDMに表示されます。",
   "Show platform icons next to author names in chat.": "チャットの投稿者名の横にプラットフォームアイコンを表示します。",
@@ -4323,6 +4789,10 @@
   "Show stream statistics": "配信の統計を表示",
   "Show text in the font picked in your desktop's settings instead of Discord's. A theme that names a font keeps its own.": "Discordのフォントの代わりに、デスクトップの設定で選んだフォントで文字を表示します。フォントを指定しているテーマでは、そのフォントが使われます。",
   "Show that I use RustCord": "RustCordを使用していることを表示",
+<<<<<<< HEAD
+=======
+  "Show the actual server owner crown in chat, member lists and profiles, independently of StaffTag.": "StaffTagとは関係なく、サーバーの本当の所有者の王冠を、チャット、メンバーリスト、プロフィールに表示します。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Show the custom activity while this plugin is on.": "このプラグインがオンの間、カスタムアクティビティを表示します。",
   "Show the delay in milliseconds instead of seconds.": "遅延を秒ではなくミリ秒で表示します。",
   "Show the dots on channels you've muted.": "ミュートしたチャンネルにもドットを表示します。",
@@ -4386,6 +4856,10 @@
   "Slovak": "スロバキア語",
   "Slovenian": "スロベニア語",
   "Slow": "低速",
+<<<<<<< HEAD
+=======
+  "Slow down! Are you sure?": "落ち着きましょう！本当によろしいですか？",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Slowest": "最低速",
   "Slowmode": "低速モード",
   "Slowmode Immune": "低速モード免除",
@@ -4439,6 +4913,10 @@
   "Sorts direct messages into groups of your own, with names and colours, above the rest of the list. Right-click a direct message to put it in one.": "ダイレクトメッセージを名前と色を付けた自分のグループに分けて、リストの残りの上に表示します。ダイレクトメッセージを右クリックするとグループに追加できます。",
   "Sound Name*": "サウンド名*",
   "Sound Volume": "音量",
+<<<<<<< HEAD
+=======
+  "Sound of streams.": "配信の音声。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Sound quieter than {db} dB is not sent and doesn't show you as speaking. Raise it if your microphone picks up your headphones or room noise.": "{db} dBより小さい音は送信されず、話し中としても表示されません。マイクがヘッドホンの音や部屋の雑音を拾う場合は上げてください。",
   "Soundboard": "サウンドボード",
   "Soundboard Muted": "サウンドボードはミュート中",
@@ -4499,6 +4977,10 @@
   "Start RustCord minimized": "RustCordを最小化して起動する",
   "Start Stage": "ステージを開始",
   "Start Time": "開始時間",
+<<<<<<< HEAD
+=======
+  "Start Verification": "認証を開始",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Start Video Call": "ビデオ通話を開始",
   "Start Voice Call": "音声通話を開始",
   "Start a Call": "通話を開始",
@@ -4513,6 +4995,10 @@
   "Start timestamp (milliseconds)": "開始タイムスタンプ（ミリ秒）",
   "Start watching multiple streams": "複数のストリームを視聴開始",
   "Start with > to run a command.": "コマンドを実行するには、先頭に>を入力します。",
+<<<<<<< HEAD
+=======
+  "Started": "開始済み",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Starting your camera…": "カメラを起動中…",
   "State (line 2)": "状態（2行目）",
   "State URL": "状態のURL",
@@ -4537,6 +5023,10 @@
   "Stickers must be PNG, APNG or GIF files.": "スタンプはPNG、APNG、またはGIFファイルにしてください。",
   "Stop": "停止",
   "Stop Listening Along": "一緒に聴くを停止",
+<<<<<<< HEAD
+=======
+  "Stop Ringing": "呼び出しを中止",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Stop Speaking Message": "メッセージの読み上げを停止",
   "Stop Streaming": "配信を中止",
   "Stop Testing": "テストを中止",
@@ -4545,8 +5035,16 @@
   "Stop Watching — {username}": "視聴を中止 — {username}",
   "Stop notifications and unreads": "通知と未読を停止",
   "Stop posting updates from {name} in {server}?": "{server}の{name}からの更新の投稿を停止しますか？",
+<<<<<<< HEAD
   "Stopped watching: {reason}": "視聴を停止しました: {reason}",
   "Stops the message from being sent. Members see a notice in the channel.": "メッセージの送信を停止します。メンバーにはチャンネルに通知が表示されます。",
+=======
+  "Stop seeing their message notifications": "対象者のメッセージの通知表示を停止します",
+  "Stop seeing their messages": "対象者のメッセージの表示を停止します",
+  "Stopped watching: {reason}": "視聴を停止しました: {reason}",
+  "Stops the message from being sent. Members see a notice in the channel.": "メッセージの送信を停止します。メンバーにはチャンネルに通知が表示されます。",
+  "Stops the ringing here. The caller isn't told.": "このデバイスの着信音を止めます。発信者には伝わりません。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Stopwatch (1:02:03)": "ストップウォッチ（1:02:03）",
   "Strawberry Lemonade": "ストロベリーレモネード",
   "Stream Attenuation": "配信減衰",
@@ -4578,6 +5076,10 @@
   "Streaming quality": "配信画質",
   "Streaming {name}": "{name}を配信中",
   "Streams you watch": "視聴中の配信",
+<<<<<<< HEAD
+=======
+  "Streams you watch no longer stutter, and sharing a program run as administrator has sound or says why not.": "視聴中の配信が途切れなくなり、管理者として実行中のプログラムも音声付きで共有できます。できない場合は理由が表示されます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Strength": "強さ",
   "Strikethrough": "取り消し線",
   "Strong": "強",
@@ -4585,6 +5087,10 @@
   "Study Group": "スタディグループ",
   "Submit": "送信",
   "Submit Data Request": "データのリクエストを送信する",
+<<<<<<< HEAD
+=======
+  "Submit Report": "通報する",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Submit your application to join the server.": "申請を送信してサーバーに参加しよう。",
   "Submit your application to join {guildName}.": "申請を送信して{guildName}に参加しよう。",
   "Subscribe": "登録する",
@@ -4602,6 +5108,10 @@
   "Sunset": "サンセット",
   "Super Reactions": "スーパーリアクション",
   "Super Reactions enabled": "スーパーリアクションが有効です",
+<<<<<<< HEAD
+=======
+  "Support": "サポート",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Support Article": "サポート記事",
   "Support Tickets": "サポートチケット",
   "Support has arrived!": "サポートが来ました！",
@@ -4613,7 +5123,14 @@
   "Suspicious or spam account": "不審なまたはスパムのアカウント",
   "Swedish": "スウェーデン語",
   "Sweet!": "素敵！",
+<<<<<<< HEAD
   "Switch Accounts": "アカウントの切り替え",
+=======
+  "Switch": "切り替える",
+  "Switch Accounts": "アカウントの切り替え",
+  "Switch Channels": "チャンネルを切り替える",
+  "Switch Voice Channel Warning": "ボイスチャンネルの切り替え警告",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Switch accounts, sign in, sign out, go wild.": "アカウントを切り替えたり、ログインしたり、ログアウトしたり、あらぶったり。",
   "Switch channel": "チャンネルを切り替え",
   "Switch failed, sorry :(": "切り替えに失敗しました。ごめんなさい :(",
@@ -4664,6 +5181,10 @@
   "Temporarily stop new direct messages from being sent between members in your server. Friends can still DM each other, moderators can still DM members and your Apps can still DM members.": "サーバーのメンバー間の新規ダイレクトメッセージ（DM）送信を一時的に停止します。なおフレンド同士は引き続きDMを送信できるほか、モデレーターも引き続きメンバーにDMを送信でき、アプリからメンバーへのDMも送信されます。",
   "Temporarily stop new members from joining this server via invite or vanity links.": "新しいメンバーが招待またはバニティURLを介してこのサーバーに参加するのを一時的に停止します。",
   "Terms of Service": "利用規約",
+<<<<<<< HEAD
+=======
+  "Terms of Service and Policy Updates": "利用規約およびポリシーのアップデート",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Test": "テスト",
   "Test Video": "ビデオをテスト",
   "Test your camera to see how you look.": "カメラをテストして、映りを確認しましょう。",
@@ -4692,6 +5213,10 @@
   "Thanks to another generous human, you now have access to enhanced chat perks for {n} years.": "別の寛大な人のおかげで、 {n} 年の間、強化されたチャット特典にアクセスできるようになりました。",
   "Thanks!": "ありがとう！",
   "That account needs to log in again.": "そのアカウントは再度ログインする必要があります。",
+<<<<<<< HEAD
+=======
+  "That also shows them, and Discord, that you use RustCord.": "RustCordを使っていることも、その人たちとDiscordに伝わります。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "That code isn't valid. Check it and try again.": "そのコードは無効です。確認してもう一度お試しください。",
   "That code wasn't accepted.": "そのコードは受け付けられませんでした。",
   "That file has no pinned DMs from Vencord.": "このファイルにはVencordのピン留めDMがありません。",
@@ -4701,16 +5226,29 @@
   "That image is too big (the limit is {kb} KB).": "その画像は大きすぎます（上限は{kb} KBです）。",
   "That isn't a file.": "それはファイルではありません。",
   "That isn't a gift code.": "それはギフトコードではありません。",
+<<<<<<< HEAD
   "That time has already passed.": "その時刻はすでに過ぎています。",
   "The \"Holographic\" role style doesn't require you to select any colors.": "「ホログラム」のロールスタイルでは、色を選択する必要はありません。",
   "The Direct Messages button at the top of the server list closes every open folder.": "サーバーリスト上部のダイレクトメッセージボタンで、開いているフォルダーをすべて閉じます。",
+=======
+  "That may help against accounts being suspended for no reason, but it isn't proven.": "理由のないアカウント停止を減らせるかもしれませんが、証明はされていません。",
+  "That time has already passed.": "その時刻はすでに過ぎています。",
+  "The \"Holographic\" role style doesn't require you to select any colors.": "「ホログラム」のロールスタイルでは、色を選択する必要はありません。",
+  "The Direct Messages button at the top of the server list closes every open folder.": "サーバーリスト上部のダイレクトメッセージボタンで、開いているフォルダーをすべて閉じます。",
+  "The DoNotTrack plugin is on, so RustCord doesn't send your average.": "プラグインDoNotTrackがオンのため、RustCordは平均値を送信しません。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "The GIF picker opens on your favourite GIFs instead of the trending page.": "GIFピッカーをトレンドではなくお気に入りのGIFで開きます。",
   "The GIFs in it stay in your favourites.": "中のGIFはお気に入りに残ります。",
   "The Gifting Badge": "ギフトバッジ",
   "The Rencord plugin DoNotTrack is on, so RustCord doesn't look for games.": "RencordのプラグインDoNotTrackがオンのため、RustCordはゲームを検出しません。",
   "The Server Tag perk is required to unlock Badge Packs.": "バッジパックをアンロックするには、サーバータグ特典が必要です。",
   "The Stage will end immediately.": "このステージはもうすぐ終わります。",
+<<<<<<< HEAD
   "The application did not respond.": "アプリケーションが応答しませんでした。",
+=======
+  "The application did not respond": "アプリケーションが応答しませんでした",
+  "The average of the last hours with RustCord's window open, counted like Memory in the Process Viewer. Each system counts memory differently, so each has its own list.": "RustCordのウィンドウを開いていた直近数時間の平均です。プロセスビューアーの「メモリ」と同じ数え方をしています。メモリの数え方はOSごとに異なるため、リストもOSごとに分かれています。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "The base url of your ListenBrainz API.": "あなたのListenBrainz APIのベースURLです。",
   "The base url of your ListenBrainz instance.": "あなたのListenBrainzインスタンスのベースURLです。",
   "The bugs won. Press Enter to try again.": "バグの勝利です。Enterでもう一度挑戦。",
@@ -4776,7 +5314,10 @@
   "The user to kick": "キックするユーザー",
   "The user to message": "メッセージを送信するユーザー",
   "The user to timeout": "タイムアウトにするユーザー",
+<<<<<<< HEAD
   "The video ended before the quest's time; play it again to finish.": "クエストの所要時間より前に動画が終了しました。もう一度再生して完了してください。",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Theme": "テーマ",
   "Theme & Banner": "テーマとバナー",
   "Theme default": "テーマのデフォルト",
@@ -4793,7 +5334,13 @@
   "There are no upcoming events.": "予定されているイベントはありません。",
   "There are no votes for this answer.": "この回答には票が入っていません。",
   "There was an error clearing your incoming friend requests. Please try again later.": "受信したフレンド申請の削除中にエラーが発生しました。しばらくしてから、もう一度お試しください。",
+<<<<<<< HEAD
   "There was no winner": "勝者はいませんでした",
+=======
+  "There was an error trying to submit this report. Please try again!": "通報の送信に際してエラーが発生しました。もう一度お試しください！",
+  "There was no winner": "勝者はいませんでした",
+  "There's an official message from the Discord team that needs your attention.": "Discordチームから公式メッセージが届いています。必ずご確認ください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "There's no folder to keep the language in": "言語を保存するフォルダがありません",
   "There's no model for {language}": "{language}のモデルがありません",
   "There's no older version to go back to": "戻れる以前のバージョンがありません",
@@ -4816,6 +5363,10 @@
   "Thick": "太い",
   "Thickness": "太さ",
   "Thin": "細い",
+<<<<<<< HEAD
+=======
+  "Think you're seeing this by mistake?": "勘違いですか？",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This Website Is Harmful": "このウェブサイトは有害です",
   "This backup was made with RustCord {version}. Your settings are replaced and RustCord restarts.": "このバックアップはRustCord {version}で作成されました。設定が置き換えられ、RustCordが再起動します。",
   "This call has no sound: your speakers couldn't be opened": "この通話には音声がありません: スピーカーを開けませんでした",
@@ -4834,6 +5385,10 @@
   "This emoji is from the {appName} app": "この絵文字は{appName}アプリで作られました",
   "This emoji is from this server. Get Nitro to use it everywhere.": "このサーバーで作られた絵文字です。Discord Nitroに登録すればどこでも使えます。",
   "This emoji is from this server. You can use it everywhere.": "このサーバーで作られた絵文字です。どこでも使用可能です。",
+<<<<<<< HEAD
+=======
+  "This extra step shows it's really you.": "この追加ステップで、本当にあなたであることを確認できます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This field is required.": "入力必須項目です。",
   "This folder is empty.": "このフォルダーは空です。",
   "This form will be submitted to ": "このフォームの送信先: ",
@@ -4873,6 +5428,10 @@
   "This look is yours now.": "この外観を適用しました。",
   "This may be someone you don’t know. You don’t share any mutual friends or small mutual servers with them.": "知らない人物の可能性があります。あなたと相手には共通のフレンドや共通の小規模サーバーが存在しません。",
   "This name will only appear in your favourites.": "この名前はあなたのお気に入りリストでのみ表示されます。",
+<<<<<<< HEAD
+=======
+  "This opens discord.com in your browser. RustCord goes on by itself once you're done there.": "ブラウザでdiscord.comが開きます。そこでの操作が終わると、RustCordは自動的に続行します。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This option is required. Specify a value.": "このオプションは必須です。値を指定してください。",
   "This perk": "この特典",
   "This plugin can read and change messages you send or edit, including private messages. Only enable plugins you trust.": "このプラグインは、プライベートメッセージを含め、送信または編集するメッセージを読み取って変更できます。信頼できるプラグインのみ有効にしてください。",
@@ -4882,11 +5441,19 @@
   "This server has been removed from Discovery.": "このサーバーは「サーバーディスカバリー」から削除されました。",
   "This server has failed Discovery activity requirements for 1 week. If this server fails for 4 weeks in a row, it will be automatically removed from Discovery.": "このサーバーは1週間にわたりディスカバリーの活動要件を満たせませんでした。この状況が4週間続く場合は、自動的にディスカバリーから削除されます。",
   "This server has failed Discovery activity requirements for 3 weeks in a row. If this server fails for 1 more week, it will be removed from Discovery.": "このサーバーは3週間にわたりディスカバリーの活動要件を満たせませんでした。この状況があと1週間続く場合は、自動的にディスカバリーから削除されます。",
+<<<<<<< HEAD
+=======
+  "This server has temporarily lost access to some Discord features because it broke Discord's rules for servers. Please see the [Help Center]($link) for more information.": "このサーバーは、サーバーに関するDiscordのルールに抵触したため、一時的に一部のDiscord機能へのアクセスを失いました。詳しくは[ヘルプセンター]($link)をご覧ください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This server is currently full.": "このサーバーは現在満員です。",
   "This server is currently full. Please try again later.": "このサーバーは現在満員です。後でもう一度お試しください。",
   "This server is eligible for Server Discovery again and has been automatically relisted!": "このサーバーは、サーバーディスカバリーの資格を再び満たし、自動的に再掲載されました！",
   "This server needs {needed} more Boost to keep these perks: {perks}": "このサーバーはあとブースト{needed}回で次の特典を維持できます：{perks}",
   "This server needs {needed} more Boosts to keep these perks: {perks}": "このサーバーはあとブースト{needed}回で次の特典を維持できます：{perks}",
+<<<<<<< HEAD
+=======
+  "This server's features are limited": "このサーバーの機能には制限がかかっています",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "This server's requirements have changed. Please close this and try again.": "サーバーの要件に変更がありました。閉じてもう一度お試しください。",
   "This sticker is from": "このスタンプが作られたサーバー：",
   "This sticker is from a server that is either invite-only or unavailable.": "招待限定または利用不可のサーバーで作られたスタンプです。",
@@ -5169,6 +5736,10 @@
   "Update to RustCord {version}?": "RustCord {version}にアップデートしますか？",
   "Update your connection and metadata for the app": "アプリの接続情報とメタデータを更新",
   "Update your current activity": "現在のアクティビティを更新する",
+<<<<<<< HEAD
+=======
+  "Update your password": "パスワードをアップデートしてください",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Updates": "アップデート",
   "Updating RustCord while in a voice channel will cause you to leave briefly. You’re probably going to update anyway but, you know, just warning you.": "ボイスチャンネルにいる間にRustCordを更新すると、一時的に退出することになります。どうせ更新するとは思いますが、念のためお知らせです。",
   "Updating your Server Tag will require all your members to manually reapply the tag to their profile. We do this to prevent abuse. ": "サーバータグを更新すると、すべてのメンバーが自分のプロフィールにタグを手動で再適用する必要があります。悪用を防ぐための措置です。 ",
@@ -5208,6 +5779,10 @@
   "Uploading {n} files…": "{n}ファイルをアップロード中…",
   "Uploading…": "アップロード中……",
   "Urdu": "ウルドゥー語",
+<<<<<<< HEAD
+=======
+  "Urgent Message": "緊急メッセージ",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Use": "使用",
   "Use 1 to 256 characters.": "1～256文字で入力してください。",
   "Use Activities": "ユーザーアクティビティ",
@@ -5219,12 +5794,22 @@
   "Use External Emoji": "外部の絵文字を使用する",
   "Use External Sounds": "外部のサウンドの使用",
   "Use External Stickers": "外部のスタンプを使用する",
+<<<<<<< HEAD
+=======
+  "Use Now": "今すぐ使う",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Use Server Default": "サーバーのデフォルト設定を使用する",
   "Use Soundboard": "サウンドボードを使用",
   "Use System Font": "システムフォントを使う",
   "Use USRBG banners as voice chat backgrounds": "USRBGのバナーをボイスチャットの背景に使います",
   "Use Voice Activity": "音声検出を使用",
   "Use Windows' Title Bar": "Windowsのタイトルバーを使う",
+<<<<<<< HEAD
+=======
+  "Use a backup code": "バックアップコードを使用する",
+  "Use a code sent to your phone": "スマホに送られたコードを使用してください",
+  "Use a passkey or security key": "パスキーまたはセキュリティキーを使用",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Use a plain folder icon instead of miniature server icons.": "サーバーの縮小アイコンではなく、シンプルなフォルダーアイコンを使います。",
   "Use album name (falls back to custom status text if song has no album)": "アルバム名を使用（曲にアルバムがない場合はカスタムステータスのテキスト）",
   "Use artist name only": "アーティスト名のみ使用",
@@ -5251,6 +5836,11 @@
   "Use the legacy chat input": "旧チャット入力を使用",
   "Use third-party data to personalise Sponsored Content": "サードパーティのデータを利用してスポンサーコンテンツをパーソナライズ",
   "Use this PC": "このPCを使う",
+<<<<<<< HEAD
+=======
+  "Use your authenticator app": "認証アプリを使用",
+  "Use your password": "パスワードを使用してください",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Used 1 time. Last synced {synced}.": "1回使用。最終同期: {synced}。",
   "Used {uses} times. Last synced {synced}.": "{uses}回使用。最終同期: {synced}。",
   "User DMs": "ユーザーDM",
@@ -5284,6 +5874,10 @@
   "Verification Code": "認証コード",
   "Verification Email": "メール認証",
   "Verification Level": "認証レベル",
+<<<<<<< HEAD
+=======
+  "Verification Required": "認証が必要です",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Verification code sent.": "認証コードを送信しました。",
   "Verified": "認証済み",
   "Verified & Partnered": "認証済み＆パートナー",
@@ -5292,10 +5886,19 @@
   "Verified email required": "認証済みメールアドレスが必要です",
   "Verify": "認証",
   "Verify Phone": "電話番号を認証",
+<<<<<<< HEAD
   "Verify it's you": "本人確認",
   "Verify ownership of your domain and show it off on your profile!": "あなたがドメインを所有していることを認証して、プロフィールで自慢しましょう！",
   "Verify using DNS": "DNSで認証",
   "Verify using HTTPS": "HTTPSで認証",
+=======
+  "Verify by Email": "メールで認証",
+  "Verify by Phone": "電話で認証",
+  "Verify ownership of your domain and show it off on your profile!": "あなたがドメインを所有していることを認証して、プロフィールで自慢しましょう！",
+  "Verify using DNS": "DNSで認証",
+  "Verify using HTTPS": "HTTPSで認証",
+  "Verify with something else": "他の手段で認証",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Verify your Bluesky account and show it off on your profile!": "Blueskyアカウントを認証して、プロフィールに表示しましょう！",
   "Verify your account before claiming this gift.": "このギフトを求める前に、アカウントを認証してください。",
   "Verify your email.": "メールアドレスを認証してください。",
@@ -5312,11 +5915,16 @@
   "Video backgrounds": "ビデオ背景",
   "Video player": "動画プレーヤー",
   "Video player (ready)": "動画プレーヤー（準備完了）",
+<<<<<<< HEAD
   "Video quest complete! Claim the reward from Quests.": "動画クエスト完了！クエストから報酬を受け取りましょう。",
   "Video quests play on Windows only for now.": "動画クエストは今のところWindowsでのみ再生できます。",
   "Videos": "動画",
   "Videos need GStreamer's Good and Libav plugins (gst-plugins-good and gst-libav, or gstreamer1.0-plugins-good and gstreamer1.0-libav).": "動画の再生にはGStreamerのGoodプラグインとLibavプラグイン（gst-plugins-goodとgst-libav、またはgstreamer1.0-plugins-goodとgstreamer1.0-libav）が必要です。",
   "Videos play on Windows only for now.": "動画は今のところWindowsでのみ再生できます。",
+=======
+  "Videos": "動画",
+  "Videos need GStreamer's Good and Libav plugins (gst-plugins-good and gst-libav, or gstreamer1.0-plugins-good and gstreamer1.0-libav).": "動画の再生にはGStreamerのGoodプラグインとLibavプラグイン（gst-plugins-goodとgst-libav、またはgstreamer1.0-plugins-goodとgstreamer1.0-libav）が必要です。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Videos, music and voice messages": "動画、音楽、ボイスメッセージ",
   "Vietnamese": "ベトナム語",
   "View": "表示",
@@ -5341,6 +5949,10 @@
   "View Poll": "投票を表示",
   "View Raw": "生データを表示",
   "View Reactions": "リアクションを表示",
+<<<<<<< HEAD
+=======
+  "View Reward": "報酬を表示する",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "View Server As Role": "ロールとしてサーバーを表示",
   "View Server Insights": "サーバーインサイトを見る",
   "View Server Tag": "サーバータグを表示",
@@ -5403,10 +6015,17 @@
   "Warnings": "警告",
   "Warns you when what you're doing looks like spam or a bot to Discord: sending messages very fast, the same text over and over, lots of friend requests, new DMs or server joins in a short time, heavy use of Discord's API, or Discord answering \"too many requests\". Discord suspends accounts for these patterns. Nothing is sent anywhere; RustCord only watches its own requests.": "Discordからスパムやボットのように見える操作をしたときに警告します: メッセージの超高速送信、同じテキストの繰り返し、大量のフレンドリクエスト、短時間での新規DMやサーバー参加、DiscordのAPIの多用、Discordの「リクエストが多すぎます」応答など。Discordはこれらのパターンでアカウントを停止します。何も外部に送信されません。RustCordは自身のリクエストを監視するだけです。",
   "Watch": "視聴する",
+<<<<<<< HEAD
   "Watch Stream": "配信を見る",
   "Watch Video": "動画を視聴",
   "Watch the video to win {reward}!": "動画を視聴して{reward}を獲得しよう！",
   "Watched {watched} of {needed}  ·  Picture only, no sound yet": "{needed}のうち{watched}を視聴  ·  映像のみ、まだ音声なし",
+=======
+  "Watch All ({count})": "すべて視聴（{count}）",
+  "Watch Stream": "配信を見る",
+  "Watch Video": "動画を視聴",
+  "Watch the video to win {reward}!": "動画を視聴して{reward}を獲得しよう！",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Watching": "視聴中",
   "Watching Stream": "配信の視聴中",
   "Watching {name}": "{name}を視聴中",
@@ -5422,6 +6041,10 @@
   "We have sent you a new verification email to {email}, please check both your inbox and spam folder.": "再度確認メールを{email}に送りました。受信トレイと迷惑トレイを両方確認してください。",
   "We highly recommend setting this to only @mentions for a Community Server.": "コミュニティサーバーでは、これを@mentionsのみに設定することを強くおすすめします。",
   "We made Super Reactions unlimited so you can unleash the chaos in your chats.": "スーパーリアクションを使い放題にしました。チャットで思いきり盛り上がりましょう。",
+<<<<<<< HEAD
+=======
+  "We need to confirm your identity to ensure your account stays secure. Please verify your account to continue using Discord. [Learn more.]($link)": "アカウントの安全性を保つために、あなたの身元を確認する必要があります。Discordを引き続き使用するには、アカウントを認証してください。[詳細はこちら。]($link)",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "We recommend an image of at least 512x512.": "推奨画像サイズは512x512以上です。",
   "We recommend an image that’s at least 800px wide and 320px tall.": "最低幅800ピクセル、高さ320ピクセルある画像を推奨します。",
   "We searched far and wide. Unfortunately, no results were found.": "はるか彼方まで検索したのですが、残念ながら見つかりませんでした。",
@@ -5432,10 +6055,18 @@
   "We've hidden {count} results from users you've ignored.": "無視設定したユーザーの検索結果{count}件は非表示になっています。",
   "We've noticed a lot of new members joining at once. This may be a raid.": "多数の新しいメンバーが一度に参加していることを検知しました。レイドの可能性があります。",
   "We've noticed members of this server sending a lot of DMs. This may be spam.": "このサーバーのメンバーが大量のDMを送信していることを検知しました。スパムの可能性があります。",
+<<<<<<< HEAD
+=======
+  "We've sent a message to {phoneNumber}.  Please enter the code you received.": "{phoneNumber}にメッセージを送信しました。受信したコードを入力してください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "We've taken action that affects your account.": "アカウントに影響する措置を講じました。",
   "Web": "ウェブ",
   "Web page (HTML)": "Webページ（HTML）",
   "Web pages need GTK and WebKitGTK (webkit2gtk 4.1), which couldn't be started.": "WebページにはGTKとWebKitGTK（webkit2gtk 4.1）が必要ですが、起動できませんでした。",
+<<<<<<< HEAD
+=======
+  "Web pages, such as Discord's login page, need XWayland, which isn't running on this desktop. Install it, then start RustCord again.": "Discordのログインページなどのウェブページには、このデスクトップで動作していないXWaylandが必要です。インストールしてから、RustCordをもう一度起動してください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "WebView2, which shows Discord's login page, stopped working.": "Discordのログインページを表示するWebView2が動作を停止しました。",
   "Webhooks": "ウェブフック",
   "Webhooks are a simple way to post messages from other apps and websites into Discord using internet magic.": "ウェブフックは、インターネットの魔法を使って、他のアプリやウェブサイトからDiscordにメッセージを投稿する簡単な方法です。",
@@ -5526,6 +6157,10 @@
   "Which names a message's author shows.": "メッセージの投稿者に表示する名前です。",
   "While Streamer Mode is on, the code of every invite link in chat is shown as dots.": "配信者モードがオンの間は、チャット内のすべての招待リンクのコードが点で表示されます。",
   "While a game is open": "ゲームを開いている間",
+<<<<<<< HEAD
+=======
+  "Who runs RustCord with the least memory. Only people who join are on it.": "RustCordを最も少ないメモリで動かしている人のランキングです。参加した人だけが載ります。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Who's talking in your call": "通話中の話者",
   "Whoops...": "おっと...",
   "Whose pictures emoji are drawn with, for you alone: everyone else sees their own. Windows uses Microsoft's, Macs and iPhones Apple's, and Android and most Linux desktops Google's.": "絵文字をどの絵柄で表示するかを選びます。自分にだけ適用され、他の人にはそれぞれの絵柄で表示されます。WindowsはMicrosoft、MacとiPhoneはApple、AndroidとほとんどのLinuxデスクトップはGoogleの絵柄を使っています。",
@@ -5540,9 +6175,19 @@
   "Windows Default": "Windowsデフォルト",
   "Windows and cards": "ウィンドウとカード",
   "Windows can't read any of your languages in pictures. Add \"Optical character recognition\" to one in Windows' language settings.": "Windowsは、設定中のどの言語でも画像内の文字を読み取れません。Windowsの言語設定で、いずれかの言語に「光学式文字認識」を追加してください。",
+<<<<<<< HEAD
   "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "WindowsがRustCordのマイク使用を許可していません。Windowsのプライバシー設定で「デスクトップアプリがマイクにアクセスできるようにする」をオンにしてください。",
   "Windows doesn't let this window be shared. Share your whole screen instead.": "Windowsではこのウィンドウを共有できません。代わりに画面全体を共有してください。",
   "Winning answer • {pct}%": "最多得票の回答 • {pct}%",
+=======
+  "Windows doesn't let RustCord record this program. If it runs as administrator, start RustCord as administrator too. Or let your viewers hear everything this PC plays, except the call.": "WindowsがRustCordによるこのプログラムの録音を許可していません。管理者として実行中のプログラムなら、RustCordも管理者として起動してください。または、通話を除き、このPCで再生されるすべての音を視聴者に聞かせることもできます。",
+  "Windows doesn't let RustCord use your microphone. Turn on “Let desktop apps access your microphone” in Windows' privacy settings.": "WindowsがRustCordのマイク使用を許可していません。Windowsのプライバシー設定で「デスクトップアプリがマイクにアクセスできるようにする」をオンにしてください。",
+  "Windows doesn't let this window be shared. Share your whole screen instead.": "Windowsではこのウィンドウを共有できません。代わりに画面全体を共有してください。",
+  "Windows' screen capture isn't responding. Restart your PC and try again.": "Windowsの画面キャプチャが応答していません。PCを再起動して、もう一度お試しください。",
+  "Windows' screen capture isn't responding. Share your whole screen instead, or restart your PC.": "Windowsの画面キャプチャが応答していません。代わりに画面全体を共有するか、PCを再起動してください。",
+  "Winning answer • {pct}%": "最多得票の回答 • {pct}%",
+  "Wishlist": "ウィッシュリスト",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "With your own order, Move Up and Move Down are in a direct message's right-click menu.": "自分の並び順にすると、ダイレクトメッセージの右クリックメニューに「上へ移動」と「下へ移動」が表示されます。",
   "Withdraw": "取り消す",
   "Withdraw Application": "申請を取り下げる",
@@ -5645,7 +6290,14 @@
   "You have to re-join the community before you can use polls again.": "投票を再度利用するためには、コミュニティに再参加してください",
   "You have {n} unused Boost. Boosting {name} uses one of them.": "未使用のブーストが{n}個あります。{name}をブーストすると、そのうち1個を使用します。",
   "You have {n} unused Boosts. Boosting {name} uses one of them.": "未使用のブーストが{n}個あります。{name}をブーストすると、そのうち1個を使用します。",
+<<<<<<< HEAD
   "You joined voice on another device.": "別のデバイスでボイスに参加しました。",
+=======
+  "You hear everyone in a call, even when your microphone can't be opened.": "マイクを開けないときでも、通話中の全員の声が聞こえます。",
+  "You joined the RAM Leaderboard.": "RAMリーダーボードに参加しました。",
+  "You joined voice on another device.": "別のデバイスでボイスに参加しました。",
+  "You left the RAM Leaderboard.": "RAMリーダーボードから退出しました。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "You made it through everything!": "すべて確認しました！",
   "You may lose access to some parts of Discord if you break the rules again.": "再びルールに違反すると、Discordの一部にアクセスできなくなる可能性があります。",
   "You may notice delayed audio at 250 ms or higher. If it doesn't settle, disconnect and join again.": "250ms以上になると、音声の遅延に気づくことがあります。改善しない場合は、切断してから再参加してください。",
@@ -5714,6 +6366,11 @@
   "You're in demo mode: codes aren't checked.": "デモモードです: コードは確認されません。",
   "You're in demo mode: nothing is sent to Discord.": "デモモードです: Discordには何も送信されません。",
   "You're muted. Unmute to play sounds through your mic.": "マイクがミュートになっています。マイクからサウンドを流すにはミュートを解除してください。",
+<<<<<<< HEAD
+=======
+  "You're not on the leaderboard": "リーダーボードに参加していません",
+  "You're on the list within a few minutes.": "数分以内にリストに載ります。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "You're server muted, so sounds can't play through your mic.": "サーバーミュートされているため、マイクからサウンドを流せません。",
   "You've already adopted this server's tag": "このサーバーのタグは既に導入済みです",
   "You've been gifted a game. Accept the gift to add it to your library.": "あなたにゲームが贈られました。受け取って、ライブラリに追加してください。",
@@ -5732,6 +6389,11 @@
   "You've been invited to join a voice channel": "ボイスチャンネルに招待されました",
   "You've been invited to watch a stream": "配信の視聴に招待されました",
   "You've been invited, but": "招待されましたが",
+<<<<<<< HEAD
+=======
+  "You've completed this Quest, but something went wrong with pulling up your reward. Refresh your Discord client before trying to claim again.": "このクエストは完了済みですが、報酬の入手でエラーが発生しました。再度入手を試みる前に、Discordクライアントを再読み込みしてください。",
+  "You've done a lot of Quests today!": "本日、多くのクエストを達成しました！",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "You've got a friend link": "フレンド申請リンクが届いています",
   "You've maxed out your block list.": "ブロックリストが上限に達しました。",
   "You've maxed out your friend list. Welcome to the elite 1,000 friends club!": "友だちリストの上限を超えました。エリート向け友だち1,000人クラブへようこそ！",
@@ -5742,16 +6404,31 @@
   "Your Activity": "あなたのアクティビティ",
   "Your Boosts — {n}": "あなたのブースト — {n}",
   "Your Custom Invite Link will stop working immediately, but the URL will be reserved for you for 30 more days before it's released.": "カスタム招待リンクは即座に機能を停止しますが、URLは30日間は保持され、その後消失します。",
+<<<<<<< HEAD
+=======
+  "Your Discord name and profile picture": "あなたのDiscordの名前とプロフィール画像",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your Discord theme": "あなたのDiscordテーマ",
   "Your Favourites stay saved, even if you toggle this off.": "この設定をオフにしても、お気に入りは保存されたままです。",
   "Your Members Play": "メンバーがプレイ",
   "Your Orbs": "あなたのオーブ",
+<<<<<<< HEAD
+=======
+  "Your Orbs balance is now {orbsBalance}. Great work, let's get spending.": "Orbs残高は現在{orbsBalance}です。さっそく使ってみましょう。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your Own Colours": "自分の色",
   "Your Own Entrance Sound": "自分の入室サウンド",
   "Your Own Sounds": "自分のサウンド",
   "Your PC has no decoder for {format} videos.": "お使いのPCには{format}動画のデコーダーがありません。",
   "Your Plugins": "あなたのプラグイン",
+<<<<<<< HEAD
   "Your Server Profile is private. Users will not be able to see it from a Server Tag. ": "サーバープロフィールは非公開です。ユーザーはサーバータグからそれを見ることができません。 ",
+=======
+  "Your Reward Code": "あなたの報酬コード",
+  "Your Reward Code!": "あなたの報酬コードです！",
+  "Your Server Profile is private. Users will not be able to see it from a Server Tag. ": "サーバープロフィールは非公開です。ユーザーはサーバータグからそれを見ることができません。 ",
+  "Your Wishlist is private - only you can see it.": "ウィッシュリストは非公開であり、本人だけが表示できます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your account doesn't have any active violations.": "アカウントにアクティブな違反がありません。",
   "Your account doesn't have any expired violations.": "アカウントに期限切れの違反がありません。",
   "Your account has limited access": "お客様のアカウントのアクセスは制限されています",
@@ -5769,6 +6446,11 @@
   "Your application to join the server is awaiting review.": "現在、あなたのサーバー参加申請は審査待ちです。",
   "Your application to join {guildName} has been denied.": "あなたの{guildName}への参加申請は拒否されました。",
   "Your application to join {guildName} is awaiting review!": "あなたの {guildName} への参加申請は現在、審査待ちです！",
+<<<<<<< HEAD
+=======
+  "Your average memory use, when it was recorded, and that you're on {system}": "あなたの平均メモリ使用量、それが記録された日時、{system}を使っていること",
+  "Your average: {mb}": "あなたの平均: {mb}",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your badge progresses as you gift. Exceptions include when a gift is refunded or when fraud is detected.": "ギフトするとバッジの進捗が進みます。払い戻しや詐欺が検出された場合は例外となります。",
   "Your badges": "バッジ",
   "Your camera is on in the call.": "通話中、カメラがオンです。",
@@ -5800,6 +6482,11 @@
   "Your message is too long...": "メッセージが長すぎます...",
   "Your messages are translated before they're sent: Enter puts the translation in the message box, and Enter again sends it. Right-click or Shift+click the translate button to turn this on or off.": "メッセージは送信前に翻訳されます：Enterで翻訳がメッセージ欄に入り、もう一度Enterで送信されます。翻訳ボタンを右クリックまたはShift+クリックすると、オンとオフを切り替えられます。",
   "Your microphone is sent only while you hold the shortcut, in any app.": "マイクの音声は、どのアプリでもショートカットを押している間だけ送信されます。",
+<<<<<<< HEAD
+=======
+  "Your microphone stays open: everything it picks up is sent.": "マイクは常にオンです: 拾った音はすべて送信されます。",
+  "Your name, picture and average are deleted from rustcord.app.": "あなたの名前、画像、平均値がrustcord.appから削除されます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your nickname could not be changed on this server.": "ニックネームの変更は、このサーバーではできませんでした。",
   "Your nickname on this server has been changed to {nickname}.": "{nickname}がこのサーバー上のニックネームになりました。",
   "Your nickname on this server has been reset.": "このサーバー上でのニックネームはリセットされました。",
@@ -5820,6 +6507,11 @@
   "Your server {guildName} broke Discord's rules for [{description}].": "あなたのサーバー{guildName}は[{description}]に関するDiscordのルールに違反しました。",
   "Your status stays as it is while you're invisible.": "オンライン状態を隠している間は、ステータスは変わりません。",
   "Your stream ended: {reason}": "配信が終了しました: {reason}",
+<<<<<<< HEAD
+=======
+  "Your stream has no sound": "配信に音声がありません",
+  "Your stream has no sound: RustCord couldn't record what this PC plays. Restarting the PC may help.": "あなたの配信に音声が入っていません: このPCの再生音をRustCordが録音できませんでした。PCを再起動すると直ることがあります。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "Your stream stopped: {reason}": "配信が停止しました: {reason}",
   "Your system didn't accept the change.": "システムが変更を受け付けませんでした。",
   "Your theme decides this itself.": "これはお使いのテーマが決めています。",
@@ -5968,6 +6660,10 @@
   "remove the timeout": "タイムアウトを解除",
   "rocks are really old": "岩はかなり古い",
   "role": "ロール",
+<<<<<<< HEAD
+=======
+  "rustcord.app keeps these and your user ID. Nothing else is sent, and leaving deletes it all.": "rustcord.appには、これらの情報とあなたのユーザーIDが保存されます。それ以外は何も送信されません。退出するとすべて削除されます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "save": "保存",
   "set up Family Centre": "ファミリーセンターを設定",
   "skip this question": "この質問をスキップ",
@@ -5987,6 +6683,10 @@
   "this channel isn't running end-to-end encryption (someone in it, often a bot, doesn't support it). RustCord only joins encrypted calls.": "このチャンネルではエンドツーエンド暗号化が実行されていません（参加者の誰か、多くの場合ボットが非対応です）。RustCordは暗号化された通話にのみ参加します。",
   "this conversation": "この会話",
   "this server": "このサーバー",
+<<<<<<< HEAD
+=======
+  "this stream isn't end-to-end encrypted, and RustCord only joins encrypted ones.": "この配信はエンドツーエンドで暗号化されていません。RustCordは暗号化された配信にのみ参加します。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "this user": "このユーザー",
   "threads": "スレッド",
   "time them out": "タイムアウト",
@@ -6001,11 +6701,19 @@
   "voice channel": "ボイスチャンネル",
   "woah how did you get that": "すごい、どうやってゲットしたの？",
   "wow, this looks so cool": "ワオ、超イケてる",
+<<<<<<< HEAD
+=======
+  "your Discord account is less than 30 days old": "Discordアカウントを作成してから30日経っていません",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "your mate": "おともだち",
   "your phone number is changed": "電話番号が変更されました",
   "your profile frame is changed": "プロフィールフレームが変更されました",
   "your system monitor": "システムモニター",
   "{action} · Main language: {language}\nRight-click for channel settings": "{action} · 主な言語: {language}\n右クリックでチャンネル設定",
+<<<<<<< HEAD
+=======
+  "{applicationName} is thinking...": "{applicationName} が考え中…",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{artists} · on {device}": "{artists} · {device}で再生中",
   "{a} and {b}": "{a}と{b}",
   "{a}, {b} and {c}": "{a}と{b}と{c}",
@@ -6018,12 +6726,20 @@
   "{cost} Boosts": "{cost} ブースト",
   "{cost}+ Boost": "{cost}個以上のブースト",
   "{cost}+ Boosts": "{cost}個以上のブースト",
+<<<<<<< HEAD
+=======
+  "{count} Items": "{count}個のアイテム",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{count} Messages": "{count} 件のメッセージ",
   "{count} New": "{count} 件の新規",
   "{count} blocked messages": {"plural": "count", "=0": "ブロックしたメッセージはありません", "other": "{count}通のブロックしたメッセージ"},
   "{count} ignored messages": {"plural": "count", "=0": "無視設定されたメッセージはありません", "other": "{count}件の無視設定されたメッセージ"},
   "{count} joined threads": "参加したスレッド：{count}",
   "{count} messages removed from a suspended account.": {"plural": "count", "=0": "削除された一時停止アカウントからのメッセージはありません。", "other": "一時停止アカウントからのメッセージが削除されています。"},
+<<<<<<< HEAD
+=======
+  "{count} more after this one": "このあとさらに{count}件",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{count} new messages since {time}": "{time}以来{count}件の新着メッセージ",
   "{count} new messages since {time} on {date}": "{date}{time}以来{count}件の新着メッセージ",
   "{count} other active threads": "他 {count} 件のアクティブ状態のスレッド",
@@ -6036,6 +6752,10 @@
   "{days} days to {nextBadgeName}": "{nextBadgeName}まであと{days}日",
   "{days}d ago": "{days}日前",
   "{day} at {time}": "{day}日の{time}時に",
+<<<<<<< HEAD
+=======
+  "{decorationName} is now yours FOR-EV-ERRRR! You can use it anytime on your profile page.": "{decorationName}がフォーエヴァーにあなたのものになりました！プロフィールページでいつでも使用できます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{defaultDeviceName} ({deviceName})": "{defaultDeviceName} ({deviceName})",
   "{done} of {total} MB": "{done}/{total} MB",
   "{d}d ago": "{d}日前",
@@ -6059,6 +6779,10 @@
   "{fps} FPS   {rate} kbps": "{fps} FPS   {rate} kbps",
   "{free} of {slots} slots available": "{slots} スロット中 {free} スロット利用可能",
   "{gift} is now available in your library. Go forth and play!": "{gift}がライブラリで利用可能です。さあ、使ってみましょう！",
+<<<<<<< HEAD
+=======
+  "{guildName} has temporarily lost access to some Discord features because it broke Discord's rules for servers. Please see the [Help Center]($link) for more information.": "{guildName}は、サーバーに関するDiscordのルールに抵触したため、一時的に一部のDiscord機能へのアクセスを失いました。詳しくは[ヘルプセンター]($link)をご覧ください。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{hours} hours": "{hours}時間",
   "{hours}h Marathon": "{hours}時間マラソン",
   "{hours}h ago": "{hours}時間前",
@@ -6105,6 +6829,10 @@
   "{name} is the new top artist!": "{name}が新たなトップアーティストです！",
   "{name} is the new top listener!": "{name}が新たなトップリスナーです！",
   "{name} is the new top song!": "{name}が新たなトップソングです！",
+<<<<<<< HEAD
+=======
+  "{name} is yours to show off until {date}.": "{name}は{date}まで使えます。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{name} took 1st Place from {previous} on the leaderboard with {n} game days and {time} of game time.": "{name}がゲーム日数{n}日とゲーム時間{time}で{previous}からリーダーボードの1位を奪いました。",
   "{name} took 1st Place from {previous} on the leaderboard with {n} unique games and {time} of game time.": "{name}がゲーム本数{n}本、ゲーム時間{time}で{previous}からリーダーボードの1位を奪いました。",
   "{name} took 1st Place from {previous} on the leaderboard with {time} of game time.": "{name}がゲーム時間{time}で{previous}からリーダーボードの1位を奪いました。",
@@ -6163,6 +6891,10 @@
   "{n} more friends, groups or servers are gone.": "他に{n}件のフレンド、グループ、サーバーがなくなりました。",
   "{n} non-video participant hidden": "ビデオなしの参加者{n}人を非表示",
   "{n} non-video participants hidden": "ビデオなしの参加者{n}人を非表示",
+<<<<<<< HEAD
+=======
+  "{n} of {all} minutes. It counts while RustCord's window is open.": "{all}分中{n}分。RustCordのウィンドウを開いている間だけ計測します。",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{n} online": "{n}人がオンライン",
   "{n} people are in voice": "{n}人がボイスに参加中",
   "{n} people are interested": "{n} 人が興味を持っています",
@@ -6197,9 +6929,18 @@
   "{partySize}/{maxPartySize} Listening": "{partySize}/{maxPartySize}人が清聴中",
   "{partySize}/{maxPartySize} Playing": "{partySize}/{maxPartySize}人がプレイ中",
   "{percent}% complete": "{percent}%完了",
+<<<<<<< HEAD
   "{price}/month": "{price}/月",
   "{price}/month billed annually": "{price}/月（毎年請求）",
   "{provider} player": "{provider} プレーヤー",
+=======
+  "{place} of {people} on {system}": "{system}で{people}人中{place}",
+  "{price}/month": "{price}/月",
+  "{price}/month billed annually": "{price}/月（毎年請求）",
+  "{provider} player": "{provider} プレーヤー",
+  "{questName} Quest": "{questName}クエスト",
+  "{rewardName} is all yours. Check it out in-game!": "{rewardName}は全てあなたのものです。ゲーム内でチェック！",
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{service}'s script could not be loaded": "{service}のスクリプトを読み込めませんでした",
   "{start} — Ends {end}": "{start} — {end} 終了",
   "{s} s": "{s}秒",
@@ -6208,7 +6949,10 @@
   "{time} in 14 days": "14日間で{time}",
   "{time} in the last 14 days": "過去14日間で{time}",
   "{time} in the last 7 days": "過去7日間で{time}",
+<<<<<<< HEAD
   "{title} QUEST": "{title}クエスト",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{title} costs {cost} and this server has {available} available. It needs {missing} more Boost before {title} can be enabled.": "{title}には{cost}が必要ですが、このサーバーで利用可能なのは{available}です。{title}を有効にするには、あと{missing}ブースト必要です。",
   "{title} costs {cost} and this server has {available} available. It needs {missing} more Boosts before {title} can be enabled.": "{title}には{cost}が必要ですが、このサーバーで利用可能なのは{available}です。{title}を有効にするには、あと{missing}ブースト必要です。",
   "{title} enabled!": "{title}が有効化されました！",
@@ -6235,7 +6979,10 @@
   "{user} left": "{user}が退出しました",
   "{user} timed out": "{user}がタイムアウトされました",
   "{user} used {command}": "{user}が{command}を使用しました",
+<<<<<<< HEAD
   "{watched} / {needed}  ·  Picture only, no sound yet": "{watched} / {needed}  ·  映像のみ、まだ音声なし",
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "{who} added someone to the group.": "{who}がグループにユーザーを追加しました。",
   "{who} added the {app} app.": "{who}が{app}アプリを追加しました。",
   "{who} added {other} to the group.": "{who}が{other}をグループに追加しました。",

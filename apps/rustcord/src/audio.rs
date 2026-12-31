@@ -7,9 +7,13 @@ use std::sync::Mutex;
 use rodio::source::SeekError;
 use rodio::{ChannelCount, Decoder, Player as Sink, SampleRate, Source};
 use std::collections::HashMap;
+<<<<<<< HEAD
 use std::fs::File;
 use std::io::{BufReader, Cursor};
 use std::path::Path;
+=======
+use std::io::Cursor;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 use std::sync::Arc;
 use std::time::{Duration, Instant};
 
@@ -21,10 +25,33 @@ pub fn is_audio(filename: &str, content_type: Option<&str>) -> bool {
     [".mp3", ".wav", ".ogg", ".flac", ".m4a", ".aac"].iter().any(|e| f.ends_with(e))
 }
 
+<<<<<<< HEAD
 /// Decode audio bytes. Symphonia can't always sniff a bare MP3 (no ID3 tag, which
 /// is how Discord serves soundboard sounds), so retry with format hints.
 /// always pass byte length + seekable so duration + seeking work on MP3s
 fn decode(bytes: Arc<[u8]>) -> Result<Decoder<Cursor<Arc<[u8]>>>, String> {
+=======
+/// Decode audio bytes. A damaged file can make the decoder panic (an MP3 cut off
+/// right after its first frame does), which would close RustCord here.
+fn decode(bytes: Arc<[u8]>) -> Result<Contained<Decoder<Cursor<Arc<[u8]>>>>, String> {
+    crate::net_images::survive_panic("sound", || {
+        let source = decoder(bytes)?;
+        // (It panics here too, over a rate of 0.)
+        match source.sample_rate() {
+            rate if rate > MAX_RATE => Err(format!("{rate} samples a second")),
+            _ => Ok(Contained::new(source)),
+        }
+    })
+}
+
+/// More samples a second than any sound has. (rodio divides a second by them.)
+const MAX_RATE: SampleRate = SampleRate::new(768_000).expect("not 0");
+
+/// Symphonia can't always sniff a bare MP3 (no ID3 tag, which
+/// is how Discord serves soundboard sounds), so retry with format hints.
+/// always pass byte length + seekable so duration + seeking work on MP3s
+fn decoder(bytes: Arc<[u8]>) -> Result<Decoder<Cursor<Arc<[u8]>>>, String> {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     if bytes.is_empty() {
         return Err("empty audio file".into());
     }
@@ -69,6 +96,75 @@ fn open(bytes: Arc<[u8]>) -> Result<Box<dyn Source + Send>, String> {
     }
 }
 
+<<<<<<< HEAD
+=======
+/// A sound that ends where its decoder panics. It plays on the audio thread,
+/// which the panic would end, and every new one after it, as the sound stays in
+/// the mixer: RustCord's sounds would be gone until it is started again.
+struct Contained<S> {
+    source: S,
+    broken: bool,
+}
+
+impl<S> Contained<S> {
+    fn new(source: S) -> Self {
+        Self { source, broken: false }
+    }
+
+    /// What `read` gives; nothing once the decoder has panicked.
+    fn read<T>(&mut self, read: impl FnOnce(&mut S) -> Option<T>) -> Option<T> {
+        if self.broken {
+            return None;
+        }
+        std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| read(&mut self.source))).unwrap_or_else(|_| {
+            self.broken = true;
+            log::warn!("audio: the decoder crashed in the middle of a sound, which ends there");
+            None
+        })
+    }
+
+    /// What the decoder says about its sound, which can change on the way;
+    /// `otherwise` where it panics over that.
+    fn ask<T>(&self, about: impl FnOnce(&S) -> T, otherwise: T) -> T {
+        std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| about(&self.source))).unwrap_or(otherwise)
+    }
+}
+
+impl<S: Source> Iterator for Contained<S> {
+    type Item = f32;
+
+    fn next(&mut self) -> Option<f32> {
+        self.read(S::next)
+    }
+}
+
+impl<S: Source> Source for Contained<S> {
+    fn current_span_len(&self) -> Option<usize> {
+        if self.broken {
+            Some(0)
+        } else {
+            self.source.current_span_len()
+        }
+    }
+
+    fn channels(&self) -> ChannelCount {
+        self.ask(S::channels, ChannelCount::MIN)
+    }
+
+    fn sample_rate(&self) -> SampleRate {
+        self.ask(S::sample_rate, MAX_RATE).min(MAX_RATE)
+    }
+
+    fn total_duration(&self) -> Option<Duration> {
+        self.source.total_duration()
+    }
+
+    fn try_seek(&mut self, pos: Duration) -> Result<(), SeekError> {
+        self.read(|source| Some(source.try_seek(pos))).unwrap_or(Err(SeekError::NotSupported { underlying_source: "a damaged sound" }))
+    }
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 /// An Ogg Opus file, decoded a packet at a time as it plays.
 struct OpusSource {
     stream: voice::OggOpus,
@@ -277,7 +373,11 @@ impl Cue {
         Cue::Ringing,
     ];
 
+<<<<<<< HEAD
     /// Every sound RustCord plays: the voice cues above and the message sound.
+=======
+    /// The voice cues above and the default message sound.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     pub const FILES: [Cue; 18] = {
         let mut files = [Cue::Message; 18];
         let mut i = 0;
@@ -357,6 +457,7 @@ impl Cue {
         })
     }
 
+<<<<<<< HEAD
     /// The cue whose sound file `url` is.
     pub fn from_url(url: &str) -> Option<Cue> {
         Cue::FILES.into_iter().find(|c| c.url() == url)
@@ -368,6 +469,23 @@ impl Cue {
     }
 }
 
+=======
+    // Both message sounds share the same volume control.
+    fn sounds() -> impl Iterator<Item = (&'static str, String)> {
+        Cue::FILES.into_iter().map(|c| (c.name(), c.url()))
+            .chain(std::iter::once(("message3", "https://discord.com/assets/4f53c2f31ea0cdd8.mp3".to_owned())))
+    }
+
+    pub fn from_url(url: &str) -> Option<&'static str> {
+        Self::sounds().find(|(_, u)| u == url).map(|(name, _)| name)
+    }
+}
+
+fn sound_file(name: &str) -> Option<std::path::PathBuf> {
+    crate::paths::cache_dir().map(|d| d.join("sounds").join(format!("{name}.mp3")))
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 /// A media player's volume: where its slider is (0 to 1) and whether it's
 /// muted. Discord web plays it at slider^2.8 of full volume (its
 /// perceptual curve, `w` in its bundle), so the slider's middle is quiet.
@@ -483,6 +601,7 @@ impl AudioPlayer {
         Ok(())
     }
 
+<<<<<<< HEAD
     /// Plays a completed local file from a seekable reader instead of loading
     /// the whole file into memory. Used by hyv-share's inline audio cards.
     pub fn start_file(&mut self, url: &str, path: &Path) -> Result<(), String> {
@@ -519,6 +638,8 @@ impl AudioPlayer {
         }
     }
 
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Only hand over the video decoder once the speakers are ready.
     pub fn video_sink(&mut self) -> Option<Sink> {
         let sink = Sink::connect_new(&self.open_output()?);
@@ -651,18 +772,34 @@ impl AudioPlayer {
     }
 
     /// Keep a soundboard sound's sender so muting them stops it immediately.
+<<<<<<< HEAD
     pub fn play_user_effect(&mut self, bytes: Arc<[u8]>, volume: f32, user: Option<u64>) {
         let Some(output) = self.open_output() else { return };
+=======
+    pub fn play_user_effect(&mut self, bytes: Arc<[u8]>, volume: f32, user: Option<u64>) -> Option<Duration> {
+        let output = self.open_output()?;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         match open(bytes.clone()) {
             Ok(source) => {
                 let sink = Sink::connect_new(&output);
                 sink.set_volume(volume.clamp(0.0, 2.0));
+<<<<<<< HEAD
                 sink.append(source);
                 self.effects.push((user, sink));
+=======
+                let duration = source.total_duration().unwrap_or(Duration::from_secs(2));
+                sink.append(source);
+                self.effects.push((user, sink));
+                Some(duration)
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             }
             Err(e) => {
                 let magic: String = bytes.iter().take(12).map(|b| if b.is_ascii_graphic() { *b as char } else { '.' }).collect();
                 log::warn!("soundboard: can't decode the sound ({} bytes, starts {magic:?}): {e}", bytes.len());
+<<<<<<< HEAD
+=======
+                None
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             }
         }
     }
@@ -682,6 +819,7 @@ impl AudioPlayer {
     /// Load Discord's cached sounds; returns the URLs of those still to download.
     pub fn load_cues(&mut self) -> Vec<String> {
         let mut missing = Vec::new();
+<<<<<<< HEAD
         for cue in Cue::FILES {
             let name = cue.asset().0;
             if self.cue_sounds.contains_key(name) {
@@ -692,6 +830,17 @@ impl AudioPlayer {
                     self.cue_sounds.insert(name, Arc::from(bytes));
                 }
                 None if !missing.contains(&cue.url()) => missing.push(cue.url()),
+=======
+        for (name, url) in Cue::sounds() {
+            if self.cue_sounds.contains_key(name) {
+                continue;
+            }
+            match sound_file(name).and_then(|p| std::fs::read(p).ok()).filter(|b| b.len() > 256) {
+                Some(bytes) => {
+                    self.cue_sounds.insert(name, Arc::from(bytes));
+                }
+                None if !missing.contains(&url) => missing.push(url),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 None => {}
             }
         }
@@ -699,18 +848,31 @@ impl AudioPlayer {
     }
 
     /// A sound arrived from Discord: use it from now on and keep it on disk.
+<<<<<<< HEAD
     pub fn cue_downloaded(&mut self, cue: Cue, bytes: Arc<[u8]>) {
         if decode(bytes.clone()).is_err() {
             log::warn!("voice cue: Discord's {} sound didn't decode; it stays silent", cue.asset().0);
             return;
         }
         if let Some(path) = cue.file() {
+=======
+    pub fn cue_downloaded(&mut self, name: &'static str, bytes: Arc<[u8]>) {
+        if decode(bytes.clone()).is_err() {
+            log::warn!("voice cue: Discord's {} sound didn't decode; it stays silent", name);
+            return;
+        }
+        if let Some(path) = sound_file(name) {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             if let Some(dir) = path.parent() {
                 let _ = std::fs::create_dir_all(dir);
             }
             let _ = std::fs::write(path, &bytes[..]);
         }
+<<<<<<< HEAD
         self.cue_sounds.insert(cue.asset().0, bytes);
+=======
+        self.cue_sounds.insert(name, bytes);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 
     fn open_output(&mut self) -> Option<rodio::mixer::Mixer> {
@@ -724,6 +886,7 @@ impl AudioPlayer {
     /// Silent until Discord's file has been downloaded.
     /// `volume`: the output volume (1.0 = 100 %).
     pub fn cue(&mut self, cue: Cue, volume: f32) {
+<<<<<<< HEAD
         if volume <= 0.0 {
             return;
         }
@@ -731,6 +894,23 @@ impl AudioPlayer {
         let Some(output) = self.open_output() else { return };
         let sink = Sink::connect_new(&output);
         sink.set_volume(cue.gain(volume));
+=======
+        self.play_cue(cue.name(), cue.gain(volume));
+    }
+
+    pub fn message(&mut self, reading: bool, volume: f32) {
+        self.play_cue(if reading { "message3" } else { Cue::Message.name() }, Cue::Message.gain(volume));
+    }
+
+    fn play_cue(&mut self, name: &str, volume: f32) {
+        if volume <= 0.0 {
+            return;
+        }
+        let Some(decoder) = self.cue_sounds.get(name).cloned().and_then(|bytes| decode(bytes).ok()) else { return };
+        let Some(output) = self.open_output() else { return };
+        let sink = Sink::connect_new(&output);
+        sink.set_volume(volume);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         sink.append(decoder);
         self.effects.push((None, sink));
     }
@@ -899,6 +1079,69 @@ mod tests {
         assert_eq!(audio.effects.iter().map(|(user, _)| *user).collect::<Vec<_>>(), [Some(8), None]);
     }
 
+<<<<<<< HEAD
+=======
+    #[test]
+    fn a_damaged_file_cant_be_played_and_nothing_else_happens() {
+        // An MP3 with nothing but the frame that describes it.
+        let mut mp3 = vec![0xff, 0xfb, 0x90, 0x00];
+        mp3.resize(4 + 32, 0);
+        mp3.extend(b"Info");
+        mp3.resize(417, 0);
+        assert!(playable(mp3.into()).is_err());
+
+        // And a WAV file with a rate no sound has.
+        let wav = |rate: u32| {
+            let mut file = b"RIFF\x34\0\0\0WAVEfmt \x10\0\0\0\x01\0\x01\0".to_vec();
+            file.extend(rate.to_le_bytes());
+            file.extend(rate.wrapping_mul(2).to_le_bytes());
+            file.extend(b"\x02\0\x10\0data\x10\0\0\0");
+            file.extend([1; 16]);
+            playable(file.into())
+        };
+        assert_eq!(wav(48_000), Ok(()));
+        assert!(wav(0).is_err() && wav(4_000_000_000).is_err());
+    }
+
+    #[test]
+    fn a_sound_that_breaks_in_the_middle_ends_alone() {
+        struct Breaks(u32);
+        impl Iterator for Breaks {
+            type Item = f32;
+            fn next(&mut self) -> Option<f32> {
+                self.0 += 1;
+                assert!(self.0 <= 100, "(meant to panic)");
+                Some(0.25)
+            }
+        }
+        impl Source for Breaks {
+            fn current_span_len(&self) -> Option<usize> {
+                None
+            }
+            fn channels(&self) -> ChannelCount {
+                ChannelCount::new(2).unwrap()
+            }
+            fn sample_rate(&self) -> SampleRate {
+                assert!(self.0 <= 100, "(meant to panic)");
+                SampleRate::new(48_000).unwrap()
+            }
+            fn total_duration(&self) -> Option<Duration> {
+                None
+            }
+        }
+        let mut broken = Contained::new(Breaks(100));
+        assert_eq!((broken.next(), broken.next(), broken.current_span_len()), (None, None, Some(0)));
+        assert_eq!(broken.sample_rate(), MAX_RATE);
+
+        let (channels, rate) = (Breaks(0).channels(), Breaks(0).sample_rate());
+        let (mixer, heard) = rodio::mixer::mixer(channels, rate);
+        mixer.add(Contained::new(Breaks(0)));
+        mixer.add(rodio::buffer::SamplesBuffer::new(channels, rate, vec![0.5; 300]));
+        let heard: Vec<f32> = heard.collect();
+        assert_eq!(heard.len(), 300);
+        assert!(heard[..100].iter().all(|s| *s == 0.75) && heard[100..].iter().all(|s| *s == 0.5));
+    }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 
     #[test]
     fn a_waveform_is_drawn_with_as_many_bars_as_fit() {
@@ -929,10 +1172,18 @@ mod tests {
             let hash = cue.asset().1;
             assert!(hash.len() == 16 && hash.bytes().all(|b| b.is_ascii_hexdigit()), "{cue:?}");
             assert!(cue.url().starts_with("https://discord.com/assets/") && cue.url().ends_with(".mp3"));
+<<<<<<< HEAD
             assert_eq!(Cue::from_url(&cue.url()).map(|c| c.asset()), Some(cue.asset()));
         }
         assert_eq!(Cue::FILES[..Cue::ALL.len()], Cue::ALL);
         assert_eq!(Cue::from_url(&Cue::Message.url()), Some(Cue::Message));
+=======
+            assert_eq!(Cue::from_url(&cue.url()), Some(cue.name()));
+        }
+        assert_eq!(Cue::FILES[..Cue::ALL.len()], Cue::ALL);
+        assert_eq!(Cue::from_url(&Cue::Message.url()), Some("message1"));
+        assert_eq!(Cue::from_url("https://discord.com/assets/4f53c2f31ea0cdd8.mp3"), Some("message3"));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         assert_eq!(Cue::from_url("https://discord.com/assets/other.mp3"), None);
     }
 

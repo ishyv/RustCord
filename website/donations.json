@@ -1,5 +1,13 @@
 {
+<<<<<<< HEAD
   "goal": 100,
+=======
+  "costs": [
+    { "id": "claude", "amount": 100, "months": 12 },
+    { "id": "site", "amount": 75 },
+    { "id": "mac", "amount": 100 }
+  ],
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
   "names": true,
   "hide": []
 }

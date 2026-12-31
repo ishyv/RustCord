@@ -458,6 +458,13 @@ fn translate(job: &Job, held: &mut Held, send: &dyn Fn(State)) -> Result<State, 
         for engine in &engines {
             text = engine.translate_long(&text);
         }
+<<<<<<< HEAD
+=======
+        // (Unless the message itself has such a mark in it.)
+        if !core.contains("<0x") {
+            text = whole_letters(&text);
+        }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         out.push_str(lead);
         out.push_str(&text);
         out.push_str(trail);
@@ -469,6 +476,32 @@ fn translate(job: &Job, held: &mut Held, send: &dyn Fn(State)) -> Result<State, 
     Ok(State::Done { text: out, from })
 }
 
+<<<<<<< HEAD
+=======
+/// A model writes a letter that isn't in its vocabulary byte by byte, and the
+/// engine leaves those bytes as marks: `<0xC3><0x93>` for "Ó". Put together
+/// again here; bytes that make no letter go.
+fn whole_letters(text: &str) -> String {
+    let byte = |s: &str| s.strip_prefix("<0x")?.get(..3)?.strip_suffix('>').and_then(|hex| u8::from_str_radix(hex, 16).ok());
+    let (mut out, mut rest) = (String::with_capacity(text.len()), text);
+    while let Some(at) = rest.find("<0x") {
+        out.push_str(&rest[..at]);
+        rest = &rest[at..];
+        let mut bytes = Vec::new();
+        while let Some(b) = byte(rest) {
+            bytes.push(b);
+            rest = &rest[6..];
+        }
+        if bytes.is_empty() {
+            out.push_str("<0x");
+            rest = &rest[3..];
+        }
+        out.extend(String::from_utf8_lossy(&bytes).chars().filter(|c| *c != char::REPLACEMENT_CHARACTER));
+    }
+    out + rest
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 /// The models a translation goes through: the pair's own when there is
 /// one, else two through English (Firefox's models all have English on one
 /// side, so that's any pair without English).
@@ -805,7 +838,11 @@ fn fetch(pair: (&'static str, &'static str), net: &mut Net, send: &dyn Fn(State)
 fn network(net: &mut Net) -> Result<&(tokio::runtime::Runtime, reqwest::Client), String> {
     if net.is_none() {
         let runtime = tokio::runtime::Builder::new_current_thread().enable_all().build().map_err(|e| e.to_string())?;
+<<<<<<< HEAD
         let client = reqwest::Client::builder().timeout(Duration::from_secs(10 * 60)).user_agent("RustCord").build().map_err(|e| e.to_string())?;
+=======
+        let client = discord::trust::client().timeout(Duration::from_secs(10 * 60)).user_agent("RustCord").build().map_err(|e| e.to_string())?;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         *net = Some((runtime, client));
     }
     Ok(net.as_ref().expect("made above"))
@@ -905,6 +942,17 @@ mod tests {
     }
 
     #[test]
+<<<<<<< HEAD
+=======
+    fn letters_written_as_bytes_are_whole_again() {
+        assert_eq!(whole_letters("<0xC3><0x93>timo, n<0xC3><0xA3>o <0xF0><0x9F><0x98><0x80>!"), "Ótimo, não 😀!");
+        assert_eq!(whole_letters("a <0xC3> b"), "a  b");
+        assert_eq!(whole_letters("a <0x b <0xZZ> <0x4"), "a <0x b <0xZZ> <0x4");
+        assert_eq!(whole_letters("nothing here"), "nothing here");
+    }
+
+    #[test]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fn every_language_has_both_models() {
         for (tag, _) in LANGUAGES.iter().filter(|(t, _)| *t != "en") {
             for (from, to) in [(*tag, "en"), ("en", *tag)] {

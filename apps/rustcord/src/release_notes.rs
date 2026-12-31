@@ -32,6 +32,7 @@ pub struct ReleaseNotes {
 }
 
 pub const NOTES: ReleaseNotes = ReleaseNotes {
+<<<<<<< HEAD
     version: "0.4.63",
     date: (2026, 12, 29),
     sections: &[
@@ -49,6 +50,28 @@ pub const NOTES: ReleaseNotes = ReleaseNotes {
                 ("Emoji in names and messages.", "You can now select and delete them like any other character, even at the very start."),
                 ("Mentions inside formatting.", "@everyone and other mentions now also work in spoilers and in bold or italic text."),
                 ("Spotify status.", "A song that stopped while you were offline no longer stays in your status."),
+=======
+    version: "0.4.66",
+    date: (2026, 12, 31),
+    sections: &[
+        Section {
+            kind: Kind::New,
+            changes: &[
+                ("Quests from start to finish.", "Claim rewards, codes and Orbs in RustCord. The new plugin QuestHelper plays the videos and claims for you."),
+                ("Report to Discord.", "Messages and profiles can be reported from their menus, with Discord's own form."),
+                ("Hebrew and Arabic.", "Right-to-left messages read the right way round, also while you write them."),
+            ],
+        },
+        Section {
+            kind: Kind::Improved,
+            changes: &[("Connects like today's browsers.", "That may help against accounts being suspended for no reason, but it isn't proven.")],
+        },
+        Section {
+            kind: Kind::Fixed,
+            changes: &[
+                ("Sound of streams.", "Streams you watch no longer stutter, and sharing a program run as administrator has sound or says why not."),
+                ("Calls without a microphone.", "You hear everyone in a call, even when your microphone can't be opened."),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             ],
         },
     ],

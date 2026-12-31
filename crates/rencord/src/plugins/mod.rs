@@ -10,7 +10,10 @@ pub mod better_sessions;
 mod better_nsfw_tag;
 mod clear_urls;
 mod compress_to_fit;
+<<<<<<< HEAD
 pub mod crocshare;
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 pub mod do_not_track;
 pub mod fake_nitro;
 pub mod fake_message;
@@ -21,6 +24,10 @@ pub mod message_filter;
 pub mod message_logger;
 pub mod message_select;
 pub mod mic_soundboard;
+<<<<<<< HEAD
+=======
+pub mod quest_helper;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 pub mod volume_booster;
 pub mod voice_effects;
 pub mod new_guild_settings;
@@ -155,7 +162,10 @@ pub fn builtin() -> Vec<Box<dyn Plugin>> {
         Box::new(FakeMessage::new()),
         Box::new(SpotifyControls),
         Box::new(CompressToFit),
+<<<<<<< HEAD
         Box::new(crocshare::CrocShare),
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         Box::new(MicSoundboard),
         Box::new(volume_booster::VolumeBooster),
         Box::new(voice_effects::VoiceEffects),
@@ -215,6 +225,10 @@ pub fn builtin() -> Vec<Box<dyn Plugin>> {
         Box::new(DoNotTrack),
         Box::new(BetterSessions),
         Box::new(auto_claim_gifts::AutoClaimGifts),
+<<<<<<< HEAD
+=======
+        Box::new(quest_helper::QuestHelper),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     ]
 }
 

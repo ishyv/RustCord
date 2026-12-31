@@ -44,7 +44,15 @@ thread_local! {
 /// for something that shows it: the pointer going in or out gets a frame at
 /// once, where egui's own answer can be [`REST`] late. (Anything that takes
 /// clicks or drags needs no watching.)
+<<<<<<< HEAD
 pub fn pointer_over(ui: &egui::Ui, rect: Rect) -> bool {
+=======
+///
+/// The right and bottom edges aren't part of it: on the line between two rows
+/// only the second one has the pointer, where egui says both do.
+pub fn pointer_over(ui: &egui::Ui, rect: Rect) -> bool {
+    let rect = Rect::from_min_max(rect.min, Pos2::new(rect.max.x.next_down(), rect.max.y.next_down()));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     let seen = ui.clip_rect().intersect(rect);
     if seen.is_positive() {
         WATCHED.with_borrow_mut(|w| w.push((ui.layer_id(), seen)));
@@ -333,6 +341,29 @@ mod tests {
     }
 
     #[test]
+<<<<<<< HEAD
+=======
+    fn on_the_line_between_two_rows_only_one_has_the_pointer() {
+        let ctx = Context::default();
+        for (y, row) in [(119.0, 100.0), (120.0, 120.0), (121.0, 120.0)] {
+            let mut over = Vec::new();
+            // (A layer is known from the frame after its first.)
+            for _ in 0..2 {
+                frame(&ctx, vec![Event::PointerMoved(pos2(50.0, y))], |ctx| {
+                    egui::CentralPanel::default().show(ctx, |ui| {
+                        let rows = [100.0, 120.0].into_iter();
+                        over = rows
+                            .filter(|top| pointer_over(ui, Rect::from_min_size(pos2(20.0, *top), vec2(200.0, 20.0))))
+                            .collect();
+                    });
+                });
+            }
+            assert_eq!(over, [row], "pointer at {y}");
+        }
+    }
+
+    #[test]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fn eguis_own_request_is_kept_apart() {
         let ctx = Context::default();
         let sent = std::sync::Arc::new(std::sync::Mutex::new(Vec::new()));

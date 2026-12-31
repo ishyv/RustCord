@@ -234,8 +234,16 @@ licence. Screen capture uses [windows-capture](https://github.com/NiiightmareXD/
 RustCord's connection to Discord (`crates/discord`: the API and the gateway) is made with
 [BoringSSL](https://boringssl.googlesource.com/boringssl), Google's TLS library, the one Chrome
 uses, so that the connection looks like the browser RustCord names. It is compiled from source by
+<<<<<<< HEAD
 the [btls-sys](https://github.com/0x676e67/btls) 0.5.6 crate and used through
 [wreq](https://github.com/0x676e67/wreq) 0.16.5 and wreq-util 0.2.1 (all Apache-2.0).
+=======
+the [btls-sys](https://github.com/0x676e67/btls) crate, taken from its own repository (commit
+129887582a53), and used through [wreq](https://github.com/0x676e67/wreq) 0.16.5 and wreq-util 0.2.1
+(all Apache-2.0). `crates/vendor/wreq` is wreq 0.16.5 (its licence text is in the folder) without its
+examples and tests and with two changes: it can put a random value in front of the signature
+algorithms (`src/tls.rs`), and it spells the WebSocket's `Connection: Upgrade` as Chrome does.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 BoringSSL is under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0); its
 `third_party/fiat` code (fiat-crypto) is MIT OR Apache-2.0 OR BSD-1-Clause.
 
@@ -326,7 +334,20 @@ each folder), changed so text looks as it does in Chrome and so the window costs
 text is in the folder), changed for Windows (`src/host/wasapi`) and without its examples: microphone sound Windows
 flags as silent is silence, a microphone also opens in formats it has to be converted to, a
 microphone Windows blocks is told apart from one that is missing, and the default speaker and
+<<<<<<< HEAD
 microphone still open after a sound device was unplugged.
+=======
+microphone still open after a sound device was unplugged. For Linux (`src/host/pulseaudio`), PulseAudio
+is reached over one shared connection under RustCord's name, its default devices are the server's
+to place and a silent microphone doesn't hold up the call.
+
+## arboard
+
+`crates/vendor/arboard` is [arboard](https://github.com/1Password/arboard) 3.7.0 (MIT OR Apache-2.0,
+its licence texts are in the folder) without its examples, changed for X11
+(`src/platform/linux/x11.rs`): copied text is handed over under every name it is offered by, so
+programs on Wayland can paste it.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 
 ## Discord's artwork and fonts
 
@@ -462,6 +483,7 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
+<<<<<<< HEAD
 
 
 ## CrocShare bundled components
@@ -495,3 +517,5 @@ SOFTWARE.
 ### iroh 1.7.0 (`github.com/n0-computer/iroh`)
 
 Licensed under either of Apache License, Version 2.0 or MIT license, at your option.
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4

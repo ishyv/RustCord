@@ -4,7 +4,11 @@
 //! which checks the message and puts it on rustcord.app. RustCord sees no GitHub login, and
 //! there is no address that takes messages in.
 
+<<<<<<< HEAD
 use super::{now, signed_text, Mailbox, KEY};
+=======
+use super::{now, signed_invite, signed_text, Mailbox, KEY};
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 use ed25519_dalek::{Signer, SigningKey};
 use eframe::egui;
 use std::io::{Read, Write};
@@ -36,12 +40,34 @@ pub fn stay(typed: &str) -> Option<u64> {
     crate::time_query::seconds(typed).filter(|s| (super::SHORTEST..=super::LONGEST).contains(s))
 }
 
+<<<<<<< HEAD
+=======
+/// The server a message's "Join Server" button leads to.
+#[derive(Clone, Default, PartialEq)]
+pub enum Invite {
+    /// No button.
+    #[default]
+    None,
+    /// RustCord's own.
+    Community,
+    /// The link that is typed.
+    Typed,
+}
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 /// Settings → Team Messages.
 #[derive(Default)]
 pub struct Desk {
     pub draft: String,
     /// How long it stays up is typed, not one of [`TIMES`].
     pub custom: bool,
+<<<<<<< HEAD
+=======
+    pub invite: Invite,
+    pub invite_link: String,
+    /// The last change of that link: it's looked up once the typing stops.
+    pub typed: Option<Instant>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// "Send this to everyone?" is up.
     pub confirm: bool,
     progress: Arc<Mutex<Progress>>,
@@ -52,9 +78,15 @@ impl Desk {
         self.progress.lock().map(|p| p.clone()).unwrap_or_default()
     }
 
+<<<<<<< HEAD
     /// Send `text` to everyone, to stay up for `stay` seconds; without a text, take the last
     /// message back.
     pub fn send(&self, text: &str, stay: u64, mailbox: &Mailbox, ctx: &egui::Context) {
+=======
+    /// Send `text` to everyone, with a button for `invite`, to stay up for `stay` seconds;
+    /// without a text, take the last message back.
+    pub fn send(&self, text: &str, invite: Option<String>, stay: u64, mailbox: &Mailbox, ctx: &egui::Context) {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         let last = mailbox.newest();
         // (Later than the last one, whatever the clock says, or nobody would take it in.)
         let sent = now().max(mailbox.seen.load(Relaxed) + 1);
@@ -70,7 +102,11 @@ impl Desk {
         set(Progress::Sending);
         let done = set.clone();
         let spawned = std::thread::Builder::new().name("team-message".into()).spawn(move || {
+<<<<<<< HEAD
             done(match deliver(sent, until, &text, &mailbox) {
+=======
+            done(match deliver(sent, until, &text, invite.as_deref(), &mailbox) {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 Ok(()) => Progress::Up(!text.is_empty()),
                 Err(e) => Progress::Failed(e),
             })
@@ -97,22 +133,41 @@ fn key() -> Option<SigningKey> {
     Some(SigningKey::from_bytes(&secret)).filter(|key| key.verifying_key().to_bytes() == KEY)
 }
 
+<<<<<<< HEAD
 fn deliver(sent: u64, until: u64, text: &str, mailbox: &Mailbox) -> Result<(), String> {
     let key = key().ok_or("The key isn't on this PC")?;
     let signature: String = key.sign(signed_text(sent, until, text).as_bytes()).to_bytes().iter().map(|b| format!("{b:02x}")).collect();
     drop(key);
     let message = serde_json::json!({ "sent": sent, "until": until, "text": text, "signature": signature });
+=======
+fn deliver(sent: u64, until: u64, text: &str, invite: Option<&str>, mailbox: &Mailbox) -> Result<(), String> {
+    let key = key().ok_or("The key isn't on this PC")?;
+    let signature = |what: String| -> String { key.sign(what.as_bytes()).to_bytes().iter().map(|b| format!("{b:02x}")).collect() };
+    let mut message = serde_json::json!({ "sent": sent, "until": until, "text": text, "signature": signature(signed_text(sent, until, text)) });
+    if let Some(code) = invite {
+        message["invite"] = serde_json::json!({ "code": code, "signature": signature(signed_invite(sent, until, code, text)) });
+    }
+    drop(key);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     // (What nobody would accept isn't sent.)
     super::read(&message, &KEY, now()).ok_or("RustCord wouldn't accept this message itself")?;
     publish(&serde_json::json!({ "message": message.to_string() }).to_string())?;
     log::info!("team message: handed to GitHub");
     let runtime = tokio::runtime::Builder::new_current_thread().enable_all().build().map_err(|e| e.to_string())?;
+<<<<<<< HEAD
     let client = reqwest::Client::builder().user_agent("RustCord").build().map_err(|e| e.to_string())?;
+=======
+    let client = discord::trust::client().user_agent("RustCord").build().map_err(|e| e.to_string())?;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     let start = Instant::now();
     while start.elapsed() < SITE {
         if let Some(file) = runtime.block_on(crate::updater::newest_file(&client)) {
             mailbox.receive(&file);
+<<<<<<< HEAD
             if mailbox.newest().is_some_and(|m| m.sent == sent && m.text == text) {
+=======
+            if mailbox.newest().is_some_and(|m| m.sent == sent && m.text == text && m.invite.as_deref() == invite) {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 return Ok(());
             }
         }

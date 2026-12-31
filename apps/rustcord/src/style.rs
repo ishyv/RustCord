@@ -856,7 +856,12 @@ impl Theme {
         set!(
             bg_hover, bg_selected, bg_message_hover, bg_mentioned, text_normal, text_muted,
             header_primary, header_secondary, interactive_normal, interactive_hover,
+<<<<<<< HEAD
             interactive_active, interactive_muted, text_link, accent, danger, bg_message
+=======
+            interactive_active, interactive_muted, text_link, accent, danger, bg_message,
+            channel_default, border_subtle
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         );
         if let Some(c) = card_surface(p) {
             t.surface_high = laid_over(t.surface_high, c);

@@ -676,6 +676,11 @@ pub(super) struct Outputs {
     pub refused: Arc<AtomicBool>,
     pub ready: Arc<AtomicBool>,
     pub audio_epoch: Arc<AtomicU64>,
+<<<<<<< HEAD
+=======
+    /// Told when there is a picture and no sound for it.
+    pub sound: Arc<crate::stats::SoundNotices>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 /// What the capture queues need to hand pictures and sound over.
@@ -983,6 +988,10 @@ impl Capture {
                     // The picture goes on without it.
                     Err(kit::ERROR_SOUND) if sound => {
                         log::warn!("go live: the sound can't be captured, sharing without it");
+<<<<<<< HEAD
+=======
+                        outputs.sound.silent();
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                         sound = false;
                     }
                     started => break started,
@@ -1112,6 +1121,10 @@ fn still(target: &Target, layout: Layout) -> Option<Surface> {
         refused: Arc::default(),
         ready: Arc::default(),
         audio_epoch: Arc::default(),
+<<<<<<< HEAD
+=======
+        sound: Arc::default(),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     };
     let _capture = Capture::run(target, layout, outputs, None).ok()?;
     match pictures.recv_timeout(STILL_WAIT) {

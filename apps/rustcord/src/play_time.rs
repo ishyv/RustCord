@@ -190,7 +190,12 @@ impl Reports {
         self.only(account);
         let game = playing.and_then(|p| Some((p.application_id.as_deref()?, p)));
         let runs = |s: &Session| game.is_some_and(|(id, _)| s.application_id == id);
+<<<<<<< HEAD
         let new = game.filter(|(id, _)| !self.open.iter().any(|s| s.application_id == *id));
+=======
+        // (A game only known by its Steam number has no path to tell.)
+        let new = game.filter(|(id, p)| !p.exe_path.is_empty() && !self.open.iter().any(|s| s.application_id == *id));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         if new.is_none() && self.open.iter().all(|s| runs(s) && !first && now - s.sent < REPORT_EVERY) {
             return None;
         }

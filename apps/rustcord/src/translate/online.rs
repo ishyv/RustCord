@@ -130,7 +130,11 @@ fn run(held: &mut Held, permit: &Permit, until: Instant, text: &str, from: Optio
 fn web(held: &mut Held) -> Result<(&tokio::runtime::Runtime, &reqwest::Client), String> {
     let (runtime, _) = network(&mut held.net)?;
     if held.web.is_none() {
+<<<<<<< HEAD
         held.web = Some(reqwest::Client::builder().redirect(reqwest::redirect::Policy::none()).referer(false).user_agent("RustCord").build().map_err(plain)?);
+=======
+        held.web = Some(discord::trust::client().redirect(reqwest::redirect::Policy::none()).referer(false).user_agent("RustCord").build().map_err(plain)?);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
     Ok((runtime, held.web.as_ref().expect("made above")))
 }

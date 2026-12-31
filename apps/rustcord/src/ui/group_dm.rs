@@ -26,12 +26,20 @@ const CREATE_TAG: &str = "group-dm-create";
 const ADMIN_TAG: &str = "group-dm-admin";
 
 pub enum GroupAdmin {
+<<<<<<< HEAD
     Edit { channel: Id, original: String, name: String, icon: Option<Option<Picture>>, focus: bool, discard: bool },
+=======
+    Edit { channel: Id, original: String, name: String, icon: Option<Option<Picture>>, crop: Option<super::crop::Crop>, focus: bool, discard: bool },
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     Member { channel: Id, user: Id, at: egui::Pos2, opened: u64, action: Option<MemberAction> },
 }
 
 #[derive(Clone, Copy)]
 pub enum MemberAction {
+<<<<<<< HEAD
+=======
+    Ring,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     Remove,
     Transfer,
 }
@@ -183,6 +191,12 @@ impl RustCord {
                         channel: ch, user: user.id, at: resp.interact_pointer_pos().unwrap_or(rect.left_bottom()),
                         opened: ui.ctx().cumulative_pass_nr(), action: None,
                     });
+<<<<<<< HEAD
+=======
+                } else if resp.secondary_clicked() && self.ring_action(user.id).is_some_and(|(channel, _)| channel == ch) {
+                    let at = resp.interact_pointer_pos().unwrap_or(rect.left_bottom());
+                    self.toggle_voice_menu(super::voice_menu::VoiceMenuKind::User(user.id, ch), Rect::from_min_size(at, vec2(1.0, 1.0)));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 }
             }
             // Discord: 16 px under the list, 16 px in from the left, 8 from
@@ -213,7 +227,11 @@ impl RustCord {
     pub(super) fn open_group_edit(&mut self, channel: Id) {
         let Some(c) = self.store.channels.get(&channel).filter(|c| c.kind == channel_kind::GROUP_DM) else { return };
         let original = c.name.clone().unwrap_or_default();
+<<<<<<< HEAD
         self.group_admin = Some(GroupAdmin::Edit { channel, name: original.clone(), original, icon: None, focus: true, discard: false });
+=======
+        self.group_admin = Some(GroupAdmin::Edit { channel, name: original.clone(), original, icon: None, crop: None, focus: true, discard: false });
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 
     pub(super) fn group_admin_ui(&mut self, ctx: &egui::Context) {
@@ -244,7 +262,17 @@ impl RustCord {
                     *discard = false;
                 }
             }
+<<<<<<< HEAD
             GroupAdmin::Edit { original, name, icon, focus, discard, .. } => {
+=======
+            GroupAdmin::Edit { crop, icon, .. } if crop.is_some() => {
+                if let Some(upload) = super::crop::Crop::show(crop, ctx, t) {
+                    forget_preview(ctx, icon);
+                    *icon = Some(Some(super::profile_editor::preview_picture(ctx, upload)));
+                }
+            }
+            GroupAdmin::Edit { original, name, icon, crop, focus, discard, .. } => {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 let has_icon = c.icon.as_ref().is_some_and(|h| !h.is_empty());
                 let changed = name != original || icon.is_some();
                 let mut enter = false;
@@ -266,10 +294,14 @@ impl RustCord {
                         ui.painter().circle_filled(pencil, 13.0, t.header_primary);
                         ui.painter().text(pencil, Align2::CENTER_CENTER, icon::EDIT, icon_font(14.0), t.bg_primary);
                         if pick.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(tr("Edit Group Icon")).clicked() {
+<<<<<<< HEAD
                             if let Some(picture) = pick_picture(ctx) {
                                 forget_preview(ctx, icon);
                                 *icon = Some(Some(picture));
                             }
+=======
+                            *crop = pick_picture(1.0);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                         }
                         ui.add_space(8.0);
                         if remove && Button::critical("Remove Icon").size(Size::Sm).show(ui, t).clicked() {
@@ -307,6 +339,10 @@ impl RustCord {
                 if let Some(act) = *action {
                     let name = self.store.name_in(None, Some(channel), person);
                     let (title, body, button) = match act {
+<<<<<<< HEAD
+=======
+                        MemberAction::Ring => return,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                         MemberAction::Transfer if person.bot => return,
                         MemberAction::Transfer => (
                             tr("Transfer Group Ownership").to_owned(),
@@ -322,6 +358,10 @@ impl RustCord {
                     let answer = Alert::new("group_member_confirm", &title, button.enabled(!busy)).subtitle(&body).show(ctx, t, |_| {});
                     if answer.confirm && !busy {
                         match act {
+<<<<<<< HEAD
+=======
+                            MemberAction::Ring => return,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                             MemberAction::Transfer => self.api(ADMIN_TAG, reqwest::Method::PATCH, format!("/channels/{channel}"), Some(json!({"owner": user.to_string()}))),
                             MemberAction::Remove => self.api(ADMIN_TAG, reqwest::Method::DELETE, format!("/channels/{channel}/recipients/{user}"), None),
                         }
@@ -332,6 +372,12 @@ impl RustCord {
                     }
                 } else {
                     let mut rows = Vec::new();
+<<<<<<< HEAD
+=======
+                    if let Some((_, label)) = self.ring_action(*user).filter(|(ch, _)| *ch == channel) {
+                        rows.push(item(None, tr(label), MemberAction::Ring));
+                    }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     if !person.bot {
                         rows.push(item(Some(icon::CROWN), tr("Make Group Owner"), MemberAction::Transfer));
                     }
@@ -340,6 +386,13 @@ impl RustCord {
                     });
                     let mut rects = Vec::new();
                     draw_menu(ctx, t, egui::Id::new("group_member_menu"), *at, &rows, 0, action, &mut rects);
+<<<<<<< HEAD
+=======
+                    if matches!(action, Some(MemberAction::Ring)) {
+                        self.ring_person(channel, *user);
+                        return;
+                    }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     let outside = ctx.cumulative_pass_nr() > *opened + 1
                         && ctx.input(|i| i.pointer.any_pressed() && i.pointer.interact_pos().is_some_and(|p| !rects.iter().any(|r| r.contains(p))));
                     if outside || ctx.input(|i| i.key_pressed(Key::Escape)) {

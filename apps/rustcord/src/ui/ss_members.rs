@@ -82,6 +82,10 @@ impl RustCord {
         }
 
         title(ui, t, "Server Members");
+<<<<<<< HEAD
+=======
+        self.poll_guild_patch(acts, g);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         self.ss_members_in_channel_list(ui, t, acts, g);
         // "Recent Members", Prune on the right (Discord: Kick Members and Manage Server).
         let can_prune = self.store.has_perm(g, KICK_MEMBERS) && self.store.has_perm(g, MANAGE_GUILD);

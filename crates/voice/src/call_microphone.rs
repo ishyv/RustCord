@@ -2,7 +2,12 @@
 //! microphone of the call. While it is, the stream sends nothing of it: your voice is in the
 //! call already, and muting yourself reaches it only there.
 //!
+<<<<<<< HEAD
 //! Each side says which input it uses before opening it, so nothing slips through between.
+=======
+//! A stream says which input it uses before opening it, a call before it takes anything from
+//! the microphone it has opened, so nothing slips through between.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 
 use std::sync::{
     Mutex, PoisonError,
@@ -84,7 +89,11 @@ impl Input {
         }
     }
 
+<<<<<<< HEAD
     /// The input `id` is about to be opened. It stays the one in use until another is: a lost
+=======
+    /// The input `id` is about to be used. It stays the one in use until another is: a lost
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// one is looked for again.
     pub(crate) fn uses(&self, id: Option<&str>) {
         change(|uses| uses.set(self.side, self.owner, id.unwrap_or_default()));

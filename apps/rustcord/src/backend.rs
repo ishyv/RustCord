@@ -1,6 +1,10 @@
 //! Background tokio runtime that owns all networking. The UI thread talks to it
 //! with [`Command`]s and receives [`Event`]s.
 
+<<<<<<< HEAD
+=======
+use discord::checks::GivenUp;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 use discord::gateway::{self, GatewayCommand, GatewayEvent};
 use discord::model::{Id, Message, OutgoingMessage, ReactionEmoji, UserProfile};
 use discord::Http;
@@ -35,6 +39,7 @@ pub mod react_from {
     pub const FORUM_TOOLBAR: &str = "Forum Toolbar";
 }
 
+<<<<<<< HEAD
 /// A request to Discord that can be sent again: `Command::Api`, or
 /// `Command::ApiContext` with its `context`.
 pub struct ApiRequest {
@@ -43,6 +48,15 @@ pub struct ApiRequest {
     pub path: String,
     pub body: Option<serde_json::Value>,
     pub context: Option<serde_json::Value>,
+=======
+/// `Command::Api`, or `Command::ApiContext` with its `context`.
+struct ApiRequest {
+    tag: String,
+    method: reqwest::Method,
+    path: String,
+    body: Option<serde_json::Value>,
+    context: Option<serde_json::Value>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 pub enum Command {
@@ -116,9 +130,12 @@ pub enum Command {
     AcceptStranger { user: Id },
     /// Friends → Suggestions' Accept: a friend request marked as from a suggestion.
     AcceptSuggestion { user: Id },
+<<<<<<< HEAD
     /// Add a friend again, with the captcha the person solved for it
     /// (`stranger`: the request was confirmed as a stranger's).
     AddFriendSolved { user: Id, captcha: discord::model::CaptchaAnswer, request: discord::http::FriendRequest },
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Block someone, or unblock them, in the friend-list queue like the rest.
     /// Answered as `Event::Api` under `tag`; `location` as in `Relationship`.
     Block { tag: String, user: Id, on: bool, location: &'static str },
@@ -138,9 +155,15 @@ pub enum Command {
     EditChannel { channel: Id, patch: serde_json::Value },
     DeleteChannel(Id),
     CreateChannel { guild: Id, body: serde_json::Value },
+<<<<<<< HEAD
     /// "Add a Server": create one or join one by invite (with a solved
     /// captcha when Discord asked for one). Answered as `Event::AddServer`.
     AddServer { request: crate::features::AddServerRequest, captcha: Option<discord::model::CaptchaAnswer> },
+=======
+    /// "Add a Server": create one or join one by invite. Answered as
+    /// `Event::AddServer`.
+    AddServer(crate::features::AddServerRequest),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Look up the invite under `key` (`invites::lookup_path`), once, for a
     /// message's card (`card`: not sent while the route is held) or a
     /// clicked link. Answered as `Event::InviteLookedUp`.
@@ -170,10 +193,16 @@ pub enum Command {
     /// Accept (true) / ignore a message request.
     AnswerRequest { channel: Id, accept: bool },
     FetchRequestPreviews(Vec<Id>),
+<<<<<<< HEAD
     /// A friend request by username (Friends → Add Friend), with the answer
     /// to the captcha Discord asked for on the first try.
     /// `note`: Add Friend's optional message (it shows in your DM if they accept).
     SendFriendRequest { name: String, note: Option<String>, captcha: Option<discord::model::CaptchaAnswer> },
+=======
+    /// A friend request by username (Friends → Add Friend).
+    /// `note`: Add Friend's optional message (it shows in your DM if they accept).
+    SendFriendRequest { name: String, note: Option<String> },
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Game names / icons for Game Collection.
     FetchApps(Vec<Id>),
     /// Ignore someone (Discord's "Ignore"), or stop ignoring them.
@@ -208,12 +237,21 @@ pub enum Command {
     FetchUsrbg,
     /// Quests + Orbs balance.
     FetchQuests,
+<<<<<<< HEAD
     /// Accept a quest (with its sealed traffic metadata), then refresh.
     EnrollQuest { quest: Id, sealed: Option<String> },
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     FetchShop,
     /// Ask the gateway to put you in (or take you out of: `channel` None) a
     /// voice channel: op 4.
     VoiceState { guild: Option<Id>, channel: Option<Id>, mute: bool, deaf: bool },
+<<<<<<< HEAD
+=======
+    /// Ask the gateway whether its connection still answers: a call that dropped
+    /// often means that the network changed.
+    CheckConnection,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Somebody moved you to this voice channel: later voice state updates name it.
     VoiceMoved(Id),
     /// Both halves of the voice credentials arrived: start the call.
@@ -263,8 +301,16 @@ pub enum Command {
     FetchDetectables(Option<String>),
     /// Is this site on Discord's list of harmful ones (see `bad_domains`)?
     CheckDomain(String),
+<<<<<<< HEAD
     /// How loud one person plays (0.0–5.0; 0 for a local mute). Kept for later calls too.
     VoiceUserVolume { user: Id, volume: f32 },
+=======
+    /// How loud one person plays (0.0–5.0; 0 for a local mute), `None` at the default
+    /// volume. Kept for later calls too.
+    VoiceUserVolume { user: Id, volume: Option<f32> },
+    /// How loud everyone without a volume of their own plays (0.0–2.0). Kept likewise.
+    VoiceDefaultVolume(f32),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// The call's outgoing voice bitrate (bit/s), from its channel.
     VoiceBitrate(u32),
     CompareRegions(std::sync::mpsc::Sender<Vec<voice::RegionLatency>>),
@@ -287,20 +333,29 @@ pub enum Command {
     /// `Api` with Discord's `X-Context-Properties` (`context` as base64
     /// JSON), as Discord's client sends with joining a server.
     ApiContext { tag: String, method: reqwest::Method, path: String, body: Option<serde_json::Value>, context: serde_json::Value },
+<<<<<<< HEAD
     /// [`Command::Api`] or [`Command::ApiContext`] again, with the captcha the
     /// person solved for it (see [`Event::ApiCaptcha`]).
     ApiSolved { request: Box<ApiRequest>, captcha: discord::model::CaptchaAnswer },
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// A multipart POST (stickers, soundboard sounds): text fields plus one
     /// file (name, bytes, MIME type). Answered as `Event::Api`.
     ApiUpload { tag: String, path: String, fields: Vec<(String, String)>, file: (String, Vec<u8>, String) },
     /// Files put in Discord's storage the way a message's are (a bot form's
     /// file fields): answered as `Event::Api` with their `attachments` entries.
     StoreFiles { tag: String, channel: Id, uploads: Vec<discord::model::Upload> },
+<<<<<<< HEAD
     /// An account change (username, email, password, logging a device out).
     /// Discord may answer "verify it's you": that comes back as
     /// `Ok({"__mfa": {ticket, methods}})`; send it again with `mfa` =
     /// (ticket, method, the code or password). Bodies are never logged.
     Account { tag: String, method: reqwest::Method, path: String, body: Option<serde_json::Value>, mfa: Option<(String, String, String)> },
+=======
+    /// An account change (username, email, password, logging a device out),
+    /// refused in Discord's words alone. Bodies are never logged.
+    Account { tag: String, method: reqwest::Method, path: String, body: Option<serde_json::Value> },
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 
     /// Listen Along: play this Spotify track from `position_ms`.
     SpotifyPlay { track: String, position_ms: u64 },
@@ -316,6 +371,11 @@ pub enum Command {
     Registry { me: Id, share: bool, invisible: bool },
     /// Ask the registry whether these users are on RustCord (profiles being drawn).
     RegistryLookup(Vec<Id>),
+<<<<<<< HEAD
+=======
+    /// Settings → RAM Leaderboard: the lists, your place on them.
+    RamBoard(crate::ram_board::Ask),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Op 8 by name: members whose username / nickname starts with `query`,
     /// `limit` at most.
     SearchMembers { guild: Id, query: String, limit: u16 },
@@ -361,7 +421,12 @@ pub fn page_request(request: discord::http::PageRequest, wanted: std::sync::Arc<
 pub struct Refusal {
     pub status: Option<u16>,
     pub code: Option<u64>,
+<<<<<<< HEAD
     pub message: String,
+=======
+    /// The person closed the captcha Discord wanted for it.
+    pub given_up: bool,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 /// A lookup's outcome, as the cards read it.
@@ -385,11 +450,19 @@ pub enum Event {
     Messages { channel: Id, page: crate::store::Page, size: usize, request: u64, result: Result<Vec<Message>, String> },
     /// A channel's saved history read from disk (`None` if there is none).
     CachedMessages { channel: Id, list: Option<Vec<Message>> },
+<<<<<<< HEAD
     SendFailed { channel: Id, nonce: String, error: String },
     /// Discord wants a captcha solved before it takes this friend request.
     FriendCaptcha { user: Id, challenge: crate::captcha_view::Challenge, request: discord::http::FriendRequest },
     /// Discord wants a captcha solved before it takes this friend request by username.
     FriendRequestCaptcha { name: String, note: Option<String>, challenge: crate::captcha_view::Challenge },
+=======
+    /// `error`: None if you closed the window with what Discord wanted first.
+    SendFailed { channel: Id, nonce: String, error: Option<String> },
+    /// Discord wants something done before it takes a request (a captcha, a
+    /// code), or doesn't let this account do it (see `ui/checks.rs`).
+    Check(discord::checks::News),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Accepting this person's friend request needs confirming: you share
     /// no friends or small servers with them.
     FriendStranger { user: Id },
@@ -400,6 +473,7 @@ pub enum Event {
     StatusSaved { error: Option<String> },
     /// A server's notification change was saved on Discord, or why not.
     GuildSettingsSaved { guild: Id, error: Option<String> },
+<<<<<<< HEAD
     /// Discord wants a captcha solved before it takes this message.
     SendCaptcha { msg: Box<discord::model::OutgoingMessage>, challenge: crate::captcha_view::Challenge },
     /// Discord wants a captcha solved before it takes this request. Its tag
@@ -409,6 +483,11 @@ pub enum Event {
     /// captcha Discord wants solved first, if that's why).
     /// `code`: Discord's error code, when it refused.
     AddServer { request: crate::features::AddServerRequest, result: Result<Id, String>, captcha: Option<crate::captcha_view::Challenge>, code: Option<u64> },
+=======
+    /// "Add a Server" answered: the server's ID, or why not.
+    /// `code`: Discord's error code, when it refused.
+    AddServer { request: crate::features::AddServerRequest, result: Result<Id, String>, code: Option<u64> },
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// What looking up an invite came to.
     InviteLookedUp { key: String, answer: crate::invites::Answer },
     GiftLookedUp { code: String, answer: crate::invites::Answer },
@@ -508,6 +587,10 @@ pub enum Event {
     Rpc(crate::rpc::RpcEvent),
     /// Whether some users are on RustCord, as of now (the RustCord badge).
     Registry(crate::registry::Answer),
+<<<<<<< HEAD
+=======
+    RamBoard(crate::ram_board::Told),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     /// Your custom status ran out: it's to be cleared from the account's
     /// settings, as Discord web does then.
     CustomStatusExpired,
@@ -699,6 +782,12 @@ struct AckQueue {
     ended: std::sync::atomic::AtomicBool,
     /// The channels' marks still waiting.
     waiting: Mutex<HashMap<Id, WaitingMark>>,
+<<<<<<< HEAD
+=======
+    /// Channels whose mark wasn't wanted any more: what had its turn before
+    /// this one doesn't wait again.
+    dropped: Mutex<HashMap<Id, u64>>,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     turns: AtomicU64,
 }
 
@@ -735,10 +824,37 @@ impl AckQueue {
         waiting.remove(&channel)
     }
 
+<<<<<<< HEAD
     /// The mark waiting for `channel` isn't wanted any more.
     fn let_go(&self, channel: Id) {
         if let Ok(mut waiting) = self.waiting.lock() {
             waiting.remove(&channel);
+=======
+    /// `mark` couldn't be sent yet: the new turn to wait for. None: another
+    /// one waits already (the later message counts), or the channel's was let
+    /// go meanwhile.
+    fn put_back(&self, channel: Id, mark: WaitingMark) -> Option<u64> {
+        let mut waiting = self.waiting.lock().ok()?;
+        if self.dropped.lock().ok()?.get(&channel).is_some_and(|turn| mark.turn < *turn) {
+            return None;
+        }
+        if let Some(other) = waiting.get_mut(&channel) {
+            if other.msg < mark.msg {
+                *other = WaitingMark { turn: other.turn, ..mark };
+            }
+            return None;
+        }
+        let turn = self.turns.fetch_add(1, Relaxed);
+        waiting.insert(channel, WaitingMark { turn, ..mark });
+        Some(turn)
+    }
+
+    /// The mark waiting for `channel`, or being sent, isn't wanted any more.
+    fn let_go(&self, channel: Id) {
+        if let (Ok(mut waiting), Ok(mut dropped)) = (self.waiting.lock(), self.dropped.lock()) {
+            waiting.remove(&channel);
+            dropped.insert(channel, self.turns.load(Relaxed));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         }
     }
 }
@@ -755,8 +871,13 @@ fn new_ack_session(queue: &mut std::sync::Arc<AckQueue>, token: &mut std::sync::
 struct RelJob {
     http: Http,
     /// The emitter of the session that asked: what Discord answers (a
+<<<<<<< HEAD
     /// stranger's request to confirm, a captcha) is that account's, and the
     /// app drops it once another account has taken over.
+=======
+    /// stranger's request to confirm) is that account's, and the app drops it
+    /// once another account has taken over.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     em: Emitter,
     user: Id,
     op: RelOp,
@@ -766,8 +887,13 @@ struct RelJob {
 }
 
 enum RelOp {
+<<<<<<< HEAD
     /// Accept or send a request (again with a solved captcha, if it has one).
     Add { request: discord::http::FriendRequest, captcha: Option<discord::model::CaptchaAnswer> },
+=======
+    /// Accept or send a request.
+    Add(discord::http::FriendRequest),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     Remove,
     /// Block or unblock, answered under `tag`.
     Block { tag: String, on: bool },
@@ -778,7 +904,11 @@ impl RelOp {
     fn done(self, em: &Emitter, user: Id, result: Result<(), String>) {
         match self {
             RelOp::Block { tag, .. } => em.emit(Event::Api { tag, result: result.map(|()| serde_json::Value::Null) }),
+<<<<<<< HEAD
             RelOp::Add { .. } | RelOp::Remove => em.emit(Event::RelationshipDone { user, ok: result.is_ok() }),
+=======
+            RelOp::Add(_) | RelOp::Remove => em.emit(Event::RelationshipDone { user, ok: result.is_ok() }),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         }
     }
 }
@@ -789,14 +919,23 @@ const REL_GAP: std::time::Duration = std::time::Duration::from_millis(1500);
 const REL_SLOW_GAP: std::time::Duration = std::time::Duration::from_secs(8);
 const REL_BURST: usize = 5;
 const REL_WINDOW: std::time::Duration = std::time::Duration::from_secs(60);
+<<<<<<< HEAD
 /// Discord said "slow down" (429) during a change: nothing more for this long.
+=======
+/// Discord said "slow down" (429) or wanted a captcha during a change: nothing
+/// more for this long.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 const REL_BACKOFF: std::time::Duration = std::time::Duration::from_secs(30);
 
 /// Friend-list changes (accept, add, decline, remove, block) go out one at a time,
 /// paced like a person clicking, never all at once. Accepting many requests
 /// in a burst (each its own parallel request, none saying where it was
 /// clicked) got an account locked by Discord until its password was reset.
+<<<<<<< HEAD
 /// A captcha or an account error drops the rest of the queue.
+=======
+/// A captcha nobody solved or an account error drops the rest of the queue.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 async fn relationship_queue(mut rx: UnboundedReceiver<RelJob>) {
     let mut recent: VecDeque<Instant> = VecDeque::new();
     let mut last: Option<Instant> = None;
@@ -834,8 +973,14 @@ async fn relationship_queue(mut rx: UnboundedReceiver<RelJob>) {
             None => locations.get(&user).copied().unwrap_or("Friends"),
         };
         let limited = discord::http::rate_limit_count();
+<<<<<<< HEAD
         let result = match &op {
             RelOp::Add { request, captcha } => http.add_friend(user, *request, captcha.as_ref(), location).await,
+=======
+        let asked = discord::checks::asked_count();
+        let result = match &op {
+            RelOp::Add(request) => http.add_friend(user, *request, location).await,
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             RelOp::Block { on: true, .. } => http.block(user, location).await,
             RelOp::Remove | RelOp::Block { on: false, .. } => http.remove_relationship(user, location).await,
         };
@@ -846,6 +991,7 @@ async fn relationship_queue(mut rx: UnboundedReceiver<RelJob>) {
             log::warn!("friends: Discord rate-limited a friend-list change; waiting {}s before the next", REL_BACKOFF.as_secs());
             backoff_until = Some(sent + REL_BACKOFF);
         }
+<<<<<<< HEAD
 
         let mut stop = None;
         let mut answer = result.as_ref().map(|_| ()).map_err(|e| format!("{e:#}"));
@@ -884,6 +1030,33 @@ async fn relationship_queue(mut rx: UnboundedReceiver<RelJob>) {
                         // (Whoever asked for a block says why it failed.)
                         RelOp::Block { .. } => answer = Err(error),
                         RelOp::Add { request, .. } if request.stranger => em.emit(Event::Error(crate::i18n::trf("Couldn't accept the friend request: {error}", &[("error", &error)]))),
+=======
+        if discord::checks::asked_count() != asked {
+            log::info!("friends: Discord wanted to know who asks; waiting {}s before the next change", REL_BACKOFF.as_secs());
+            backoff_until = Some(sent + REL_BACKOFF);
+        }
+
+        let mut stop = None;
+        let answer = result.as_ref().map(|_| ()).map_err(error_text);
+        if let Err(e) = result {
+            let error = error_text(&e);
+            let code = discord::http::ApiError::code_of(&e);
+            let status = e.downcast_ref::<discord::http::ApiError>().map(|a| a.status);
+            let needs_confirming = code == Some(discord::http::STRANGER_REQUEST_NEEDS_CONFIRMATION);
+            match &op {
+                // (The window with it was closed: nobody has to be told.)
+                _ if GivenUp::of(&e).is_some() => stop = Some("Discord wanted a captcha"),
+                // A stranger's request: Discord asks you to confirm (like its client does).
+                RelOp::Add(request) if needs_confirming && !request.stranger => {
+                    log::info!("friends: accepting {user}'s request needs confirming (no mutual friends or small servers)");
+                    em.emit(Event::FriendStranger { user });
+                }
+                op => {
+                    match op {
+                        // (Whoever asked for a block says why it failed.)
+                        RelOp::Block { .. } => {}
+                        RelOp::Add(request) if request.stranger => em.emit(Event::Error(crate::i18n::trf("Couldn't accept the friend request: {error}", &[("error", &error)]))),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                         _ => em.emit(Event::Error(crate::i18n::trf("Couldn't update friend: {error}", &[("error", &error)]))),
                     }
                     // Signed out, locked or asked to verify: don't keep going.
@@ -957,12 +1130,20 @@ async fn send_queue(mut rx: UnboundedReceiver<SendJob>) {
                     let channel = match dm {
                         Some(c) => c,
                         None => {
+<<<<<<< HEAD
                             let v = http.ensure_dm(user).await.map_err(|e| format!("{e:#}"))?;
+=======
+                            let v = http.ensure_dm(user).await.map_err(|e| error_text(&e))?;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                             Id::from_value(&v["id"]).ok_or("Discord didn't return the DM")?
                         }
                     };
                     let msg = OutgoingMessage { channel_id: channel, content, nonce, location: Some(location), ..Default::default() };
+<<<<<<< HEAD
                     http.send_message(&msg).await.map(|_| ()).map_err(|e| format!("{e:#}"))
+=======
+                    http.send_message(&msg).await.map(|_| ()).map_err(|e| error_text(&e))
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 }
                 .await;
                 last_invite = Some(Instant::now());
@@ -972,6 +1153,7 @@ async fn send_queue(mut rx: UnboundedReceiver<SendJob>) {
     }
 }
 
+<<<<<<< HEAD
 /// Send one request, with the answer to the captcha Discord wanted for it if
 /// this is its second time. A captcha Discord demands goes to the person,
 /// whatever the request is, as in Discord's client.
@@ -997,12 +1179,34 @@ async fn api_request(http: Http, em: Emitter, request: Box<ApiRequest>, captcha:
 }
 
 /// Send one message; a captcha Discord demands for it goes to the person.
+=======
+/// An error in words: Discord's or the network's own, or RustCord's in your
+/// language.
+fn error_text(e: &anyhow::Error) -> String {
+    match GivenUp::of(e) {
+        Some(GivenUp::Captcha) => crate::i18n::tr("Discord wanted a captcha").into(),
+        Some(GivenUp::Verify) => crate::i18n::tr("Multi-factor authentication cancelled").into(),
+        None => format!("{e:#}"),
+    }
+}
+
+/// Send one request.
+async fn api_request(http: Http, em: Emitter, request: ApiRequest) {
+    use base64::Engine;
+    let context = request.context.map(|context| ("X-Context-Properties", base64::engine::general_purpose::STANDARD.encode(context.to_string())));
+    let result = http.request_with(request.method, &request.path, request.body, context.as_slice()).await.map_err(|e| error_text(&e));
+    em.emit(Event::Api { tag: request.tag, result });
+}
+
+/// Send one message.
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 async fn send_message(http: &Http, msg: OutgoingMessage, em: &Emitter) {
     let channel = msg.channel_id;
     let e = match http.send_message(&msg).await {
         Ok(sent) => return em.emit(Event::MessageSent(Box::new(sent))),
         Err(e) => e,
     };
+<<<<<<< HEAD
     let error = format!("{e:#}");
     // (You wrote there from another device: the timer says how long to wait.)
     if let Some(wait) = discord::http::ApiError::slowmode(&e) {
@@ -1015,6 +1219,15 @@ async fn send_message(http: &Http, msg: OutgoingMessage, em: &Emitter) {
         Some(_) => em.emit(Event::SendFailed { channel: msg.channel_id, nonce: msg.nonce, error: crate::i18n::tr("Discord wants a captcha for this message, and RustCord couldn't complete it. Try again, or send it once from Discord itself.").into() }),
         None => em.emit(Event::SendFailed { channel: msg.channel_id, nonce: msg.nonce, error }),
     }
+=======
+    // (You wrote there from another device: the timer says how long to wait.)
+    if let Some(wait) = discord::http::ApiError::slowmode(&e) {
+        em.emit(Event::SendFailed { channel, nonce: msg.nonce, error: Some(crate::i18n::tr("Slowmode is enabled.").into()) });
+        return em.emit(Event::Cooldown { channel, ms: wait.as_millis() as u64 });
+    }
+    let error = GivenUp::of(&e).is_none().then(|| error_text(&e));
+    em.emit(Event::SendFailed { channel, nonce: msg.nonce, error });
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 /// READY carries the account settings (your folders and theme, and the status
@@ -1087,6 +1300,10 @@ fn load_client_identity() {
         Err(e) => log::info!("identity: no WebView2 version ({e}); using the built-in Chrome version"),
     }
     voice::set_user_agent(discord::fingerprint::user_agent());
+<<<<<<< HEAD
+=======
+    voice::trust(discord::trust::local());
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     crate::browser_locale::load();
 
     let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map_or(0, |d| d.as_secs());
@@ -1266,6 +1483,10 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
     };
     // Per-person volumes (and local mutes as 0), applied to every call.
     let mut user_volumes: std::collections::HashMap<u64, f32> = std::collections::HashMap::new();
+<<<<<<< HEAD
+=======
+    let mut default_volume = 1.0;
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     // The voice channel's bitrate, applied to every call (64 kbit/s until the app says).
     let mut voice_bitrate: Option<u32> = None;
     // Discord hands back a token with each ack; the next ack sends it.
@@ -1375,6 +1596,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 // here as its gateway refusing it does (#153).
                 let refused = em.clone();
                 http.on_login_refused(move || refused.emit(Event::LoginRefused));
+<<<<<<< HEAD
+=======
+                let windows = em.clone();
+                http.on_check(move |news| windows.emit(Event::Check(news)));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 // Show the account as it was last time while the gateway
                 // connects (READY for a big account takes a few seconds).
                 if let Some(account) = account {
@@ -1481,7 +1707,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 tokio::spawn(async move {
                     let _turn = saves.1.lock().await;
                     let error = match saves.0.load(std::sync::atomic::Ordering::SeqCst) == mine {
+<<<<<<< HEAD
                         true => http.save_status(&status, custom.as_ref(), current).await.err().map(|e| format!("{e:#}")),
+=======
+                        true => http.save_status(&status, custom.as_ref(), current).await.err().map(|e| error_text(&e)),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                         false => None,
                     };
                     em.emit(Event::StatusSaved { error });
@@ -1493,6 +1723,7 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 }
             }
             Command::Ack { channel, msg, viewed, flags, at_once } => {
+<<<<<<< HEAD
                 let Some(turn) = ack_queue.wait(channel, msg, viewed, flags) else { continue };
                 let (http, tok, queue) = (http.clone(), ack_token.clone(), ack_queue.clone());
                 tokio::spawn(async move {
@@ -1503,6 +1734,25 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                     let mut token = tok.lock().await;
                     if let Ok(next) = http.ack(channel, mark.msg, token.clone(), mark.viewed, mark.flags).await {
                         *token = next;
+=======
+                let Some(mut turn) = ack_queue.wait(channel, msg, viewed, flags) else { continue };
+                let (http, tok, queue) = (http.clone(), ack_token.clone(), ack_queue.clone());
+                tokio::spawn(async move {
+                    let mut wait = if at_once { Duration::ZERO } else { Duration::from_secs(3) };
+                    loop {
+                        tokio::time::sleep(wait).await;
+                        let Some(mark) = queue.take(channel, turn) else { return };
+                        let sent = {
+                            let mut token = tok.lock().await;
+                            let sent = http.ack(channel, mark.msg, token.clone(), mark.viewed, mark.flags).await;
+                            sent.map(|next| *token = next)
+                        };
+                        // Discord wants a long pause: the channel is told to be read after
+                        // that, up to where it is read by then.
+                        let Some(held) = sent.err().as_ref().and_then(discord::http::ApiError::held) else { return };
+                        let Some(again) = queue.put_back(channel, mark) else { return };
+                        (turn, wait) = (again, held);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     }
                 });
             }
@@ -1530,7 +1780,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                     // Only a failure is told: the channel list shows the
                     // change, as on Discord (the same for the two below).
                     if let Err(e) = http.edit_channel(channel, patch).await {
+<<<<<<< HEAD
                         em.emit(Event::Error(crate::i18n::trf("Couldn't save the channel: {e}", &[("e", &format!("{e:#}"))])));
+=======
+                        em.emit(Event::Error(crate::i18n::trf("Couldn't save the channel: {e}", &[("e", &error_text(&e))])));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     }
                 });
             }
@@ -1538,7 +1792,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
                     if let Err(e) = http.delete_channel(channel).await {
+<<<<<<< HEAD
                         em.emit(Event::Error(crate::i18n::trf("Couldn't delete the channel: {e}", &[("e", &format!("{e:#}"))])));
+=======
+                        em.emit(Event::Error(crate::i18n::trf("Couldn't delete the channel: {e}", &[("e", &error_text(&e))])));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     }
                 });
             }
@@ -1546,24 +1804,43 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
                     if let Err(e) = http.create_channel(guild, body).await {
+<<<<<<< HEAD
                         em.emit(Event::Error(crate::i18n::trf("Couldn't create it: {e}", &[("e", &format!("{e:#}"))])));
                     }
                 });
             }
             Command::AddServer { request, captcha } => {
+=======
+                        em.emit(Event::Error(crate::i18n::trf("Couldn't create it: {e}", &[("e", &error_text(&e))])));
+                    }
+                });
+            }
+            Command::AddServer(request) => {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
                     use crate::features::AddServerRequest as R;
                     // Discord's error code, and the error as text.
+<<<<<<< HEAD
                     let refused = |e| (discord::http::ApiError::code_of(&e), format!("{e:#}"));
                     let result = match &request {
                         R::Create(body) => http.create_guild(body, captcha.as_ref()).await.map_err(refused),
                         R::Join { code, input, session } => http.join_invite(code, input, session.as_deref(), captcha.as_ref()).await.map_err(refused),
+=======
+                    let refused = |e| (discord::http::ApiError::code_of(&e), error_text(&e));
+                    let result = match &request {
+                        R::Create(body) => http.create_guild(body).await.map_err(refused),
+                        R::Join { code, input, session } => http.join_invite(code, input, session.as_deref()).await.map_err(refused),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                         R::Accept { key, session, instance, context } => {
                             let context: Vec<(&str, serde_json::Value)> = context.iter().map(|(k, v)| (k.as_str(), v.clone())).collect();
                             let id = |v: &serde_json::Value| v.as_str().and_then(|s| s.parse().ok()).map(Id);
                             // The server joined, or (a group DM's invite) the channel.
+<<<<<<< HEAD
                             http.accept_invite(crate::invites::base_code(key), session.as_deref(), instance.as_deref(), &context, captcha.as_ref())
+=======
+                            http.accept_invite(crate::invites::base_code(key), session.as_deref(), instance.as_deref(), &context)
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                                 .await
                                 .map_err(refused)
                                 .inspect(|v| {
@@ -1578,10 +1855,16 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                     };
                     let code = result.as_ref().err().and_then(|(code, _)| *code);
                     let result = result.map_err(|(_, e)| e);
+<<<<<<< HEAD
                     let captcha = result.as_ref().err().and_then(|e| crate::captcha_view::Challenge::from_error(e));
                     // Discord's own words, without "Discord returned 400:".
                     let result = result.map_err(|e| e.split_once(": ").filter(|(head, _)| head.starts_with("Discord returned")).map_or(e.clone(), |(_, why)| why.to_string()));
                     em.emit(Event::AddServer { request, result, captcha, code });
+=======
+                    // Discord's own words, without "Discord returned 400:".
+                    let result = result.map_err(|e| e.split_once(": ").filter(|(head, _)| head.starts_with("Discord returned")).map_or(e.clone(), |(_, why)| why.to_string()));
+                    em.emit(Event::AddServer { request, result, code });
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 });
             }
             Command::LookupInvite { key, path, card } => {
@@ -1605,7 +1888,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                         let refused = e.downcast_ref::<discord::http::ApiError>();
                         // (Sent again after each "slow down", until it gave up.)
                         let status = refused.map(|a| a.status).or(format!("{e}").starts_with("rate limited").then_some(429));
+<<<<<<< HEAD
                         Refusal { status, code: refused.and_then(|a| a.code), message: format!("{e:#}") }
+=======
+                        Refusal { status, code: refused.and_then(|a| a.code), given_up: GivenUp::of(&e).is_some() }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     });
                     em.emit(Event::GiftClaimed { code, result });
                 });
@@ -1613,7 +1900,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
             Command::CreateInvite { channel, to, invite, location } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let result = http.create_invite(channel, invite, location).await.map_err(|e| format!("{e:#}"));
+=======
+                    let result = http.create_invite(channel, invite, location).await.map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::Invite { channel, to, result });
                 });
             }
@@ -1624,7 +1915,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
             Command::GuildSettings { guilds, notify } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let error = http.guild_settings(guilds).await.err().map(|e| format!("{e:#}"));
+=======
+                    let error = http.guild_settings(guilds).await.err().map(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     match (notify, error) {
                         (Some(guild), error) => em.emit(Event::GuildSettingsSaved { guild, error }),
                         (None, Some(e)) => em.emit(Event::Error(crate::i18n::trf("Couldn't save the server setting: {e}", &[("e", &e)]))),
@@ -1636,7 +1931,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
                     if let Err(e) = http.answer_message_request(channel, accept).await {
+<<<<<<< HEAD
                         em.emit(Event::Error(crate::i18n::trf("Couldn't answer the message request: {e}", &[("e", &format!("{e:#}"))])));
+=======
+                        em.emit(Event::Error(crate::i18n::trf("Couldn't answer the message request: {e}", &[("e", &error_text(&e))])));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     }
                 });
             }
@@ -1654,7 +1953,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
             Command::Ignore { user, on, location } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let result = http.set_ignored(user, on, location).await.map_err(|e| format!("{e:#}"));
+=======
+                    let result = http.set_ignored(user, on, location).await.map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::Ignored { user, on, result });
                 });
             }
@@ -1684,6 +1987,7 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                     }
                 });
             }
+<<<<<<< HEAD
             Command::SendFriendRequest { name, note, captcha } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
@@ -1698,12 +2002,24 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                         Some(_) => em.emit(Event::FriendRequest(Err(crate::i18n::tr("Discord didn't accept the captcha. Try again.").into()))),
                         None => em.emit(Event::FriendRequest(Err(friend_request_error(e.downcast_ref(), &error, &name)))),
                     }
+=======
+            Command::SendFriendRequest { name, note } => {
+                let (http, em) = (http.clone(), em.clone());
+                tokio::spawn(async move {
+                    let result = http.send_friend_request(&name, note.as_deref()).await;
+                    em.emit(Event::FriendRequest(match result {
+                        Ok(()) => Ok(name),
+                        Err(e) if GivenUp::of(&e).is_some() => Err(error_text(&e)),
+                        Err(e) => Err(friend_request_error(e.downcast_ref(), &format!("{e:#}"), &name)),
+                    }));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 });
             }
             Command::FetchQuests => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
                     let (quests, orbs) = tokio::join!(http.quests(), http.orb_balance());
+<<<<<<< HEAD
                     em.emit(Event::Quests(quests.map(|q| (q, orbs.ok())).map_err(|e| format!("{e:#}"))));
                 });
             }
@@ -1718,12 +2034,19 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                         }
                         Err(e) => em.emit(Event::Error(crate::i18n::trf("Couldn't accept the quest: {e}", &[("e", &format!("{e:#}"))]))),
                     }
+=======
+                    em.emit(Event::Quests(quests.map(|q| (q, orbs.ok())).map_err(|e| error_text(&e))));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 });
             }
             Command::FetchShop => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     em.emit(Event::Shop(http.collectibles_shop().await.map_err(|e| format!("{e:#}"))));
+=======
+                    em.emit(Event::Shop(http.collectibles_shop().await.map_err(|e| error_text(&e))));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 });
             }
             Command::VoiceState { guild, channel, mute, deaf } => {
@@ -1738,6 +2061,14 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                     let _ = g.send(GatewayCommand::Send(voice_state(guild, channel, mute, deaf, false)));
                 }
             }
+<<<<<<< HEAD
+=======
+            Command::CheckConnection => {
+                if let Some(g) = &gateway {
+                    let _ = g.send(GatewayCommand::Check);
+                }
+            }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             Command::VoiceMoved(channel) => {
                 if let Some((guild, at, mute, deaf)) = voice_where.as_mut() {
                     *at = channel;
@@ -1775,8 +2106,14 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                     handle.set_self_mute(mute || suppressed);
                     handle.set_self_deaf(deaf);
                 }
+<<<<<<< HEAD
                 for (user, volume) in &user_volumes {
                     handle.set_user_volume(*user, *volume);
+=======
+                handle.set_default_volume(default_volume);
+                for (user, volume) in &user_volumes {
+                    handle.set_user_volume(*user, Some(*volume));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 }
                 if let Some(bitrate) = voice_bitrate {
                     handle.set_bitrate(bitrate);
@@ -1894,15 +2231,31 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 }
             }
             Command::VoiceUserVolume { user, volume } => {
+<<<<<<< HEAD
                 if (volume - 1.0).abs() < 0.005 {
                     user_volumes.remove(&user.0);
                 } else {
                     user_volumes.insert(user.0, volume);
                 }
+=======
+                match volume {
+                    Some(volume) => user_volumes.insert(user.0, volume),
+                    None => user_volumes.remove(&user.0),
+                };
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 if let Some(c) = &call {
                     c.set_user_volume(user.0, volume);
                 }
             }
+<<<<<<< HEAD
+=======
+            Command::VoiceDefaultVolume(volume) => {
+                default_volume = volume;
+                if let Some(c) = &call {
+                    c.set_default_volume(volume);
+                }
+            }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             Command::VoiceDisconnect => {
                 toggles = VoiceToggles::default();
                 mic_app = None;
@@ -2127,7 +2480,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
                     if let Err(e) = http.spotify_play(&track, position_ms).await {
+<<<<<<< HEAD
                         em.emit(Event::Error(crate::i18n::trf("Listen Along: {e}", &[("e", &format!("{e:#}"))])));
+=======
+                        em.emit(Event::Error(crate::i18n::trf("Listen Along: {e}", &[("e", &error_text(&e))])));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     }
                 });
             }
@@ -2138,7 +2495,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                         .spotify_playlists()
                         .await
                         .map(|list| serde_json::Value::Array(list.into_iter().map(|(n, u)| serde_json::json!([n, u])).collect()))
+<<<<<<< HEAD
                         .map_err(|e| format!("{e:#}"));
+=======
+                        .map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::Api { tag: "spotify:playlists".into(), result });
                 });
             }
@@ -2146,13 +2507,22 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
                     match request {
+<<<<<<< HEAD
                         SpotifyRequest::State => em.emit(Event::SpotifyPlayer(http.spotify_player().await.map_err(|e| format!("{e:#}")))),
                         SpotifyRequest::Playlists => em.emit(Event::SpotifyMyPlaylists(http.spotify_my_playlists().await.map_err(|e| format!("{e:#}")))),
+=======
+                        SpotifyRequest::State => em.emit(Event::SpotifyPlayer(http.spotify_player().await.map_err(|e| error_text(&e)))),
+                        SpotifyRequest::Playlists => em.emit(Event::SpotifyMyPlaylists(http.spotify_my_playlists().await.map_err(|e| error_text(&e)))),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                         SpotifyRequest::Do(cmd) => match http.spotify_command(&cmd).await {
                             Ok(()) => {
                                 // Spotify takes a moment to show the change.
                                 tokio::time::sleep(std::time::Duration::from_millis(400)).await;
+<<<<<<< HEAD
                                 em.emit(Event::SpotifyPlayer(http.spotify_player().await.map_err(|e| format!("{e:#}"))));
+=======
+                                em.emit(Event::SpotifyPlayer(http.spotify_player().await.map_err(|e| error_text(&e))));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                             }
                             Err(e) => em.emit(Event::SpotifyFailed(format!("{e:#}"))),
                         },
@@ -2172,23 +2542,39 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
             Command::RegistryLookup(users) => {
                 tokio::spawn(crate::registry::ask(em.clone(), users));
             }
+<<<<<<< HEAD
             Command::Api { tag, method, path, body } => {
                 let request = ApiRequest { tag, method, path, body, context: None };
                 tokio::spawn(api_request(http.clone(), em.clone(), Box::new(request), None));
+=======
+            Command::RamBoard(ask) => {
+                let em = em.clone();
+                tokio::spawn(async move { em.emit(Event::RamBoard(crate::ram_board::answer(ask).await)) });
+            }
+            Command::Api { tag, method, path, body } => {
+                tokio::spawn(api_request(http.clone(), em.clone(), ApiRequest { tag, method, path, body, context: None }));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             }
             Command::ApiGetsPaced(gets) => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
                     for (tag, path) in gets {
+<<<<<<< HEAD
                         let result = http.request(reqwest::Method::GET, &path, None).await.map_err(|e| format!("{e:#}"));
+=======
+                        let result = http.request(reqwest::Method::GET, &path, None).await.map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                         em.emit(Event::Api { tag, result });
                         tokio::time::sleep(std::time::Duration::from_millis(50 + rand::random::<u64>() % 200)).await;
                     }
                 });
             }
+<<<<<<< HEAD
             Command::ApiSolved { request, captcha } => {
                 tokio::spawn(api_request(http.clone(), em.clone(), request, Some(captcha)));
             }
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             Command::AckBulk(lists) => {
                 let (http, em, queue) = (http.clone(), em.clone(), ack_queue.clone());
                 tokio::spawn(async move {
@@ -2207,7 +2593,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                             break;
                         }
                         let body = serde_json::json!({ "read_states": read_states });
+<<<<<<< HEAD
                         let result = http.request(reqwest::Method::POST, "/read-states/ack-bulk", Some(body)).await.map_err(|e| format!("{e:#}"));
+=======
+                        let result = http.request(reqwest::Method::POST, "/read-states/ack-bulk", Some(body)).await.map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                         *last = Some(tokio::time::Instant::now());
                         drop(last);
                         let failed = result.is_err();
@@ -2226,32 +2616,52 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                         .bytes()
                         .map(|b| if (0x20..0x7f).contains(&b) && b != b'%' { (b as char).to_string() } else { format!("%{b:02X}") })
                         .collect();
+<<<<<<< HEAD
                     let result = http.request_with(method, &path, body, &[("X-Audit-Log-Reason", reason)]).await.map_err(|e| format!("{e:#}"));
+=======
+                    let result = http.request_with(method, &path, body, &[("X-Audit-Log-Reason", reason)]).await.map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::Api { tag, result });
                 });
             }
             Command::ApiContext { tag, method, path, body, context } => {
+<<<<<<< HEAD
                 let request = ApiRequest { tag, method, path, body, context: Some(context) };
                 tokio::spawn(api_request(http.clone(), em.clone(), Box::new(request), None));
+=======
+                tokio::spawn(api_request(http.clone(), em.clone(), ApiRequest { tag, method, path, body, context: Some(context) }));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             }
             Command::ApiUpload { tag, path, fields, file } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let result = http.upload_form(&path, &fields, file).await.map_err(|e| format!("{e:#}"));
+=======
+                    let result = http.upload_form(&path, &fields, file).await.map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::Api { tag, result });
                 });
             }
             Command::Schedule { tag, message, at } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let result = http.schedule_message(&message, &at).await.map_err(|e| format!("{e:#}"));
+=======
+                    let result = http.schedule_message(&message, &at).await.map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::Api { tag, result });
                 });
             }
             Command::StoreFiles { tag, channel, uploads } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let result = http.store_files(channel, &uploads, None).await.map(serde_json::Value::Array).map_err(|e| format!("{e:#}"));
+=======
+                    let result = http.store_files(channel, &uploads, None).await.map(serde_json::Value::Array).map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::Api { tag, result });
                 });
             }
@@ -2262,6 +2672,7 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                         .request_raw(method, &path, body, &[])
                         .await
                         .map(|(status, body)| serde_json::json!({ "status": status, "body": body }))
+<<<<<<< HEAD
                         .map_err(|e| format!("{e:#}"));
                     em.emit(Event::Api { tag, result });
                 });
@@ -2270,6 +2681,20 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
                     let result = account_request(&http, method, &path, body, mfa).await;
+=======
+                        .map_err(|e| error_text(&e));
+                    em.emit(Event::Api { tag, result });
+                });
+            }
+            Command::Account { tag, method, path, body } => {
+                let (http, em) = (http.clone(), em.clone());
+                tokio::spawn(async move {
+                    let result = match http.request_raw(method, &path, body, &[]).await {
+                        Ok((status, answer)) if status < 300 => Ok(answer),
+                        Ok((_, answer)) => Err(Http::error_message(&answer)),
+                        Err(e) => Err(error_text(&e)),
+                    };
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::Api { tag, result });
                 });
             }
@@ -2278,7 +2703,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
                     if let Err(e) = http.leave_guild(guild).await {
+<<<<<<< HEAD
                         em.emit(Event::Error(crate::i18n::trf("Couldn't leave the server: {e}", &[("e", &format!("{e:#}"))])));
+=======
+                        em.emit(Event::Error(crate::i18n::trf("Couldn't leave the server: {e}", &[("e", &error_text(&e))])));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     }
                 });
             }
@@ -2287,14 +2716,22 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 tokio::spawn(async move {
                     match http.leave_group(channel, silent).await {
                         Ok(()) => em.emit(Event::GroupLeft(channel)),
+<<<<<<< HEAD
                         Err(e) => em.emit(Event::Error(crate::i18n::trf("Couldn't leave the group: {e}", &[("e", &format!("{e:#}"))]))),
+=======
+                        Err(e) => em.emit(Event::Error(crate::i18n::trf("Couldn't leave the group: {e}", &[("e", &error_text(&e))]))),
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     }
                 });
             }
             Command::FetchGuildProfile(guild) => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let result = http.guild_profile(guild).await.map_err(|e| format!("{e:#}"));
+=======
+                    let result = http.guild_profile(guild).await.map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::GuildProfile { guild, result });
                 });
             }
@@ -2378,7 +2815,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
             Command::FetchPins { channel, before } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let result = http.pins(channel, before.as_deref()).await.map_err(|e| format!("{e:#}"));
+=======
+                    let result = http.pins(channel, before.as_deref()).await.map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::Pins { channel, before, result });
                 });
             }
@@ -2410,7 +2851,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
             Command::FetchMentions { before, guild, roles, everyone } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     em.emit(Event::Mentions { before, result: http.mentions(before, guild, roles, everyone).await.map_err(|e| format!("{e:#}")) });
+=======
+                    em.emit(Event::Mentions { before, result: http.mentions(before, guild, roles, everyone).await.map_err(|e| error_text(&e)) });
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 });
             }
             Command::DeleteMention(message) => {
@@ -2424,16 +2869,25 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
             Command::FetchGifs(query) => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let result = http.gifs(query.as_deref()).await.map_err(|e| format!("{e:#}"));
+=======
+                    let result = http.gifs(query.as_deref()).await.map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::Gifs { query, result });
                 });
             }
             Command::Relationship { user, add, location } => {
+<<<<<<< HEAD
                 let op = if add { RelOp::Add { request: Default::default(), captcha: None } } else { RelOp::Remove };
+=======
+                let op = if add { RelOp::Add(Default::default()) } else { RelOp::Remove };
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 let _ = rel_queue.send(RelJob { http: http.clone(), em: em.clone(), user, op, location: Some(location) });
             }
             Command::AcceptSuggestion { user } => {
                 let request = discord::http::FriendRequest { suggested: true, stranger: false };
+<<<<<<< HEAD
                 let _ = rel_queue.send(RelJob { http: http.clone(), em: em.clone(), user, op: RelOp::Add { request, captcha: None }, location: Some("Friends") });
             }
             Command::AcceptStranger { user } => {
@@ -2442,6 +2896,13 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
             }
             Command::AddFriendSolved { user, captcha, request } => {
                 let _ = rel_queue.send(RelJob { http: http.clone(), em: em.clone(), user, op: RelOp::Add { request, captcha: Some(captcha) }, location: None });
+=======
+                let _ = rel_queue.send(RelJob { http: http.clone(), em: em.clone(), user, op: RelOp::Add(request), location: Some("Friends") });
+            }
+            Command::AcceptStranger { user } => {
+                let request = discord::http::FriendRequest { suggested: false, stranger: true };
+                let _ = rel_queue.send(RelJob { http: http.clone(), em: em.clone(), user, op: RelOp::Add(request), location: None });
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             }
             Command::Block { tag, user, on, location } => {
                 let _ = rel_queue.send(RelJob { http: http.clone(), em: em.clone(), user, op: RelOp::Block { tag, on }, location: Some(location) });
@@ -2483,7 +2944,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
             Command::FetchAround { tag, channel, around, limit } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let result = http.messages_around(channel, around, limit).await.map_err(|e| format!("{e:#}"));
+=======
+                    let result = http.messages_around(channel, around, limit).await.map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::Api { tag, result });
                 });
             }
@@ -2498,7 +2963,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                         Page::After(a) => http.messages_after(channel, a, limit).await,
                         Page::Around(m) => http.messages_around(channel, m, limit).await.map(|v| discord::model::read_list(&v).unwrap_or_default()),
                     };
+<<<<<<< HEAD
                     em.emit(Event::Messages { channel, page, size, request, result: result.map_err(|e| format!("{e:#}")) });
+=======
+                    em.emit(Event::Messages { channel, page, size, request, result: result.map_err(|e| error_text(&e)) });
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                 });
             }
             Command::LoadCachedMessages { account, channel } => {
@@ -2518,14 +2987,22 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
             Command::Edit { channel, id, content, mentions } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let error = http.edit_message(channel, id, &content, mentions.as_ref()).await.err().map(|e| format!("{e:#}"));
+=======
+                    let error = http.edit_message(channel, id, &content, mentions.as_ref()).await.err().map(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::MessageChanged { channel, msg: id, deleted: false, error });
                 });
             }
             Command::Delete { channel, id } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let error = http.delete_message(channel, id).await.err().map(|e| format!("{e:#}"));
+=======
+                    let error = http.delete_message(channel, id).await.err().map(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::MessageChanged { channel, msg: id, deleted: true, error });
                 });
             }
@@ -2541,7 +3018,11 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
                     if let Err(e) = http.react(channel, msg, &emoji, add, burst, location).await {
+<<<<<<< HEAD
                         em.emit(Event::ReactFailed { channel, msg, emoji, add, burst, error: format!("{e:#}") });
+=======
+                        em.emit(Event::ReactFailed { channel, msg, emoji, add, burst, error: error_text(&e) });
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     }
                 });
             }
@@ -2549,14 +3030,22 @@ async fn run(mut rx: UnboundedReceiver<Command>, base: Emitter) {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
                     if let Err(e) = http.set_pinned(channel, msg, pinned).await {
+<<<<<<< HEAD
                         em.emit(Event::PinFailed { channel, msg, pinned, error: format!("{e:#}") });
+=======
+                        em.emit(Event::PinFailed { channel, msg, pinned, error: error_text(&e) });
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     }
                 });
             }
             Command::FetchProfile { user, guild, ask } => {
                 let (http, em) = (http.clone(), em.clone());
                 tokio::spawn(async move {
+<<<<<<< HEAD
                     let result = http.user_profile(user, guild, ask).await.map_err(|e| format!("{e:#}"));
+=======
+                    let result = http.user_profile(user, guild, ask).await.map_err(|e| error_text(&e));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                     em.emit(Event::Profile { user, guild, result });
                 });
             }
@@ -3076,6 +3565,7 @@ fn wallpaper_key(url: &str) -> u64 {
     url.bytes().fold(0xcbf2_9ce4_8422_2325, |h, b| (h ^ b as u64).wrapping_mul(0x0100_0000_01b3))
 }
 
+<<<<<<< HEAD
 /// An account change; see [`Command::Account`].
 async fn account_request(http: &Http, method: reqwest::Method, path: &str, body: Option<serde_json::Value>, mfa: Option<(String, String, String)>) -> Result<serde_json::Value, String> {
     use serde_json::json;
@@ -3100,6 +3590,8 @@ async fn account_request(http: &Http, method: reqwest::Method, path: &str, body:
     Err(Http::error_message(&v))
 }
 
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 #[cfg(test)]
 mod tests {
     use super::{new_ack_session, not_a_theme, AckQueue, Id};
@@ -3177,6 +3669,32 @@ mod tests {
         let again = queue.wait(Id(2), Id(21), None, Some(1)).expect("a new wait");
         assert_eq!(queue.take(Id(2), other), None);
         assert_eq!(queue.take(Id(2), again).map(|m| m.msg), Some(Id(21)));
+<<<<<<< HEAD
+=======
+        // Discord wants a long pause: it waits again, and the next ones join it.
+        let turn = queue.wait(Id(4), Id(40), None, None).unwrap();
+        let mark = queue.take(Id(4), turn).unwrap();
+        let again = queue.put_back(Id(4), mark).expect("it waits again");
+        assert_eq!(queue.wait(Id(4), Id(41), None, None), None);
+        let mark = queue.take(Id(4), again).unwrap();
+        assert_eq!(mark.msg, Id(41));
+        // (A newer one that waits already is enough.)
+        let newer = queue.wait(Id(4), Id(42), None, None).unwrap();
+        assert_eq!(queue.put_back(Id(4), mark), None);
+        let newer = queue.take(Id(4), newer).unwrap();
+        assert_eq!(newer.msg, Id(42));
+        // Neither could be sent, and the older one was put back first.
+        let again = queue.put_back(Id(4), mark).unwrap();
+        assert_eq!(queue.put_back(Id(4), newer), None);
+        let mark = queue.take(Id(4), again).unwrap();
+        assert_eq!(mark.msg, Id(42));
+        // Marked unread while one was being sent: it isn't sent again.
+        queue.let_go(Id(4));
+        assert_eq!(queue.put_back(Id(4), mark), None);
+        let turn = queue.wait(Id(4), Id(43), None, None).unwrap();
+        let mark = queue.take(Id(4), turn).unwrap();
+        assert!(queue.put_back(Id(4), mark).is_some());
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         // Signed out meanwhile.
         let last = queue.wait(Id(3), Id(30), None, None).unwrap();
         queue.ended.store(true, std::sync::atomic::Ordering::Relaxed);

@@ -55,8 +55,11 @@ struct Asked {
     changes: Vec<(usize, &'static str, SettingValue)>,
     /// A plugin's window to open.
     window: Option<&'static str>,
+<<<<<<< HEAD
     /// Actions triggered inside the hyv-share plugin configuration panel.
     croc: Vec<crate::crocshare::ui::CrocUiEvent>,
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 impl RustCord {
@@ -144,7 +147,11 @@ impl RustCord {
                 Some(i) => {
                     // (The message log opens over it, and takes the keys and clicks.)
                     let covered = super::message_log::is_open(ui.ctx());
+<<<<<<< HEAD
                     if plugin_window(ui.ctx(), t, i, &entries[i], &words, &mut self.soundboard.mic_apps, &self.crocshare, &mut asked) && !covered {
+=======
+                    if plugin_window(ui.ctx(), t, i, &entries[i], &words, &mut self.soundboard.mic_apps, &mut asked) && !covered {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
                         self.plugin_search.window = None;
                     }
                 }
@@ -174,6 +181,7 @@ impl RustCord {
         if custom_rpc_changed {
             self.custom_rpc_refresh();
         }
+<<<<<<< HEAD
         for ev in asked.croc {
             match ev {
                 crate::crocshare::ui::CrocUiEvent::OpenFolder => self.crocshare.open_managed_folder(),
@@ -205,6 +213,8 @@ impl RustCord {
                 | crate::crocshare::ui::CrocUiEvent::SendInvite { .. } => {}
             }
         }
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     }
 
     /// Turn plugin number `i` on or off, with what hangs on it.
@@ -420,6 +430,7 @@ fn chip(ui: &Ui, p: &Painter, x: f32, mid: f32, text: &str, fill: Color32, color
 
 /// A plugin's window: what it does, who made it, its switch and its
 /// settings. Returns true when it's closed.
+<<<<<<< HEAD
 #[allow(clippy::too_many_arguments)]
 fn plugin_window(
     ctx: &egui::Context,
@@ -431,6 +442,9 @@ fn plugin_window(
     crocshare: &crate::crocshare::CrocShareState,
     asked: &mut Asked,
 ) -> bool {
+=======
+fn plugin_window(ctx: &egui::Context, t: &Theme, i: usize, e: &Entry, words: &[String], mic_apps: &mut MicApps, asked: &mut Asked) -> bool {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     // The settings take up to this much of the window's height, scrolling past
     // it. (Asked for outright: the window keeps the size of its first, sizing
     // frame, which would cut the list short.)
@@ -468,11 +482,14 @@ fn plugin_window(
                 }
                 ui.add_space(8.0);
             }
+<<<<<<< HEAD
             if e.meta.id == rencord::plugins::crocshare::ID && e.enabled {
                 if let Some(ev) = crate::crocshare::ui::draw_settings_status_panel(ui, t, crocshare) {
                     asked.croc.push(ev);
                 }
             }
+=======
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             if e.meta.id == rencord::plugins::custom_rpc::ID {
                 custom_rpc_form(ui, t, i, e, words, asked);
                 return;

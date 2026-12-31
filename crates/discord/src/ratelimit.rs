@@ -23,6 +23,11 @@ const PATIENCE: Duration = Duration::from_secs(61);
 const MAX_HOLD: Duration = Duration::from_secs(24 * 60 * 60);
 /// How long a hold is when Discord doesn't say it.
 const UNSAID: Duration = Duration::from_secs(60);
+<<<<<<< HEAD
+=======
+/// How long the answer to the first request after a hold is waited for.
+const FIRST_ANSWER: Duration = Duration::from_secs(5);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 
 /// What Discord last said about a route.
 struct Route {
@@ -31,6 +36,17 @@ struct Route {
     /// Discord itself takes nothing more until then. (A count that only ran
     /// out here is for the next answer to correct.)
     used_up: bool,
+<<<<<<< HEAD
+=======
+    /// Its hold is over, and one request is out to hear what may follow.
+    asking: bool,
+}
+
+impl Route {
+    fn new(remaining: u32, reset_at: Instant, used_up: bool) -> Self {
+        Self { remaining, reset_at, used_up, asking: false }
+    }
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 /// What Discord said about the routes of one login: the next one has its own.
@@ -86,7 +102,16 @@ impl Limits {
             return wait;
         }
         let Some(r) = routes.get_mut(route) else { return Duration::ZERO };
+<<<<<<< HEAD
         if r.reset_at <= now {
+=======
+        if r.reset_at <= now && r.remaining == 0 {
+            // Its hold is over. One request hears what the new window allows, and
+            // whoever else waited goes by that: all at once would only be the next
+            // thing Discord has to slow down.
+            *r = Route { asking: true, ..Route::new(0, now + FIRST_ANSWER, false) };
+        } else if r.reset_at <= now {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
             // Its window is over; the next response says what the new one allows.
             routes.remove(route);
         } else {
@@ -141,6 +166,7 @@ impl Limits {
         hold(self.routes.lock().unwrap().get(route), *GLOBAL_UNTIL.lock().unwrap(), Instant::now())
     }
 
+<<<<<<< HEAD
     /// Remember what a response's headers say about its route. (A 429's own
     /// answer says more: see [`Limits::limited`].)
     pub fn update(&self, route: &str, headers: &HeaderMap) {
@@ -155,6 +181,31 @@ impl Limits {
         let now = Instant::now();
         let reset_at = now + Duration::from_secs_f64(reset_after.clamp(0.0, MAX_HOLD.as_secs_f64()));
         let mut routes = self.routes.lock().unwrap();
+=======
+    /// How long Discord itself takes nothing more on `route` (or at all), as
+    /// it said since a request for it was counted.
+    pub fn stopped(&self, route: &str) -> Duration {
+        let routes = self.routes.lock().unwrap();
+        hold(routes.get(route).filter(|r| r.used_up), *GLOBAL_UNTIL.lock().unwrap(), Instant::now())
+    }
+
+    /// Remember what a response's headers say about its route. (A 429's own
+    /// answer says more: see [`Limits::limited`].)
+    pub fn update(&self, route: &str, headers: &HeaderMap) {
+        let num = |name: &str| headers.get(name).and_then(|v| v.to_str().ok()).and_then(|s| s.parse::<f64>().ok()).filter(|n| n.is_finite());
+        let now = Instant::now();
+        let mut routes = self.routes.lock().unwrap();
+        let (Some(remaining), Some(reset_after)) = (num("x-ratelimit-remaining"), num("x-ratelimit-reset-after")) else {
+            // Nothing is said. After a hold the next one goes then, still alone.
+            if let Some(r) = routes.get_mut(route).filter(|r| r.asking) {
+                r.reset_at = now;
+                self.answered.notify_waiters();
+            }
+            return;
+        };
+        let remaining = remaining as u32;
+        let reset_at = now + Duration::from_secs_f64(reset_after.clamp(0.0, MAX_HOLD.as_secs_f64()));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         // What Discord said is used up stays so until its time. The answer to
         // a request made before can put that off, but never ends it.
         if routes.get(route).is_some_and(|r| r.used_up && r.reset_at > now && (remaining > 0 || r.reset_at > reset_at)) {
@@ -165,7 +216,11 @@ impl Limits {
         if routes.len() >= 256 {
             routes.retain(|_, r| r.reset_at > now);
         }
+<<<<<<< HEAD
         routes.insert(route.to_string(), Route { remaining, reset_at, used_up: remaining == 0 });
+=======
+        routes.insert(route.to_string(), Route::new(remaining, reset_at, remaining == 0));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         self.answered.notify_waiters();
     }
 
@@ -181,7 +236,11 @@ impl Limits {
             // (Of two holds the longer one counts.)
             let mut routes = self.routes.lock().unwrap();
             let reset_at = routes.get(route).filter(|r| r.used_up).map_or(until, |r| r.reset_at.max(until));
+<<<<<<< HEAD
             routes.insert(route.to_string(), Route { remaining: 0, reset_at, used_up: true });
+=======
+            routes.insert(route.to_string(), Route::new(0, reset_at, true));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         }
     }
 }
@@ -321,11 +380,49 @@ mod tests {
         assert!(limits.try_acquire("PATCH/a").is_err());
     }
 
+<<<<<<< HEAD
+=======
+    /// Whoever waited for the end of a hold goes one by one, or as the first
+    /// one's answer says.
+    #[tokio::test]
+    async fn a_hold_ends_with_one_request() {
+        let limits = Limits::default();
+        limits.limited("POST/a", 0.05, false);
+        let out = std::sync::atomic::AtomicU32::new(0);
+        let go = || async {
+            limits.acquire("POST/a").await.unwrap();
+            out.fetch_add(1, std::sync::atomic::Ordering::SeqCst)
+        };
+        let is_out = || out.load(std::sync::atomic::Ordering::SeqCst);
+        let answers = async {
+            tokio::time::sleep(Duration::from_millis(250)).await;
+            assert_eq!(is_out(), 1);
+            // An answer without a count lets the next one go, not all.
+            limits.update("POST/a", &HeaderMap::new());
+            tokio::time::sleep(Duration::from_millis(50)).await;
+            assert_eq!(is_out(), 2);
+            // One with a count says how many.
+            limits.update("POST/a", &says(2, 1));
+            tokio::time::sleep(Duration::from_millis(50)).await;
+            assert_eq!(is_out(), 4);
+            limits.update("POST/a", &says(5, 1));
+        };
+        tokio::join!(go(), go(), go(), go(), go(), answers);
+        assert!(limits.stopped("POST/a").is_zero());
+        limits.limited("POST/a", 30.0, false);
+        assert!(limits.stopped("POST/a") > Duration::from_secs(25));
+    }
+
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     #[test]
     fn the_longer_of_two_holds_counts() {
         let now = Instant::now();
         let after = |secs| now + Duration::from_secs(secs);
+<<<<<<< HEAD
         let route = |remaining| Route { remaining, reset_at: after(600), used_up: remaining == 0 };
+=======
+        let route = |remaining| Route::new(remaining, after(600), remaining == 0);
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         assert_eq!(hold(Some(&route(0)), None, now), Duration::from_secs(600));
         assert_eq!(hold(Some(&route(0)), Some(after(30)), now), Duration::from_secs(600));
         assert_eq!(hold(Some(&route(0)), Some(after(900)), now), Duration::from_secs(900));
@@ -339,7 +436,11 @@ mod tests {
     fn exhausted_route_waits_for_its_reset() {
         let limits = Limits::default();
         let now = Instant::now();
+<<<<<<< HEAD
         limits.routes.lock().unwrap().insert("GET/a".into(), Route { remaining: 1, reset_at: now + Duration::from_secs(5), used_up: false });
+=======
+        limits.routes.lock().unwrap().insert("GET/a".into(), Route::new(1, now + Duration::from_secs(5), false));
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         assert!(limits.reserve("GET/a", now).is_zero());
         assert_eq!(limits.reserve("GET/a", now), Duration::from_secs(5));
         assert!(limits.reserve("GET/a", now + Duration::from_secs(6)).is_zero());

@@ -113,14 +113,36 @@ impl<'a> Fields<'a> {
     }
 }
 
+<<<<<<< HEAD
 /// The words of a query, lowercased.
 pub fn words(query: &str) -> Vec<String> {
     query.split_whitespace().map(str::to_lowercase).collect()
+=======
+/// A character lowercased as one character, as `folded` and `words` both do
+/// ("İ" becomes "i", not "i" followed by a combining dot).
+fn lower(c: char) -> char {
+    c.to_lowercase().next().unwrap_or(c)
+}
+
+/// The words of a query, lowercased as `folded` lowercases text.
+pub fn words(query: &str) -> Vec<String> {
+    query.split_whitespace().map(|w| w.chars().map(lower).collect()).collect()
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 /// `s`'s characters lowercased, each with the byte range it takes in `s`.
 fn folded(s: &str) -> Vec<(Range<usize>, char)> {
+<<<<<<< HEAD
     s.char_indices().map(|(i, c)| (i..i + c.len_utf8(), c.to_lowercase().next().unwrap_or(c))).collect()
+=======
+    s.char_indices().map(|(i, c)| (i..i + c.len_utf8(), lower(c))).collect()
+}
+
+/// Whether `s`, lowercased as `folded` does, is `word`.
+fn is_folded(s: &str, word: &str) -> bool {
+    let mut chars = word.chars();
+    s.chars().map(lower).all(|c| chars.next() == Some(c)) && chars.next().is_none()
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
 }
 
 /// Whether a word starts at each character: after a space or punctuation, at
@@ -173,7 +195,11 @@ fn in_order(hay: &str, word: &str) -> Option<Vec<Range<usize>>> {
 /// its start, a word's start, anywhere, its letters in order.
 fn name_rank(name: &str, word: &str) -> Option<u32> {
     let found = occurrences(name, word);
+<<<<<<< HEAD
     if name.to_lowercase() == word {
+=======
+    if is_folded(name, word) {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         Some(0)
     } else if found.first().is_some_and(|(r, _)| r.start == 0) {
         Some(1)
@@ -228,7 +254,11 @@ pub fn rank(index: usize, f: &Fields, words: &[String]) -> Option<Hit> {
     }
     // The whole name typed with spaces ("better gif picker") is the name.
     let joined: String = words.concat();
+<<<<<<< HEAD
     if !words.is_empty() && (f.name.to_lowercase() == joined || f.vencord.is_some_and(|v| v.to_lowercase() == joined)) {
+=======
+    if !words.is_empty() && (is_folded(f.name, &joined) || f.vencord.is_some_and(|v| is_folded(v, &joined))) {
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
         score = 0;
         best.1 = Place::Name;
     }
@@ -641,6 +671,17 @@ mod tests {
     }
 
     #[test]
+<<<<<<< HEAD
+=======
+    fn a_dotted_capital_i_folds_to_the_same_letter_as_a_plain_one() {
+        assert_eq!(score("İstanbul", "İst"), Some(1));
+        assert_eq!(score("İstanbul", "istanbul"), Some(0));
+        assert_eq!(score("İstanbul", "İs tanbul"), Some(0));
+        assert_eq!(marks("İstanbul", &words("İst"), false), vec![0..4]);
+    }
+
+    #[test]
+>>>>>>> d19fef1c2e29cf4d0dc094a271236ab4177f07b4
     fn a_snippet_starts_near_the_match() {
         let text = "Lets you pick from a much longer list of things, including stickers";
         let s = snippet(text, &words("stickers"));
