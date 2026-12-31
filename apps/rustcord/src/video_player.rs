@@ -435,7 +435,8 @@ impl VideoPlayer {
 
     /// Start playing `url` from `at` seconds.
     pub fn start_at(ctx: &egui::Context, url: String, muted: bool, volume: f32, at: f64) -> Self {
-        Self::launch(ctx, url, muted, volume, (at > 0.0).then_some(at), false, None)
+        let source = url.clone();
+        Self::launch(ctx, url, source, muted, volume, (at > 0.0).then_some(at), false, None)
     }
 
     /// Start playing `url` (from its downloaded copy `local`, if there is

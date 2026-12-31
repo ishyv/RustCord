@@ -63,10 +63,18 @@ jobs:
           BASE_MAIN="$(git rev-parse HEAD)"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          read -r BASE_TAG BASE_SHA < .github/upstream-release
-          if [[ ! "$BASE_TAG" =~ ^v[0-9A-Za-z._-]+$ || ! "$BASE_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+          # The optional third field names a fork build of this same upstream release.
+          read -r BASE_TAG BASE_SHA BASE_RELEASE_TAG < .github/upstream-release
+          BASE_RELEASE_TAG="${BASE_RELEASE_TAG:-$BASE_TAG}"
+          if [[ ! "$BASE_TAG" =~ ^v[0-9A-Za-z._-]+$ || ! "$BASE_SHA" =~ ^[0-9a-f]{40}$ ||
+                ! "$BASE_RELEASE_TAG" =~ ^v[0-9A-Za-z._-]+$ ]]; then
             echo "::error::Invalid upstream release baseline."
             exit 1
+          fi
+          if [[ "$TAG" == "$BASE_TAG" && "$BASE_RELEASE_TAG" != "$BASE_TAG" ]] &&
+            gh release view "$BASE_RELEASE_TAG" >/dev/null 2>&1; then
+            echo "ishyv/RustCord already has release $BASE_RELEASE_TAG for upstream $TAG."
+            exit 0
           fi
           if git show-ref --verify --quiet "refs/tags/$TAG" || [[ "$TAG" == "$BASE_TAG" ]]; then
             echo "::error::$TAG is already integrated or tagged but unpublished. Check the signed release workflow for that tag."
