@@ -55,6 +55,7 @@ if not defined LIBCLANG_PATH if exist "%ProgramFiles%\LLVM\bin\libclang.dll" set
 if not defined LIBCLANG_PATH (echo LLVM is missing: install it, see the README's Quick Start. & exit /b 1)
 echo LLVM: found
 
+<<<<<<< 8e27c015b0cbabc5541c02098d5c99e1d35bf2b8
 rem Ensure BoringSSL uses static /MT CRT without passing MSVC_RUNTIME_LIBRARY to ASM_NASM.
 if not defined CMAKE_TOOLCHAIN_FILE set "CMAKE_TOOLCHAIN_FILE=%CD%\packaging\boringssl-mt-toolchain.cmake"
 if not defined CMAKE_GENERATOR where ninja >nul 2>nul && set "CMAKE_GENERATOR=Ninja"
@@ -74,6 +75,12 @@ set "RUSTCORD_RELEASE_VERSION=%VER%"
 
 cargo build --release %REMAP% -p rustcord || exit /b 1
 cargo build --release %REMAP% -p rustcord-setup || exit /b 1
+=======
+rem (--locked: with the packages Cargo.lock names, and no others. After a new
+rem version number, `cargo update --workspace` writes that into it.)
+cargo build --locked --release %REMAP% -p rustcord || exit /b 1
+cargo build --locked --release %REMAP% -p rustcord-setup || exit /b 1
+>>>>>>> 2b85e2a7bb16a330f479a215449a82af24a3846a
 
 rem Build any sidecar that wasn't already staged in target\release beside rustcord.exe.
 if exist "target\release\crocshare-worker.exe" goto have_worker

@@ -89,9 +89,20 @@ fn main() {
         std::process::exit(1);
     }
     close_running(&dir);
+<<<<<<< 8e27c015b0cbabc5541c02098d5c99e1d35bf2b8
     let mut files: Vec<_> = [EXE, UNINSTALLER, CROC_WORKER, CROC_CTL].iter().flat_map(|name| ["exe", "old", "old2", "new"].map(|ext| dir.join(name).with_extension(ext))).collect();
     files.push(dir.join(NOTICES));
     files.push(dir.join(LICENSE_FILE));
+=======
+    end_bridges(&dir);
+    let files: Vec<_> = [EXE, UNINSTALLER]
+        .iter()
+        .flat_map(|name| {
+            let file = dir.join(name);
+            ["exe", "new"].into_iter().chain(ASIDES).map(move |ext| file.with_extension(ext))
+        })
+        .collect();
+>>>>>>> 2b85e2a7bb16a330f479a215449a82af24a3846a
     let mut removed = false;
     for attempt in 0..40 {
         // (The first stage needs a moment to exit and let go of its file.)
